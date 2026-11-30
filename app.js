@@ -1129,7 +1129,7 @@
     const list = DB.speakers.filter((s) => !STATE.spkRosterQ || `${s.name} ${s.role}`.toLowerCase().includes(STATE.spkRosterQ.toLowerCase()));
     el.innerHTML = list.map((s) => `
       <button type="button" class="chip ${STATE.spkSlug === s.slug ? "active" : ""}" style="margin:3px" onclick="STATE.spkSlug=(STATE.spkSlug==='${jsq(s.slug)}'?'':'${jsq(s.slug)}');STATE.spkPage=1;renderSpeakersVault()">
-        ${esc(s.name)} (${s.turnCount} clips)
+        ${esc(s.name)} (${s.turnCount} clip${s.turnCount === 1 ? "" : "s"})
       </button>`).join("");
   };
 
@@ -1469,7 +1469,7 @@
           </div>
         </div>` : ""}
 
-      <h3 style="margin:18px 0 10px">🎙️ What speakers said about it (${stageTurns.length} clips)</h3>
+      <h3 style="margin:18px 0 10px">🎙️ What speakers said about it (${stageTurns.length} clip${stageTurns.length === 1 ? "" : "s"})</h3>
       <div class="grid-3">${stageTurns.slice(0, 24).map(renderTurnCard).join("")}</div>
     `;
   };
