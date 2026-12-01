@@ -1,0 +1,1676 @@
+[
+ {
+  "id": 1,
+  "speakerSlug": "lawrence-wolfe",
+  "speakerName": "Lawrence Wolfe",
+  "speakerRole": "Council Member (Ward I)",
+  "meetingSlug": "2026-07-13-council",
+  "date": "2026-07-13",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 1,
+  "startSec": 0.0,
+  "endSec": 45.0,
+  "durationSec": 45.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/pipeline/videos/jul13_wolfe.mp4",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_07-13-26",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": null,
+  "text": "POE-01 / Highlands 3,460-acre Annexation (Ord. 4687): Microsoft closing admission vs. Lummis Livestock owner of record on 3rd reading.",
+  "ordinances": [],
+  "themes": [
+   "annexation",
+   "datacenters",
+   "procedure"
+  ],
+  "emotion": "angry",
+  "impactScore": 95,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_07-13-26/City_Council_-_07-13-26.mp4",
+  "speakingCapacity": "Elected official",
+  "representingOrg": "City of Cheyenne (Council Member, Ward I)",
+  "hasPointOfOrder": false,
+  "pointOfOrderType": null,
+  "stance": "oppose_challenge",
+  "stanceLabel": "Opposes",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 15,
+   "avgSpeakingSec": 69.3,
+   "avgSpeakingFormatted": "1m 09s",
+   "pointOfOrderCount": 0,
+   "primaryCapacity": "Elected official",
+   "capacitiesSummary": [
+    "Elected official (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (16)",
+    "Data centers, power & water (5)",
+    "Annexation (adding land to the city) (4)"
+   ],
+   "lobbiesFor": [
+    "Data centers, power & water (spoke for 1 time)",
+    "Housing & subdivisions (spoke for 1 time)",
+    "Police, fire & public safety (spoke for 1 time)"
+   ],
+   "opposes": [
+    "Amending the Official Zoning Map of the City of Cheyenne, changing the zoning classifica",
+    "Amending enforcement and permitting requirements related to Oversized Vehicles and makin",
+    "Voted no on Feb 23, 2026: Annexing to the City of Cheyenne, Wyoming, variou"
+   ],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "Cheyenne City Council Ward I Roster",
+     "url": "https://www.cheyennecity.org/Your-Government/City-Council/City-Council-Members"
+    },
+    {
+     "platform": "Website",
+     "label": "Cap City News Appointment & Legal Background Profile",
+     "url": "https://capcity.news/community/city/2025/11/11/wolfe-appointed-to-cheyenne-ward-i-council-seat/"
+    }
+   ],
+   "verifiedVideoClipCount": 9
+  },
+  "brandedMp4Url": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/branded-clips-v1/rwc-turn-1.mp4",
+  "exhibitPrevDurationSec": 62.0
+ },
+ {
+  "id": 8,
+  "speakerSlug": "mayor-patrick-collins",
+  "speakerName": "Mayor Patrick Collins",
+  "speakerRole": "Mayor",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 8,
+  "startSec": 118.0,
+  "endSec": 158.0,
+  "durationSec": 40.0,
+  "hms": "00:01:58",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/pipeline/videos/sep14_dais.mp4",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": null,
+  "text": "September 14 City Council \u2014 Dais response on three-minute public comment enforcement.",
+  "ordinances": [
+   {
+    "slug": "o-e1c8083d",
+    "stage": "second"
+   }
+  ],
+  "themes": [
+   "procedure",
+   "annexation"
+  ],
+  "emotion": "legal",
+  "impactScore": 88,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Elected official",
+  "representingOrg": "City of Cheyenne (Mayor)",
+  "hasPointOfOrder": false,
+  "pointOfOrderType": null,
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 405,
+   "historicalMeetingCount": 158,
+   "avgSpeakingSec": 74.2,
+   "avgSpeakingFormatted": "1m 14s",
+   "pointOfOrderCount": 3,
+   "primaryCapacity": "Elected official",
+   "capacitiesSummary": [
+    "Elected official (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (282)",
+    "Housing & subdivisions (120)",
+    "Budget & taxes (99)"
+   ],
+   "lobbiesFor": [
+    "Amending the Official Zoning Map of the City of Cheyenne, establishing the zoning classi",
+    "Amending Section 13.20.050, General Prohibitions, and Section 13.20.070, Local Limits, o",
+    "Pursuant to Section 2.2.2 Planned Development \u2013 Regulating Plan or Development Master Pl"
+   ],
+   "opposes": [
+    "Amending the Official Zoning Map of the City of Cheyenne, changing the zoning classifica",
+    "Annexing to the City of Cheyenne, Wyoming, various tracts of land completely surrounded ",
+    "Creating Chapter 8.72, Private Displays on Public Property, to prohibit the unauthorized"
+   ],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Office of the Mayor",
+     "url": "https://www.cheyennecity.org/Your-Government/Mayor"
+    },
+    {
+     "platform": "Facebook",
+     "label": "Patrick Collins / Collins4Mayor",
+     "url": "https://www.facebook.com/Collins4Mayor"
+    },
+    {
+     "platform": "Facebook",
+     "label": "City of Cheyenne Official Broadcast Page",
+     "url": "https://www.facebook.com/CityOfCheyenne"
+    },
+    {
+     "platform": "Ballotpedia",
+     "label": "Ballotpedia Civic Record",
+     "url": "https://ballotpedia.org/Cheyenne,_Wyoming"
+    }
+   ],
+   "verifiedVideoClipCount": 300
+  },
+  "brandedMp4Url": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/branded-clips-v1/rwc-turn-8.mp4",
+  "exhibitPrevDurationSec": 92.0
+ },
+ {
+  "id": 9,
+  "speakerSlug": "charles-miller",
+  "speakerName": "Charles Miller",
+  "speakerRole": "Civic Watchdog & Public Commenter",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 9,
+  "startSec": 210.0,
+  "endSec": 243.0,
+  "durationSec": 33.0,
+  "hms": "00:03:30",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/pipeline/videos/sep14_interrupt.mp4",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": null,
+  "text": "September 14 City Council \u2014 Podium interruption & point-of-order exchange.",
+  "ordinances": [],
+  "themes": [
+   "procedure"
+  ],
+  "emotion": "angry",
+  "impactScore": 94,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Resident",
+  "representingOrg": "Speaking for themself (resident)",
+  "hasPointOfOrder": false,
+  "pointOfOrderType": null,
+  "stance": "oppose_challenge",
+  "stanceLabel": "Opposes",
+  "speakerAnalytics": {
+   "historicalClipCount": 235,
+   "historicalMeetingCount": 30,
+   "avgSpeakingSec": 92.7,
+   "avgSpeakingFormatted": "1m 33s",
+   "pointOfOrderCount": 20,
+   "primaryCapacity": "Resident",
+   "capacitiesSummary": [
+    "Resident (94.0%)",
+    "Civic watchdog (6.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (160)",
+    "Annexation (adding land to the city) (85)",
+    "Zoning & building rules (74)"
+   ],
+   "lobbiesFor": [
+    "Creating Chapter 8.72, Private Displays on Public Property, to prohibit the unauthorized",
+    "Amending the Official Zoning Map of the City of Cheyenne, changing the zoning classifica",
+    "Creating Chapter 1.28, Administrative Inspection Warrants, establishing authority for th"
+   ],
+   "opposes": [
+    "Creating Chapter 1.28, Administrative Inspection Warrants, establishing authority for th",
+    "Annexing to the City of Cheyenne, Wyoming, various tracts of land completely surrounded ",
+    "Creating Chapter 8.72, Private Displays on Public Property, to prohibit the unauthorized"
+   ],
+   "profiles": [
+    {
+     "platform": "Website",
+     "label": "The Real Windy City Broadcast & Archive",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/"
+    },
+    {
+     "platform": "Website",
+     "label": "GitHub Primary-Record Civic Repositories (@therealwindycity)",
+     "url": "https://github.com/therealwindycity"
+    }
+   ],
+   "verifiedVideoClipCount": 206
+  },
+  "exhibitPrevDurationSec": 90.0
+ },
+ {
+  "id": 10,
+  "speakerSlug": "charles-miller",
+  "speakerName": "Charles Miller",
+  "speakerRole": "Civic Watchdog & Public Commenter",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 10,
+  "startSec": 300.0,
+  "endSec": 332.0,
+  "durationSec": 32.0,
+  "hms": "00:05:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/pipeline/videos/sep14_entered.mp4",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": null,
+  "text": "September 14 City Council \u2014 Exhibits formally entered into the municipal record.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation"
+  ],
+  "emotion": "legal",
+  "impactScore": 89,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Resident",
+  "representingOrg": "Speaking for themself (resident)",
+  "hasPointOfOrder": false,
+  "pointOfOrderType": null,
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 235,
+   "historicalMeetingCount": 30,
+   "avgSpeakingSec": 92.7,
+   "avgSpeakingFormatted": "1m 33s",
+   "pointOfOrderCount": 20,
+   "primaryCapacity": "Resident",
+   "capacitiesSummary": [
+    "Resident (94.0%)",
+    "Civic watchdog (6.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (160)",
+    "Annexation (adding land to the city) (85)",
+    "Zoning & building rules (74)"
+   ],
+   "lobbiesFor": [
+    "Creating Chapter 8.72, Private Displays on Public Property, to prohibit the unauthorized",
+    "Amending the Official Zoning Map of the City of Cheyenne, changing the zoning classifica",
+    "Creating Chapter 1.28, Administrative Inspection Warrants, establishing authority for th"
+   ],
+   "opposes": [
+    "Creating Chapter 1.28, Administrative Inspection Warrants, establishing authority for th",
+    "Annexing to the City of Cheyenne, Wyoming, various tracts of land completely surrounded ",
+    "Creating Chapter 8.72, Private Displays on Public Property, to prohibit the unauthorized"
+   ],
+   "profiles": [
+    {
+     "platform": "Website",
+     "label": "The Real Windy City Broadcast & Archive",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/"
+    },
+    {
+     "platform": "Website",
+     "label": "GitHub Primary-Record Civic Repositories (@therealwindycity)",
+     "url": "https://github.com/therealwindycity"
+    }
+   ],
+   "verifiedVideoClipCount": 206
+  },
+  "exhibitPrevDurationSec": 90.0
+ },
+ {
+  "id": 11,
+  "speakerSlug": "dr-michelle-aldrich",
+  "speakerName": "Dr. Michelle Aldrich",
+  "speakerRole": "Council Member (Ward III)",
+  "meetingSlug": "2026-06-22-council",
+  "date": "2026-06-22",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 11,
+  "startSec": 0.0,
+  "endSec": 45.0,
+  "durationSec": 45.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/pipeline/videos/jun22_wolfe.mp4",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_06-22-26",
+  "youtubeId": "RjSGlhh4q9s",
+  "speakerZipUrl": null,
+  "releaseUrl": null,
+  "text": "June 22 City Council \u2014 Point of order on presiding officer ruling & clock administration.",
+  "ordinances": [],
+  "themes": [
+   "procedure"
+  ],
+  "emotion": "angry",
+  "impactScore": 93,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_06-22-26/City_Council_-_06-22-26.mp4",
+  "speakingCapacity": "Elected official",
+  "representingOrg": "City of Cheyenne (Council Member, Ward III)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "oppose_challenge",
+  "stanceLabel": "Opposes",
+  "speakerAnalytics": {
+   "historicalClipCount": 178,
+   "historicalMeetingCount": 112,
+   "avgSpeakingSec": 85.6,
+   "avgSpeakingFormatted": "1m 26s",
+   "pointOfOrderCount": 2,
+   "primaryCapacity": "Elected official",
+   "capacitiesSummary": [
+    "Elected official (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (118)",
+    "Housing & subdivisions (80)",
+    "Budget & taxes (56)"
+   ],
+   "lobbiesFor": [
+    "Amending various sections of Chapter 15.08, 15.09, 15.10, 15.12, 15.16, 15.22, 15.24 and",
+    "Amending various sections within Chapter 8.12, International Fire Code adopted, of Title",
+    "Amending Sections 1.4.4, 5.1.4 and 5.7.10, of the Unified Development Code to remove the"
+   ],
+   "opposes": [
+    "Creating Chapter 8.72, Private Displays on Public Property, to prohibit the unauthorized",
+    "Amending the Official Zoning Map of the City of Cheyenne, changing the zoning classifica",
+    "Amending Section 1.4.3 and 5.8.8 of the Unified Development Code and creating Section 5."
+   ],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "Cheyenne City Council Ward III Roster",
+     "url": "https://www.cheyennecity.org/Your-Government/City-Council/City-Council-Members"
+    },
+    {
+     "platform": "Facebook",
+     "label": "Dr. Michelle Aldrich for City Council",
+     "url": "https://www.facebook.com/elect.michelle.aldrich/"
+    },
+    {
+     "platform": "Ballotpedia",
+     "label": "Ballotpedia Record",
+     "url": "https://ballotpedia.org/Cheyenne,_Wyoming"
+    }
+   ],
+   "verifiedVideoClipCount": 147
+  },
+  "brandedMp4Url": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/branded-clips-v1/rwc-turn-11.mp4",
+  "exhibitPrevDurationSec": 95.0
+ },
+ {
+  "id": 12,
+  "speakerSlug": "lawrence-wolfe",
+  "speakerName": "Lawrence Wolfe",
+  "speakerRole": "Council Member (Ward I)",
+  "meetingSlug": "2026-06-22-council",
+  "date": "2026-06-22",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 12,
+  "startSec": 95.0,
+  "endSec": 140.0,
+  "durationSec": 45.0,
+  "hms": "00:01:35",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/pipeline/videos/jun22_clock.mp4",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_06-22-26",
+  "youtubeId": "RjSGlhh4q9s",
+  "speakerZipUrl": null,
+  "releaseUrl": null,
+  "text": "June 22 City Council \u2014 Speaking-clock dispute & podium timer enforcement.",
+  "ordinances": [],
+  "themes": [
+   "procedure"
+  ],
+  "emotion": "angry",
+  "impactScore": 90,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_06-22-26/City_Council_-_06-22-26.mp4",
+  "speakingCapacity": "Elected official",
+  "representingOrg": "City of Cheyenne (Council Member, Ward I)",
+  "hasPointOfOrder": false,
+  "pointOfOrderType": null,
+  "stance": "oppose_challenge",
+  "stanceLabel": "Opposes",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 15,
+   "avgSpeakingSec": 69.3,
+   "avgSpeakingFormatted": "1m 09s",
+   "pointOfOrderCount": 0,
+   "primaryCapacity": "Elected official",
+   "capacitiesSummary": [
+    "Elected official (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (16)",
+    "Data centers, power & water (5)",
+    "Annexation (adding land to the city) (4)"
+   ],
+   "lobbiesFor": [
+    "Data centers, power & water (spoke for 1 time)",
+    "Housing & subdivisions (spoke for 1 time)",
+    "Police, fire & public safety (spoke for 1 time)"
+   ],
+   "opposes": [
+    "Amending the Official Zoning Map of the City of Cheyenne, changing the zoning classifica",
+    "Amending enforcement and permitting requirements related to Oversized Vehicles and makin",
+    "Voted no on Feb 23, 2026: Annexing to the City of Cheyenne, Wyoming, variou"
+   ],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "Cheyenne City Council Ward I Roster",
+     "url": "https://www.cheyennecity.org/Your-Government/City-Council/City-Council-Members"
+    },
+    {
+     "platform": "Website",
+     "label": "Cap City News Appointment & Legal Background Profile",
+     "url": "https://capcity.news/community/city/2025/11/11/wolfe-appointed-to-cheyenne-ward-i-council-seat/"
+    }
+   ],
+   "verifiedVideoClipCount": 9
+  },
+  "exhibitPrevDurationSec": 90.0
+ },
+ {
+  "id": 16,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 1,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-01.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-01.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-01.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-01 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  },
+  "brandedMp4Url": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/branded-clips-v1/rwc-turn-16.mp4"
+ },
+ {
+  "id": 17,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 2,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-02.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-02.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-02.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-02 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 18,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 3,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-03.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-03.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-03.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-03 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 19,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 4,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-04.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-04.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-04.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-04 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 20,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 5,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-05.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-05.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-05.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-05 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 21,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 6,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-06.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-06.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-06.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-06 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 22,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 7,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-07.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-07.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-07.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-07 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 23,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 8,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-08.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-08.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-08.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-08 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 24,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 9,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-09.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-09.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-09.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-09 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 25,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 10,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-10.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-10.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-10.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-10 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 26,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 11,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-11.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-11.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-11.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-11 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 27,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 12,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-12.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-12.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-12.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-12 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 28,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 13,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-13.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-13.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-13.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-13 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 29,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 14,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-14.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-14.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-14.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-14 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 30,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 15,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-15.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-15.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-15.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-15 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 31,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 16,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-16.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-16.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-16.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-16 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 32,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 17,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-17.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-17.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-17.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-17 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ },
+ {
+  "id": 33,
+  "speakerSlug": "compiled-exhibit",
+  "speakerName": "Compiled Exhibit (multiple speakers)",
+  "speakerRole": "Compilation of several speakers",
+  "meetingSlug": "2026-09-14-council",
+  "date": "2026-09-14",
+  "season": 2026,
+  "body": "council",
+  "bodyName": "City Council",
+  "turnIndex": 18,
+  "startSec": 0.0,
+  "endSec": 30.0,
+  "durationSec": 30.0,
+  "hms": "00:00:00",
+  "directMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-18.mp4",
+  "footageMp4Url": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/videos/POE-18.footage.mp4",
+  "cardPngUrl": "https://raw.githubusercontent.com/therealwindycity/therealwindycity/main/exhibit/cards/POE-18.png",
+  "embedUrl": "https://archive.org/details/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "youtubeId": null,
+  "speakerZipUrl": null,
+  "releaseUrl": "https://github.com/therealwindycity/therealwindycity/tree/main/exhibit/videos",
+  "text": "POE-18 \u2014 30-second vertical FB/Reels statutory contradiction exhibit & raw floor footage.",
+  "ordinances": [],
+  "themes": [
+   "procedure",
+   "annexation",
+   "zoning"
+  ],
+  "emotion": "legal",
+  "impactScore": 92,
+  "verifiedClip": true,
+  "sourceMeetingMp4Url": "https://archive.org/download/cochwy-City_Council_-_Sept._14_2026--zBOAUpDE3E/City_Council_-_Sept._14_2026--zBOAUpDE3E.mp4",
+  "speakingCapacity": "Civic watchdog",
+  "representingOrg": "The Real Windy City (compilation)",
+  "hasPointOfOrder": true,
+  "pointOfOrderType": "Point of order",
+  "stance": "inquiry_discussion",
+  "stanceLabel": "Questions & discussion",
+  "speakerAnalytics": {
+   "historicalClipCount": 18,
+   "historicalMeetingCount": 1,
+   "avgSpeakingSec": 30.0,
+   "avgSpeakingFormatted": "30s",
+   "pointOfOrderCount": 18,
+   "primaryCapacity": "Civic watchdog",
+   "capacitiesSummary": [
+    "Civic watchdog (100.0%)"
+   ],
+   "topTopics": [
+    "Meeting rules & public comment (18)",
+    "Annexation (adding land to the city) (18)",
+    "Zoning & building rules (18)"
+   ],
+   "lobbiesFor": [],
+   "opposes": [],
+   "profiles": [
+    {
+     "platform": "Official site",
+     "label": "City of Cheyenne Clerk & Broadcast Record",
+     "url": "https://therealwindycity.github.io/real-windy-city-tv/#/speakers/compiled-exhibit"
+    }
+   ],
+   "verifiedVideoClipCount": 18
+  }
+ }
+]

@@ -6,10 +6,10 @@ import { rankRecords } from "../lib/search.js";
 const root = new URL("../", import.meta.url);
 const json = async (name) => JSON.parse(await readFile(new URL(name, root), "utf8"));
 
-test("all 1,960 unset legacy attributions are explicitly unverified", async () => {
+test("all 1,910 unset legacy attributions are explicitly unverified", async () => {
   const turns = await json("data/speaker_turns.json");
   const unset = turns.filter((t) => !Object.hasOwn(t, "speakerAttributionVerified"));
-  assert.equal(unset.length, 1960);
+  assert.equal(unset.length, 1910); // 1,960 less 24 editorial cards moved out and 26 relabelled unattributed (explicit false)
   assert.ok(unset.every((t) => attribution(t).speakerVerification === "unverified"));
   const published = await json("dist/data/speaker_turns.json");
   assert.ok(published.every((t) => ["verified", "unverified"].includes(t.speakerVerification)));
