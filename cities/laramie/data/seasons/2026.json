@@ -1,0 +1,229 @@
+{
+  "2026-02-03-council": {
+    "items": [
+      {
+        "itemNo": "8",
+        "title": "Approval of Consent Agenda",
+        "kind": "consent",
+        "sourcePage": 2
+      },
+      {
+        "itemNo": "11",
+        "title": "Bid Award for the 2026 Street Rehabilitation Project",
+        "kind": "procurement",
+        "amountUsd": 8023669,
+        "sourcePage": 4
+      },
+      {
+        "itemNo": "12",
+        "title": "Original Ordinance No. 2116, Amending Laramie Municipal Code Title 13, Division VII, Chapter 13.80, Related to Surface Water Drainage",
+        "kind": "ordinance",
+        "reading": "third",
+        "sourcePage": 4
+      },
+      {
+        "itemNo": "13",
+        "title": "Resolution 2026-16, Amending the Appropriations for Fiscal Year 2025-2026 for Replacement of the Ice and Event Center Chiller and Compressors",
+        "kind": "resolution",
+        "amountUsd": 500000,
+        "sourcePage": 5
+      }
+    ],
+    "votes": [
+      {
+        "meeting": "2026-02-03-council",
+        "idx": 0,
+        "itemNo": "5.D",
+        "excerpt": "MOTION BY RICHARDSON, seconded by Vigil, that the Agenda be set as submitted. MOTION CARRIED by voice vote.",
+        "result": "carried",
+        "unanimous": false,
+        "yesNames": [],
+        "noNames": [],
+        "absentNames": [],
+        "source": "official minutes",
+        "sourceUrl": "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793",
+        "sourcePage": 2,
+        "rollCallVerified": false,
+        "extractionMethod": "Curated from official PDF text; pending human review"
+      },
+      {
+        "meeting": "2026-02-03-council",
+        "idx": 1,
+        "itemNo": "8",
+        "excerpt": "MOTION BY RICHARDSON, seconded by Shumway, that the Consent Agenda be approved and that each specific action on the Consent Agenda be approved as indicated. Roll call showed Aye: Bowling, Fried, Newman, O'Doherty, Shumway, Vigil, Richardson, and Cumbie. Nay: None. Absent: Lockhart. MOTION CARRIED.",
+        "result": "carried",
+        "unanimous": false,
+        "yesNames": [
+          "Bowling",
+          "Fried",
+          "Newman",
+          "O'Doherty",
+          "Shumway",
+          "Vigil",
+          "Richardson",
+          "Cumbie"
+        ],
+        "noNames": [],
+        "absentNames": [
+          "Lockhart"
+        ],
+        "source": "official minutes",
+        "sourceUrl": "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793",
+        "sourcePage": 2,
+        "rollCallVerified": false,
+        "extractionMethod": "Curated from official PDF text; pending human review"
+      },
+      {
+        "meeting": "2026-02-03-council",
+        "idx": 2,
+        "itemNo": "11",
+        "excerpt": "MOTION BY RICHARDSON, seconded by Newman, to award the bid for the 2026 Street Rehabilitation Project to Knife River Corporation in the amount of eight million twenty-three thousand six hundred sixty-nine dollars ($8,023,669.00) plus a contingency of one million five hundred thousand dollars ($1,500,000.00), and authorize the Mayor and City Clerk to sign. Roll call showed Aye: Bowling, Fried, Newman, O'Doherty, Shumway, Vigil, Richardson, and Cumbie. Nay: None. Absent: Lockhart. MOTION CARRIED.",
+        "result": "carried",
+        "unanimous": false,
+        "yesNames": [
+          "Bowling",
+          "Fried",
+          "Newman",
+          "O'Doherty",
+          "Shumway",
+          "Vigil",
+          "Richardson",
+          "Cumbie"
+        ],
+        "noNames": [],
+        "absentNames": [
+          "Lockhart"
+        ],
+        "source": "official minutes",
+        "sourceUrl": "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793",
+        "sourcePage": 4,
+        "rollCallVerified": false,
+        "extractionMethod": "Curated from official PDF text; pending human review"
+      },
+      {
+        "meeting": "2026-02-03-council",
+        "idx": 3,
+        "itemNo": "12-amendment",
+        "excerpt": "MOTION BY O'DOHERTY, seconded by Richardson, to amend section 13.80.070.A.2 to read \"The property is exempt under 13.80.020.D.\" Roll call on the amendment showed Aye: Bowling, Fried, Newman, O'Doherty, Shumway, Vigil, Richardson, and Cumbie. Nay: None. Absent: Lockhart. MOTION CARRIED.",
+        "result": "carried",
+        "unanimous": false,
+        "yesNames": [
+          "Bowling",
+          "Fried",
+          "Newman",
+          "O'Doherty",
+          "Shumway",
+          "Vigil",
+          "Richardson",
+          "Cumbie"
+        ],
+        "noNames": [],
+        "absentNames": [
+          "Lockhart"
+        ],
+        "source": "official minutes",
+        "sourceUrl": "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793",
+        "sourcePage": 4,
+        "rollCallVerified": false,
+        "extractionMethod": "Curated from official PDF text; pending human review"
+      },
+      {
+        "meeting": "2026-02-03-council",
+        "idx": 4,
+        "itemNo": "12-main",
+        "excerpt": "MOTION BY O'DOHERTY, seconded by Richardson, that the Laramie City Council approve Original Ordinance No. 2116, on third reading and final reading, amending Laramie Municipal Code Title 13, Division VII, Chapter 13.80, related to Surface Water Drainage, and authorize the Mayor and City Clerk to sign. Roll call on the main motion showed Aye: Bowling, Fried, Newman, O'Doherty, Shumway, Vigil, Richardson, and Cumbie. Nay: None. Absent: Lockhart. MOTION CARRIED.",
+        "result": "carried",
+        "unanimous": false,
+        "yesNames": [
+          "Bowling",
+          "Fried",
+          "Newman",
+          "O'Doherty",
+          "Shumway",
+          "Vigil",
+          "Richardson",
+          "Cumbie"
+        ],
+        "noNames": [],
+        "absentNames": [
+          "Lockhart"
+        ],
+        "source": "official minutes",
+        "sourceUrl": "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793",
+        "sourcePage": 4,
+        "rollCallVerified": false,
+        "extractionMethod": "Curated from official PDF text; pending human review"
+      },
+      {
+        "meeting": "2026-02-03-council",
+        "idx": 5,
+        "itemNo": "13",
+        "excerpt": "MOTION BY FRIED, seconded by Newman, that the City Council approve Resolution 2026-16, amending the appropriations for Fiscal Year 2025-2026 in the amount of five hundred thousand dollars ($500,000) to fund the needed replacement of the Ice & Event Center chiller and compressors, and authorize the Mayor and City Clerk to sign. Roll call showed Aye: Bowling, Fried, Newman, O'Doherty, Shumway, Vigil, Richardson, and Cumbie. Nay: None. Absent: Lockhart. MOTION CARRIED.",
+        "result": "carried",
+        "unanimous": false,
+        "yesNames": [
+          "Bowling",
+          "Fried",
+          "Newman",
+          "O'Doherty",
+          "Shumway",
+          "Vigil",
+          "Richardson",
+          "Cumbie"
+        ],
+        "noNames": [],
+        "absentNames": [
+          "Lockhart"
+        ],
+        "source": "official minutes",
+        "sourceUrl": "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793",
+        "sourcePage": 5,
+        "rollCallVerified": false,
+        "extractionMethod": "Curated from official PDF text; pending human review"
+      },
+      {
+        "meeting": "2026-02-03-council",
+        "idx": 6,
+        "itemNo": "16",
+        "excerpt": "MOTION BY O'DOHERTY, seconded by Bowling, to adjourn. MOTION CARRIED by voice vote.",
+        "result": "carried",
+        "unanimous": false,
+        "yesNames": [],
+        "noNames": [],
+        "absentNames": [],
+        "source": "official minutes",
+        "sourceUrl": "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793",
+        "sourcePage": 5,
+        "rollCallVerified": false,
+        "extractionMethod": "Curated from official PDF text; pending human review"
+      }
+    ],
+    "docs": [
+      {
+        "id": 1,
+        "role": "minutes",
+        "title": "Laramie City Council regular meeting minutes — February 3, 2026",
+        "url": "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793",
+        "pages": 11,
+        "ocr": false,
+        "sha1": "05178bcdd31d513d7a43ae2b3626d6efa8978ba3",
+        "sha256": "f7c6418b3ab7d42c752d22fd50ce7a6dcc3b0baecb79d269cd3c3d948e678eae",
+        "meetingSlug": "2026-02-03-council",
+        "date": "2026-02-03",
+        "season": 2026,
+        "bodyName": "City Council",
+        "episodeTitle": "Laramie City Council Regular Meeting — February 3, 2026",
+        "bodySnippet": "[PDF page 1]\nCITY OF LARAMIE, WYOMING\nCITY COUNCIL REGULAR MEETING MINUTES\nCITY HALL COUNCTL CHAMBERS, 406 IVINSON AVE, LARAMIE, WY 82070\nFEBRUARY 3, 2026\nPre-meetings are held prior to Regular Council meetings for the purpose of discussing items\non the consent agenda and assigning introductions of items on the regular agenda.\nPre meeting began at 6:15 pm\nCouncil present: William Bowling, lim Fried, Brandon Newman, Erin O'Doherty, Joe\nShumway, Melanie Vigil, Micah Richardson, and Sharon Cumbie. Absent: Matt Lockhart.\nNo request for changes were made. Council made assignments for introductions of regular\nagenda items.\nCouncil adjourned pre-meeting and recessed at 6:16 pm.\n1. CALLTOORDER\nRegular Meeting of the City Council was called to order by Mayor Cumbie at 6:30 p.m.\n2, Pledge ofAllegiance\nMayor Cumbie led the Pledge ofAllegiance.\n3. Roll Call\nRoll call showed present: William Bowling, Jim Fried, Brandon Newman, Erin O'Doherty, Joe\nShumway, Melanie Vigil, Micah Richardson, and Sharon Cumbie. Absent: Matt Lockhart.\nCity Staffpresent: Todd Feezer, City Manager; Nancy Bartholomew, City Clerk; Bob Southard,\nCity Attorney; Jenn Wade, Finance and Administrative Services Director; Brooks Webb, Public\nWorks Director; Taun Smith, Assistant Police Chief; and Michael Bork, PRPS Director.\n4. Public Comment on Non-Agenda ltems (Aggregate time limit 30 minutes)\n(Limit of 3 minutes per speaker.J\nPublic comment received from the following:\nSamuel Buck.\n5. Consideration ofChanges in Agenda and Setting the Agenda\nB. Council AcknowledBement of Requests for Changes to the Agenda [Councilors may\nrequest an item be moved from the consent agenda to the regular agenda.)\nNot applicable.\nPage 1 of S\nA. Public Request to Remove a Consent Agenda Item and Place it on the Regular Agenda to\nAllow for Public Comments [No public comment will be taken during this item. Items will be\nconsidered at the discretion ofthe council. Available in-person and web conferencing-J\nNone received.\n\n[PDF page 2]\nCITY OF LARAMIE, WYOMING\nCITY COUNCIL REGULAR MEETING MINUTES\nCITY HALL COUNCIL CHAMBERS, 406 IVINSON AVE, LARAMIE, WY 82070\nFEBRUARY 3, 2026\nD. MOTION BY RICHARDSON, seconded by Vigil, that the Agenda be set as submitted.\nMOTION CARRIED by voice vote.\n6. PROCLAMATIONS/NOTIFICATIONS/PUBLICHEARINGS\n6.A. PROCLAMATIONS & PRESENTATIONS\n6.B. PUBLIC HEARING\n6.C. ANNOUNCEMENTS\nMayor Cumbie announced the pending appointment of Kendra Bull to the Laramie\nPlanning Commission.\nSpencer Keturi- Community Financial Report was published this week. A new feature on\nOpen Finance is available at www.cityoflaramie.orglopenfinance. Includes a list form\ncheckbook.\nTodd Feezer- Forge Exchange: Wednesday 10am-1pm, Thursday 2pm -5pm, and Friday\n8am- 11am.\n7.\nNone.\nDisclosures and/or Conflicts oflnterest by City Council Members\n8. Approval of Consent Agenda\nItems listed on the Consent Agenda are considered to be routine and will be enacted by one\nmotion in the form listed below. There will be no separate discussion ofthese items unless a\nCouncilor or citizen so requests, in which case the item will be removed from the Consent\nAgenda and will be considered on the Regular Agenda.\nMOTION BY RICHARDSON, seconded by Shumway, that the Consent Agenda be approved\nand that each specific action on the Consent Agenda be approved as indicated.\nRoll call showed Aye: Bowling, Fried, Newman, O'Doherty, Shumway, Vigil, Richardson, and\nCumbie. Nay: None. Absent: Lockhart. MOTION CARRIED.\nCONSENT AGENDA\n9.A. MINUTES: Minutes from the City Council Regular Meeting from lanuary 20,\n2026\nAction:\nthat Laramie City Council approve the Minutes from the Regular Meeting and Public\nHearing of January 20, 2026.\n9\nPage 2 of 5\n\n[PDF page 3]\nCITY OF LARAMIE, WYOMING\nCITY COUNCIL REGULAR MEETING MINUTES\nCITY HALL COUNCIL CHAMBERS, 406 IVINSON AVE, LARAMIE, WY 82070\nFEBRUARY 3, 2026\n9.8. MINUTES: Minutes from the Traffic Safety Commission Regular Meeting on\nNovember 13,2025\nAction:\nthat the Laramie City Council acknowledge receipt of the minutes from the Traffic Safety\nCommission regular meeting on November 13, 2025.\n9.C. MINUTES: Minutes from the Laramie Regional Airport Joint Powers Board\nRegular Meeting on December 17, 2025\nAction:\nthat the Laramie City Council acknowledge receipt of the minutes from the Laramie\nRegional Airport Joint Powers Board regular meeting on Decemb er 17 ,2025.\n9,D. MINUTES: Minutes from the Parks, Tree, and Recreation Advisory Board\nRegular Meetings on September 10, November 12, and December lO,2O2S\nAction:\nthat the Laramie City Council acknowledge receipt ofthe minutes from the Parks, Tree,\nand Recreation Advisory Board regular meetings on September 10, November 12, and\nDecember 10, 2025.\n9.E. CEMETERY DEEDS: Cemetery Deeds for fanuary L6-31,2026\nAction:\nthat the Cemetery Deeds for January 16-31,2026, be accepted, and authorize the Mayor\nand City Clerk to sign, and have them recorded in the Office ofthe County Clerk.\n9.F. VOUCHERS: lanuary 2O26\nAction:\nthat the following Resolution be adopted: BE IT RESOLVED: that all vouchers approved\nby the Finance Committee be allowed, warrants drawn on proper City funds in payment\nthereof, and the vouchers be placed on file in the Treasurer's Office subiect to public\ninspection; and that Council authorize payment for disbursements made before normal\nCity Council approval on the first Tuesday in February, for preauthorized items,\nincluding month-end payroll due to employees, payroll withholding remittances, utility\ncharges, telephone charges, employee travel, other employee reimbursements, refunds\nfor City services, sales and use tax remittances, recording fees, Office 355 subscriptions,\npostage, court appointed attorney fees, jury service payments, court restitution\npayments, and bond refunds. These expenditures are to be paid subject to audit by the\nCity of Laramie Finance Department.\n9.G. RESOLUTION: Resolution 2026-15, Appointing One Member to the Planning\nCommission/Board of Adiustment/Board of Appeals/Solar Board of Review\nAction:\nthat the Laramie City Council approve Resolution 2026-15, appointing Kendra Bull to\nthe Planning Commission/Board of Adjustment/Board ofAppeals/Solar Board of\nReview, and authorize the Mayor and City Clerk to sign.\nPage 3 of5\n\n[PDF page 4]\nCITY OF LARAMIE, WYOMING\nCITY COUNCIL REGULAR MEETING MINUTES\nCITY HALL COUNCIL CHAMBERS, 406 IVINSON AVE, LARAMIE, WT 82070\nFEBRUARY 3, 2026\n9.H. SCHEDULE MEETINGS:\nAction:\nthat the following meeting be scheduled:\ni. February 10, 2026,6:00 pm - WORK SESSION: Civic Cents\nii. March 10,2026,6:00 pm - WORK SESSION:Airport Operations\n10. REGULARAGENDA\n11. Bid Award for the 2026 Street Rehabilitation Proiect\nNo public comment received\nRoll call showed Aye: Bowling, Fried, Newman, O'Doherty, Shumway, Vigil, Richardson, and\nCumbie. Nay: None. Absent: Lockhart. MOTION CARRIED.\n12. Original Ordinance No. 2116, Amending Laramie Municipal Code Title 13,\nDivision VII, Chapter 13.80, Related to Surface Water Drainage\nThird and Final Reading. flntroduced by O'Doherty)\nMOTION BY O'DOHERTY, seconded by Richardson, that the Laramie City Council approve\nOriginal Ordinance No.2116, on third reading and final reading, amending Laramie\nMunicipal Code Title 13, Division VII, Chapter 13.80, related to Surface Water Drainage, and\nauthorize the Mayor and City Clerk to sign.\nM0TI0N BY O'DOHERTY, seconded by Richardson, to amend section 13.80.070.A.2 to read\n\"The property is exempt under 13.80.020.D.\"\nNo public comment received on the amendment\nRoll call on the amendment showed Aye: Bowling, Fried, Newman, O'Doherty, Shumway,\nVigil, Richardson, and Cumbie. Nay: None. Absent: Lockhart. MOTION CARRIED.\nPage 4 of 5\nMOTION BY RICHARDSON, seconded by Newman, to award the bid for the 2026 Street\nRehabilitation Pro,ect to Knife River Corporation in the amount of eight million twenty-\nthree thousand six hundred sixry-nine dollars [$8,023,669.00) plus a contingency of one\nmillion five hundred thousand dollars [$1,500,000.00), and authorize the Mayor and City\nCIerk to sign.\nPublic comment received from the following on the main motion:\nBrett Glass.\nRoll call on the main motion showed Aye: Bowling, Fried, Newman, O'Doherty, Shumway,\nVigil, Richardson, and Cumbie. Nay: None. Absent: Lockhart. MoTION CARRIED.\n\n[PDF page 5]\nCITY OF LARAMIE, WTOMING\nCITY COUNCIT REGULAR MEETING MINUTES\nCITY HALL COUNCIT CHAMBERS,406IVINSON AVE, LARAMIE, WT 82O7O\nFEBRUARY 3,2026\n13. Resolution 2026-16, Amending the Appropriations for Fiscal Year 2O25-2026\nfor the City of Laramie, Wyoming for the Replacement of the Ice and Event Center\nChiller and Compressors\nMOTION BY FRIED, seconded by Newman, that the City Council approve Resolution 2026-\n16, amending the appropriations for Fiscal Y ear 2025-2026 in the amount of five hundred\nthousand dollars [$500,000) to fund the needed replacement of the Ice & Event Center\nchiller and compressors, and authorize the Mayor and City Clerk to sign.\nNo public comment received.\nRoll call showed Aye: Bowling, Fried, Newman, O'Doherty, Shumway, Vigil, Richardson, and\nCumbie. Nay: None. Absent: Lockhart. MOTION CARRIED.\n14. Public Comments on Non-Agenda ltems\nNo public comment received.\n15. Consideration of future Council work session topics\nCumbie- Nedlog Property Update [Newman)\n16. Adiournment\nMOTION BY O'DOHERTY, seconded by Bowling, to adjourn.\nMOTION CARRIED by voice vote.\nCouncil adjourned at7:16 p.m.\nApproved:\n2-tt -t\nDate\nDuly published in the newspaper and posted online at www.ciVoflaramie.org on 11th day of\nFebruary 2026.\nPage 5 of5\nt'",
+        "textPages": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "briefs": [],
+    "turns": []
+  }
+}

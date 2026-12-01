@@ -1,0 +1,15 @@
+{
+  "id": "laramie",
+  "name": "Laramie",
+  "region": "Wyoming",
+  "title": "Laramie Civic Records — Pilot",
+  "status": "source-backed pilot",
+  "officialUrl": "https://www.cityoflaramie.org/",
+  "editions": [
+    {
+      "title": "Cheyenne archive",
+      "url": "../../"
+    }
+  ],
+  "coverageNote": "Limited pilot: one meeting (2026-02-03), one official minutes PDF, four selected items and seven recorded motions (five named roll calls). No video clips, full transcript, earlier ordinance readings, or complete-city coverage are claimed. Vote extractions await human review."
+}

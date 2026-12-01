@@ -1,17 +1,58 @@
-# The Real Windy City — Cheyenne City Meetings, Speakers & Public Records
+# Civic public-records static template
 
-Live site: **https://therealwindycity.github.io/real-windy-city-tv/** (free GitHub Pages site, no server)
+The existing public site is `https://therealwindycity.github.io/real-windy-city-tv/`. **These local changes are not deployed yet.**
 
-Follow The Real Windy City on Facebook: https://www.facebook.com/profile.php?id=61576260305204
+## Build and test
 
-## What's on the site
-- **Meetings (2008–2026).** Every Cheyenne City Council, committee, work session and board meeting we have records for. Each one has its agenda, minutes and attached documents, plus the full meeting video when the Internet Archive has a copy.
-- **Speaker clips.** Short video clips (3 minutes or less) of each person who spoke, cued to the right spot in the meeting video. Clips are timed by matching what was said to the recording's own captions or a transcript. A clip that can't be found in the recording is shown as text only, so it never plays the wrong moment. Where a speaker's name couldn't be confirmed, the clip says so.
-- **Speakers and people.** For each speaker: how many times they've spoken, in what role (elected official, city staff, city board member, contractor or applicant, someone speaking for an organization, or resident), which topics they talk about, whether they spoke for or against, and any points of order. Names are checked against the official minutes.
-- **Who's Who.** Profiles of the people, companies and agencies that come before the city: elected officials, city staff, contractors and engineering firms, business groups such as the Chamber of Commerce and Cheyenne LEADS, public agencies like the Board of Public Utilities, and residents who speak often. Profiles link to public pages, to city agenda items that name them, and to their video clips. People are never linked to contracts just because their last name appears in an agenda item.
-- **Ordinances.** Each ordinance followed from 1st reading to final vote, with the meeting video, documents and speaker clips for every reading.
-- **Meeting documents.** All agendas, minutes and attached documents, searchable. Each file has a fingerprint (SHA-1) that proves it matches the archived original.
-- **Where the records come from.** Screen recordings of the public websites, showing the clicks used to download every kind of record.
+```bash
+# Node 22; the browser dependency is vendored, so no runtime server/npm install is needed.
+npm run build
+npm test
+python -m http.server 8080 --bind 0.0.0.0 --directory dist
+```
 
-## Video clips
-Each clip has The Real Windy City intro and outro, captions and a scrolling name banner. Downloads and Facebook shares only ever include that one speaker's clip, never the whole meeting.
+**Publish only `dist/`, never the repository root.** The allowlisted build produces:
+
+- `/`: Cheyenne's existing record snapshot, with explicit attribution badges and stripped dossier payloads.
+- `/cities/laramie/`: a source-backed, **one-meeting pilot** using the identical viewer, shard schema, integrity rules and read-only MCP contract.
+
+No server, account token, admin endpoint or paid search service is required for the static site. MiniSearch 7.2.0 is vendored with its MIT license. A read-only MCP can point to either edition through `RWC_SITE_URL`.
+
+## What the public viewer does
+
+Meetings, source documents, existing clip/video links, public meeting participants, indexed ordinances, neutral parliamentary events, and source/coverage notes. Both whole-site and section searches use BM25+; all query words are required, double quotes match phrases within one field, and word boundaries prevent substring hits. Document search covers **metadata**, not all external OCR text.
+
+Every clip card includes a verified/unverified **speaker attribution** badge, including on meeting pages, search results and participant records. The pinned Cheyenne snapshot has 2,448 clips: 1,960 unset attribution flags, 478 false flags, and 10 true flags. Three of the true flags contradict diarized-window timing and fail closed: the displayed total is **7 verified / 2,441 unverified**, not 10 verified.
+
+Parliamentary-event ranking counts distinct structured event types only. It does not use stance, inferred emotion, impact scores or provocative text. A time-limit tag is not labeled misconduct, and event tags do not prove identity.
+
+Participant records show named roll-call entries from actual season `shard.votes`, with source excerpts, source fields, linked minutes, explicit verification state and shard-loading coverage. There is no inference from speech, aggregate unanimity, attendance or outcomes. Legacy extraction fields can be wrong; unverified entries remain visibly unverified.
+
+## Deliberately retired from the public artifact
+
+- Who's Who/personal-dossier dataset and nested off-site personal-profile analytics.
+- Empty or unsupported multi-lens views, generated personality/heat rankings and social-post/profile-ZIP generators. Existing source video and standalone clip links remain available; no new clips are generated by the viewer.
+- The legacy mock generator, `nextjs-postgres-foundry`, administrative credentials and source-control metadata.
+
+The old `#heated` route resolves to neutral parliamentary events; `#osint` resolves to public meeting participants, not dossiers. Existing meeting, speaker and ordinance hash links are preserved.
+
+**Excluding data from a site build does not delete Git history, raw repository URLs, old deployments, forks, caches, or other repositories.** Source snapshots and legacy directories remain locally for review. Actual historical purging, takedowns and repository archival require an explicit owner-approved inventory and separate execution. See `docs/PUBLIC-SURFACE.md`.
+
+## Laramie pilot: real source, narrow claims
+
+Official Laramie City Council minutes for **2026-02-03**:
+`https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793`
+
+The original 11-page PDF is pinned under `cities/laramie/sources/` with SHA-256 `f7c6418b3ab7d42c752d22fd50ce7a6dcc3b0baecb79d269cd3c3d948e678eae`. Only minutes pages 1–5 are extracted; expenditure appendix pages 6–11 are not indexed. The build links the official PDF rather than republishing the local source directory.
+
+The pilot includes **one meeting, four selected items, seven recorded motions, five named roll calls and nine official identities** from the minutes. Two voice votes produce no inferred individual choices. Vote excerpts are curated from extracted PDF text and **await human review**. No video, speaker clip, full transcript, earlier ordinance reading, continuous ingestion or complete-city coverage is invented or claimed. An absent official has named absence records, not fabricated speech or attendance.
+
+Reproduce the pilot after installing `pypdf` in a local development environment:
+
+```bash
+python scripts/build-laramie-pilot.py
+npm run build
+npm test
+```
+
+This is a local portability demonstration for the data/viewer/MCP contract, **not** a production deployment, proof of video ingestion, measured cost comparison or parity claim against another project.

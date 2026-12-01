@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "william-bowling",
+    "name": "William Bowling",
+    "lastName": "Bowling",
+    "role": "Council Member",
+    "canVote": true,
+    "turnCount": 0,
+    "meetingCount": 0,
+    "totalDurationSec": 0,
+    "topThemes": [],
+    "analytics": {}
+  },
+  {
+    "slug": "jim-fried",
+    "name": "Jim Fried",
+    "lastName": "Fried",
+    "role": "Council Member",
+    "canVote": true,
+    "turnCount": 0,
+    "meetingCount": 0,
+    "totalDurationSec": 0,
+    "topThemes": [],
+    "analytics": {}
+  },
+  {
+    "slug": "brandon-newman",
+    "name": "Brandon Newman",
+    "lastName": "Newman",
+    "role": "Council Member",
+    "canVote": true,
+    "turnCount": 0,
+    "meetingCount": 0,
+    "totalDurationSec": 0,
+    "topThemes": [],
+    "analytics": {}
+  },
+  {
+    "slug": "erin-odoherty",
+    "name": "Erin O'Doherty",
+    "lastName": "O'Doherty",
+    "role": "Council Member",
+    "canVote": true,
+    "turnCount": 0,
+    "meetingCount": 0,
+    "totalDurationSec": 0,
+    "topThemes": [],
+    "analytics": {}
+  },
+  {
+    "slug": "joe-shumway",
+    "name": "Joe Shumway",
+    "lastName": "Shumway",
+    "role": "Council Member",
+    "canVote": true,
+    "turnCount": 0,
+    "meetingCount": 0,
+    "totalDurationSec": 0,
+    "topThemes": [],
+    "analytics": {}
+  },
+  {
+    "slug": "melanie-vigil",
+    "name": "Melanie Vigil",
+    "lastName": "Vigil",
+    "role": "Council Member",
+    "canVote": true,
+    "turnCount": 0,
+    "meetingCount": 0,
+    "totalDurationSec": 0,
+    "topThemes": [],
+    "analytics": {}
+  },
+  {
+    "slug": "micah-richardson",
+    "name": "Micah Richardson",
+    "lastName": "Richardson",
+    "role": "Council Member",
+    "canVote": true,
+    "turnCount": 0,
+    "meetingCount": 0,
+    "totalDurationSec": 0,
+    "topThemes": [],
+    "analytics": {}
+  },
+  {
+    "slug": "sharon-cumbie",
+    "name": "Sharon Cumbie",
+    "lastName": "Cumbie",
+    "role": "Mayor",
+    "canVote": true,
+    "turnCount": 0,
+    "meetingCount": 0,
+    "totalDurationSec": 0,
+    "topThemes": [],
+    "analytics": {}
+  },
+  {
+    "slug": "matt-lockhart",
+    "name": "Matt Lockhart",
+    "lastName": "Lockhart",
+    "role": "Council Member",
+    "canVote": true,
+    "turnCount": 0,
+    "meetingCount": 0,
+    "totalDurationSec": 0,
+    "topThemes": [],
+    "analytics": {}
+  }
+]

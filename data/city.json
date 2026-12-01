@@ -1,0 +1,11 @@
+{
+  "id": "cheyenne",
+  "name": "Cheyenne",
+  "region": "Wyoming",
+  "title": "The Real Windy City",
+  "status": "archive",
+  "coverageNote": "Coverage reflects the records present, not a guarantee of complete meetings or verified speaker identity. Extracted vote fields require source review.",
+  "officialUrl": "https://www.cheyennecity.org/",
+  "editions": [{ "title": "Laramie — one-meeting pilot", "url": "./cities/laramie/" }],
+  "ocrBaseUrl": "https://raw.githubusercontent.com/therealwindycity/TheReelWindyCity/main/ai-record-ocr/"
+}

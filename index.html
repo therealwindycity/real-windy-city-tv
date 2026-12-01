@@ -3,48 +3,29 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>The Real Windy City · Cheyenne City Meetings, Speakers &amp; Records (2008–2026)</title>
-  <meta name="description" content="Watch Cheyenne city government meetings from 2008 to 2026, see who spoke and what they said, look up the people and companies that come before the city, follow every ordinance from first reading to final vote, and read the original meeting documents." />
-  <meta property="og:title" content="The Real Windy City · Cheyenne City Meetings, Speakers &amp; Records" />
-  <meta property="og:description" content="Every Cheyenne city meeting, video clips of each speaker, who's who in city business, every ordinance and the original meeting documents (2008–2026)." />
+  <title>Civic public meeting records</title>
+  <meta name="description" content="Source-backed city meeting records, explicitly badged speaker clips, named roll-call records, ordinances and documents. Search exact words and quoted phrases." />
+  <meta property="og:title" content="Civic public meeting records" />
+  <meta property="og:description" content="Public records with source links and explicit uncertainty. No personal dossiers." />
   <meta property="og:type" content="website" />
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a href="#home" class="brand" data-nav="home">
-        <span class="brand-badge">RWC</span>
-        <span>
-          <span class="brand-title">The Real Windy City</span>
-          <span class="brand-sub">Cheyenne city meetings, speakers &amp; public records</span>
-        </span>
-      </a>
-      <nav class="main-nav" id="mainNav">
-        <button type="button" data-nav="home" class="active">Home</button>
-        <button type="button" data-nav="episodes">📺 Meetings <span class="nav-count" data-count="episodes"></span></button>
-        <button type="button" data-nav="speakers">🎙️ Speaker Clips <span class="nav-count" data-count="speakers"></span></button>
-        <button type="button" data-nav="heated">🔥 Heated Moments <span class="nav-count" data-count="heated"></span></button>
-        <button type="button" data-nav="osint">🕸️ Who's Who <span class="nav-count" data-count="osint"></span></button>
-        <button type="button" data-nav="ordinances">📜 Ordinances <span class="nav-count" data-count="ordinances"></span></button>
-        <button type="button" data-nav="foundry">📄 Documents <span class="nav-count" data-count="foundry"></span></button>
-        <button type="button" data-nav="provenance">🎥 Where the Records Come From</button>
-        <button type="button" data-nav="cast">🎭 People <span class="nav-count" data-count="cast"></span></button>
-      </nav>
-    </div>
-  </header>
-
-  <main id="appRoot" class="app-root">
-    <div class="loading-shell">Loading Cheyenne city meetings…</div>
-  </main>
-
-  <div id="floatLayer"></div>
-  <div id="modalLayer"></div>
-
-  <footer class="site-footer" id="siteFooter">
-    Built from Cheyenne's public meeting records, 2008–2026: agendas, minutes, attached documents and meeting video. Nothing here is legal advice.
-  </footer>
-
-  <script src="./app.js"></script>
+  <header class="topbar"><div class="topbar-inner">
+    <a href="#home" class="brand" data-nav="home"><span class="brand-badge">CIVIC</span><span><span class="brand-title">Public Records</span><span class="brand-sub">Source-backed city meetings</span></span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Archive sections">
+      <button type="button" data-nav="home">Home &amp; search</button>
+      <button type="button" data-nav="episodes">Meetings</button>
+      <button type="button" data-nav="speakers">Speaker clips</button>
+      <button type="button" data-nav="events">Parliamentary events</button>
+      <button type="button" data-nav="ordinances">Ordinances</button>
+      <button type="button" data-nav="foundry">Documents</button>
+      <button type="button" data-nav="provenance">Sources &amp; coverage</button>
+      <button type="button" data-nav="cast">Meeting participants</button>
+    </nav>
+  </div></header>
+  <main id="appRoot" class="app-root" aria-live="polite"><div class="loading-shell">Loading public records…</div></main>
+  <footer class="site-footer" id="siteFooter">Primary records and extracted metadata. Verify against original sources. Not legal advice.</footer>
+  <script type="module" src="./app.js"></script>
 </body>
 </html>
