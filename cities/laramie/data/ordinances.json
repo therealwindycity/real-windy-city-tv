@@ -1,0 +1,22 @@
+[
+  {
+    "slug": "ordinance-2116",
+    "key": "2116",
+    "title": "Original Ordinance No. 2116, Amending Laramie Municipal Code Title 13, Division VII, Chapter 13.80, Related to Surface Water Drainage",
+    "kind": "Code amendment",
+    "sources": [
+      "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793"
+    ],
+    "firstDate": null,
+    "lastDate": "2026-02-03",
+    "readings": [
+      {
+        "stage": "Third and final reading (only indexed reading)",
+        "date": "2026-02-03",
+        "body": "City Council",
+        "meeting": "2026-02-03-council",
+        "context": "Source: official minutes, item 12, PDF page 4. Earlier readings have not been ingested."
+      }
+    ]
+  }
+]

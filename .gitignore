@@ -1,1 +1,7 @@
 __pycache__/
+node_modules/
+dist/
+.env
+.env.*
+*.log
+cities/*/sources/*.txt
