@@ -54,7 +54,7 @@ jobs:
             y=${y%/}; TAG="captions-${{ matrix.collection }}-$y"
             gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Captions: ${{ matrix.title }} $y" \
               --notes "Machine captions (Internet Archive) for ${{ matrix.title }} meetings, $y." --latest=false
-            find "$y" -name '*.srt' -print0 | xargs -0 -r -n 50 gh release upload "$TAG" --clobber
+            find "$y" -name '*.srt' -size +0 -print0 | xargs -0 -r -n 50 gh release upload "$TAG" --clobber || echo "::warning::some uploads in $TAG failed; the next run retries them"
           done
           TAG="captions-index-${{ matrix.collection }}"
           gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Index: ${{ matrix.title }}" \

@@ -71,8 +71,12 @@ def captions(coll, outdir):
             asset = re.sub(r'[^A-Za-z0-9._-]', '_', ident) + '.srt'
             if asset not in have:
                 url = f'https://archive.org/download/{ident}/' + urllib.parse.quote(srt['name'])
-                os.makedirs(f'{outdir}/{year}', exist_ok=True)
-                open(f'{outdir}/{year}/{asset}', 'wb').write(get(url))
+                body = get(url)
+                if body.strip():  # the Archive has some empty caption files; GitHub refuses 0-byte uploads
+                    os.makedirs(f'{outdir}/{year}', exist_ok=True)
+                    open(f'{outdir}/{year}/{asset}', 'wb').write(body)
+                else:
+                    asset = None
         items.append({
             'collection': coll, 'jurisdiction': jurisdiction, 'identifier': ident,
             'title': d.get('title') or ident, 'date': date_of(ident) or (d.get('date') or '')[:10] or None,
