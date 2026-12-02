@@ -1,0 +1,49 @@
+name: Cut a clip
+
+# Extracts one excerpt from any Internet Archive meeting video (any Wyoming collection) without
+# downloading the whole file, and publishes it to the "clips" release for editing and posting.
+#   gh workflow run clip.yml -f identifier=<ia id> -f start=01:23:09 -f end=01:24:10 -f name=<slug>
+
+on:
+  workflow_dispatch:
+    inputs:
+      identifier: { description: 'Internet Archive identifier', required: true }
+      start: { description: 'Start time (HH:MM:SS or seconds)', required: true }
+      end: { description: 'End time (HH:MM:SS or seconds)', required: true }
+      name: { description: 'Short file name for the clip (letters, numbers, dashes)', required: true }
+
+permissions:
+  contents: write
+
+jobs:
+  clip:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      IDENT: ${{ inputs.identifier }}
+      START: ${{ inputs.start }}
+      END: ${{ inputs.end }}
+      NAME: ${{ inputs.name }}
+    steps:
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Cut
+        run: |
+          set -euo pipefail
+          [[ "$NAME" =~ ^[A-Za-z0-9_-]{1,80}$ ]] || { echo "bad name"; exit 1; }
+          [[ "$IDENT" =~ ^[A-Za-z0-9._-]{1,200}$ ]] || { echo "bad identifier"; exit 1; }
+          FILE=$(curl -fsSL "https://archive.org/metadata/$IDENT/files" | python3 -c '
+          import json,sys
+          fs=[f for f in json.load(sys.stdin)["result"] if f["name"].lower().endswith((".mp4",".mpeg4",".m4v",".mov",".webm",".ogv")) and "/" not in f["name"]]
+          print(min(fs,key=lambda f:int(f.get("size") or 0))["name"])')
+          URL="https://archive.org/download/$IDENT/$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1]))' "$FILE")"
+          ffmpeg -hide_banner -loglevel error -ss "$START" -to "$END" -i "$URL" -c:v libx264 -preset veryfast -crf 20 \
+            -pix_fmt yuv420p -c:a aac -b:a 160k -movflags +faststart "$NAME.mp4"
+          printf '{"identifier":"%s","source":"https://archive.org/details/%s","file":"%s","start":"%s","end":"%s"}\n' \
+            "$IDENT" "$IDENT" "$FILE" "$START" "$END" > "$NAME.json"
+          gh release view clips >/dev/null 2>&1 || gh release create clips --title "Meeting clips" \
+            --notes "Excerpts cut from Internet Archive meeting video. Each .json gives the source and times." --latest=false
+          gh release upload clips "$NAME.mp4" "$NAME.json" --clobber
+          echo "https://github.com/$GH_REPO/releases/download/clips/$NAME.mp4"
