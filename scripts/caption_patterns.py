@@ -11,7 +11,7 @@ to look, not what happened.
       ORD: also write every ordinance title read aloud (ordinance moments), with the reading, the outcome
       heard in the next 10 minutes, and how many people identified themselves to speak in that window.
 """
-import bisect, gzip, io, json, os, re, subprocess, sys, urllib.request
+import bisect, gzip, io, json, os, re, subprocess, sys, time, urllib.request
 
 REPO = os.environ.get('GITHUB_REPOSITORY', 'therealwindycity/real-windy-city-tv')
 
@@ -123,6 +123,15 @@ def place(coll):
     return title, (m.group(1) if m else None)
 
 
+def fetch(url, tries=5):
+    for i in range(tries):
+        try:
+            with urllib.request.urlopen(url, timeout=600) as r: return r.read()
+        except Exception as e:
+            if i == tries - 1: raise
+            print(f'  retry {i + 1} for {url}: {e}', file=sys.stderr); time.sleep(10 * (i + 1))
+
+
 def records(src):
     with gzip.open(src, 'rt') as g:
         for line in g:
@@ -140,7 +149,7 @@ def build(out, local=None, ord_out=None):
     for ci, ch in enumerate(chans):
         g = geo.get(ch['id'])
         name, state = (g['name'], g.get('state')) if g else place(ch['id'])
-        src = ch['url'] if local else io.BytesIO(urllib.request.urlopen(ch['url'], timeout=600).read())
+        src = ch['url'] if local else io.BytesIO(fetch(ch['url']))
         stored = captioned = 0
         for rec in records(src):
             stored += 1
