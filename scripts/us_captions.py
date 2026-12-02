@@ -9,13 +9,15 @@ Rolling duplicate lines in the Archive's machine captions are collapsed, which c
 
   plan --shards N            split all collections into N shards (JSON matrix), skipping finished ones
   harvest SHARD_JSON OUTDIR  harvest one shard's collections, resuming any partial file
-Polite by design: one request at a time per job, with a pause; 20 jobs run in parallel.
+Polite by design: IA_THREADS requests at a time per job (default 4), each followed by a pause, backing off on 429/503.
 """
-import gzip, json, os, re, subprocess, sys, time, urllib.error, urllib.parse, urllib.request
+import gzip, json, os, re, subprocess, sys, threading, time, urllib.error, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 REPO = os.environ.get('GITHUB_REPOSITORY', 'therealwindycity/real-windy-city-tv')
 UA = {'User-Agent': 'civic-captions-harvest/1.0 (public-records research; +https://github.com/' + REPO + ')'}
 PAUSE = float(os.environ.get('IA_PAUSE', '0.6'))
+THREADS = int(os.environ.get('IA_THREADS', '4'))  # parallel requests per job; 429/503 back off
 BUDGET = float(os.environ.get('TIME_BUDGET_SEC', str(5.3 * 3600)))
 T0 = time.time()
 
@@ -110,20 +112,25 @@ def harvest_collection(coll, outdir):
             seen = {json.loads(l)['id'] for l in f}
     items = scrape(f'collection:{coll}', ['identifier', 'title', 'date'])
     todo = [i for i in items if i['identifier'] not in seen]
-    complete = True
-    with gzip.open(path, 'at') as out:
-        for i, it in enumerate(todo):
-            if time.time() - T0 > BUDGET: complete = False; break
-            try:
-                data = caption_for(it['identifier'], coll)
-            except Exception as e:
-                print(f'  skip {it["identifier"]}: {e}', file=sys.stderr); continue
-            rec = {'id': it['identifier'], 'title': it.get('title'), 'date': (it.get('date') or '')[:10] or None,
-                   'collection': coll, 'source': f'https://archive.org/details/{it["identifier"]}',
-                   'lines': compact(data) if data else None}
-            out.write(json.dumps(rec, ensure_ascii=False) + '\n')
-            if i % 200 == 0: print(f'  {coll}: {i}/{len(todo)}', file=sys.stderr)
-    n = len(seen) + (i + 1 if todo else 0)
+    complete, done, lock = True, [0], threading.Lock()
+
+    def one(it):
+        nonlocal complete
+        if time.time() - T0 > BUDGET: complete = False; return
+        try:
+            data = caption_for(it['identifier'], coll)
+        except Exception as e:
+            print(f'  skip {it["identifier"]}: {e}', file=sys.stderr); return
+        rec = {'id': it['identifier'], 'title': it.get('title'), 'date': (it.get('date') or '')[:10] or None,
+               'collection': coll, 'source': f'https://archive.org/details/{it["identifier"]}',
+               'lines': compact(data) if data else None}
+        with lock:
+            out.write(json.dumps(rec, ensure_ascii=False) + '\n'); done[0] += 1
+            if done[0] % 200 == 0: print(f'  {coll}: {done[0]}/{len(todo)}', file=sys.stderr)
+
+    with gzip.open(path, 'at') as out, ThreadPoolExecutor(THREADS) as ex:
+        list(ex.map(one, todo))
+    n = len(seen) + done[0]
     notes = f'Machine captions for Internet Archive collection [{coll}](https://archive.org/details/{coll}).\n\nitems: {len(items)}\ncomplete: {"true" if complete else "false"}'
     if gh('release', 'view', tag).returncode != 0:
         gh('release', 'create', tag, '--title', f'Captions: {coll}', '--notes', notes, '--latest=false')
