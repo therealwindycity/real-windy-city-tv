@@ -44,7 +44,7 @@
    "date": "2026-12-02",
    "year": "2026",
    "source": "https://archive.org/details/cochwy-The_City_at_Work_-_Meet_Brandon_Unruh_the_new_Executive_Director_of_the_Chey-E4jzJoiB9lc",
-   "video": "https://archive.org/download/cochwy-The_City_at_Work_-_Meet_Brandon_Unruh_the_new_Executive_Director_of_the_Chey-E4jzJoiB9lc/The_City_at_Work_-_Meet_Brandon_Unruh_the_new_Executive_Director_of_the_Chey-E4jzJoiB9lc.mpeg4",
+   "video": "https://archive.org/download/cochwy-The_City_at_Work_-_Meet_Brandon_Unruh_the_new_Executive_Director_of_the_Chey-E4jzJoiB9lc/The_City_at_Work_-_Meet_Brandon_Unruh_the_new_Executive_Director_of_the_Chey-E4jzJoiB9lc.mp4",
    "length_sec": 226.3,
    "captions_release": null,
    "captions_asset": null
@@ -288,8 +288,9 @@
    "source": "https://archive.org/details/whlanwy-Public_Hearing_11_9_2026-SRQKAgfj6MY",
    "video": "https://archive.org/download/whlanwy-Public_Hearing_11_9_2026-SRQKAgfj6MY/Public_Hearing_11_9_2026-SRQKAgfj6MY.HD.mov",
    "length_sec": 312.54,
-   "captions_release": null,
-   "captions_asset": null
+   "captions_release": "captions-whlanwy-2026",
+   "captions_asset": "whlanwy-Public_Hearing_11_9_2026-SRQKAgfj6MY.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-whlanwy-2026/whlanwy-Public_Hearing_11_9_2026-SRQKAgfj6MY.srt"
   },
   {
    "collection": "whlanwy",
@@ -301,8 +302,9 @@
    "source": "https://archive.org/details/whlanwy-Council_Meeting_11_9_2026-3lrVT5Qw488",
    "video": "https://archive.org/download/whlanwy-Council_Meeting_11_9_2026-3lrVT5Qw488/Council_Meeting_11_9_2026-3lrVT5Qw488.HD.mov",
    "length_sec": 1410.22,
-   "captions_release": null,
-   "captions_asset": null
+   "captions_release": "captions-whlanwy-2026",
+   "captions_asset": "whlanwy-Council_Meeting_11_9_2026-3lrVT5Qw488.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-whlanwy-2026/whlanwy-Council_Meeting_11_9_2026-3lrVT5Qw488.srt"
   },
   {
    "collection": "whlanwy",
@@ -314,8 +316,9 @@
    "source": "https://archive.org/details/whlanwy-Council_Meeting_11_9_2026--Kx7zD92Hh0",
    "video": "https://archive.org/download/whlanwy-Council_Meeting_11_9_2026--Kx7zD92Hh0/Council_Meeting_11_9_2026--Kx7zD92Hh0.HD.mov",
    "length_sec": 79.06,
-   "captions_release": null,
-   "captions_asset": null
+   "captions_release": "captions-whlanwy-2026",
+   "captions_asset": "whlanwy-Council_Meeting_11_9_2026--Kx7zD92Hh0.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-whlanwy-2026/whlanwy-Council_Meeting_11_9_2026--Kx7zD92Hh0.srt"
   },
   {
    "collection": "larawy",
@@ -751,8 +754,9 @@
    "source": "https://archive.org/details/whlanwy-Council_Meeting_10_12_2026-Ad2oTzjwSkI",
    "video": "https://archive.org/download/whlanwy-Council_Meeting_10_12_2026-Ad2oTzjwSkI/Council_Meeting_10_12_2026-Ad2oTzjwSkI.HD.mov",
    "length_sec": 82.52,
-   "captions_release": null,
-   "captions_asset": null
+   "captions_release": "captions-whlanwy-2026",
+   "captions_asset": "whlanwy-Council_Meeting_10_12_2026-Ad2oTzjwSkI.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-whlanwy-2026/whlanwy-Council_Meeting_10_12_2026-Ad2oTzjwSkI.srt"
   },
   {
    "collection": "cochwy",
@@ -9283,10 +9287,11 @@
    "date": "2025-11-18",
    "year": "2025",
    "source": "https://archive.org/details/corswy-From_the_Table_-_Mayor_Max_Mickelson_11-18-25",
-   "video": null,
-   "length_sec": null,
-   "captions_release": null,
-   "captions_asset": null
+   "video": "https://archive.org/download/corswy-From_the_Table_-_Mayor_Max_Mickelson_11-18-25/From_the_Table_-_Mayor_Max_Mickelson_11-18-25.mpeg4",
+   "length_sec": 374.72,
+   "captions_release": "captions-corswy-2025",
+   "captions_asset": "corswy-From_the_Table_-_Mayor_Max_Mickelson_11-18-25.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-corswy-2025/corswy-From_the_Table_-_Mayor_Max_Mickelson_11-18-25.srt"
   },
   {
    "collection": "corswy",
