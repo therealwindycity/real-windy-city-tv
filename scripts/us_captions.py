@@ -18,6 +18,7 @@ REPO = os.environ.get('GITHUB_REPOSITORY', 'therealwindycity/real-windy-city-tv'
 UA = {'User-Agent': 'civic-captions-harvest/1.0 (public-records research; +https://github.com/' + REPO + ')'}
 PAUSE = float(os.environ.get('IA_PAUSE', '0.6'))
 THREADS = int(os.environ.get('IA_THREADS', '4'))  # parallel requests per job; 429/503 back off
+CHECKPOINT = float(os.environ.get('CHECKPOINT_SEC', '1800'))  # save partial work every 30 minutes
 BUDGET = float(os.environ.get('TIME_BUDGET_SEC', str(5.3 * 3600)))
 T0 = time.time()
 
@@ -103,6 +104,17 @@ def caption_for(ident, coll):
     return data
 
 
+def store(coll, tag, path, items, complete):
+    """Publish the caption file as it stands; partial saves are marked complete: false."""
+    notes = f'Machine captions for Internet Archive collection [{coll}](https://archive.org/details/{coll}).\n\nitems: {len(items)}\ncomplete: {"true" if complete else "false"}'
+    if gh('release', 'view', tag).returncode != 0:
+        gh('release', 'create', tag, '--title', f'Captions: {coll}', '--notes', notes, '--latest=false')
+    else:
+        gh('release', 'edit', tag, '--notes', notes)
+    r = gh('release', 'upload', tag, path, '--clobber')
+    if r.returncode != 0: print(f'  upload failed for {coll}: {r.stderr.strip()[-200:]}', file=sys.stderr)
+
+
 def harvest_collection(coll, outdir):
     path = f'{outdir}/{coll}.captions.jsonl.gz'
     tag = f'cc-{coll}'
@@ -113,6 +125,7 @@ def harvest_collection(coll, outdir):
     items = scrape(f'collection:{coll}', ['identifier', 'title', 'date'])
     todo = [i for i in items if i['identifier'] not in seen]
     complete, done, lock = True, [0], threading.Lock()
+    st = {'out': gzip.open(path, 'at'), 'last': time.time()}
 
     def one(it):
         nonlocal complete
@@ -125,21 +138,21 @@ def harvest_collection(coll, outdir):
                'collection': coll, 'source': f'https://archive.org/details/{it["identifier"]}',
                'lines': compact(data) if data else None}
         with lock:
-            out.write(json.dumps(rec, ensure_ascii=False) + '\n'); done[0] += 1
+            st['out'].write(json.dumps(rec, ensure_ascii=False) + '\n'); done[0] += 1
             if done[0] % 200 == 0: print(f'  {coll}: {done[0]}/{len(todo)}', file=sys.stderr)
+            if time.time() - st['last'] > CHECKPOINT:  # save progress so a stopped job loses at most this much
+                st['out'].close(); store(coll, tag, path, items, False)
+                print(f'  {coll}: checkpoint saved ({len(seen) + done[0]} stored)', file=sys.stderr)
+                st['out'] = gzip.open(path, 'at'); st['last'] = time.time()
 
-    with gzip.open(path, 'at') as out, ThreadPoolExecutor(THREADS) as ex:
-        list(ex.map(one, todo))
-    n = len(seen) + done[0]
-    notes = f'Machine captions for Internet Archive collection [{coll}](https://archive.org/details/{coll}).\n\nitems: {len(items)}\ncomplete: {"true" if complete else "false"}'
-    if gh('release', 'view', tag).returncode != 0:
-        gh('release', 'create', tag, '--title', f'Captions: {coll}', '--notes', notes, '--latest=false')
-    else:
-        gh('release', 'edit', tag, '--notes', notes)
-    gh('release', 'upload', tag, path, '--clobber')
-    print(f'{coll}: {len(items)} items, stored {n}, complete={complete}')
+    try:
+        with ThreadPoolExecutor(THREADS) as ex:
+            list(ex.map(one, todo))
+    finally:
+        st['out'].close()
+        store(coll, tag, path, items, complete)
+    print(f'{coll}: {len(items)} items, stored {len(seen) + done[0]}, complete={complete}')
     return complete
-
 
 if __name__ == '__main__':
     c = sys.argv[1]
