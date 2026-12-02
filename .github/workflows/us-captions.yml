@@ -1,0 +1,54 @@
+name: Harvest national meeting captions
+
+# Collects the machine captions of every meeting in the Internet Archive's government-access
+# channels (Community Media, subject "Government Access Television"), one compact file per
+# channel in release cc-<collection>. Jobs stop at about 5.3 hours and the next run resumes.
+
+on:
+  push:
+    branches: [us-captions]
+    paths: ['.github/workflows/us-captions.yml', 'scripts/us_captions.py']
+  workflow_dispatch:
+  schedule:
+    - cron: '7 */6 * * *'   # resumes unfinished channels; active once on the default branch
+
+permissions:
+  contents: write
+
+concurrency:
+  group: us-captions
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      matrix: ${{ steps.p.outputs.matrix }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts }
+      - id: p
+        run: echo "matrix=$(python3 scripts/us_captions.py plan --shards 240)" >> "$GITHUB_OUTPUT"
+
+  harvest:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts }
+      - name: Harvest shard ${{ matrix.shard }}
+        env:
+          COLLS: ${{ matrix.collections }}
+        run: python3 scripts/us_captions.py harvest "$COLLS" out
