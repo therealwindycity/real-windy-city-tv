@@ -43,7 +43,7 @@ def date_of(ident):
 
 def existing_tags():
     """Tags whose release is complete: it holds the 480p video, or the item has no video at all."""
-    q = '.[]|select((.assets|map(.name|endswith(".480p.mp4"))|any) or ((.body // "")|contains("\\"original_video\\": null")))|.tag_name'
+    q = '.[]|select((.assets|map(.name|endswith(".480p.mp4"))|any) or ((.body // "")|contains("\\"no_video\\": true")))|.tag_name'
     out = subprocess.run(['gh', 'api', '--paginate', f'repos/{REPO}/releases?per_page=100', '--jq', q],
                          capture_output=True, text=True)
     return set(out.stdout.split())
@@ -88,6 +88,7 @@ def fetch(ident, outdir):
         'original_video': video['name'] if video else None,
         'original_size': int(video.get('size', 0)) if video else None,
         'length_sec': float(video['length']) if video and str(video.get('length', '')).replace('.', '', 1).isdigit() else None,
+        'no_video': video is None,
         'youtube_id': ident.rsplit('-', 1)[-1] if re.search(r'-[A-Za-z0-9_-]{11}$', ident) else None,
     }
     json.dump(info, open(os.path.join(outdir, 'meta.json'), 'w'), indent=1)
