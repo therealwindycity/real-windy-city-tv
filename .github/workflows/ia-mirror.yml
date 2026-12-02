@@ -1,0 +1,111 @@
+name: Mirror meeting video from the Internet Archive
+
+# Copies the City of Cheyenne meeting-video collection (Internet Archive "cochwy") into GitHub
+# Releases: one release per meeting, holding a 480p H.264 copy, the English captions and a
+# thumbnail. Video never enters git history; only the small index data/video_archive.json does.
+# Each run mirrors up to `limit` items, newest civic meetings first, and skips what is done.
+
+on:
+  push:
+    branches: [video-mirror]
+    paths: ['.github/workflows/ia-mirror.yml', 'scripts/ia_mirror.py', 'video-mirror.trigger']
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Items to mirror in this run (max 250)
+        default: '120'
+  schedule:
+    - cron: '17 */3 * * *'   # active only once this file is on the default branch
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ia-mirror
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs:
+      matrix: ${{ steps.plan.outputs.matrix }}
+      count: ${{ steps.plan.outputs.count }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts }
+      - id: plan
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          M=$(python3 scripts/ia_mirror.py plan --limit "${{ inputs.limit || '120' }}")
+          echo "matrix=$M" >> "$GITHUB_OUTPUT"
+          echo "count=$(echo "$M" | python3 -c 'import json,sys;print(len(json.load(sys.stdin)["include"]))')" >> "$GITHUB_OUTPUT"
+
+  mirror:
+    needs: plan
+    if: needs.plan.outputs.count != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix: ${{ fromJSON(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts }
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Download from the Internet Archive
+        run: python3 scripts/ia_mirror.py fetch "${{ matrix.id }}" work
+      - name: Make the 480p web copy
+        run: |
+          cd work
+          SRC=$(python3 -c 'import json;print(json.load(open("meta.json"))["original_video"] or "")')
+          if [ -n "$SRC" ] && [ -f "$SRC" ]; then
+            OUT="${SRC%.*}.480p.mp4"
+            ffmpeg -hide_banner -loglevel error -y -i "$SRC" \
+              -vf "scale=-2:'min(480,ih)'" -c:v libx264 -preset veryfast -crf 28 -pix_fmt yuv420p \
+              -c:a aac -b:a 96k -ac 2 -movflags +faststart "$OUT.part.mp4"
+            mv "$OUT.part.mp4" "$OUT" && rm -f "$SRC"
+            ls -la
+          fi
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          cd work
+          TAG=$(python3 -c 'import json;print(json.load(open("meta.json"))["tag"])')
+          TITLE=$(python3 -c 'import json;m=json.load(open("meta.json"));print((m.get("date") or "") + " " + m["title"])')
+          if gh release view "$TAG" >/dev/null 2>&1; then echo "already mirrored"; exit 0; fi
+          {
+            echo "Mirror of [${{ matrix.id }}](https://archive.org/details/${{ matrix.id }}) from the City of Cheyenne collection on the Internet Archive."
+            echo "Video re-encoded to 480p for web use; captions are the Archive's machine transcriptions."
+            echo; echo '```json'; cat meta.json; echo; echo '```'
+          } > notes.md
+          shopt -s nullglob
+          gh release create "$TAG" *.480p.mp4 *.srt *.vtt *.png --title "$TITLE" --notes-file notes.md \
+            --target "$GITHUB_SHA" --latest=false
+
+  index:
+    needs: [plan, mirror]
+    if: always() && needs.plan.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild data/video_archive.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: python3 scripts/ia_mirror.py index data/video_archive.json
+      - name: Commit index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/video_archive.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update meeting-video index ($(python3 -c 'import json;print(json.load(open("data/video_archive.json"))["count"])') items)"
+          git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"
