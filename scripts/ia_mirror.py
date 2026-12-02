@@ -42,7 +42,9 @@ def date_of(ident):
 
 
 def existing_tags():
-    out = subprocess.run(['gh', 'api', '--paginate', f'repos/{REPO}/releases?per_page=100', '--jq', '.[].tag_name'],
+    """Tags whose release is complete: it holds the 480p video, or the item has no video at all."""
+    q = '.[]|select((.assets|map(.name|endswith(".480p.mp4"))|any) or ((.body // "")|contains("\\"original_video\\": null")))|.tag_name'
+    out = subprocess.run(['gh', 'api', '--paginate', f'repos/{REPO}/releases?per_page=100', '--jq', q],
                          capture_output=True, text=True)
     return set(out.stdout.split())
 
@@ -67,8 +69,9 @@ def fetch(ident, outdir):
     def pick(pred):
         c = [f for f in files if pred(f)]
         return min(c, key=lambda f: int(f.get('size', 0) or 0)) if c else None
+    VIDEO_EXT = ('.mp4', '.mpeg4', '.m4v', '.mov', '.mkv', '.webm', '.ogv', '.avi', '.mpg', '.mpeg')
     video = pick(lambda f: f['name'].endswith('.mp4') and 'h.264' in f.get('format', '').lower() and 'HD' not in f.get('format', '')) \
-        or pick(lambda f: f['name'].lower().endswith(('.mp4', '.mov', '.mkv', '.webm')) and f.get('source') != 'metadata')
+        or pick(lambda f: f['name'].lower().endswith(VIDEO_EXT) and '/' not in f['name'] and f.get('source') != 'metadata')
     wanted = [video] if video else []
     for suf in ('.en.asr.srt', '.en.vtt', '.png'):
         f = pick(lambda f, s=suf: f['name'].endswith(s) and '/' not in f['name'])

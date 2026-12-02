@@ -79,7 +79,12 @@ jobs:
           cd work
           TAG=$(python3 -c 'import json;print(json.load(open("meta.json"))["tag"])')
           TITLE=$(python3 -c 'import json;m=json.load(open("meta.json"));print((m.get("date") or "") + " " + m["title"])')
-          if gh release view "$TAG" >/dev/null 2>&1; then echo "already mirrored"; exit 0; fi
+          shopt -s nullglob
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            # earlier partial release (e.g. video missing): add what is new, replace nothing else
+            gh release upload "$TAG" *.480p.mp4 --clobber || true
+            echo "completed existing release"; exit 0
+          fi
           {
             echo "Mirror of [${{ matrix.id }}](https://archive.org/details/${{ matrix.id }}) from the City of Cheyenne collection on the Internet Archive."
             echo "Video re-encoded to 480p for web use; captions are the Archive's machine transcriptions."
