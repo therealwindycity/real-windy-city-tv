@@ -8,7 +8,7 @@ name: Mirror meeting video from the Internet Archive
 on:
   push:
     branches: [video-mirror]
-    paths: ['.github/workflows/ia-mirror.yml', 'scripts/ia_mirror.py', 'video-mirror.trigger']
+    paths: ['.github/workflows/ia-mirror.yml', 'scripts/ia_mirror.py', 'video-mirror.trigger', 'video-mirror.priority']
   workflow_dispatch:
     inputs:
       limit:
@@ -33,7 +33,11 @@ jobs:
       count: ${{ steps.plan.outputs.count }}
     steps:
       - uses: actions/checkout@v4
-        with: { sparse-checkout: scripts }
+        with:
+          sparse-checkout: |
+            scripts
+            video-mirror.priority
+          sparse-checkout-cone-mode: false
       - id: plan
         env:
           GH_TOKEN: ${{ github.token }}

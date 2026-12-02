@@ -57,7 +57,12 @@ def plan(limit):
     # civic meetings first, newest first; then everything else
     civic = sorted([i for i in items if CIVIC.search(i)], key=lambda i: date_of(i) or '', reverse=True)
     rest = [i for i in items if not CIVIC.search(i)]
-    todo = (civic + rest)[:limit]
+    pri = []
+    if os.path.exists('video-mirror.priority'):
+        pats = [l.strip() for l in open('video-mirror.priority') if l.strip() and not l.startswith('#')]
+        pri = [i for p in pats for i in items if p in i]
+    seen = set(); ordered = [i for i in pri + civic + rest if not (i in seen or seen.add(i))]
+    todo = ordered[:limit]
     print(json.dumps({'include': [{'id': i} for i in todo]}))
     print(f'{len(items)} remaining of {len(docs)}; this run: {len(todo)}', file=sys.stderr)
 
