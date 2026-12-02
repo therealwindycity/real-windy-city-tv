@@ -1,0 +1,34 @@
+name: Build caption pattern index
+
+# Reads every stored caption file (releases cc-<collection>) and writes one pattern index,
+# release "caption-patterns" / patterns.json.gz, which the MCP server's caption tools read.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */4 * * *'   # refresh as the harvest saves more channels
+
+permissions:
+  contents: write
+
+concurrency:
+  group: caption-patterns
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts }
+      - run: python3 scripts/caption_patterns.py build patterns.json.gz
+      - name: Publish
+        run: |
+          gh release view caption-patterns >/dev/null 2>&1 || gh release create caption-patterns --latest=false \
+            --title "Caption pattern index" \
+            --notes "Counts of civic patterns (procedure, participation, conflict, transparency, topics) across every stored meeting-caption file. Machine captions mishear words: counts show where to look, not what happened. Rebuilt every 4 hours."
+          gh release upload caption-patterns patterns.json.gz --clobber
