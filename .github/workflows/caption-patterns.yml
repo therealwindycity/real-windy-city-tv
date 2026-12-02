@@ -25,10 +25,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { sparse-checkout: scripts }
-      - run: python3 scripts/caption_patterns.py build patterns.json.gz
+      - run: python3 scripts/caption_patterns.py build patterns.json.gz --ordinances ordinances.json.gz
       - name: Publish
         run: |
           gh release view caption-patterns >/dev/null 2>&1 || gh release create caption-patterns --latest=false \
             --title "Caption pattern index" \
             --notes "Counts of civic patterns (procedure, participation, conflict, transparency, topics) across every stored meeting-caption file. Machine captions mishear words: counts show where to look, not what happened. Rebuilt every 4 hours."
-          gh release upload caption-patterns patterns.json.gz --clobber
+          gh release upload caption-patterns patterns.json.gz ordinances.json.gz --clobber

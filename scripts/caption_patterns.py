@@ -6,7 +6,10 @@ each civic pattern below is said, with the time of its first mention. Output: on
 the MCP server's caption tools. Counts come from machine captions, which mishear words; they show where
 to look, not what happened.
 
-  build OUT.json.gz [--local DIR]   DIR: use <coll>.gz files already on disk instead of downloading
+  build OUT.json.gz [--local DIR] [--ordinances ORD.json.gz]
+      DIR: use <coll>.gz files already on disk instead of downloading.
+      ORD: also write every ordinance title read aloud (ordinance moments), with the reading, the outcome
+      heard in the next 10 minutes, and how many people identified themselves to speak in that window.
 """
 import bisect, gzip, io, json, os, re, subprocess, sys, urllib.request
 
@@ -57,6 +60,33 @@ PATTERNS = [
     ('ai', 'Artificial intelligence', 'Topic', r'\bartificial intelligence\b'),
 ]
 
+# Ordinance moments: a clerk or chair reading an ordinance title aloud.
+ORD_INTRO = re.compile(r"\b(?:an? |the )?ordinance (?:(?:no\.?|number) [\w-]+(?: [\w-]+)? )?(?:of the (?:city|town|village|county|borough|township|parish) of [a-z .']{3,40}? )?(?:(?:that|which) )?(?:amending|adding|repealing|establishing|creating|enacting|regulating|relating to|concerning|providing for|to amend|to establish|to create|to adopt|adopting|approving|authorizing|annexing|rezoning|prohibiting|imposing|granting|vacating|levying|setting|banning|restricting|requiring|allowing|permitting)\b")
+ORD_OUT = [('passed', re.compile(r"motion (?:carries|carried|passes|passed)|(?:ordinance|it|that|item) (?:is|was|has been) (?:approved|adopted|passed)|passes (?:unanimously|\d)|adopted unanimously")),
+           ('failed', re.compile(r"motion (?:fails|failed|is defeated|dies)|(?:is|was) (?:denied|defeated|voted down)")),
+           ('postponed', re.compile(r"postpone|\btabled?\b|continued? (?:it |this |the item )?(?:to|until) (?:the )?(?:next|a future|january|february|march|april|may|june|july|august|september|october|november|december)|withdr[ae]w"))]
+ORD_READ = re.compile(r"\b(first|second|third|final) reading")
+ORD_SPEAKER = re.compile(r"\b(?:my name is|state your name|name and address|i live (?:at|on|in)|i'm a resident)\b")
+ORD_WINDOW = 600  # seconds after the title is read
+
+
+def ordinance_moments(text, starts, lines):
+    seen, out = set(), []
+    times = [t for t, _ in lines]
+    for m in ORD_INTRO.finditer(text):
+        words = text[m.start():m.start() + 320].split()[:28]
+        key = ' '.join(words[:9])
+        if key in seen: continue
+        seen.add(key)
+        t = lines[bisect.bisect_right(starts, m.start()) - 1][0]
+        e = bisect.bisect_right(times, t + ORD_WINDOW)
+        w = text[m.start():starts[e] if e < len(starts) else len(text)]
+        hits = [(mm.start(), k) for k, rx in ORD_OUT for mm in [rx.search(w)] if mm]
+        rd = ORD_READ.search(text[max(0, m.start() - 200):m.start() + 400])
+        out.append([t, ' '.join(words), rd.group(1) if rd else None, min(hits)[1] if hits else None, len(ORD_SPEAKER.findall(w))])
+    return out
+
+
 KINDS = [  # first match wins; read from the video title
     ('school', r'school board|board of education|school committee|school district|\bboe\b'),
     ('county', r'county (?:board|commission|council)|board of supervisors|commissioners court|freeholders|fiscal court|legislat'),
@@ -100,13 +130,13 @@ def records(src):
             except ValueError: continue
 
 
-def build(out, local=None):
+def build(out, local=None, ord_out=None):
     compiled = [(k, re.compile(rx)) for k, _, _, rx in PATTERNS]
     kinds = [(k, re.compile(rx, re.I)) for k, rx in KINDS]
     geo = json.load(open(os.path.join(os.path.dirname(__file__), 'channel_places.json')))
     chans = channels_from_releases() if not local else [
         {'id': f[:-3], 'complete': True, 'url': os.path.join(local, f)} for f in sorted(os.listdir(local)) if f.endswith('.gz')]
-    C, M, H = [], [], {k: [] for k, *_ in PATTERNS}
+    C, M, H, O = [], [], {k: [] for k, *_ in PATTERNS}, []
     for ci, ch in enumerate(chans):
         g = geo.get(ch['id'])
         name, state = (g['name'], g.get('state')) if g else place(ch['id'])
@@ -131,6 +161,9 @@ def build(out, local=None):
                     if first is None: first = lines[bisect.bisect_right(starts, m.start()) - 1][0]
                     n += 1
                 if n: H[k].append([mi, n, first])
+            if ord_out:
+                for t, title, reading, outcome, speakers in ordinance_moments(text, starts, lines):
+                    O.append([mi, t, title, reading, outcome, speakers])
         C.append({'id': ch['id'], 'name': name, 'state': state, 'lat': g.get('lat') if g else None, 'lon': g.get('lon') if g else None,
                   'complete': ch['complete'], 'stored': stored, 'captioned': captioned})
         print(f'{ch["id"]}: {captioned}/{stored}', file=sys.stderr)
@@ -143,8 +176,16 @@ def build(out, local=None):
            'channels': C, 'meetings': M, 'hits': H}
     with gzip.open(out, 'wt') as f: json.dump(doc, f, separators=(',', ':'))
     print(f'{len(C)} channels, {len(M)} captioned videos, {sum(map(len, H.values()))} pattern hits -> {out}')
+    if ord_out:
+        with gzip.open(ord_out, 'wt') as f:
+            json.dump({'generated': doc['generated'], 'source': doc['source'],
+                       'method': f'Ordinance titles read aloud, found with a regular expression over machine captions (first 28 words). Outcome: the first of passed / failed / postponed phrasing heard within {ORD_WINDOW // 60} minutes after the title, which may belong to a neighbouring item. Speakers: phrases people use to identify themselves (my name is, name and address...) in the same window, a proxy for public speakers.',
+                       'fields': ['meeting', 'sec', 'title', 'reading', 'outcome', 'speakers'], 'rows': O}, f, separators=(',', ':'))
+        print(f'{len(O)} ordinance moments -> {ord_out}')
 
 
 if __name__ == '__main__':
-    if len(sys.argv) < 3 or sys.argv[1] != 'build': sys.exit(__doc__)
-    build(sys.argv[2], sys.argv[4] if len(sys.argv) > 4 and sys.argv[3] == '--local' else None)
+    a = sys.argv[1:]
+    if len(a) < 2 or a[0] != 'build': sys.exit(__doc__)
+    opt = lambda k: a[a.index(k) + 1] if k in a else None
+    build(a[1], opt('--local'), opt('--ordinances'))
