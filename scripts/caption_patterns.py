@@ -120,8 +120,7 @@ def build(out, local=None):
             title = rec.get('title') or ''
             kind = next((k for k, rx in kinds if rx.search(title)), 'not_meeting')
             mi = len(M)
-            M.append([ci, rec['id'][len(ch['id']) + 1:] if rec['id'].startswith(ch['id'] + '-') else rec['id'],
-                      rec.get('date'), kind, title[:140], lines[-1][0]])
+            M.append([ci, rec['id'], rec.get('date'), kind, title[:140], lines[-1][0]])
             starts, parts, pos = [], [], 0
             for t, txt in lines:
                 starts.append(pos); parts.append(txt.lower()); pos += len(txt) + 1
