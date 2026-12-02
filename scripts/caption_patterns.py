@@ -162,8 +162,9 @@ def build(out, local=None, ord_out=None):
                     n += 1
                 if n: H[k].append([mi, n, first])
             if ord_out:
+                m_kind = kind
                 for t, title, reading, outcome, speakers in ordinance_moments(text, starts, lines):
-                    O.append([mi, t, title, reading, outcome, speakers])
+                    O.append([ci, rec['id'], rec.get('date'), m_kind, t, title, reading, outcome, speakers])
         C.append({'id': ch['id'], 'name': name, 'state': state, 'lat': g.get('lat') if g else None, 'lon': g.get('lon') if g else None,
                   'complete': ch['complete'], 'stored': stored, 'captioned': captioned})
         print(f'{ch["id"]}: {captioned}/{stored}', file=sys.stderr)
@@ -180,7 +181,7 @@ def build(out, local=None, ord_out=None):
         with gzip.open(ord_out, 'wt') as f:
             json.dump({'generated': doc['generated'], 'source': doc['source'],
                        'method': f'Ordinance titles read aloud, found with a regular expression over machine captions (first 28 words). Outcome: the first of passed / failed / postponed phrasing heard within {ORD_WINDOW // 60} minutes after the title, which may belong to a neighbouring item. Speakers: phrases people use to identify themselves (my name is, name and address...) in the same window, a proxy for public speakers.',
-                       'fields': ['meeting', 'sec', 'title', 'reading', 'outcome', 'speakers'], 'rows': O}, f, separators=(',', ':'))
+                       'fields': ['channel', 'item', 'date', 'kind', 'sec', 'title', 'reading', 'outcome', 'speakers'], 'channels': C, 'rows': O}, f, separators=(',', ':'))
         print(f'{len(O)} ordinance moments -> {ord_out}')
 
 
