@@ -1,0 +1,82 @@
+name: Index Wyoming meeting video statewide
+
+# Finds every Wyoming government collection in the Internet Archive's Community Media project,
+# indexes each meeting, and stores its captions as release assets (captions-<collection>-<year>).
+# Video stays on the Archive; the "Cut a clip" workflow extracts any excerpt on demand.
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '41 9 * * 1'   # weekly refresh, Mondays
+
+permissions:
+  contents: write
+
+concurrency:
+  group: wyoming-index
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      matrix: ${{ steps.d.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts }
+      - id: d
+        run: |
+          C=$(python3 scripts/wy_index.py collections)
+          echo "$C" | python3 -m json.tool
+          echo "matrix={\"include\":$C}" >> "$GITHUB_OUTPUT"
+
+  captions:
+    needs: discover
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 11
+      matrix: ${{ fromJSON(needs.discover.outputs.matrix) }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { sparse-checkout: scripts }
+      - name: Fetch item list and captions (${{ matrix.title }})
+        run: python3 scripts/wy_index.py captions "${{ matrix.collection }}" out
+      - name: Store captions by year
+        run: |
+          cd out
+          for y in */; do
+            y=${y%/}; TAG="captions-${{ matrix.collection }}-$y"
+            gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Captions: ${{ matrix.title }} $y" \
+              --notes "Machine captions (Internet Archive) for ${{ matrix.title }} meetings, $y." --latest=false
+            find "$y" -name '*.srt' -print0 | xargs -0 -r -n 50 gh release upload "$TAG" --clobber
+          done
+          TAG="captions-index-${{ matrix.collection }}"
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Index: ${{ matrix.title }}" \
+            --notes "Item list for ${{ matrix.title }}." --latest=false
+          gh release upload "$TAG" items.json --clobber
+
+  index:
+    needs: captions
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/wy_index.py index data/wyoming_video_index.json
+      - name: Commit index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add data/wyoming_video_index.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Update statewide meeting-video index ($(python3 -c 'import json;print(json.load(open("data/wyoming_video_index.json"))["count"])') items)"
+          git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"
