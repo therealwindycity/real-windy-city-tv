@@ -43,7 +43,7 @@ def date_of(ident):
 
 def existing_tags():
     """Tags whose release is complete: it holds the 480p video, or the item has no video at all."""
-    q = '.[]|select((.assets|map(.name|endswith(".480p.mp4"))|any) or ((.body // "")|contains("\\"no_video\\": true")))|.tag_name'
+    q = '.[]|select((.assets|map(.name|(endswith(".480p.mp4") or endswith(".web.mp4")))|any) or ((.body // "")|contains("\\"no_video\\": true")))|.tag_name'
     out = subprocess.run(['gh', 'api', '--paginate', f'repos/{REPO}/releases?per_page=100', '--jq', q],
                          capture_output=True, text=True)
     return set(out.stdout.split())
@@ -113,7 +113,7 @@ def index(out):
             try: meta = json.loads(m.group(1))
             except Exception: pass
         assets = {a['name']: a['browser_download_url'] for a in r['assets']}
-        video = next((u for n, u in assets.items() if n.endswith('.480p.mp4')), None)
+        video = next((u for n, u in assets.items() if n.endswith(('.480p.mp4', '.web.mp4'))), None)
         rows.append({**meta, 'tag': r['tag_name'], 'release': r['html_url'], 'video': video,
                      'captions_srt': next((u for n, u in assets.items() if n.endswith('.srt')), None),
                      'captions_vtt': next((u for n, u in assets.items() if n.endswith('.vtt')), None),
