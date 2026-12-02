@@ -50,6 +50,7 @@ jobs:
       - name: Store captions by year
         run: |
           cd out
+          shopt -s nullglob   # nothing new to store is fine
           for y in */; do
             y=${y%/}; TAG="captions-${{ matrix.collection }}-$y"
             gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "Captions: ${{ matrix.title }} $y" \
