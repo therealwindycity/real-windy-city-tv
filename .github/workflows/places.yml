@@ -1,0 +1,53 @@
+name: Build place pages and meeting archives
+
+# Rebuilds /places/ (statistics page per local government) and /cities/<channel>/ (a Real Windy City
+# meeting archive per local government) from the national caption harvest, after each pattern-index build
+# and weekly. Only changed files are committed, so finished channels add no history.
+
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Build caption pattern index']
+    types: [completed]
+  schedule:
+    - cron: '17 10 * * 0'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: places
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Meeting archives (cities/<channel>/)
+        run: python3 scripts/build_editions.py .
+      - name: Statistics pages (places/)
+        run: |
+          git clone -q --depth 1 https://github.com/therealwindycity/real-windy-city-mcp.git /tmp/mcp
+          (cd /tmp/mcp && npm ci --omit=dev --silent)
+          mkdir -p /tmp/idx
+          gh release download caption-patterns -p patterns.jsonl.gz -p ordinances.json.gz -D /tmp/idx --clobber || true
+          for f in patterns.jsonl.gz ordinances.json.gz; do   # fall back to the data branch until the release has them
+            [ -s /tmp/idx/$f ] || curl -fsSL -o /tmp/idx/$f "https://raw.githubusercontent.com/$GH_REPO/caption-patterns-data/$f"
+          done
+          node --max-old-space-size=6000 /tmp/mcp/scripts/build-places.mjs . --patterns /tmp/idx/patterns.jsonl.gz --ordinances /tmp/idx/ordinances.json.gz
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add places cities
+          git diff --cached --quiet && exit 0
+          git commit -qm "Rebuild place pages and meeting archives ($(python3 -c 'import json;print(len(json.load(open("cities/editions.json"))))') places)"
+          git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"
