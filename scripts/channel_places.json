@@ -23,11 +23,23 @@
 "name": "Arlington County, VA",
 "state": "VA"
 },
+"aghillca": {
+"lat": 34.136,
+"lon": -118.775,
+"name": "Agoura Hills, CA",
+"state": "CA"
+},
 "alextva": {
 "lat": 38.8,
 "lon": -77.05,
 "name": "Alexandria, VA",
 "state": "VA"
+},
+"altvmn": {
+"lat": 43.65,
+"lon": -93.37,
+"name": "Albert Lea, MN",
+"state": "MN"
 },
 "arcoco": {
 "lat": 39.65,
@@ -53,6 +65,12 @@
 "name": "Auburn, WA",
 "state": "WA"
 },
+"auscitx": {
+"lat": 30.267,
+"lon": -97.743,
+"name": "Austin, TX",
+"state": "TX"
+},
 "avalca": {
 "lat": 33.34,
 "lon": -118.33,
@@ -76,6 +94,12 @@
 "lon": -68.773,
 "name": "Bangor, ME",
 "state": "ME"
+},
+"bastrla": {
+"lat": 32.78,
+"lon": -91.91,
+"name": "Bastrop, LA",
+"state": "LA"
 },
 "bc18ma": {
 "lat": 41.7,
@@ -107,6 +131,18 @@
 "name": "Boise, ID",
 "state": "ID"
 },
+"bctvnh": {
+"lat": 42.95,
+"lon": -71.52,
+"name": "Bedford, NH",
+"state": "NH"
+},
+"belcitx": {
+"lat": 31.056,
+"lon": -97.464,
+"name": "Belton, TX",
+"state": "TX"
+},
 "bfcoco": {
 "lat": 39.921,
 "lon": -105.087,
@@ -131,6 +167,18 @@
 "name": "Bloomfield Township, MI",
 "state": "MI"
 },
+"boiseid": {
+"lat": 43.614,
+"lon": -116.203,
+"name": "Boise, ID",
+"state": "ID"
+},
+"bradenfl": {
+"lat": 27.499,
+"lon": -82.575,
+"name": "Bradenton, FL",
+"state": "FL"
+},
 "brkfma": {
 "lat": 42.21,
 "lon": -72.1,
@@ -143,16 +191,46 @@
 "name": "Bellevue, WA",
 "state": "WA"
 },
+"burnsmn": {
+"lat": 44.768,
+"lon": -93.278,
+"name": "Burnsville, MN",
+"state": "MN"
+},
+"cacica": {
+"lat": 35.13,
+"lon": -117.99,
+"name": "California City, CA",
+"state": "CA"
+},
+"calchannel": {
+"lat": 38.58,
+"lon": -121.49,
+"name": "California Channel (statewide)",
+"state": "CA"
+},
 "caldid": {
 "lat": 43.663,
 "lon": -116.687,
 "name": "Caldwell, ID",
 "state": "ID"
 },
+"calisca": {
+"lat": 38.58,
+"lon": -122.58,
+"name": "Calistoga, CA",
+"state": "CA"
+},
 "canlkca": {
 "lat": 33.69,
 "lon": -117.27,
 "name": "Canyon Lake, CA",
+"state": "CA"
+},
+"capica": {
+"lat": 36.98,
+"lon": -121.95,
+"name": "Capitola, CA",
 "state": "CA"
 },
 "caroltx": {
@@ -173,11 +251,23 @@
 "name": "Baytown, TX",
 "state": "TX"
 },
+"cblvil": {
+"lat": 42.264,
+"lon": -88.844,
+"name": "Belvidere, IL",
+"state": "IL"
+},
 "cc4ia": {
 "lat": 41.59,
 "lon": -93.62,
 "name": "Des Moines, IA (CityChannel4)",
 "state": "IA"
+},
+"ccgnc": {
+"lat": 35.39,
+"lon": -80.55,
+"name": "Cabarrus County, NC",
+"state": "NC"
 },
 "ccpghpa": {
 "lat": 40.441,
@@ -185,11 +275,29 @@
 "name": "Pittsburgh, PA",
 "state": "PA"
 },
+"cctvia": {
+"lat": 41.676,
+"lon": -91.58,
+"name": "Coralville, IA",
+"state": "IA"
+},
 "cctvvt": {
 "lat": 44.48,
 "lon": -73.21,
 "name": "Burlington, VT (Town Meeting TV)",
 "state": "VT"
+},
+"cdrpktx": {
+"lat": 30.505,
+"lon": -97.82,
+"name": "Cedar Park, TX",
+"state": "TX"
+},
+"ceil": {
+"lat": 42.041,
+"lon": -87.69,
+"name": "Evanston, IL",
+"state": "IL"
 },
 "cg_0130": {
 "lat": 38.85,
@@ -197,11 +305,23 @@
 "name": "Fairfax County, VA",
 "state": "VA"
 },
+"cg_0142": {
+"lat": 33.95,
+"lon": -84.55,
+"name": "Cobb County, GA",
+"state": "GA"
+},
 "cg_0146": {
 "lat": 39.4,
 "lon": -76.6,
 "name": "Baltimore County, MD",
 "state": "MD"
+},
+"cg_0148": {
+"lat": 41.88,
+"lon": -87.63,
+"name": "Cook County, IL",
+"state": "IL"
 },
 "cg_0158": {
 "lat": 38.3,
@@ -209,11 +329,23 @@
 "name": "St. Mary's County, MD",
 "state": "MD"
 },
+"cg_0258": {
+"lat": 35.66,
+"lon": -81.21,
+"name": "Catawba County, NC",
+"state": "NC"
+},
 "cg_0444": {
 "lat": 35.92,
 "lon": -81.18,
 "name": "Alexander County, NC",
 "state": "NC"
+},
+"cg_0740": {
+"lat": 25.78,
+"lon": -80.21,
+"name": "Miami-Dade County, FL",
+"state": "FL"
 },
 "cg_0768": {
 "lat": 46.0,
@@ -233,11 +365,41 @@
 "name": "Marin County, CA",
 "state": "CA"
 },
+"cg_0862": {
+"lat": 41.888,
+"lon": -88.305,
+"name": "Geneva, IL",
+"state": "IL"
+},
 "cg_0936": {
 "lat": 41.08,
 "lon": -85.14,
 "name": "Allen County, IN",
 "state": "IN"
+},
+"cg_0960": {
+"lat": 32.72,
+"lon": -117.16,
+"name": "San Diego County, CA",
+"state": "CA"
+},
+"cgtvfl": {
+"lat": 25.721,
+"lon": -80.268,
+"name": "Coral Gables, FL",
+"state": "FL"
+},
+"chrltma": {
+"lat": 42.14,
+"lon": -71.97,
+"name": "Charlton, MA",
+"state": "MA"
+},
+"cicctx": {
+"lat": 27.801,
+"lon": -97.396,
+"name": "Corpus Christi, TX",
+"state": "TX"
 },
 "cicrco": {
 "lat": 39.372,
@@ -256,6 +418,24 @@
 "lon": -86.39,
 "name": "Murfreesboro, TN",
 "state": "TN"
+},
+"cig_0152": {
+"lat": 39.952,
+"lon": -75.164,
+"name": "Philadelphia City Council, PA",
+"state": "PA"
+},
+"cig_0342": {
+"lat": 36.116,
+"lon": -97.058,
+"name": "Stillwater, OK",
+"state": "OK"
+},
+"cig_0450": {
+"lat": 39.329,
+"lon": -82.101,
+"name": "Athens, OH",
+"state": "OH"
 },
 "cig_0452": {
 "lat": 36.1,
@@ -317,6 +497,18 @@
 "name": "Rocky Mount, NC",
 "state": "NC"
 },
+"citiohv": {
+"lat": null,
+"lon": null,
+"name": "CitiCable (place unclear)",
+"state": null
+},
+"claytnc": {
+"lat": 35.651,
+"lon": -78.456,
+"name": "Clayton, NC",
+"state": "NC"
+},
 "cleveoh": {
 "lat": 41.499,
 "lon": -81.695,
@@ -329,17 +521,47 @@
 "name": "Clovis, CA",
 "state": "CA"
 },
+"clvmn": {
+"lat": 44.65,
+"lon": -93.243,
+"name": "Lakeville, MN",
+"state": "MN"
+},
 "clvrdca": {
 "lat": 38.81,
 "lon": -123.02,
 "name": "Cloverdale, CA",
 "state": "CA"
 },
+"clyvtx": {
+"lat": 32.881,
+"lon": -97.155,
+"name": "Colleyville, TX",
+"state": "TX"
+},
 "cmmn": {
 "lat": 44.98,
 "lon": -93.27,
 "name": "Minneapolis, MN",
 "state": "MN"
+},
+"cnbma": {
+"lat": 41.635,
+"lon": -70.927,
+"name": "New Bedford, MA",
+"state": "MA"
+},
+"cnmbfl": {
+"lat": 25.933,
+"lon": -80.163,
+"name": "North Miami Beach, FL",
+"state": "FL"
+},
+"coaltx": {
+"lat": 27.752,
+"lon": -98.07,
+"name": "Alice, TX",
+"state": "TX"
 },
 "coaor": {
 "lat": 44.64,
@@ -359,6 +581,12 @@
 "name": "Allen, TX",
 "state": "TX"
 },
+"coatxv": {
+"lat": 32.449,
+"lon": -99.733,
+"name": "Abilene, TX",
+"state": "TX"
+},
 "coaugga": {
 "lat": 33.47,
 "lon": -81.97,
@@ -370,6 +598,12 @@
 "lon": -105.27,
 "name": "Boulder, CO",
 "state": "CO"
+},
+"cobeaz": {
+"lat": 33.37,
+"lon": -112.584,
+"name": "Buckeye, AZ",
+"state": "AZ"
 },
 "cobeca": {
 "lat": 33.93,
@@ -419,6 +653,12 @@
 "name": "Buena Park, CA",
 "state": "CA"
 },
+"cobpmn": {
+"lat": 45.094,
+"lon": -93.356,
+"name": "Brooklyn Park, MN",
+"state": "MN"
+},
 "cobral": {
 "lat": 31.11,
 "lon": -87.07,
@@ -431,11 +671,29 @@
 "name": "Bristol, TN",
 "state": "TN"
 },
+"cobtn": {
+"lat": 36.033,
+"lon": -86.783,
+"name": "Brentwood, TN",
+"state": "TN"
+},
+"cobva": {
+"lat": 36.6,
+"lon": -82.19,
+"name": "Bristol, VA",
+"state": "VA"
+},
 "cocamca": {
 "lat": 34.216,
 "lon": -119.038,
 "name": "Camarillo, CA",
 "state": "CA"
+},
+"cocgaz": {
+"lat": 32.88,
+"lon": -111.757,
+"name": "Casa Grande, AZ",
+"state": "AZ"
 },
 "cocia": {
 "lat": 42.07,
@@ -449,6 +707,12 @@
 "name": "Caribou, ME",
 "state": "ME"
 },
+"cocnc": {
+"lat": 35.227,
+"lon": -80.843,
+"name": "Charlotte, NC",
+"state": "NC"
+},
 "cocnh": {
 "lat": 43.21,
 "lon": -71.54,
@@ -460,6 +724,12 @@
 "lon": -83.0,
 "name": "Columbus, OH",
 "state": "OH"
+},
+"cocorv": {
+"lat": 44.565,
+"lon": -123.262,
+"name": "Corvallis, OR",
+"state": "OR"
 },
 "cocrkfl": {
 "lat": 26.25,
@@ -473,11 +743,23 @@
 "name": "Colorado Springs, CO",
 "state": "CO"
 },
+"coctvca": {
+"lat": 37.92,
+"lon": -121.95,
+"name": "Contra Costa County, CA",
+"state": "CA"
+},
 "cocwy": {
 "lat": 42.867,
 "lon": -106.313,
 "name": "Casper, WY",
 "state": "WY"
+},
+"codbqia": {
+"lat": 42.501,
+"lon": -90.665,
+"name": "Dubuque, IA",
+"state": "IA"
 },
 "codfl": {
 "lat": 30.39,
@@ -515,11 +797,53 @@
 "name": "Enterprise, AL",
 "state": "AL"
 },
+"coelmi": {
+"lat": 42.737,
+"lon": -84.484,
+"name": "East Lansing, MI",
+"state": "MI"
+},
+"coelptx": {
+"lat": 31.759,
+"lon": -106.487,
+"name": "El Paso, TX",
+"state": "TX"
+},
+"coeme": {
+"lat": 44.54,
+"lon": -68.42,
+"name": "Ellsworth, ME",
+"state": "ME"
+},
+"coewa": {
+"lat": 47.979,
+"lon": -122.202,
+"name": "Everett, WA",
+"state": "WA"
+},
 "cofallil": {
 "lat": 38.59,
 "lon": -89.91,
 "name": "O'Fallon, IL",
 "state": "IL"
+},
+"coflwa": {
+"lat": 47.322,
+"lon": -122.313,
+"name": "Federal Way, WA",
+"state": "WA"
+},
+"cofmo": {
+"lat": 38.81,
+"lon": -90.7,
+"name": "O'Fallon, MO",
+"state": "MO"
+},
+"cofnd": {
+"lat": 46.877,
+"lon": -96.79,
+"name": "Fargo, ND",
+"state": "ND"
 },
 "cofrmd": {
 "lat": 39.41,
@@ -527,10 +851,22 @@
 "name": "Frederick, MD",
 "state": "MD"
 },
+"cofsks": {
+"lat": 37.84,
+"lon": -94.71,
+"name": "Fort Scott, KS",
+"state": "KS"
+},
 "coftn": {
 "lat": 35.925,
 "lon": -86.869,
 "name": "Franklin, TN",
+"state": "TN"
+},
+"cofvtn": {
+"lat": 35.98,
+"lon": -87.12,
+"name": "Fairview, TN",
 "state": "TN"
 },
 "cofyar": {
@@ -539,11 +875,23 @@
 "name": "Fayetteville, AR",
 "state": "AR"
 },
+"cogal": {
+"lat": 34.014,
+"lon": -86.006,
+"name": "Gadsden, AL",
+"state": "AL"
+},
 "cogbnc": {
 "lat": 36.073,
 "lon": -79.792,
 "name": "Greensboro, NC",
 "state": "NC"
+},
+"cogdca": {
+"lat": 34.143,
+"lon": -118.255,
+"name": "Glendale, CA",
+"state": "CA"
 },
 "cogmd": {
 "lat": 39.14,
@@ -569,11 +917,29 @@
 "name": "Green River, WY",
 "state": "WY"
 },
+"cohal": {
+"lat": 33.405,
+"lon": -86.811,
+"name": "Hoover, AL",
+"state": "AL"
+},
+"cohla": {
+"lat": 30.505,
+"lon": -90.463,
+"name": "Hammond, LA",
+"state": "LA"
+},
 "cohwi": {
 "lat": 43.32,
 "lon": -88.38,
 "name": "Hartford, WI",
 "state": "WI"
+},
+"coibca": {
+"lat": 32.584,
+"lon": -117.113,
+"name": "Imperial Beach, CA",
+"state": "CA"
 },
 "coitx": {
 "lat": 32.81,
@@ -605,11 +971,47 @@
 "name": "Kokomo, IN",
 "state": "IN"
 },
+"coknh": {
+"lat": 42.934,
+"lon": -72.278,
+"name": "Keene, NH",
+"state": "NH"
+},
 "colanmi": {
 "lat": 42.73,
 "lon": -84.56,
 "name": "Lansing, MI",
 "state": "MI"
+},
+"colbca": {
+"lat": 33.767,
+"lon": -118.189,
+"name": "Long Beach, CA",
+"state": "CA"
+},
+"colcav": {
+"lat": 34.698,
+"lon": -118.137,
+"name": "Lancaster, CA",
+"state": "CA"
+},
+"colco": {
+"lat": 40.167,
+"lon": -105.102,
+"name": "Longmont, CO",
+"state": "CO"
+},
+"coleefl": {
+"lat": 26.64,
+"lon": -81.87,
+"name": "Lee County, FL",
+"state": "FL"
+},
+"collco": {
+"lat": 40.398,
+"lon": -105.075,
+"name": "Loveland, CO",
+"state": "CO"
 },
 "colme": {
 "lat": 44.1,
@@ -635,11 +1037,29 @@
 "name": "Las Vegas, NV",
 "state": "NV"
 },
+"comaca": {
+"lat": 36.961,
+"lon": -120.061,
+"name": "Madera, CA",
+"state": "CA"
+},
+"comal": {
+"lat": 30.694,
+"lon": -88.043,
+"name": "Mobile, AL",
+"state": "AL"
+},
 "comatx": {
 "lat": 26.203,
 "lon": -98.23,
 "name": "McAllen, TX",
 "state": "TX"
+},
+"comaz": {
+"lat": 33.422,
+"lon": -111.823,
+"name": "Mesa, AZ",
+"state": "AZ"
 },
 "comfl": {
 "lat": 25.774,
@@ -647,10 +1067,28 @@
 "name": "Miami, FL",
 "state": "FL"
 },
+"commi": {
+"lat": 43.616,
+"lon": -84.247,
+"name": "Midland, MI",
+"state": "MI"
+},
+"commiv": {
+"lat": 42.09,
+"lon": -83.68,
+"name": "Milan, MI",
+"state": "MI"
+},
 "commn": {
 "lat": 44.94,
 "lon": -93.72,
 "name": "Minnetrista, MN",
+"state": "MN"
+},
+"comvmn": {
+"lat": 45.1,
+"lon": -93.21,
+"name": "Mounds View, MN",
 "state": "MN"
 },
 "comvwa": {
@@ -671,11 +1109,29 @@
 "name": "Newman, CA",
 "state": "CA"
 },
+"concnc": {
+"lat": 35.409,
+"lon": -80.582,
+"name": "Concord, NC",
+"state": "NC"
+},
 "conct": {
 "lat": 41.524,
 "lon": -72.076,
 "name": "Norwich, CT",
 "state": "CT"
+},
+"conflv": {
+"lat": 29.65,
+"lon": -82.61,
+"name": "Newberry, FL",
+"state": "FL"
+},
+"conlia": {
+"lat": 41.75,
+"lon": -91.6,
+"name": "North Liberty, IA",
+"state": "IA"
 },
 "conpfl": {
 "lat": 27.04,
@@ -701,6 +1157,12 @@
 "name": "Pinellas Park, FL",
 "state": "FL"
 },
+"copks": {
+"lat": 37.41,
+"lon": -94.7,
+"name": "Pittsburg, KS",
+"state": "KS"
+},
 "copoflv": {
 "lat": 29.138,
 "lon": -80.996,
@@ -719,6 +1181,12 @@
 "name": "Paso Robles, CA",
 "state": "CA"
 },
+"coprfl": {
+"lat": 28.27,
+"lon": -82.72,
+"name": "Port Richey, FL",
+"state": "FL"
+},
 "copsca": {
 "lat": 33.83,
 "lon": -116.55,
@@ -730,6 +1198,12 @@
 "lon": -96.699,
 "name": "Plano, TX",
 "state": "TX"
+},
+"corga": {
+"lat": 34.023,
+"lon": -84.362,
+"name": "Roswell, GA",
+"state": "GA"
 },
 "coriaca": {
 "lat": 34.106,
@@ -743,6 +1217,24 @@
 "name": "Rock Island, IL",
 "state": "IL"
 },
+"corilv": {
+"lat": 42.271,
+"lon": -89.094,
+"name": "Rockford, IL",
+"state": "IL"
+},
+"cormd": {
+"lat": 39.084,
+"lon": -77.153,
+"name": "Rockville, MD",
+"state": "MD"
+},
+"corvav": {
+"lat": 37.271,
+"lon": -79.941,
+"name": "Roanoke, VA",
+"state": "VA"
+},
 "corvmi": {
 "lat": 42.17,
 "lon": -83.18,
@@ -755,11 +1247,53 @@
 "name": "Red Wing, MN",
 "state": "MN"
 },
+"cosame": {
+"lat": 43.5,
+"lon": -70.44,
+"name": "Saco, ME",
+"state": "ME"
+},
+"cosawa": {
+"lat": 47.642,
+"lon": -122.08,
+"name": "Sammamish, WA",
+"state": "WA"
+},
 "cosbca": {
 "lat": 34.42,
 "lon": -119.7,
 "name": "Santa Barbara, CA",
 "state": "CA"
+},
+"cosbfl": {
+"lat": 28.18,
+"lon": -80.59,
+"name": "Satellite Beach, FL",
+"state": "FL"
+},
+"cosflv": {
+"lat": 27.336,
+"lon": -82.531,
+"name": "Sarasota, FL",
+"state": "FL"
+},
+"coshks": {
+"lat": 39.042,
+"lon": -94.72,
+"name": "Shawnee, KS",
+"state": "KS"
+},
+"cosmca": {
+"lat": 34.019,
+"lon": -118.491,
+"name": "Santa Monica, CA",
+"state": "CA"
+},
+"cosncv": {
+"lat": 35.671,
+"lon": -80.474,
+"name": "Salisbury, NC",
+"state": "NC"
 },
 "cosok": {
 "lat": 35.22,
@@ -772,6 +1306,12 @@
 "lon": -122.84,
 "name": "Sherwood, OR",
 "state": "OR"
+},
+"cospfl": {
+"lat": 27.771,
+"lon": -82.679,
+"name": "St. Petersburg, FL",
+"state": "FL"
 },
 "cosphks": {
 "lat": 38.74,
@@ -790,6 +1330,18 @@
 "lon": -70.87,
 "name": "Somersworth, NH",
 "state": "NH"
+},
+"cotct": {
+"lat": 41.801,
+"lon": -73.121,
+"name": "Torrington, CT",
+"state": "CT"
+},
+"cotfl": {
+"lat": 30.438,
+"lon": -84.281,
+"name": "Tallahassee, FL",
+"state": "FL"
 },
 "cotga": {
 "lat": 33.855,
@@ -821,11 +1373,35 @@
 "name": "Twinsburg, OH",
 "state": "OH"
 },
+"coupwa": {
+"lat": 47.236,
+"lon": -122.55,
+"name": "University Place, WA",
+"state": "WA"
+},
 "covcks": {
 "lat": 37.83,
 "lon": -97.37,
 "name": "Valley Center, KS",
 "state": "KS"
+},
+"covmn": {
+"lat": 47.52,
+"lon": -92.54,
+"name": "Virginia, MN",
+"state": "MN"
+},
+"cowct": {
+"lat": 41.558,
+"lon": -73.052,
+"name": "Waterbury, CT",
+"state": "CT"
+},
+"cowfl": {
+"lat": 26.1,
+"lon": -80.4,
+"name": "Weston, FL",
+"state": "FL"
 },
 "cowhct": {
 "lat": 41.27,
@@ -845,6 +1421,18 @@
 "name": "Westbrook, ME",
 "state": "ME"
 },
+"cowtxv": {
+"lat": 31.549,
+"lon": -97.147,
+"name": "Waco, TX",
+"state": "TX"
+},
+"coxca": {
+"lat": 34.197,
+"lon": -119.177,
+"name": "Oxnard, CA",
+"state": "CA"
+},
 "cpaz": {
 "lat": 33.45,
 "lon": -112.07,
@@ -857,11 +1445,29 @@
 "name": "Portsmouth, NH",
 "state": "NH"
 },
+"cppltx": {
+"lat": 32.955,
+"lon": -97.015,
+"name": "Coppell, TX",
+"state": "TX"
+},
 "crescica": {
 "lat": 41.76,
 "lon": -124.2,
 "name": "Crescent City, CA",
 "state": "CA"
+},
+"crnc": {
+"lat": 35.772,
+"lon": -78.639,
+"name": "Raleigh, NC",
+"state": "NC"
+},
+"csatx": {
+"lat": 31.464,
+"lon": -100.437,
+"name": "San Angelo, TX",
+"state": "TX"
 },
 "csdca": {
 "lat": 32.72,
@@ -875,17 +1481,41 @@
 "name": "Southfield, MI",
 "state": "MI"
 },
+"csgfmo": {
+"lat": 37.215,
+"lon": -93.298,
+"name": "Springfield, MO",
+"state": "MO"
+},
 "cstlmo": {
 "lat": 38.63,
 "lon": -90.2,
 "name": "St. Louis, MO",
 "state": "MO"
 },
+"ctoca": {
+"lat": 34.171,
+"lon": -118.838,
+"name": "Thousand Oaks, CA",
+"state": "CA"
+},
 "ctv3in": {
 "lat": 39.64,
 "lon": -85.14,
 "name": "Connersville, IN",
 "state": "IN"
+},
+"ctvcoh": {
+"lat": 40.8,
+"lon": -81.38,
+"name": "Stark County (Community TV), OH",
+"state": "OH"
+},
+"culvcica": {
+"lat": 34.021,
+"lon": -118.396,
+"name": "Culver City, CA",
+"state": "CA"
 },
 "curconc": {
 "lat": 36.37,
@@ -935,6 +1565,18 @@
 "name": "Decatur, GA",
 "state": "GA"
 },
+"deltfl": {
+"lat": 28.901,
+"lon": -81.264,
+"name": "Deltona, FL",
+"state": "FL"
+},
+"desotx": {
+"lat": 32.59,
+"lon": -96.857,
+"name": "DeSoto, TX",
+"state": "TX"
+},
 "detrmi": {
 "lat": 42.33,
 "lon": -83.05,
@@ -947,11 +1589,41 @@
 "name": "Deerfield, WI",
 "state": "WI"
 },
+"dgsvga": {
+"lat": 33.752,
+"lon": -84.748,
+"name": "Douglasville, GA",
+"state": "GA"
+},
+"dicouks": {
+"lat": 38.92,
+"lon": -97.21,
+"name": "Dickinson County, KS",
+"state": "KS"
+},
+"dkctvga": {
+"lat": 33.77,
+"lon": -84.23,
+"name": "DeKalb County, GA",
+"state": "GA"
+},
 "dmccia": {
 "lat": 47.4,
 "lon": -122.32,
 "name": "Des Moines, WA",
 "state": "WA"
+},
+"dmtvia": {
+"lat": 41.601,
+"lon": -93.609,
+"name": "Des Moines, IA",
+"state": "IA"
+},
+"dnwdga": {
+"lat": 33.946,
+"lon": -84.335,
+"name": "Dunwoody, GA",
+"state": "GA"
 },
 "dtv79ct": {
 "lat": 41.08,
@@ -970,6 +1642,18 @@
 "lon": -70.67,
 "name": "Duxbury, MA",
 "state": "MA"
+},
+"ebctvwv": {
+"lat": 38.93,
+"lon": -79.85,
+"name": "Elkins, WV",
+"state": "WV"
+},
+"ecgfl": {
+"lat": 30.42,
+"lon": -87.22,
+"name": "Escambia County, FL",
+"state": "FL"
 },
 "ectvks": {
 "lat": 37.69,
@@ -995,6 +1679,18 @@
 "name": "Elizabeth, NJ",
 "state": "NJ"
 },
+"elsca": {
+"lat": 33.919,
+"lon": -118.416,
+"name": "El Segundo, CA",
+"state": "CA"
+},
+"enidok": {
+"lat": 36.396,
+"lon": -97.878,
+"name": "Enid, OK",
+"state": "OK"
+},
 "epcga": {
 "lat": 33.68,
 "lon": -84.439,
@@ -1007,11 +1703,23 @@
 "name": "Erie, CO",
 "state": "CO"
 },
+"eskrks": {
+"lat": 38.86,
+"lon": -96.1,
+"name": "Eskridge, KS",
+"state": "KS"
+},
 "etvct": {
 "lat": 41.976,
 "lon": -72.592,
 "name": "Enfield, CT",
 "state": "CT"
+},
+"factvmi": {
+"lat": 42.8,
+"lon": -83.71,
+"name": "Fenton, MI",
+"state": "MI"
 },
 "factvwi": {
 "lat": 42.96,
@@ -1037,11 +1745,23 @@
 "name": "Ferndale, MI",
 "state": "MI"
 },
+"flwrmntx": {
+"lat": 33.015,
+"lon": -97.097,
+"name": "Flower Mound, TX",
+"state": "TX"
+},
 "fmtvmn": {
 "lat": 45.086,
 "lon": -93.263,
 "name": "Fridley, MN",
 "state": "MN"
+},
+"fpdkcil": {
+"lat": 41.94,
+"lon": -88.43,
+"name": "Kane County Forest Preserve, IL",
+"state": "IL"
 },
 "frankky": {
 "lat": 38.201,
@@ -1097,6 +1817,12 @@
 "name": "Gwinnett County Public Schools, GA",
 "state": "GA"
 },
+"gctvmi": {
+"lat": 42.326,
+"lon": -83.331,
+"name": "Garden City, MI",
+"state": "MI"
+},
 "ggovco": {
 "lat": 39.756,
 "lon": -105.221,
@@ -1108,6 +1834,12 @@
 "lon": -117.94,
 "name": "Garden Grove, CA",
 "state": "CA"
+},
+"girarks": {
+"lat": 37.51,
+"lon": -94.84,
+"name": "Girard, KS",
+"state": "KS"
 },
 "gmtvct": {
 "lat": 41.35,
@@ -1121,11 +1853,29 @@
 "name": "Grass Valley, CA",
 "state": "CA"
 },
+"grfldma": {
+"lat": 42.588,
+"lon": -72.6,
+"name": "Greenfield, MA",
+"state": "MA"
+},
+"grwctct": {
+"lat": 41.03,
+"lon": -73.63,
+"name": "Greenwich, CT",
+"state": "CT"
+},
 "gtownky": {
 "lat": 38.21,
 "lon": -84.56,
 "name": "Georgetown, KY",
 "state": "KY"
+},
+"gtv16nm": {
+"lat": 35.084,
+"lon": -106.651,
+"name": "Albuquerque, NM",
+"state": "NM"
 },
 "hagmd": {
 "lat": 39.642,
@@ -1139,11 +1889,41 @@
 "name": "Hayward, CA",
 "state": "CA"
 },
+"hcgga": {
+"lat": 33.45,
+"lon": -84.15,
+"name": "Henry County, GA",
+"state": "GA"
+},
+"hctmt": {
+"lat": 46.593,
+"lon": -112.036,
+"name": "Helena, MT",
+"state": "MT"
+},
+"hctvnh": {
+"lat": 42.76,
+"lon": -71.44,
+"name": "Hudson, NH",
+"state": "NH"
+},
+"hctvva": {
+"lat": 37.54,
+"lon": -77.42,
+"name": "Henrico County, VA",
+"state": "VA"
+},
 "hillsbks": {
 "lat": 38.35,
 "lon": -97.2,
 "name": "Hillsboro, KS",
 "state": "KS"
+},
+"hnpcomn": {
+"lat": 44.98,
+"lon": -93.27,
+"name": "Hennepin County, MN",
+"state": "MN"
 },
 "hoboknj": {
 "lat": 40.74,
@@ -1151,11 +1931,23 @@
 "name": "Hoboken, NJ",
 "state": "NJ"
 },
+"holmma": {
+"lat": 42.204,
+"lon": -72.616,
+"name": "Holyoke, MA",
+"state": "MA"
+},
 "hpkvky": {
 "lat": 36.87,
 "lon": -87.49,
 "name": "Hopkinsville, KY",
 "state": "KY"
+},
+"hrsbgva": {
+"lat": 38.45,
+"lon": -78.869,
+"name": "Harrisonburg, VA",
+"state": "VA"
 },
 "htwpil": {
 "lat": 42.0,
@@ -1205,6 +1997,12 @@
 "name": "Indian River County, FL",
 "state": "FL"
 },
+"jcatwi": {
+"lat": 43.41,
+"lon": -88.7,
+"name": "Juneau, WI",
+"state": "WI"
+},
 "jcowiv": {
 "lat": 43.01,
 "lon": -88.81,
@@ -1217,11 +2015,23 @@
 "name": "Jefferson, WI",
 "state": "WI"
 },
+"jeffcoco": {
+"lat": 39.59,
+"lon": -105.25,
+"name": "Jefferson County, CO",
+"state": "CO"
+},
 "kentwa": {
 "lat": 47.381,
 "lon": -122.235,
 "name": "Kent, WA",
 "state": "WA"
+},
+"kerrtx": {
+"lat": 30.047,
+"lon": -99.14,
+"name": "Kerrville, TX",
+"state": "TX"
 },
 "kfontvca": {
 "lat": 34.09,
@@ -1229,11 +2039,23 @@
 "name": "Fontana, CA (KFON)",
 "state": "CA"
 },
+"kirktvwa": {
+"lat": 47.681,
+"lon": -122.209,
+"name": "Kirkland, WA",
+"state": "WA"
+},
 "klegks": {
 "lat": 39.05,
 "lon": -95.68,
 "name": "Kansas Legislature, Topeka",
 "state": "KS"
+},
+"koct": {
+"lat": 33.196,
+"lon": -117.379,
+"name": "Oceanside, CA",
+"state": "CA"
 },
 "labosca": {
 "lat": 34.05,
@@ -1271,6 +2093,12 @@
 "name": "Litchfield Park, AZ",
 "state": "AZ"
 },
+"lhcaz": {
+"lat": 34.484,
+"lon": -114.322,
+"name": "Lake Havasu City, AZ",
+"state": "AZ"
+},
 "lhtvnj": {
 "lat": 40.68,
 "lon": -74.49,
@@ -1294,6 +2122,18 @@
 "lon": -87.84,
 "name": "Lake Forest, IL",
 "state": "IL"
+},
+"lkfrstca": {
+"lat": 33.647,
+"lon": -117.689,
+"name": "Lake Forest, CA",
+"state": "CA"
+},
+"lmmtwppa": {
+"lat": 40.02,
+"lon": -75.28,
+"name": "Lower Merion Township, PA",
+"state": "PA"
 },
 "lmtvtn": {
 "lat": 35.82,
@@ -1367,6 +2207,24 @@
 "name": "Marion, KS",
 "state": "KS"
 },
+"maril": {
+"lat": 37.731,
+"lon": -88.933,
+"name": "Marion, IL",
+"state": "IL"
+},
+"mbcut": {
+"lat": 38.57,
+"lon": -109.55,
+"name": "Moab, UT",
+"state": "UT"
+},
+"mcciaz": {
+"lat": 33.058,
+"lon": -112.048,
+"name": "Maricopa, AZ",
+"state": "AZ"
+},
 "mccmd": {
 "lat": 39.08,
 "lon": -77.15,
@@ -1403,6 +2261,24 @@
 "name": "Millcreek Township, PA",
 "state": "PA"
 },
+"mctvmd": {
+"lat": 38.77,
+"lon": -76.08,
+"name": "Mid-Shore (Easton), MD",
+"state": "MD"
+},
+"mctvmi": {
+"lat": 43.62,
+"lon": -84.25,
+"name": "Midland (MCTV), MI",
+"state": "MI"
+},
+"menifca": {
+"lat": 33.728,
+"lon": -117.146,
+"name": "Menifee, CA",
+"state": "CA"
+},
 "merrks": {
 "lat": 39.02,
 "lon": -94.69,
@@ -1432,6 +2308,18 @@
 "lon": -86.78,
 "name": "Nashville, TN",
 "state": "TN"
+},
+"milpitca": {
+"lat": 37.428,
+"lon": -121.907,
+"name": "Milpitas, CA",
+"state": "CA"
+},
+"miotmi": {
+"lat": 42.96,
+"lon": -86.08,
+"name": "Ottawa County, MI",
+"state": "MI"
 },
 "mirmfl": {
 "lat": 25.98,
@@ -1463,6 +2351,12 @@
 "name": "Morro Bay, CA",
 "state": "CA"
 },
+"msdme": {
+"lat": 47.36,
+"lon": -68.33,
+"name": "Madawaska School Dept., ME",
+"state": "ME"
+},
 "mviewca": {
 "lat": 37.39,
 "lon": -122.08,
@@ -1475,11 +2369,29 @@
 "name": "Martha's Vineyard, MA",
 "state": "MA"
 },
+"mvtvwa": {
+"lat": 46.38,
+"lon": -120.31,
+"name": "Toppenish, WA",
+"state": "WA"
+},
 "natchila": {
 "lat": 31.76,
 "lon": -93.09,
 "name": "Natchitoches, LA",
 "state": "LA"
+},
+"nbrftx": {
+"lat": 29.703,
+"lon": -98.124,
+"name": "New Braunfels, TX",
+"state": "TX"
+},
+"nccde": {
+"lat": 39.58,
+"lon": -75.64,
+"name": "New Castle County, DE",
+"state": "DE"
 },
 "nctvct": {
 "lat": 41.15,
@@ -1493,11 +2405,23 @@
 "name": "Nantucket, MA",
 "state": "MA"
 },
+"nhctvnc": {
+"lat": 34.23,
+"lon": -77.87,
+"name": "New Hanover County, NC",
+"state": "NC"
+},
 "nixamo": {
 "lat": 37.04,
 "lon": -93.29,
 "name": "Nixa, MO",
 "state": "MO"
+},
+"nm13nh": {
+"lat": 43.08,
+"lon": -70.94,
+"name": "Newmarket, NH",
+"state": "NH"
 },
 "nrciny": {
 "lat": 40.91,
@@ -1511,6 +2435,12 @@
 "name": "Norfolk, VA",
 "state": "VA"
 },
+"nwrkca": {
+"lat": 37.53,
+"lon": -122.04,
+"name": "Newark, CA",
+"state": "CA"
+},
 "oakca": {
 "lat": 37.8,
 "lon": -122.27,
@@ -1523,11 +2453,29 @@
 "name": "Orange County, FL",
 "state": "FL"
 },
+"ocogav": {
+"lat": 33.83,
+"lon": -83.43,
+"name": "Oconee County, GA",
+"state": "GA"
+},
 "ocouks": {
 "lat": 38.65,
 "lon": -95.73,
 "name": "Osage County, KS",
 "state": "KS"
+},
+"okcok": {
+"lat": 35.468,
+"lon": -97.516,
+"name": "Oklahoma City, OK",
+"state": "OK"
+},
+"okcouok": {
+"lat": 35.55,
+"lon": -97.41,
+"name": "Oklahoma County, OK",
+"state": "OK"
 },
 "olywa": {
 "lat": 47.04,
@@ -1540,6 +2488,12 @@
 "lon": -95.27,
 "name": "Ottawa, KS",
 "state": "KS"
+},
+"pasadtx": {
+"lat": 29.691,
+"lon": -95.209,
+"name": "Pasadena, TX",
+"state": "TX"
 },
 "pccut": {
 "lat": 40.234,
@@ -1558,6 +2512,18 @@
 "lon": -122.44,
 "name": "Pierce County (Channel), WA",
 "state": "WA"
+},
+"pflugtx": {
+"lat": 30.439,
+"lon": -97.62,
+"name": "Pflugerville, TX",
+"state": "TX"
+},
+"portvlca": {
+"lat": 36.065,
+"lon": -119.017,
+"name": "Porterville, CA",
+"state": "CA"
 },
 "qactvmd": {
 "lat": 39.04,
@@ -1607,10 +2573,40 @@
 "name": "Renton, WA",
 "state": "WA"
 },
+"richky": {
+"lat": 37.748,
+"lon": -84.295,
+"name": "Richmond, KY",
+"state": "KY"
+},
+"ridgecnj": {
+"lat": 35.622,
+"lon": -117.671,
+"name": "Ridgecrest, CA",
+"state": "CA"
+},
+"rocny": {
+"lat": 43.155,
+"lon": -77.616,
+"name": "Rochester, NY",
+"state": "NY"
+},
+"rvrbnkca": {
+"lat": 37.74,
+"lon": -120.94,
+"name": "Riverbank, CA",
+"state": "CA"
+},
 "sacoca": {
 "lat": 38.58,
 "lon": -121.49,
 "name": "Sacramento County, CA",
+"state": "CA"
+},
+"sandisca": {
+"lat": 34.107,
+"lon": -117.807,
+"name": "San Dimas, CA",
 "state": "CA"
 },
 "sc21wa": {
@@ -1631,11 +2627,23 @@
 "name": "St. Charles Parish, LA",
 "state": "LA"
 },
+"sctvme": {
+"lat": 44.77,
+"lon": -69.72,
+"name": "Somerset County (Community TV), ME",
+"state": "ME"
+},
 "scvlca": {
 "lat": 37.05,
 "lon": -122.01,
 "name": "Scotts Valley, CA",
 "state": "CA"
+},
+"sdlcfl": {
+"lat": 26.62,
+"lon": -81.84,
+"name": "Lee County Schools, FL",
+"state": "FL"
 },
 "sdppa": {
 "lat": 39.95,
@@ -1661,6 +2669,12 @@
 "name": "Suffolk, VA",
 "state": "VA"
 },
+"sfulga": {
+"lat": 33.6,
+"lon": -84.56,
+"name": "South Fulton, GA",
+"state": "GA"
+},
 "shentx": {
 "lat": 30.18,
 "lon": -95.46,
@@ -1672,6 +2686,24 @@
 "lon": -81.54,
 "name": "Shaker Heights, OH",
 "state": "OH"
+},
+"shrevpla": {
+"lat": 32.525,
+"lon": -93.75,
+"name": "Shreveport, LA",
+"state": "LA"
+},
+"sjcga": {
+"lat": 34.029,
+"lon": -84.199,
+"name": "Johns Creek, GA",
+"state": "GA"
+},
+"slcsfl": {
+"lat": 27.38,
+"lon": -80.45,
+"name": "St. Lucie County Schools, FL",
+"state": "FL"
 },
 "sltca": {
 "lat": 38.93,
@@ -1697,11 +2729,23 @@
 "name": "San Gabriel, CA",
 "state": "CA"
 },
+"sntanca": {
+"lat": 33.746,
+"lon": -117.868,
+"name": "Santa Ana, CA",
+"state": "CA"
+},
 "sntclaca": {
 "lat": 37.35,
 "lon": -121.96,
 "name": "Santa Clara, CA",
 "state": "CA"
+},
+"stafcova": {
+"lat": 38.42,
+"lon": -77.41,
+"name": "Stafford County, VA",
+"state": "VA"
 },
 "stjomo": {
 "lat": 39.77,
@@ -1769,6 +2813,18 @@
 "name": "Thousand Oaks, CA",
 "state": "CA"
 },
+"toalnh": {
+"lat": 43.96,
+"lon": -71.2,
+"name": "Albany, NH",
+"state": "NH"
+},
+"toanh": {
+"lat": 43.7,
+"lon": -71.63,
+"name": "Ashland, NH",
+"state": "NH"
+},
 "toasme": {
 "lat": 46.63,
 "lon": -68.4,
@@ -1793,6 +2849,12 @@
 "name": "Berlin, MA",
 "state": "MA"
 },
+"tobme": {
+"lat": 43.91,
+"lon": -69.96,
+"name": "Brunswick, ME",
+"state": "ME"
+},
 "tobrame": {
 "lat": 44.92,
 "lon": -68.63,
@@ -1811,6 +2873,12 @@
 "name": "Brownfield, ME",
 "state": "ME"
 },
+"tobroct": {
+"lat": 41.48,
+"lon": -73.41,
+"name": "Brookfield, CT",
+"state": "CT"
+},
 "tobroovt": {
 "lat": 42.99,
 "lon": -72.6,
@@ -1823,11 +2891,23 @@
 "name": "Buckfield, ME",
 "state": "ME"
 },
+"tobume": {
+"lat": 43.64,
+"lon": -70.52,
+"name": "Buxton, ME",
+"state": "ME"
+},
 "tobvt": {
 "lat": 42.85,
 "lon": -72.56,
 "name": "Brattleboro, VT",
 "state": "VT"
+},
+"tochct": {
+"lat": 41.5,
+"lon": -72.9,
+"name": "Cheshire, CT",
+"state": "CT"
 },
 "tochnc": {
 "lat": 35.913,
@@ -1847,11 +2927,35 @@
 "name": "Canaan, NH",
 "state": "NH"
 },
+"tococt": {
+"lat": 41.7,
+"lon": -72.3,
+"name": "Columbia, CT",
+"state": "CT"
+},
+"tocri": {
+"lat": 41.7,
+"lon": -71.68,
+"name": "Coventry, RI",
+"state": "RI"
+},
 "toefnh": {
 "lat": 43.76,
 "lon": -71.0,
 "name": "Effingham, NH",
 "state": "NH"
+},
+"toehct": {
+"lat": 41.58,
+"lon": -72.5,
+"name": "East Hampton, CT",
+"state": "CT"
+},
+"toewct": {
+"lat": 41.91,
+"lon": -72.57,
+"name": "East Windsor, CT",
+"state": "CT"
 },
 "tofavt": {
 "lat": 44.22,
@@ -1864,6 +2968,18 @@
 "lon": -122.59,
 "name": "Fairfax, CA",
 "state": "CA"
+},
+"toftn": {
+"lat": 35.885,
+"lon": -84.154,
+"name": "Farragut, TN",
+"state": "TN"
+},
+"tognc": {
+"lat": 35.711,
+"lon": -78.614,
+"name": "Garner, NC",
+"state": "NC"
 },
 "tognh": {
 "lat": 44.39,
@@ -1895,11 +3011,29 @@
 "name": "Halifax, VT",
 "state": "VT"
 },
+"toime": {
+"lat": 44.3,
+"lon": -68.9,
+"name": "Islesboro, ME",
+"state": "ME"
+},
 "tojvt": {
 "lat": 44.64,
 "lon": -72.68,
 "name": "Johnson, VT",
 "state": "VT"
+},
+"tokict": {
+"lat": 41.36,
+"lon": -72.56,
+"name": "Killingworth, CT",
+"state": "CT"
+},
+"tokme": {
+"lat": 43.36,
+"lon": -70.48,
+"name": "Kennebunkport, ME",
+"state": "ME"
 },
 "tolbva": {
 "lat": 39.12,
@@ -1918,6 +3052,12 @@
 "lon": -69.11,
 "name": "Lincolnville, ME",
 "state": "ME"
+},
+"tolma": {
+"lat": 42.447,
+"lon": -71.225,
+"name": "Lexington, MA",
+"state": "MA"
 },
 "tolny": {
 "lat": 42.56,
@@ -1949,6 +3089,24 @@
 "name": "Middleton, NH",
 "state": "NH"
 },
+"tomoct": {
+"lat": 41.33,
+"lon": -73.21,
+"name": "Monroe, CT",
+"state": "CT"
+},
+"tomoma": {
+"lat": 42.18,
+"lon": -73.22,
+"name": "Monterey, MA",
+"state": "MA"
+},
+"tomome": {
+"lat": 44.24,
+"lon": -70.04,
+"name": "Monmouth, ME",
+"state": "ME"
+},
 "toneme": {
 "lat": 44.04,
 "lon": -69.54,
@@ -1967,11 +3125,29 @@
 "name": "North Haven, ME",
 "state": "ME"
 },
+"toniskny": {
+"lat": 42.8,
+"lon": -73.87,
+"name": "Niskayuna, NY",
+"state": "NY"
+},
 "tonpri": {
 "lat": 41.86,
 "lon": -71.46,
 "name": "North Providence, RI",
 "state": "RI"
+},
+"tonvt": {
+"lat": 43.72,
+"lon": -72.31,
+"name": "Norwich, VT",
+"state": "VT"
+},
+"topime": {
+"lat": 44.17,
+"lon": -69.69,
+"name": "Pittston, ME",
+"state": "ME"
 },
 "toplma": {
 "lat": 42.51,
@@ -1985,6 +3161,12 @@
 "name": "Plainfield, NH",
 "state": "NH"
 },
+"topma": {
+"lat": 42.31,
+"lon": -71.93,
+"name": "Paxton, MA",
+"state": "MA"
+},
 "topnh": {
 "lat": 42.88,
 "lon": -71.95,
@@ -1996,6 +3178,18 @@
 "lon": -72.52,
 "name": "Putney, VT",
 "state": "VT"
+},
+"toqcaz": {
+"lat": 33.249,
+"lon": -111.634,
+"name": "Queen Creek, AZ",
+"state": "AZ"
+},
+"torame": {
+"lat": 43.9,
+"lon": -70.47,
+"name": "Raymond, ME",
+"state": "ME"
 },
 "toreme": {
 "lat": 44.39,
@@ -2009,6 +3203,12 @@
 "name": "Royalton, VT",
 "state": "VT"
 },
+"torvt": {
+"lat": 43.61,
+"lon": -72.98,
+"name": "Rutland Town, VT",
+"state": "VT"
+},
 "tosct": {
 "lat": 41.98,
 "lon": -72.29,
@@ -2020,6 +3220,12 @@
 "lon": -70.34,
 "name": "Scarborough, ME",
 "state": "ME"
+},
+"tosmyrtn": {
+"lat": 35.983,
+"lon": -86.519,
+"name": "Smyrna, TN",
+"state": "TN"
 },
 "tosouct": {
 "lat": 41.48,
@@ -2057,6 +3263,12 @@
 "name": "Tunbridge, VT",
 "state": "VT"
 },
+"tovbgil": {
+"lat": 42.151,
+"lon": -87.96,
+"name": "Buffalo Grove, IL",
+"state": "IL"
+},
 "towame": {
 "lat": 44.1,
 "lon": -69.38,
@@ -2081,11 +3293,23 @@
 "name": "West Boylston, MA",
 "state": "MA"
 },
+"towilvt": {
+"lat": 42.87,
+"lon": -72.87,
+"name": "Wilmington, VT",
+"state": "VT"
+},
 "towincct": {
 "lat": 41.92,
 "lon": -73.06,
 "name": "Winchester, CT",
 "state": "CT"
+},
+"towinco": {
+"lat": 40.477,
+"lon": -104.901,
+"name": "Windsor, CO",
+"state": "CO"
 },
 "towme": {
 "lat": 44.31,
@@ -2141,11 +3365,59 @@
 "name": "Utica, NY",
 "state": "NY"
 },
+"vbcny": {
+"lat": 40.94,
+"lon": -73.83,
+"name": "Bronxville, NY",
+"state": "NY"
+},
+"vcatca": {
+"lat": 38.104,
+"lon": -122.257,
+"name": "Vallejo, CA",
+"state": "CA"
+},
+"vistaca": {
+"lat": 33.2,
+"lon": -117.243,
+"name": "Vista, CA",
+"state": "CA"
+},
+"vohwi": {
+"lat": 43.1,
+"lon": -88.34,
+"name": "Hartland, WI",
+"state": "WI"
+},
 "vojvt": {
 "lat": 44.64,
 "lon": -72.68,
 "name": "Johnson Village, VT",
 "state": "VT"
+},
+"vopil": {
+"lat": 41.885,
+"lon": -87.784,
+"name": "Oak Park, IL",
+"state": "IL"
+},
+"vortvil": {
+"lat": 41.648,
+"lon": -88.09,
+"name": "Romeoville, IL",
+"state": "IL"
+},
+"voskil": {
+"lat": 42.033,
+"lon": -87.733,
+"name": "Skokie, IL",
+"state": "IL"
+},
+"vvilleca": {
+"lat": 34.536,
+"lon": -117.291,
+"name": "Victorville, CA",
+"state": "CA"
 },
 "wadswoh": {
 "lat": 41.03,
@@ -2183,6 +3455,12 @@
 "name": "Washington County, OR",
 "state": "OR"
 },
+"wcovca": {
+"lat": 34.069,
+"lon": -117.939,
+"name": "West Covina, CA",
+"state": "CA"
+},
 "wctvtn": {
 "lat": 35.92,
 "lon": -86.87,
@@ -2201,11 +3479,23 @@
 "name": "Washtenaw County, MI",
 "state": "MI"
 },
+"weedca": {
+"lat": 41.42,
+"lon": -122.39,
+"name": "Weed, CA",
+"state": "CA"
+},
 "westmco": {
 "lat": 39.84,
 "lon": -105.04,
 "name": "Westminster, CO",
 "state": "CO"
+},
+"wgc79ctv": {
+"lat": 41.2,
+"lon": -73.38,
+"name": "Weston, CT",
+"state": "CT"
 },
 "whctvct": {
 "lat": 41.76,
