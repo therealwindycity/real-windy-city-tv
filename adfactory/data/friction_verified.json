@@ -1,0 +1,794 @@
+[
+ {
+  "id": "jan12-credibility",
+  "key": "City_Council_-_01-12-26",
+  "date": "2026-01-12",
+  "body": "City Council",
+  "a": "1:08:39",
+  "b": "1:09:25",
+  "type": "order",
+  "stars": 3,
+  "cast": [
+   "Wolf",
+   "colleagues",
+   "chair"
+  ],
+  "tag": "POINT OF ORDER, <span class=\"hl\">AGAIN AND AGAIN</span>",
+  "who": "Council member Wolf \u00b7 colleagues \u00b7 the chair",
+  "ctx": "Public hearing on the inspection-warrant ordinance (Chapter 1.28). A council member questions a testifying speaker; colleagues object.",
+  "caps": [
+   [
+    "1:08:40",
+    "WOLF: \"Mr. [Name]... You're in fact suing the... city of Cheyenne, aren't you?\""
+   ],
+   [
+    "1:08:50",
+    "\"<span class=\"hl\">Point of order</span>, Mr. Mayor, this has nothing to do with this ordinance and public hearing.\" \"I would agree. Second.\""
+   ],
+   [
+    "1:09:02",
+    "\"No, they would not. <span class=\"hl\">Point of order</span>...\" \"Mr. Wolf. <span class=\"hl\">Point of order.</span> ...nothing to do with the business at hand.\""
+   ],
+   [
+    "1:09:11",
+    "WOLF: \"Mr. Mayor, it has <span class=\"hl\">everything to do</span> with this gentleman's credibility in front of us.\""
+   ],
+   [
+    "1:09:17",
+    "\"Point of order, Mr. Mayor. Point of order.\""
+   ],
+   [
+    "1:09:20",
+    "CHAIR: \"Ladies and gentlemen, we've got it <span class=\"hl\">under control</span>.\""
+   ]
+  ]
+ },
+ {
+  "id": "jan12-pause",
+  "key": "City_Council_-_01-12-26",
+  "date": "2026-01-12",
+  "body": "City Council",
+  "a": "1:31:26",
+  "b": "1:32:01",
+  "type": "room",
+  "stars": 1,
+  "cast": [
+   "Wolf",
+   "chair"
+  ],
+  "tag": "\"CAN I <span class=\"hl\">PAUSE YOU</span>?\"",
+  "who": "The chair \u00b7 Council member Wolf",
+  "ctx": "Public hearing on the inspection-warrant ordinance. The chair stops a council member mid-sentence to quiet the room.",
+  "caps": [
+   [
+    "1:31:27",
+    "CHAIR: \"Wolf, can I <span class=\"hl\">pause you</span> for just a second? Ladies and gentlemen, we listened very respectfully while you spoke with us...\""
+   ],
+   [
+    "1:31:41",
+    "\"Mr. Wolf, I apologize.\""
+   ],
+   [
+    "1:31:50",
+    "CHAIR: \"Ma'am... I'm going to have to <span class=\"hl\">ask you to leave</span> if you don't sit respectfully, please.\""
+   ]
+  ]
+ },
+ {
+  "id": "feb09-speaking-amendments",
+  "key": "City_Council_-_02-09-26",
+  "date": "2026-02-09",
+  "body": "City Council",
+  "a": "3:12:36",
+  "b": "3:13:48",
+  "type": "order",
+  "stars": 2,
+  "cast": [
+   "Wolf",
+   "Moody",
+   "chair"
+  ],
+  "tag": "\"I JUST <span class=\"hl\">OBJECT</span>\"",
+  "who": "Council member Wolf \u00b7 the chair",
+  "ctx": "The inspection-warrant ordinance (Chapter 1.28), at what one council member calls its sixth hearing. A colleague reads an amendment aloud from the dais.",
+  "caps": [
+   [
+    "3:12:37",
+    "WOLF: \"Mr. Mayor, just a <span class=\"hl\">point of order.</span>\""
+   ],
+   [
+    "3:12:40",
+    "\"These speaking amendments are really just a <span class=\"hl\">very inefficient way</span> to do this...\""
+   ],
+   [
+    "3:12:48",
+    "\"If Councilman Moody had an amendment like this, they could have spent 10 minutes typing it up and giving it to us...\""
+   ],
+   [
+    "3:13:03",
+    "\"I just object as a matter of process... <span class=\"hl\">this is our sixth hearing</span> on this, and here we are at almost 9:15 at night.\""
+   ],
+   [
+    "3:13:23",
+    "\"So I would ask that it not be entertained.\""
+   ],
+   [
+    "3:13:35",
+    "CHAIR: \"<span class=\"hl\">It's my decision</span> to make that... you have the right to make this amendment, but as a courtesy to your fellow council people, having something in writing... would be a little bit easier.\""
+   ]
+  ]
+ },
+ {
+  "id": "feb23-divide",
+  "key": "City_Council_-_02-23-26",
+  "date": "2026-02-23",
+  "body": "City Council",
+  "a": "1:18:12",
+  "b": "1:19:17",
+  "type": "order",
+  "stars": 1,
+  "cast": [
+   "council",
+   "chair"
+  ],
+  "tag": "\"I DON'T HAVE MY COPY OF <span class=\"hl\">ROBERT'S RULES</span>\"",
+  "who": "Council members \u00b7 the chair",
+  "ctx": "Second reading of the city-initiated annexation of land surrounded by city limits. Motion on the floor: drop two of the tracts, four and seven.",
+  "caps": [
+   [
+    "1:18:12",
+    "\"Mr. Mayor... I want to <span class=\"hl\">divide it</span>...\""
+   ],
+   [
+    "1:18:21",
+    "CHAIR: \"Oh, you want to take the two? Okay. I apologize. <span class=\"hl\">I didn't understand your motion.</span>\""
+   ],
+   [
+    "1:18:28",
+    "\"<span class=\"hl\">Point of order.</span> The motion to divide the question, I don't think is appropriate to this motion on the floor...\""
+   ],
+   [
+    "1:18:44",
+    "\"...and I don't have my copy of <span class=\"hl\">Robert's Rules of Order</span> here, but...\""
+   ],
+   [
+    "1:19:04",
+    "\"...Mr. Moody's amendment is to just drop four and seven completely.\" \"<span class=\"hl\">You can't divide</span> that part of it.\""
+   ],
+   [
+    "1:19:14",
+    "CHAIR: \"Well, Mr. [Name], do you have an opinion?\""
+   ]
+  ]
+ },
+ {
+  "id": "jun08-staff-job",
+  "key": "City_Council_-_06-08-26",
+  "date": "2026-06-08",
+  "body": "City Council",
+  "a": "0:26:49",
+  "b": "0:27:27",
+  "type": "dispute",
+  "stars": 2,
+  "cast": [
+   "Wolf",
+   "Mayor"
+  ],
+  "tag": "\"WE'RE THE <span class=\"hl\">ELECTED OFFICIALS</span>\"",
+  "who": "Mayor Collins \u00b7 Council member Wolf",
+  "ctx": "A data center annexation. Who decides when an annexation is too big to rush: staff, or the council?",
+  "caps": [
+   [
+    "0:26:50",
+    "MAYOR: \"Mr. Wolf, I think I can answer that question... that's <span class=\"hl\">not our staff's position</span> to tell people when it's appropriate for them to bring a piece of property.\""
+   ],
+   [
+    "0:26:57",
+    "\"State law says that if they bring a petition to us... and if it meets the criteria, shall by ordinance annex that property.\""
+   ],
+   [
+    "0:27:07",
+    "\"I don't know that it's staff's position to censor applications. <span class=\"hl\">That's our job.</span> ...Would you not agree with that, sir?\""
+   ],
+   [
+    "0:27:18",
+    "WOLF: \"<span class=\"hl\">No, I don't agree</span> with that, actually. I think our staff should be able to tell people... they're not elected officials. We're the elected officials. That's our job.\""
+   ]
+  ]
+ },
+ {
+  "id": "jun08-extortion",
+  "key": "City_Council_-_06-08-26",
+  "date": "2026-06-08",
+  "body": "City Council",
+  "a": "0:31:56",
+  "b": "0:33:01",
+  "type": "dispute",
+  "stars": 3,
+  "cast": [
+   "Wolf",
+   "Mayor"
+  ],
+  "tag": "\"IT'S NOT <span class=\"hl\">EXTORTION</span>\"",
+  "who": "Mayor Collins \u00b7 Council member Wolf",
+  "ctx": "A data center annexation. A council member proposes asking the developer for a community benefit as a condition of annexation.",
+  "caps": [
+   [
+    "0:31:57",
+    "MAYOR: \"Mr. Wolf, <span class=\"hl\">we have had this discussion</span>... asking them to do things in order to be annexed... feels like almost like <span class=\"hl\">extortion</span> to me.\""
+   ],
+   [
+    "0:32:12",
+    "\"...to condition annexation on that, I think, is a <span class=\"hl\">slippery slope</span>, sir.\""
+   ],
+   [
+    "0:32:26",
+    "WOLF: \"It's not a slippery slope. It's in fact the slope that we are on right now. <span class=\"hl\">It's not extortion.</span>\""
+   ],
+   [
+    "0:32:43",
+    "\"...which means you can be annexed if you give us what, a rec center or something like that.\""
+   ],
+   [
+    "0:32:48",
+    "WOLF: \"No. My proposal is going to be <span class=\"hl\">3% of the total cost</span> of the project.\""
+   ],
+   [
+    "0:32:53",
+    "\"Oh god. <span class=\"hl\">Two rec centers.</span> Okay.\" \"Two rec centers, right?\""
+   ],
+   [
+    "0:32:57",
+    "MAYOR: \"Sir, I just... <span class=\"hl\">I just don't agree.</span>\""
+   ]
+  ]
+ },
+ {
+  "id": "jun08-courtroom",
+  "key": "City_Council_-_06-08-26",
+  "date": "2026-06-08",
+  "body": "City Council",
+  "a": "1:05:43",
+  "b": "1:06:14",
+  "type": "order",
+  "stars": 2,
+  "cast": [
+   "council",
+   "chair"
+  ],
+  "tag": "\"CAN I SAY <span class=\"hl\">OBJECTION, YOUR HONOR</span>?\"",
+  "who": "Council members \u00b7 the chair",
+  "ctx": "A data center annexation. One council member is describing how to measure data centers; another calls a point of order.",
+  "caps": [
+   [
+    "1:05:44",
+    "\"<span class=\"hl\">Point of order.</span> Mr. Mayor, we're talking about annexation here, not the size of data centers.\""
+   ],
+   [
+    "1:05:50",
+    "\"Mr. Mayor, let me just do this as I do it in a courtroom, which is: may I make an <span class=\"hl\">offer of proof</span>?\""
+   ],
+   [
+    "1:05:57",
+    "\"Can I say <span class=\"hl\">objection, your honor</span>?\""
+   ],
+   [
+    "1:05:59",
+    "CHAIR: \"...we give a little grace to the folks in the audience because they don't know our processes, but I think <span class=\"hl\">as members of the governing body</span>, we should...\""
+   ]
+  ]
+ },
+ {
+  "id": "jul13-statute",
+  "key": "City_Council_-_07-13-26",
+  "date": "2026-07-13",
+  "body": "City Council",
+  "a": "3:18:16",
+  "b": "3:19:07",
+  "type": "dispute",
+  "stars": 3,
+  "cast": [
+   "Wolf",
+   "Mayor"
+  ],
+  "tag": "\"I DON'T NEED YOU TO <span class=\"hl\">ARGUE THE STATUTE</span>\"",
+  "who": "Mayor Collins \u00b7 Council member Wolf",
+  "ctx": "Third reading of a data center annexation. A council member asks an economic-development speaker why the council can't take more time.",
+  "caps": [
+   [
+    "3:18:17",
+    "MAYOR: \"Councilman Wolf. The state statute as listed in the staff report cites certain provisions to be met... you cannot single out a project based on size...\""
+   ],
+   [
+    "3:18:30",
+    "WOLF: \"Mr. Mayor, <span class=\"hl\">I don't need you to argue the statute</span> to us.\""
+   ],
+   [
+    "3:18:37",
+    "\"We're the ones who get to interpret it, with the help of the city attorney, so we can read the statutes.\""
+   ],
+   [
+    "3:18:42",
+    "\"My question is more from a policy standpoint... when you're trying to basically <span class=\"hl\">coerce us</span> to not take additional time to consider these.\""
+   ],
+   [
+    "3:19:03",
+    "MAYOR: \"Mr. [Name], you don't have to answer that question. <span class=\"hl\">You're not coercing anybody.</span>\""
+   ]
+  ]
+ },
+ {
+  "id": "jul13-postpone",
+  "key": "City_Council_-_07-13-26",
+  "date": "2026-07-13",
+  "body": "City Council",
+  "a": "5:17:23",
+  "b": "5:17:41",
+  "type": "order",
+  "stars": 1,
+  "cast": [
+   "council",
+   "chair"
+  ],
+  "tag": "THE MOTION WAS <span class=\"hl\">OUT OF ORDER</span>",
+  "who": "Council members \u00b7 the chair",
+  "ctx": "Data center annexation, five hours into the meeting. A motion to postpone to January turns out to be the wrong motion.",
+  "caps": [
+   [
+    "5:17:24",
+    "\"Is there a <span class=\"hl\">point of order</span> that we have to vote on one before we can do another one?\""
+   ],
+   [
+    "5:17:27",
+    "\"I think the motion was not an appropriate motion based on Robert's [Rules of] Order. So <span class=\"hl\">it was out of order.</span> So we have to make a new motion...\""
+   ]
+  ]
+ },
+ {
+  "id": "aug28-our-show",
+  "key": "Work_Session_-_Cox_Ranch_Annexation_Updates_-_08-28-26",
+  "date": "2026-08-28",
+  "body": "Work Session",
+  "a": "1:04:40",
+  "b": "1:05:43",
+  "type": "order",
+  "stars": 3,
+  "cast": [
+   "Wolf",
+   "council president",
+   "Aldrich"
+  ],
+  "tag": "\"THIS IS <span class=\"hl\">OUR SHOW</span>\"",
+  "who": "Council president, presiding \u00b7 Council member Wolf",
+  "ctx": "Work session on the Cox Ranch annexation. A council member wants to raise his proposed amendment during the developer's presentation.",
+  "caps": [
+   [
+    "1:04:42",
+    "CHAIR: \"<span class=\"hl\">Everybody stop.</span>\""
+   ],
+   [
+    "1:04:45",
+    "\"This was a presentation by the developer on their progress. It had nothing to do with your proposed amendment...\""
+   ],
+   [
+    "1:04:51",
+    "\"...I'm going to agree with Dr. Aldrich that this is <span class=\"hl\">not appropriate</span> at this time.\""
+   ],
+   [
+    "1:05:08",
+    "WOLF: \"You missed the beginning of their presentation... <span class=\"hl\">why don't you just ask them</span> where we stand on that?\""
+   ],
+   [
+    "1:05:31",
+    "CHAIR: \"Councilman Wolf, <span class=\"hl\">this is their show</span> today.\""
+   ],
+   [
+    "1:05:36",
+    "WOLF: \"<span class=\"hl\">This is our show</span>, Mr. President.\""
+   ],
+   [
+    "1:05:38",
+    "CHAIR: \"Councilman Wolf, <span class=\"hl\">you're out of order.</span>\""
+   ]
+  ]
+ },
+ {
+  "id": "sep14-three-minutes",
+  "key": "City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "date": "2026-09-14",
+  "body": "City Council",
+  "a": "1:58:30",
+  "b": "1:58:58",
+  "type": "cutoff",
+  "stars": 2,
+  "cast": [
+   "Laybourn",
+   "chair"
+  ],
+  "tag": "THREE MINUTES <span class=\"hl\">FOR COUNCIL, TOO?</span>",
+  "who": "Council member (recognized as Mr. Laybourn) \u00b7 the chair",
+  "ctx": "Second reading of the Roundtop/Happy Jack data center annexation. The three-minute reminder now reaches the dais.",
+  "caps": [
+   [
+    "1:58:30",
+    "\"Mr. [Laybourn].\" \"Thank you, Mr. Mayor.\""
+   ],
+   [
+    "1:58:32",
+    "\"I'll remind everybody that we do have <span class=\"hl\">three minutes.</span>\""
+   ],
+   [
+    "1:58:36",
+    "\"I hope I can get this handled, but I think the idea that <span class=\"hl\">a council member is limited</span> to certain discussions is <span class=\"hl\">really inappropriate.</span>\""
+   ]
+  ]
+ },
+ {
+  "id": "sep28-ad-hoc",
+  "key": "City_Council_-_09-28-26-nwoFTXVqsH8",
+  "date": "2026-09-28",
+  "body": "City Council",
+  "a": "0:44:40",
+  "b": "0:45:06",
+  "type": "dispute",
+  "stars": 3,
+  "cast": [
+   "Wolf"
+  ],
+  "tag": "\"MADE <span class=\"hl\">AD HOC</span>\"",
+  "who": "Council member Wolf",
+  "ctx": "Final reading of the Roundtop/Happy Jack data center annexation.",
+  "caps": [
+   [
+    "0:44:40",
+    "\"...processes that we need when we interact with data centers? <span class=\"hl\">We haven't spent a moment on it.</span>\""
+   ],
+   [
+    "0:44:46",
+    "\"I've been on the council now only... since November, but that has never happened, and doesn't seem to be planned.\""
+   ],
+   [
+    "0:44:54",
+    "\"<span class=\"hl\">Every one of these decisions is made ad hoc.</span> Somebody comes in front of us, they want to be annexed, they want to be rezoned, we do it.\""
+   ]
+  ]
+ },
+ {
+  "id": "sep28-pomposity",
+  "key": "City_Council_-_09-28-26-nwoFTXVqsH8",
+  "date": "2026-09-28",
+  "body": "City Council",
+  "a": "0:55:50",
+  "b": "0:56:40",
+  "type": "tone",
+  "stars": 3,
+  "cast": [
+   "Emmens",
+   "Wolf"
+  ],
+  "tag": "\"<span class=\"hl\">THE POMPOSITY</span> THAT I JUST HEARD\"",
+  "who": "Council member Emmens (recognized as Dr. Emmens)",
+  "ctx": "Final vote on the Roundtop/Happy Jack data center annexation, eleven minutes after a colleague said \"every one of these decisions is made ad hoc.\"",
+  "caps": [
+   [
+    "0:55:52",
+    "\"Thank you, Mr. Chairman. I'm <span class=\"hl\">incredibly disturbed by the pomposity</span> that I just heard about how we've handled this situation.\""
+   ],
+   [
+    "0:56:01",
+    "\"I have a great deal of respect for all of our colleagues on the council, but I think that little <span class=\"hl\">diatribe</span> was incredibly disrespectful to the work that we have done as a council.\""
+   ],
+   [
+    "0:56:16",
+    "\"<span class=\"hl\">There's been nothing ad hoc</span> about this process. We've spent months studying this...\""
+   ],
+   [
+    "0:56:34",
+    "\"This is not just some swing-at-the-wall process that we've been through.\""
+   ]
+  ]
+ },
+ {
+  "id": "sep28-respect",
+  "key": "City_Council_-_09-28-26-nwoFTXVqsH8",
+  "date": "2026-09-28",
+  "body": "City Council",
+  "a": "0:58:01",
+  "b": "0:58:53",
+  "type": "tone",
+  "stars": 2,
+  "cast": [
+   "council"
+  ],
+  "tag": "\"<span class=\"hl\">RESPECT</span> EACH OTHER\"",
+  "who": "A council member, before the roll call",
+  "ctx": "Seconds before the final vote on the Roundtop/Happy Jack data center annexation.",
+  "caps": [
+   [
+    "0:58:02",
+    "\"And it concerns me that in a number of cases there has been a <span class=\"hl\">real disrespect</span> for the people that are coming here before us...\""
+   ],
+   [
+    "0:58:09",
+    "\"...and in this case, <span class=\"hl\">disrespect for members of the council</span> who knowledgeably express their concerns about the way that we operate.\""
+   ],
+   [
+    "0:58:26",
+    "\"...what really is a <span class=\"hl\">gold rush era</span> of unbelievable change. It's really important that we all respect each other...\""
+   ],
+   [
+    "0:58:42",
+    "\"...it's inappropriate for anyone... fellow council members...\""
+   ]
+  ]
+ },
+ {
+  "id": "sep28-lecture",
+  "key": "City_Council_-_09-28-26-nwoFTXVqsH8",
+  "date": "2026-09-28",
+  "body": "City Council",
+  "a": "3:32:43",
+  "b": "3:33:02",
+  "type": "tone",
+  "stars": 2,
+  "cast": [
+   "Wolf"
+  ],
+  "tag": "\"MY ONE <span class=\"hl\">LONG LECTURE</span>\"",
+  "who": "Council member Wolf",
+  "ctx": "Three hours after the \"pomposity\" exchange, on another data center item.",
+  "caps": [
+   [
+    "3:32:44",
+    "\"Mr. Mayor, thank you, through you. I've already given my <span class=\"hl\">one long lecture</span>, so I won't prolong this.\""
+   ],
+   [
+    "3:32:52",
+    "\"Despite my lecture, I'm not <span class=\"hl\">unalterably opposed</span> to data centers.\""
+   ]
+  ]
+ },
+ {
+  "id": "sep28-no-shows",
+  "key": "City_Council_-_09-28-26-nwoFTXVqsH8",
+  "date": "2026-09-28",
+  "body": "City Council",
+  "a": "5:14:40",
+  "b": "5:15:02",
+  "type": "dispute",
+  "stars": 2,
+  "cast": [
+   "Laybourn"
+  ],
+  "tag": "\"BLOW IT OFF\"",
+  "who": "Council member (recognized as Mr. Laybourn)",
+  "ctx": "Overruling the planning commission, after a planning commission meeting failed for lack of a quorum.",
+  "caps": [
+   [
+    "5:14:44",
+    "\"...if sometime... somebody didn't come, several of us didn't come, so we'll just <span class=\"hl\">kind of blow it off</span> and keep going...\""
+   ],
+   [
+    "5:14:56",
+    "\"...and that's really <span class=\"hl\">not the right attitude</span>, Mr. Mayor.\""
+   ]
+  ]
+ },
+ {
+  "id": "sep28-w2",
+  "key": "City_Council_-_09-28-26-nwoFTXVqsH8",
+  "date": "2026-09-28",
+  "body": "City Council",
+  "a": "5:15:53",
+  "b": "5:16:13",
+  "type": "tone",
+  "stars": 2,
+  "cast": [
+   "council"
+  ],
+  "tag": "\"ONE OF THOSE <span class=\"hl\">W2 MEMBERS</span>\"",
+  "who": "A Ward 2 council member",
+  "ctx": "Overruling the planning commission. A colleague has just criticized members who \"didn't come.\"",
+  "caps": [
+   [
+    "5:15:55",
+    "\"I guess I'm <span class=\"hl\">one of those W2 members that just doesn't care to show up.</span>\""
+   ],
+   [
+    "5:16:01",
+    "\"But, for the public, my wife had an appointment with a health specialist in Omaha this morning and I just got back into town.\""
+   ]
+  ]
+ },
+ {
+  "id": "mar09-trust",
+  "key": "City_Council_-_03-09-26",
+  "date": "2026-03-09",
+  "body": "City Council",
+  "a": "4:54:38",
+  "b": "4:55:27",
+  "type": "tone",
+  "stars": 3,
+  "cast": [
+   "council"
+  ],
+  "tag": "\"<span class=\"hl\">I DON'T TRUST YOU</span>\"",
+  "who": "A council member, to the room",
+  "ctx": "Third reading of the city-initiated annexation of land already surrounded by city limits, after hours of opposition from landowners in the room. The item was postponed that night.",
+  "caps": [
+   [
+    "4:54:39",
+    "\"And lastly, I want to say <span class=\"hl\">I have held my tongue</span>...\""
+   ],
+   [
+    "4:54:42",
+    "\"...I've seen the message boards online: the lies, the misinformation, the attacks on some of my colleagues. And <span class=\"hl\">I don't trust you.</span>\""
+   ],
+   [
+    "4:54:53",
+    "\"If I tell you what I really think, I'm afraid it'll be posted somewhere, with personal attacks on me. So that <span class=\"hl\">lack of trust goes both ways.</span>\""
+   ],
+   [
+    "4:55:15",
+    "CHAIR: \"Please, please... Please.\""
+   ],
+   [
+    "4:55:22",
+    "\"I was honest with people, and that's the result I got.\""
+   ]
+  ]
+ },
+ {
+  "id": "nov09-two-weeks",
+  "key": "City_Council_-_11-09-26-LspPbRmg9xg",
+  "date": "2026-11-09",
+  "body": "City Council",
+  "a": "2:52:43",
+  "b": "2:53:28",
+  "type": "dispute",
+  "stars": 2,
+  "cast": [
+   "council",
+   "Wolf"
+  ],
+  "tag": "\"I <span class=\"hl\">RESPECTFULLY DISAGREE</span>\"",
+  "who": "Council members, on a motion to postpone",
+  "ctx": "Second reading of changes to the unified development code. A motion to postpone two weeks: one member says the council has had time; another says a key memo arrived that day.",
+  "caps": [
+   [
+    "2:52:44",
+    "\"I just want to say I would <span class=\"hl\">respectfully disagree</span> with my colleague from W1.\""
+   ],
+   [
+    "2:52:51",
+    "\"This information was introduced two weeks ago... It's not like we have been all of a sudden <span class=\"hl\">piled information on us at the last minute.</span>\""
+   ],
+   [
+    "2:53:02",
+    "\"We've had two weeks to look at it. We have two more weeks to look at it.\""
+   ],
+   [
+    "2:53:19",
+    "\"Mr. Wolf.\" WOLF: \"We just got <span class=\"hl\">[the] memo today.</span>\""
+   ]
+  ]
+ },
+ {
+  "id": "may18-frustrated",
+  "key": "Public_Services_Committee_05-18-26",
+  "date": "2026-05-18",
+  "body": "Public Services Committee",
+  "a": "1:03:01",
+  "b": "1:03:41",
+  "type": "tone",
+  "stars": 1,
+  "cast": [
+   "Emmens"
+  ],
+  "tag": "\"I'M <span class=\"hl\">A LITTLE FRUSTRATED</span>\"",
+  "who": "Council member Emmens (as introduced)",
+  "ctx": "Committee vote on a housing project.",
+  "caps": [
+   [
+    "1:03:01",
+    "\"Councilwoman Emmens... I'm a <span class=\"hl\">little frustrated, quite honestly</span>, as a council person, because I hear repeatedly that we need more affordable, attainable housing...\""
+   ],
+   [
+    "1:03:14",
+    "\"...and now we're hearing, well, why are you putting in more affordable, attainable housing?\""
+   ],
+   [
+    "1:03:26",
+    "\"...and then we hear, but we really don't want people to move to our community.\""
+   ]
+  ]
+ },
+ {
+  "id": "nov16-answer",
+  "key": "Public_Services_Committee_-_11-16-26-bew0rx29Llo",
+  "date": "2026-11-16",
+  "body": "Public Services Committee",
+  "a": "1:43:28",
+  "b": "1:43:58",
+  "type": "cutoff",
+  "stars": 1,
+  "cast": [
+   "Laybourn",
+   "council"
+  ],
+  "tag": "\"LET HIM <span class=\"hl\">ANSWER</span>\"",
+  "who": "Committee members",
+  "ctx": "Data center discussion at committee.",
+  "caps": [
+   [
+    "1:43:30",
+    "\"...just to a point of personal privilege on this data center thing. You all can work together...\""
+   ],
+   [
+    "1:43:39",
+    "\"Yes, Mr. [Laybourn], you asked...\" \"Can we ask Mr. [Name] to <span class=\"hl\">answer the question</span> and leave it at...\""
+   ],
+   [
+    "1:43:48",
+    "\"Yeah, <span class=\"hl\">you asked the question</span>, so he was trying to...\""
+   ]
+  ]
+ },
+ {
+  "id": "jun02-one-bidder",
+  "key": "Finance_Committee_-_06-02-26",
+  "date": "2026-06-02",
+  "body": "Finance Committee",
+  "a": "0:38:34",
+  "b": "0:39:06",
+  "type": "staff",
+  "stars": 1,
+  "cast": [
+   "Wolf",
+   "staff"
+  ],
+  "tag": "\"<span class=\"hl\">THAT'S THE ANSWER</span>\"",
+  "who": "Council member Wolf \u00b7 a city director",
+  "ctx": "Finance committee, a contract with a single bidder.",
+  "caps": [
+   [
+    "0:38:34",
+    "WOLF: \"...is there any significance in your judgment about why you <span class=\"hl\">only got one bidder</span> for this?\""
+   ],
+   [
+    "0:38:51",
+    "DIRECTOR: \"...the answer is <span class=\"hl\">everyone is just very busy.</span> That's the answer.\""
+   ],
+   [
+    "0:38:56",
+    "\"It wasn't out of line from where we thought it would be. It was within the ballpark... slightly higher, but not worth noting.\""
+   ]
+  ]
+ },
+ {
+  "id": "jun25-boa-vote",
+  "key": "June_25_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "date": "2026-06-25",
+  "body": "Board of Adjustment",
+  "a": "0:14:57",
+  "b": "0:15:26",
+  "type": "order",
+  "stars": 1,
+  "cast": [
+   "board"
+  ],
+  "tag": "POINT OF ORDER <span class=\"hl\">ON THE VOTE</span>",
+  "who": "A board member \u00b7 the chair",
+  "ctx": "Board of Adjustment, after an executive session.",
+  "caps": [
+   [
+    "0:14:58",
+    "\"Mr. Chairman, <span class=\"hl\">point of order on the vote</span> that was just taken.\""
+   ],
+   [
+    "0:15:04",
+    "\"Because there are only four members of the board in attendance tonight, in order to pass any item... it requires <span class=\"hl\">a vote of all four</span>...\""
+   ]
+  ]
+ }
+]

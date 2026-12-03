@@ -1,0 +1,182 @@
+[
+ {
+  "date": "2026-01-12",
+  "key": "City_Council_-_01-12-26",
+  "times": 1,
+  "spoke": 1,
+  "min": 3.2,
+  "meeting_min": 145,
+  "avg_s": 193
+ },
+ {
+  "date": "2026-01-26",
+  "key": "City_Council_-_01-26-26",
+  "times": 1,
+  "spoke": 1,
+  "min": 1.5,
+  "meeting_min": 109,
+  "avg_s": 88
+ },
+ {
+  "date": "2026-02-09",
+  "key": "City_Council_-_02-09-26",
+  "times": 5,
+  "spoke": 5,
+  "min": 6.4,
+  "meeting_min": 265,
+  "avg_s": 77
+ },
+ {
+  "date": "2026-02-23",
+  "key": "City_Council_-_02-23-26",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 168,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-03-09",
+  "key": "City_Council_-_03-09-26",
+  "times": 5,
+  "spoke": 5,
+  "min": 9.8,
+  "meeting_min": 352,
+  "avg_s": 117
+ },
+ {
+  "date": "2026-04-13",
+  "key": "City_Council_-_04-13-26",
+  "times": 3,
+  "spoke": 3,
+  "min": 5.4,
+  "meeting_min": 128,
+  "avg_s": 109
+ },
+ {
+  "date": "2026-04-27",
+  "key": "City_Council_-_04-27-26",
+  "times": 11,
+  "spoke": 11,
+  "min": 10.4,
+  "meeting_min": 250,
+  "avg_s": 57
+ },
+ {
+  "date": "2026-05-11",
+  "key": "City_Council_-_05-11-26",
+  "times": 7,
+  "spoke": 7,
+  "min": 9.2,
+  "meeting_min": 155,
+  "avg_s": 79
+ },
+ {
+  "date": "2026-06-08",
+  "key": "City_Council_-_06-08-26",
+  "times": 11,
+  "spoke": 11,
+  "min": 14.9,
+  "meeting_min": 220,
+  "avg_s": 81
+ },
+ {
+  "date": "2026-06-22",
+  "key": "City_Council_-_06-22-26",
+  "times": 16,
+  "spoke": 16,
+  "min": 27.5,
+  "meeting_min": 330,
+  "avg_s": 103
+ },
+ {
+  "date": "2026-07-13",
+  "key": "City_Council_-_07-13-26",
+  "times": 20,
+  "spoke": 20,
+  "min": 32.2,
+  "meeting_min": 464,
+  "avg_s": 97
+ },
+ {
+  "date": "2026-07-27",
+  "key": "City_Council_-_07-27-26",
+  "times": 9,
+  "spoke": 9,
+  "min": 10.4,
+  "meeting_min": 76,
+  "avg_s": 69
+ },
+ {
+  "date": "2026-08-10",
+  "key": "City_Council_-_08-10-26",
+  "times": 4,
+  "spoke": 4,
+  "min": 6.9,
+  "meeting_min": 86,
+  "avg_s": 104
+ },
+ {
+  "date": "2026-08-24",
+  "key": "City_Council_-_08-24-26",
+  "times": 4,
+  "spoke": 4,
+  "min": 5.6,
+  "meeting_min": 61,
+  "avg_s": 84
+ },
+ {
+  "date": "2026-09-14",
+  "key": "City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "times": 9,
+  "spoke": 9,
+  "min": 16.9,
+  "meeting_min": 236,
+  "avg_s": 112
+ },
+ {
+  "date": "2026-09-28",
+  "key": "City_Council_-_09-28-26-nwoFTXVqsH8",
+  "times": 17,
+  "spoke": 16,
+  "min": 25.1,
+  "meeting_min": 336,
+  "avg_s": 94
+ },
+ {
+  "date": "2026-10-12",
+  "key": "City_Council_-_10-12-26-4LHLk6WY07Q",
+  "times": 7,
+  "spoke": 7,
+  "min": 10.9,
+  "meeting_min": 216,
+  "avg_s": 94
+ },
+ {
+  "date": "2026-10-26",
+  "key": "City_Council_-_10-26-26-FaIR-fx4sXs",
+  "times": 14,
+  "spoke": 14,
+  "min": 31.9,
+  "meeting_min": 160,
+  "avg_s": 137
+ },
+ {
+  "date": "2026-11-09",
+  "key": "City_Council_-_11-09-26-LspPbRmg9xg",
+  "times": 8,
+  "spoke": 8,
+  "min": 14.4,
+  "meeting_min": 202,
+  "avg_s": 108
+ },
+ {
+  "date": "2026-11-23",
+  "key": "City_Council_-_11-23-26-i9PUQ0MmFC0",
+  "times": 17,
+  "spoke": 16,
+  "min": 34.3,
+  "meeting_min": 184,
+  "avg_s": 129
+ }
+]
