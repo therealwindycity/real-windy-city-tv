@@ -87,6 +87,8 @@ def ordinance_moments(text, starts, lines):
     return out
 
 
+MAX_TIMES = 40  # mention times kept per pattern per video, for sequence analysis
+
 KINDS = [  # first match wins; read from the video title
     ('school', r'school board|board of education|school committee|school district|\bboe\b'),
     ('county', r'county (?:board|commission|council)|board of supervisors|commissioners court|freeholders|fiscal court|legislat'),
@@ -156,11 +158,14 @@ def build(out, local=None, ord_out=None):
                 starts.append(pos); parts.append(txt.lower()); pos += len(txt) + 1
             text = ' '.join(parts)
             for k, rx in compiled:
-                n, first = 0, None
-                for m in rx.finditer(text):
-                    if first is None: first = lines[bisect.bisect_right(starts, m.start()) - 1][0]
+                found, times = rx.finditer(text), []
+                n = 0
+                for m in found:
                     n += 1
-                if n: H[k].append([mi, n, first])
+                    if len(times) < MAX_TIMES:
+                        t = lines[bisect.bisect_right(starts, m.start()) - 1][0]
+                        if not times or times[-1] != t: times.append(t)
+                if n: H[k].append([mi, n, *times])
             if ord_out:
                 m_kind = kind
                 for t, title, reading, outcome, speakers in ordinance_moments(text, starts, lines):
@@ -173,7 +178,7 @@ def build(out, local=None, ord_out=None):
            'method': 'Case-insensitive regular expressions over each video\'s joined machine captions; count of matches and time of the first. Kind of meeting is read from the video title.',
            'patterns': [{'key': k, 'label': l, 'group': gr, 'regex': rx} for k, l, gr, rx in PATTERNS],
            'meetingFields': ['channel', 'item', 'date', 'kind', 'title', 'lastCaptionSec'],
-           'hitFields': ['meeting', 'count', 'firstSec'],
+           'hitFields': ['meeting', 'count', 'firstSec', '...more mention times in seconds (distinct caption lines, up to 40)'],
            'channels': C, 'meetings': M, 'hits': H}
     with gzip.open(out, 'wt') as f: json.dump(doc, f, separators=(',', ':'))
     print(f'{len(C)} channels, {len(M)} captioned videos, {sum(map(len, H.values()))} pattern hits -> {out}')
