@@ -1,0 +1,33 @@
+{
+ "_note": "Hand-checked moments: speaker identity confirmed on camera (nameplate/close-up) or by the chair seat on a night the mayor presided. Captions hand-cleaned. Times are meeting seconds.",
+ "moments": [
+  {"id": "collins_eight_homes", "key": "City_Council_-_04-27-26", "start": 5217.6, "end": 5232.4, "freeze_t": 5230.0, "fx": 0.7,
+   "name": "Mayor Patrick Collins", "role": "mayor", "topic": "water", "tag": "<span class=\"hl\">THE MAYOR</span> ON DATA CENTER WATER",
+   "pull": "EIGHT HOMES<br>IN A YEAR.", "pull_vo": "Eight homes in a year. That's how Mayor Patrick Collins sized up the water a data center's cooling loop needs, once it's filled.",
+   "segs": [[0.0, "\"Once you fill it up, it basically stays in there into perpetuity.\""],
+            [5.2, "\"When you change your filters and stuff, you have to put a couple thousand gallons back into it...\""],
+            [9.4, "\"...but it's about the same amount of water <span class=\"hl\">used by eight homes in a year.</span>\""]]},
+  {"id": "collins_dont_know", "key": "City_Council_-_04-27-26", "start": 5254.3, "end": 5267.0,
+   "name": "Mayor Patrick Collins", "role": "mayor", "topic": "data_centers", "tag": "HOW MANY <span class=\"hl\">MORE?</span>",
+   "segs": [[0.0, "COUNCIL: \"Mr. Mayor, you said there's 12 data centers, five under construction. How many under permitting right now?\""],
+            [7.0, "MAYOR: \"I don't know how many are planned. <span class=\"hl\">I honestly don't know the answer to that.</span>\""]]},
+  {"id": "collins_chatgpt", "key": "City_Council_-_04-27-26", "start": 11489.0, "end": 11497.5,
+   "name": "Mayor Patrick Collins, presiding", "role": "mayor", "topic": "order", "tag": "<span class=\"hl\">THE MAYOR</span> TO A RESIDENT",
+   "segs": [[0.0, "\"My whole council is saying point of order. Mr. Miller, you're not on the postponement.\""],
+            [3.0, "\"You need to tell <span class=\"hl\">ChatGPT</span> you got to get focused on what we're talking about here.\""]]},
+  {"id": "collins_motion_second", "key": "City_Council_-_04-27-26", "start": 11521.7, "end": 11530.0,
+   "name": "Mayor Patrick Collins, presiding", "role": "mayor", "topic": "order", "tag": "<span class=\"hl\">THE MAYOR</span> TO A RESIDENT",
+   "segs": [[0.0, "\"Again, I've got <span class=\"hl\">a motion and a second</span> to call you out of order. And I agree, sir. You're out of order.\""]]},
+  {"id": "collins_no_discussion", "key": "City_Council_-_05-11-26", "start": 278.5, "end": 286.4,
+   "name": "Mayor Patrick Collins, presiding", "role": "mayor", "topic": "data_centers", "tag": "THE MOVE TO <span class=\"hl\">PAUSE</span> DATA CENTERS",
+   "segs": [[0.0, "\"...and there will be <span class=\"hl\">no discussion</span> on that topic tonight.\""], [3.5, "\"I apologize that the media got that wrong.\""]]},
+  {"id": "aldrich_right_to_comment", "key": "City_Council_-_06-22-26", "start": 922.0, "end": 930.0,
+   "name": "Council member Aldrich", "role": "council", "topic": "order", "tag": "A COUNCIL MEMBER <span class=\"hl\">SPEAKS UP</span>",
+   "segs": [[0.0, "\"Every citizen in our community has a right to make a comment on any item on our agenda.\""], [4.8, "\"That's why we have <span class=\"hl\">open meeting laws.</span>\""]]}
+ ],
+ "facts": [
+  {"id": "moratorium_vote", "text": "A 12-month data center moratorium was rejected 9-1; only Councilman Mark Moody voted yes.", "source": "COWBOY STATE DAILY, MAY 27, 2026"},
+  {"id": "collins_acre_feet", "text": "Collins: 13 data centers use about 200 acre-feet a year, about 1.48% of city water use.", "source": "COWBOY STATE DAILY, MAY 8, 2026"},
+  {"id": "collins_sell_water", "text": "Collins: BOPU needs to sell more water to pay for maintenance, or raise rates for residents.", "source": "COWBOY STATE DAILY, MAY 8, 2026"}
+ ]
+}

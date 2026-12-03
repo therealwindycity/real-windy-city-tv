@@ -1,0 +1,163 @@
+name: Ad Factory Batch Render
+
+on:
+  workflow_dispatch:
+    inputs:
+      n_ads:
+        description: "Number of videos to plan and render"
+        required: false
+        default: "100"
+      seed:
+        description: "Planner RNG seed"
+        required: false
+        default: "7"
+      preset:
+        description: "FFmpeg x264 preset"
+        required: false
+        default: "ultrafast"
+      anim_fps:
+        description: "Animated card FPS"
+        required: false
+        default: "15"
+      source_branch:
+        description: "Branch containing adfactory files"
+        required: false
+        default: "adfactory"
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      release_tag: ${{ steps.rel.outputs.tag }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_branch || 'adfactory' }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Mine captions and plan specs
+        env:
+          RWC_WORK: /tmp/rwc_work
+          N_ADS: ${{ inputs.n_ads || '100' }}
+          SEED: ${{ inputs.seed || '7' }}
+        run: |
+          mkdir -p "$RWC_WORK"
+          if [ -d "adfactory" ]; then cd adfactory; fi
+          if [ ! -d "rwcads" ]; then
+            mkdir -p rwcads
+            cp __init__.py core.py fetch.py captions.py mine.py plan.py render.py factory.py styles.py rwcads/ 2>/dev/null || true
+          fi
+          mkdir -p data
+          [ -f cheyenne_2026_media.tsv ] && cp -f cheyenne_2026_media.tsv data/cheyenne_2026_media.tsv
+          [ -f verified_moments.json ] && cp -f verified_moments.json data/verified_moments.json
+          export PYTHONPATH="$PWD:${PYTHONPATH:-}"
+          python -m rwcads.mine
+          python -m rwcads.plan "$N_ADS" "$SEED"
+          wc -l "$RWC_WORK/specs.jsonl"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: adfactory-plan
+          path: |
+            /tmp/rwc_work/specs.jsonl
+            /tmp/rwc_work/moments.jsonl
+            /tmp/rwc_work/stats.json
+
+      - name: Create Release
+        id: rel
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          N_ADS: ${{ inputs.n_ads || '100' }}
+        run: |
+          TAG="adfactory-batch-${{ github.run_id }}"
+          gh release create "$TAG" --title "Ad Factory Batch (${N_ADS} ads)" --notes "20-shard batch render" /tmp/rwc_work/specs.jsonl
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_branch || 'adfactory' }}
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Download plan artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: adfactory-plan
+          path: /tmp/rwc_work
+
+      - name: Install deps, fonts, models
+        env:
+          RWC_WORK: /tmp/rwc_work
+        run: |
+          set -e
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core curl
+          pip install -q kokoro-onnx soundfile playwright qrcode numpy pillow
+          playwright install chromium
+          mkdir -p "$RWC_WORK/models" "$RWC_WORK/kokoro"
+          for fname in kokoro-v1.0.onnx voices-v1.0.bin; do
+            dest="$RWC_WORK/models/$fname"
+            if [ ! -s "$dest" ]; then
+              curl -fsSL -L "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$fname" -o "$dest" || \
+              curl -fsSL -L "https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main/$fname" -o "$dest" || \
+              curl -fsSL -L "https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/$fname" -o "$dest"
+            fi
+            cp -f "$dest" "$RWC_WORK/kokoro/$fname"
+          done
+          ls -lh "$RWC_WORK/models"
+
+      - name: Render shard
+        env:
+          RWC_WORK: /tmp/rwc_work
+          KOKORO_DIR: /tmp/rwc_work/models
+          PRESET: ${{ inputs.preset || 'ultrafast' }}
+          ANIM_FPS: ${{ inputs.anim_fps || '15' }}
+        run: |
+          if [ -d "adfactory" ]; then cd adfactory; fi
+          if [ ! -d "rwcads" ]; then
+            mkdir -p rwcads
+            cp __init__.py core.py fetch.py captions.py mine.py plan.py render.py factory.py styles.py rwcads/ 2>/dev/null || true
+          fi
+          mkdir -p data
+          [ -f cheyenne_2026_media.tsv ] && cp -f cheyenne_2026_media.tsv data/cheyenne_2026_media.tsv
+          [ -f verified_moments.json ] && cp -f verified_moments.json data/verified_moments.json
+          export PYTHONPATH="$PWD:${PYTHONPATH:-}"
+          python -c "import json, os; c=json.load(open('config.json')); c['encoder_preset']=os.environ['PRESET']; c['anim_fps']=int(os.environ['ANIM_FPS']); json.dump(c, open('config.json','w'), indent=2)"
+          mkdir -p /tmp/rwc_out
+          python -m rwcads.factory --out /tmp/rwc_out --shard ${{ matrix.shard }} --of 20 --workers 2
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ads-shard-${{ matrix.shard }}
+          path: /tmp/rwc_out
+
+      - name: Upload MP4s to Release
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ needs.plan.outputs.release_tag }}
+        run: |
+          shopt -s nullglob
+          files=(/tmp/rwc_out/*.mp4)
+          [ ${#files[@]} -eq 0 ] && exit 0
+          for attempt in 1 2 3 4 5; do
+            gh release upload "$TAG" "${files[@]}" --clobber && exit 0
+            sleep $((attempt * 5 + RANDOM % 7))
+          done
+          exit 1
