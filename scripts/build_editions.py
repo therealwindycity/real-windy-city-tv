@@ -59,6 +59,7 @@ def build_channel(cid, src, place, out, max_clips):
     recs = []
     for rec in cp.records(src):
         lines = rec.get('lines'); title = rec.get('title') or ''
+        if isinstance(title, list): title = ' '.join(map(str, title))
         kind = next((k for k, rx in KINDS if rx.search(title)), 'not_meeting')
         if not lines or kind == 'not_meeting' or not rec.get('date'): continue
         recs.append((rec, lines, title, kind))
@@ -103,10 +104,9 @@ def build_channel(cid, src, place, out, max_clips):
             if k in present: bits.append(lab + (f' ×{len(found[k])}' if len(found[k]) > 1 and k in ('time_up', 'point_of_order', 'out_of_order') else ''))
         topics = [cp_label(k) for k in present if k in TOPICS][:5]
         logline = f'{body_name} · {date}. From machine captions: ' + (', '.join(bits) or 'no procedural moments heard') + '.' + (f' Topics: {", ".join(topics)}.' if topics else '')
-        eps.append({'slug': slug, 'date': date, 'body': body, 'bodyName': body_name, 'season': int(date[:4]), 'title': title, 'logline': logline, 'phase': 'aired', 'featured': False, 'tags': tags,
-                    'agendaUrl': None, 'minutesUrl': None, 'videoUrl': f'https://archive.org/details/{rec["id"]}', 'mp4Url': None, 'runtimeMin': round(lines[-1][0] / 60),
-                    'extraLinks': [], 'itemCount': len(items), 'docCount': 0, 'turnCount': len(clips), 'voteCount': 0, 'archiveId': rec['id']})
-        shards[int(date[:4])][slug] = {'items': items, 'docs': [], 'votes': [], 'briefs': [], 'turns': clips}
+        eps.append({'slug': slug, 'date': date, 'body': body, 'bodyName': body_name, 'season': int(date[:4]), 'title': title, 'logline': logline, 'phase': 'aired', 'tags': tags,
+                    'videoUrl': f'https://archive.org/details/{rec["id"]}', 'runtimeMin': round(lines[-1][0] / 60), 'itemCount': len(items), 'turnCount': len(clips)})
+        shards[int(date[:4])][slug] = {'items': items, 'docs': [], 'votes': [], 'briefs': []}  # clips live in speaker_turns.json, which the app reads
     if not eps: return None
     by_year = collections.Counter(e['season'] for e in eps); no = collections.Counter()
     for e in sorted(eps, key=lambda e: e['date']):
