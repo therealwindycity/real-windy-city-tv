@@ -181,6 +181,19 @@ def build(out, local=None, ord_out=None):
            'hitFields': ['meeting', 'count', 'firstSec', '...more mention times in seconds (distinct caption lines, up to 40)'],
            'channels': C, 'meetings': M, 'hits': H}
     with gzip.open(out, 'wt') as f: json.dump(doc, f, separators=(',', ':'))
+    # Line-by-line columnar copy for the MCP server: one part per line keeps its memory use low.
+    lines_out = re.sub(r'\.json\.gz$', '.jsonl.gz', out)
+    if lines_out != out:
+        kinds = sorted({m[3] for m in M}); ki = {k: i for i, k in enumerate(kinds)}
+        meta = {k: v for k, v in doc.items() if k not in ('meetings', 'hits')}
+        meta.update(format=3, kinds=kinds, meetingFields=None)
+        with gzip.open(lines_out, 'wt') as f:
+            w = lambda part, value: f.write(json.dumps({'part': part, 'value': value}, separators=(',', ':')) + '\n')
+            w('meta', meta)
+            for j, name in enumerate(['channel', 'item', 'date', 'kind', 'title', 'lastCaptionSec']):
+                w('meetings.' + name, [ki[m[3]] if name == 'kind' else (m[j] or '') if name in ('date',) else (m[4] or '')[:70] if name == 'title' else m[j] for m in M])
+            for k, rows in H.items():
+                w('hits.' + k, {'video': [r[0] for r in rows], 'count': [r[1] for r in rows], 'timesPerHit': [len(r) - 2 for r in rows], 'times': [t for r in rows for t in r[2:]]})
     print(f'{len(C)} channels, {len(M)} captioned videos, {sum(map(len, H.values()))} pattern hits -> {out}')
     if ord_out:
         with gzip.open(ord_out, 'wt') as f:
