@@ -49,9 +49,13 @@ jobs:
         run: |
           mkdir -p "$RWC_WORK"
           if [ -d "adfactory" ]; then cd adfactory; fi
-          ls -la
-          python -m rwcads.mine || python mine.py
-          python -m rwcads.plan "$N_ADS" "$SEED" || python plan.py "$N_ADS" "$SEED"
+          if [ ! -d "rwcads" ]; then
+            mkdir -p rwcads
+            cp __init__.py core.py fetch.py captions.py mine.py plan.py render.py factory.py styles.py rwcads/ 2>/dev/null || true
+          fi
+          export PYTHONPATH="$PWD:${PYTHONPATH:-}"
+          python -m rwcads.mine
+          python -m rwcads.plan "$N_ADS" "$SEED"
           wc -l "$RWC_WORK/specs.jsonl"
 
       - uses: actions/upload-artifact@v4
@@ -101,7 +105,7 @@ jobs:
           pip install -q kokoro-onnx soundfile playwright qrcode numpy pillow
           playwright install --with-deps chromium > /dev/null 2>&1
           python - << 'PY'
-          import json, os, glob
+          import json, os
           nb_path = 'adfactory/RWC_Ad_Factory.ipynb' if os.path.exists('adfactory/RWC_Ad_Factory.ipynb') else 'RWC_Ad_Factory.ipynb'
           nb = json.load(open(nb_path))
           src = ''.join(nb['cells'][1]['source']) if isinstance(nb['cells'][1]['source'], list) else nb['cells'][1]['source']
@@ -117,10 +121,14 @@ jobs:
           ANIM_FPS: ${{ inputs.anim_fps || '15' }}
         run: |
           if [ -d "adfactory" ]; then cd adfactory; fi
+          if [ ! -d "rwcads" ]; then
+            mkdir -p rwcads
+            cp __init__.py core.py fetch.py captions.py mine.py plan.py render.py factory.py styles.py rwcads/ 2>/dev/null || true
+          fi
+          export PYTHONPATH="$PWD:${PYTHONPATH:-}"
           python -c "import json, os; c=json.load(open('config.json')); c['encoder_preset']=os.environ['PRESET']; c['anim_fps']=int(os.environ['ANIM_FPS']); json.dump(c, open('config.json','w'), indent=2)"
           mkdir -p /tmp/rwc_out
-          python -m rwcads.factory --out /tmp/rwc_out --shard ${{ matrix.shard }} --of 20 --workers 2 || \
-            python factory.py --out /tmp/rwc_out --shard ${{ matrix.shard }} --of 20 --workers 2
+          python -m rwcads.factory --out /tmp/rwc_out --shard ${{ matrix.shard }} --of 20 --workers 2
 
       - uses: actions/upload-artifact@v4
         if: always()
