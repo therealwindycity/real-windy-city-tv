@@ -1,0 +1,23 @@
+{
+  "brand": "THE REAL WINDY CITY",
+  "city": "Cheyenne",
+  "facebook_url": "https://www.facebook.com/profile.php?id=61576260305204",
+  "facebook_label": "facebook.com/profile.php?id=61576260305204",
+  "contact_name": "Mayor Collins",
+  "contact_phone": "307-637-6300",
+  "contact_phone_spoken": "three oh seven, six three seven, sixty-three hundred",
+  "contact_email": "mayor@cheyennecity.org",
+  "next_meeting": "MON., DEC. 14 · 6 P.M.",
+  "next_meeting_spoken": "Monday, December fourteenth, at six p.m.",
+  "next_meeting_place": "2101 O'Neil Ave. · public comment is open to all",
+  "voice": "am_michael",
+  "voice_speed": 0.97,
+  "media_release_base": "https://github.com/therealwindycity/real-windy-city-tv/releases/download",
+  "media_list": "data/cheyenne_2026_media.tsv",
+  "national": {
+    "_note": "Share of U.S. council meetings 3+ hours long (9,059 meetings) with at least one exact-phrase hit, Real Windy City caption index",
+    "time_up": 27, "point_of_order": 14, "out_of_order": 16, "data_center": 4, "annex": 20
+  },
+  "encoder_preset": "veryfast",
+  "anim_fps": 30
+}

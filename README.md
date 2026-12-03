@@ -1,58 +1,47 @@
-# Civic public-records static template
+# Ad Factory
 
-The existing public site is `https://therealwindycity.github.io/real-windy-city-tv/`. **These local changes are not deployed yet.**
+Mass-produces 4:5 issue ads in The Real Windy City house style from the meeting archive.
 
-## Build and test
+**Open in Colab:** https://colab.research.google.com/github/therealwindycity/real-windy-city-tv/blob/adfactory/adfactory/RWC_Ad_Factory.ipynb
 
-```bash
-# Node 22; the browser dependency is vendored, so no runtime server/npm install is needed.
-npm run build
-npm test
-python -m http.server 8080 --bind 0.0.0.0 --directory dist
+## Pipeline
+1. **mine** (`rwcads/mine.py`) reads every meeting's auto-caption SRT (word-level timing) and finds quotable
+   moments for 14 phrase families (time limits, points of order, data centers, water, annexation, taxes and rates,
+   budget, transparency, legal, housing, roads, safety, growth). Each moment is cut at natural breaks (speaker change,
+   pause, sentence end), scored for clarity, and stored with word-timed caption segments. Per-meeting phrase counts go to `stats.json`.
+2. **plan** (`rwcads/plan.py`) turns moments and stats into ad specs across 10 templates. Specs vary in length (≈20 s to 2 min)
+   and complexity (plain cards → animated counters, charts, split screens):
+
+   | template | what it is |
+   |---|---|
+   | `montage` | title, optional animated counter, 2–6 clips on one topic, question, call to action |
+   | `clock` | ticking 3:00 card plus a run of "your time is up" moments |
+   | `yearchart` | animated per-meeting bar chart for a topic, then clips from the peak meetings |
+   | `compare` | Cheyenne council vs. long U.S. council meetings (per 100), plus clips |
+   | `recap` | one meeting: animated "what came up" chart, its best 2–4 clips |
+   | `voice` | interest piece: residents "in their own words", ends with "what would you say?" |
+   | `thennow` | split screen, early vs. late in the year, same topic |
+   | `teaser` | about 20 s: one clip and one question |
+   | `spotlight` | hand-verified, named moment (black-and-white official), freeze-frame pull quote, sourced fact |
+3. **render** (`rwcads/render.py`) builds each spec: Kokoro narration, word-by-word captions, black-and-white treatment for
+   verified officials, drone and impact score varied per ad, and a QR end card. Clips are read straight from the GitHub
+   release with ranged requests, so whole meeting videos are not downloaded.
+4. **factory** (`rwcads/factory.py`) renders in parallel, skips finished ads, shards across sessions (`--shard i --of n`),
+   and writes `manifest.csv` (post text plus every quote to review) and a `.json` spec beside each mp4.
+
+## Accuracy rules built in
+- Every clip is labelled *machine captions*. Spoken names after Mr./Ms./Dr. become `[Name]`, because caption names are unreliable.
+- Officials are named only in `data/verified_moments.json` (identity checked on camera). Auto clips say "On the record".
+- Every number on screen is an exact-phrase count from the caption index, with the source line on the card.
+- National comparisons (`config.json › national`) apply only to City Council patterns measured against 9,059 long U.S. council meetings.
+- `manifest.csv › review` lists each quote with meeting and timestamps. **Watch each ad before posting.**
+
+## Speed
+On free Colab (2 vCPU), expect about 2–4 minutes per ad. For hundreds of ads, open the notebook in several sessions with
+`SHARD = 0, 1, 2…` and the same `OF`, use a high-CPU runtime, or set `encoder_preset = ultrafast` and `anim_fps = 15`.
+
+## Local
 ```
-
-**Publish only `dist/`, never the repository root.** The allowlisted build produces:
-
-- `/`: Cheyenne's existing record snapshot, with explicit attribution badges and stripped dossier payloads.
-- `/cities/laramie/`: a source-backed, **one-meeting pilot** using the identical viewer, shard schema, integrity rules and read-only MCP contract.
-
-No server, account token, admin endpoint or paid search service is required for the static site. MiniSearch 7.2.0 is vendored with its MIT license. A read-only MCP can point to either edition through `RWC_SITE_URL`.
-
-## What the public viewer does
-
-Meetings, source documents, existing clip/video links, public meeting participants, indexed ordinances, neutral parliamentary events, and source/coverage notes. Both whole-site and section searches use BM25+; all query words are required, double quotes match phrases within one field, and word boundaries prevent substring hits. Document search covers **metadata**, not all external OCR text.
-
-Every clip card includes a verified/unverified **speaker attribution** badge, including on meeting pages, search results and participant records. The pinned Cheyenne snapshot has 2,448 clips: 1,960 unset attribution flags, 478 false flags, and 10 true flags. Three of the true flags contradict diarized-window timing and fail closed: the displayed total is **7 verified / 2,441 unverified**, not 10 verified.
-
-Parliamentary-event ranking counts distinct structured event types only. It does not use stance, inferred emotion, impact scores or provocative text. A time-limit tag is not labeled misconduct, and event tags do not prove identity.
-
-Participant records show named roll-call entries from actual season `shard.votes`, with source excerpts, source fields, linked minutes, explicit verification state and shard-loading coverage. There is no inference from speech, aggregate unanimity, attendance or outcomes. Legacy extraction fields can be wrong; unverified entries remain visibly unverified.
-
-## Deliberately retired from the public artifact
-
-- Who's Who/personal-dossier dataset and nested off-site personal-profile analytics.
-- Empty or unsupported multi-lens views, generated personality/heat rankings and social-post/profile-ZIP generators. Existing source video and standalone clip links remain available; no new clips are generated by the viewer.
-- The legacy mock generator, `nextjs-postgres-foundry`, administrative credentials and source-control metadata.
-
-The old `#heated` route resolves to neutral parliamentary events; `#osint` resolves to public meeting participants, not dossiers. Existing meeting, speaker and ordinance hash links are preserved.
-
-**Excluding data from a site build does not delete Git history, raw repository URLs, old deployments, forks, caches, or other repositories.** Source snapshots and legacy directories remain locally for review. Actual historical purging, takedowns and repository archival require an explicit owner-approved inventory and separate execution. See `docs/PUBLIC-SURFACE.md`.
-
-## Laramie pilot: real source, narrow claims
-
-Official Laramie City Council minutes for **2026-02-03**:
-`https://www.cityoflaramie.org/AgendaCenter/ViewFile/Minutes/_02032026-3793`
-
-The original 11-page PDF is pinned under `cities/laramie/sources/` with SHA-256 `f7c6418b3ab7d42c752d22fd50ce7a6dcc3b0baecb79d269cd3c3d948e678eae`. Only minutes pages 1–5 are extracted; expenditure appendix pages 6–11 are not indexed. The build links the official PDF rather than republishing the local source directory.
-
-The pilot includes **one meeting, four selected items, seven recorded motions, five named roll calls and nine official identities** from the minutes. Two voice votes produce no inferred individual choices. Vote excerpts are curated from extracted PDF text and **await human review**. No video, speaker clip, full transcript, earlier ordinance reading, continuous ingestion or complete-city coverage is invented or claimed. An absent official has named absence records, not fabricated speech or attendance.
-
-Reproduce the pilot after installing `pypdf` in a local development environment:
-
-```bash
-python scripts/build-laramie-pilot.py
-npm run build
-npm test
+export RWC_WORK=/path/to/work        # models/ must hold kokoro-v1.0.onnx and voices-v1.0.bin
+python -m rwcads.mine && python -m rwcads.plan 300 7 && python -m rwcads.factory --out out --workers 4
 ```
-
-This is a local portability demonstration for the data/viewer/MCP contract, **not** a production deployment, proof of video ingestion, measured cost comparison or parity claim against another project.
