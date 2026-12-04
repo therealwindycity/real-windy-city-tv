@@ -1,0 +1,1042 @@
+[
+ {
+  "date": "2026-01-05",
+  "key": "January_5_2026_Cheyenne_Planning_Commission_Meeting",
+  "body": "Planning Commission",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 100,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-01-05",
+  "key": "Public_Services_Committee_01-05-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 17,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-01-06",
+  "key": "Finance_Committee_01-06-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 25,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-01-12",
+  "key": "City_Council_-_01-12-26",
+  "body": "City Council",
+  "times": 1,
+  "spoke": 1,
+  "min": 3.2,
+  "meeting_min": 145,
+  "avg_s": 193
+ },
+ {
+  "date": "2026-01-13",
+  "key": "January_13_2026_Cheyenne_Historic_Preservation_Board_Meeting",
+  "body": "Historic Preservation Board",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 118,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-01-15",
+  "key": "January_15_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "body": "Board of Adjustment",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 19,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-01-15",
+  "key": "City_Council_Goal_Setting_2026_-_01-15-26",
+  "body": "City Council Goal Setting",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 192,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-01-16",
+  "key": "Council_Work_Session_-_FY_2025_Audit_Jan._16_2026",
+  "body": "Council Work Session",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 25,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-01-20",
+  "key": "Public_Services_Committee_01-20-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 75,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-01-21",
+  "key": "Finance_Committee_01-21-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 55,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-01-26",
+  "key": "City_Council_-_01-26-26",
+  "body": "City Council",
+  "times": 1,
+  "spoke": 1,
+  "min": 1.5,
+  "meeting_min": 109,
+  "avg_s": 88
+ },
+ {
+  "date": "2026-01-30",
+  "key": "Work_Session_-_6th_Penny_Projects_-_Municipal_Building_Renovation_-_01-30-26",
+  "body": "Work Session",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 69,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-02-02",
+  "key": "February_2_2026_Cheyenne_Planning_Commission_Meeting",
+  "body": "Planning Commission",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 133,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-02-02",
+  "key": "Public_Services_Committee_02-02-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 123,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-02-03",
+  "key": "Finance_Committee_02-03-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 21,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-02-09",
+  "key": "City_Council_-_02-09-26",
+  "body": "City Council",
+  "times": 5,
+  "spoke": 5,
+  "min": 6.4,
+  "meeting_min": 265,
+  "avg_s": 77
+ },
+ {
+  "date": "2026-02-10",
+  "key": "February_10_2026_Cheyenne_Historic_Preservation_Board_Meeting",
+  "body": "Historic Preservation Board",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 51,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-02-17",
+  "key": "February_17_2026_Cheyenne_Planning_Commission_Meeting",
+  "body": "Planning Commission",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 131,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-02-17",
+  "key": "Public_Services_Committee_02-17-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 104,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-02-18",
+  "key": "Finance_Committee_02-18-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 47,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-02-19",
+  "key": "February_19_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "body": "Board of Adjustment",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 40,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-02-23",
+  "key": "City_Council_-_02-23-26",
+  "body": "City Council",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 168,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-03-02",
+  "key": "March_2_2026_Cheyenne_Planning_Commission_Meeting",
+  "body": "Planning Commission",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 123,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-03-02",
+  "key": "Public_Services_Committee_-_03-02-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 101,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-03-03",
+  "key": "Finance_Committee_-_03-03-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 80,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-03-06",
+  "key": "Work_Session_-_Wyoming_Business_Council_Survey_Results_-_03-06-26",
+  "body": "Work Session",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 60,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-03-09",
+  "key": "City_Council_-_03-09-26",
+  "body": "City Council",
+  "times": 5,
+  "spoke": 5,
+  "min": 9.8,
+  "meeting_min": 352,
+  "avg_s": 117
+ },
+ {
+  "date": "2026-03-10",
+  "key": "March_10_2026_Cheyenne_Historic_Preservation_Board_Meeting",
+  "body": "Historic Preservation Board",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 120,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-03-16",
+  "key": "Public_Services_Committee_-03-16-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 53,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-03-17",
+  "key": "Finance_Committee_03-17-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 32,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-03-20",
+  "key": "Work_Session_-_Downtown_Development_Authority_Updates_-_03-20-26",
+  "body": "Work Session",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 43,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-04-06",
+  "key": "April_6_2026_Cheyenne_Planning_Commission_Meeting",
+  "body": "Planning Commission",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 211,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-04-06",
+  "key": "Public_Services_Committee_-_04-06-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 72,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-04-07",
+  "key": "Finance_Committee_-_04-07-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 54,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-04-13",
+  "key": "City_Council_-_04-13-26",
+  "body": "City Council",
+  "times": 3,
+  "spoke": 3,
+  "min": 5.4,
+  "meeting_min": 128,
+  "avg_s": 109
+ },
+ {
+  "date": "2026-04-14",
+  "key": "April_14_2026_Cheyenne_Historic_Preservation_Board_Meeting",
+  "body": "Historic Preservation Board",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 72,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-04-16",
+  "key": "April_16_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "body": "Board of Adjustment",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 29,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-04-20",
+  "key": "Public_Services_Committee_-_04-20-26",
+  "body": "Public Services Committee",
+  "times": 6,
+  "spoke": 6,
+  "min": 8.9,
+  "meeting_min": 227,
+  "avg_s": 89
+ },
+ {
+  "date": "2026-04-21",
+  "key": "Finance_Committee_-_04-21-26",
+  "body": "Finance Committee",
+  "times": 6,
+  "spoke": 6,
+  "min": 4.8,
+  "meeting_min": 114,
+  "avg_s": 48
+ },
+ {
+  "date": "2026-04-27",
+  "key": "City_Council_-_04-27-26",
+  "body": "City Council",
+  "times": 11,
+  "spoke": 11,
+  "min": 10.4,
+  "meeting_min": 250,
+  "avg_s": 57
+ },
+ {
+  "date": "2026-05-01",
+  "key": "Work_Session_-_City_Employee_Wage_Structure_-_05-01-26",
+  "body": "Work Session",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 59,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-05-04",
+  "key": "May_4_2026_Cheyenne_Planning_Commission_Meeting",
+  "body": "Planning Commission",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 118,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-05-04",
+  "key": "Public_Services_Committee_05-04-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 21,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-05-05",
+  "key": "Finance_Committee_05-05-26",
+  "body": "Finance Committee",
+  "times": 3,
+  "spoke": 3,
+  "min": 1.2,
+  "meeting_min": 87,
+  "avg_s": 24
+ },
+ {
+  "date": "2026-05-11",
+  "key": "City_Council_-_05-11-26",
+  "body": "City Council",
+  "times": 7,
+  "spoke": 7,
+  "min": 9.2,
+  "meeting_min": 155,
+  "avg_s": 79
+ },
+ {
+  "date": "2026-05-12",
+  "key": "May_12_2026_Cheyenne_Historic_Preservation_Board_Meeting",
+  "body": "Historic Preservation Board",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 103,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-05-18",
+  "key": "May_18_2026_Cheyenne_Planning_Commission_Meeting",
+  "body": "Planning Commission",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 168,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-05-18",
+  "key": "Public_Services_Committee_05-18-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 195,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-05-19",
+  "key": "Finance_Committee_05-19-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 73,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-05-21",
+  "key": "May_21_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "body": "Board of Adjustment",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 11,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-05-29",
+  "key": "Work_Session_-_Safe_Streets_for_All_-_05-29-26",
+  "body": "Work Session",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 54,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-06-01",
+  "key": "June_1_2026_Cheyenne_Planning_Commission_Meeting",
+  "body": "Planning Commission",
+  "times": 5,
+  "spoke": 5,
+  "min": 9.7,
+  "meeting_min": 298,
+  "avg_s": 116
+ },
+ {
+  "date": "2026-06-01",
+  "key": "Public_Services_Committee_-_06-01-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 102,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-06-02",
+  "key": "Finance_Committee_-_06-02-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 41,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-06-08",
+  "key": "City_Council_-_06-08-26",
+  "body": "City Council",
+  "times": 11,
+  "spoke": 11,
+  "min": 14.9,
+  "meeting_min": 220,
+  "avg_s": 81
+ },
+ {
+  "date": "2026-06-09",
+  "key": "June_9_2026_Cheyenne_Historic_Preservation_Board_Meeting",
+  "body": "Historic Preservation Board",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 83,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-06-15",
+  "key": "Public_Services_Committee_-_06-15-26",
+  "body": "Public Services Committee",
+  "times": 12,
+  "spoke": 12,
+  "min": 18.5,
+  "meeting_min": 265,
+  "avg_s": 93
+ },
+ {
+  "date": "2026-06-16",
+  "key": "Finance_Committee_-_06-16-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 70,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-06-22",
+  "key": "City_Council_-_06-22-26",
+  "body": "City Council",
+  "times": 16,
+  "spoke": 16,
+  "min": 27.5,
+  "meeting_min": 330,
+  "avg_s": 103
+ },
+ {
+  "date": "2026-06-25",
+  "key": "June_25_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "body": "Board of Adjustment",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 19,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-06-26",
+  "key": "Work_Session_-_Juvenile_Justice_Taskforce_-_06-26-26",
+  "body": "Work Session",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 80,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-07-06",
+  "key": "July_6_2026_Cheyenne_Planning_Commission_Meeting",
+  "body": "Planning Commission",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 62,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-07-13",
+  "key": "City_Council_-_07-13-26",
+  "body": "City Council",
+  "times": 20,
+  "spoke": 20,
+  "min": 32.2,
+  "meeting_min": 464,
+  "avg_s": 97
+ },
+ {
+  "date": "2026-07-14",
+  "key": "July_14_2026_Cheyenne_Historic_Preservation_Board_Meeting",
+  "body": "Historic Preservation Board",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 113,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-07-16",
+  "key": "July_16_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "body": "Board of Adjustment",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 13,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-07-20",
+  "key": "Public_Services_Committee_-_07-20-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 37,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-07-21",
+  "key": "Finance_Committee_-_07-21-26",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 61,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-07-27",
+  "key": "City_Council_-_07-27-26",
+  "body": "City Council",
+  "times": 9,
+  "spoke": 9,
+  "min": 10.4,
+  "meeting_min": 76,
+  "avg_s": 69
+ },
+ {
+  "date": "2026-08-03",
+  "key": "Public_Services_Committee_-_08-03-26",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 6,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-08-04",
+  "key": "Finance_Committee_-_08-04-26",
+  "body": "Finance Committee",
+  "times": 5,
+  "spoke": 5,
+  "min": 3.4,
+  "meeting_min": 28,
+  "avg_s": 41
+ },
+ {
+  "date": "2026-08-04",
+  "key": "Finance_Committee_-_08-04-26",
+  "body": "Finance Committee",
+  "times": 5,
+  "spoke": 5,
+  "min": 3.4,
+  "meeting_min": 28,
+  "avg_s": 41
+ },
+ {
+  "date": "2026-08-10",
+  "key": "City_Council_-_08-10-26",
+  "body": "City Council",
+  "times": 4,
+  "spoke": 4,
+  "min": 6.9,
+  "meeting_min": 86,
+  "avg_s": 104
+ },
+ {
+  "date": "2026-08-11",
+  "key": "August_11_2026_Cheyenne_Historic_Preservation_Board_Meeting-ufjMMFxH7xc",
+  "body": "Historic Preservation Board",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 152,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-08-18",
+  "key": "Finance_Committee_-_08-18-26",
+  "body": "Finance Committee",
+  "times": 4,
+  "spoke": 4,
+  "min": 8.6,
+  "meeting_min": 30,
+  "avg_s": 130
+ },
+ {
+  "date": "2026-08-20",
+  "key": "August_20_2026_Cheyenne_Board_of_Adjustment_Meeting",
+  "body": "Board of Adjustment",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 12,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-08-21",
+  "key": "Work_Session_-_Urban_Farm_Unified_Development_Code_Updates_-_08-21-26",
+  "body": "Work Session",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 62,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-08-24",
+  "key": "City_Council_-_08-24-26",
+  "body": "City Council",
+  "times": 4,
+  "spoke": 4,
+  "min": 5.6,
+  "meeting_min": 61,
+  "avg_s": 84
+ },
+ {
+  "date": "2026-08-28",
+  "key": "Work_Session_-_Cox_Ranch_Annexation_Updates_-_08-28-26",
+  "body": "Work Session",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 74,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-09-08",
+  "key": "September_8_2026_Cheyenne_Planning_Commission_Meeting_-_Part_1-9IKQoKgv6HE",
+  "body": "Planning Commission",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 16,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-09-08",
+  "key": "Public_Services_Committee_-09-08-26-znfsfJ9O0mo",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 100,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-09-09",
+  "key": "Finance_Committee_-_09-09-26-TJArdO5j0Oc",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 25,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-09-09",
+  "key": "September_9_2026_Cheyenne_Historic_Preservation_Board_Meeting-OZWHslT5-Xc",
+  "body": "Historic Preservation Board",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 95,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-09-14",
+  "key": "City_Council_-_Sept._14_2026--zBOAUpDE3E",
+  "body": "City Council",
+  "times": 9,
+  "spoke": 9,
+  "min": 16.9,
+  "meeting_min": 236,
+  "avg_s": 112
+ },
+ {
+  "date": "2026-09-21",
+  "key": "September_21_2026_Cheyenne_Planning_Commission_Meeting-gPZDFSlamCc",
+  "body": "Planning Commission",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 13,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-09-21",
+  "key": "Public_Services_Committee_-_09-21-26-BPUJeNwgjoE",
+  "body": "Public Services Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 185,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-09-22",
+  "key": "Finance_Committee_-_09-22-26-AED7FDEZ-5k",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 52,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-09-25",
+  "key": "Work_Session_-_09-25-26_-_Henwha_Energy_Presentation-Wvw2VsuSRD8",
+  "body": "Work Session",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 62,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-09-28",
+  "key": "City_Council_-_09-28-26-nwoFTXVqsH8",
+  "body": "City Council",
+  "times": 17,
+  "spoke": 16,
+  "min": 25.1,
+  "meeting_min": 336,
+  "avg_s": 94
+ },
+ {
+  "date": "2026-10-05",
+  "key": "Public_Services_Committee_-_10-05-26-R_XjnSIIq5o",
+  "body": "Public Services Committee",
+  "times": 10,
+  "spoke": 10,
+  "min": 19.1,
+  "meeting_min": 89,
+  "avg_s": 115
+ },
+ {
+  "date": "2026-10-06",
+  "key": "Finance_Committee_-_10-06-26-XtS4d51ZcmM",
+  "body": "Finance Committee",
+  "times": 3,
+  "spoke": 3,
+  "min": 6.5,
+  "meeting_min": 48,
+  "avg_s": 130
+ },
+ {
+  "date": "2026-10-12",
+  "key": "City_Council_-_10-12-26-4LHLk6WY07Q",
+  "body": "City Council",
+  "times": 7,
+  "spoke": 7,
+  "min": 10.9,
+  "meeting_min": 216,
+  "avg_s": 94
+ },
+ {
+  "date": "2026-10-13",
+  "key": "October_13_2026_Cheyenne_Historic_Preservation_Board_Meeting-YPOe1yN_2h0",
+  "body": "Historic Preservation Board",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 109,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-10-15",
+  "key": "October_15_2026_Cheyenne_Board_of_Adjustment_Meeting-HW4LVHWcf-Y",
+  "body": "Board of Adjustment",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 77,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-10-19",
+  "key": "October_19_2026_Cheyenne_Planning_Commission_Meeting-Wu4g09Zv02c",
+  "body": "Planning Commission",
+  "times": 1,
+  "spoke": 1,
+  "min": 3.1,
+  "meeting_min": 192,
+  "avg_s": 188
+ },
+ {
+  "date": "2026-10-19",
+  "key": "Public_Services_Committee_-_10-19-26-ei5DMOblRIE",
+  "body": "Public Services Committee",
+  "times": 3,
+  "spoke": 3,
+  "min": 5.4,
+  "meeting_min": 82,
+  "avg_s": 109
+ },
+ {
+  "date": "2026-10-19",
+  "key": "Public_Services_Committee_-_10-19-26-ZCzuyH_79AQ",
+  "body": "Public Services Committee",
+  "times": 3,
+  "spoke": 3,
+  "min": 5.4,
+  "meeting_min": 82,
+  "avg_s": 109
+ },
+ {
+  "date": "2026-10-20",
+  "key": "Finance_Committee_-_10-20-26-tuNz5g8X0YA",
+  "body": "Finance Committee",
+  "times": 0,
+  "spoke": 0,
+  "min": 0.0,
+  "meeting_min": 42,
+  "avg_s": 0
+ },
+ {
+  "date": "2026-10-26",
+  "key": "City_Council_-_10-26-26-FaIR-fx4sXs",
+  "body": "City Council",
+  "times": 14,
+  "spoke": 14,
+  "min": 31.9,
+  "meeting_min": 160,
+  "avg_s": 137
+ },
+ {
+  "date": "2026-11-02",
+  "key": "November_2_2026_Cheyenne_Planning_Commission_Meeting-stladJEUQ2w",
+  "body": "Planning Commission",
+  "times": 3,
+  "spoke": 3,
+  "min": 9.1,
+  "meeting_min": 122,
+  "avg_s": 183
+ },
+ {
+  "date": "2026-11-02",
+  "key": "Public_Services_Committee_-_11-02-26-Fg1Cn5ssNr4",
+  "body": "Public Services Committee",
+  "times": 12,
+  "spoke": 12,
+  "min": 31.0,
+  "meeting_min": 142,
+  "avg_s": 155
+ },
+ {
+  "date": "2026-11-03",
+  "key": "Finance_Committee_-_11-03-26-R2J7kutcmDA",
+  "body": "Finance Committee",
+  "times": 2,
+  "spoke": 2,
+  "min": 6.2,
+  "meeting_min": 43,
+  "avg_s": 187
+ },
+ {
+  "date": "2026-11-09",
+  "key": "City_Council_-_11-09-26-LspPbRmg9xg",
+  "body": "City Council",
+  "times": 8,
+  "spoke": 8,
+  "min": 14.4,
+  "meeting_min": 202,
+  "avg_s": 108
+ },
+ {
+  "date": "2026-11-16",
+  "key": "Public_Services_Committee_-_11-16-26-bew0rx29Llo",
+  "body": "Public Services Committee",
+  "times": 4,
+  "spoke": 4,
+  "min": 9.6,
+  "meeting_min": 138,
+  "avg_s": 144
+ },
+ {
+  "date": "2026-11-23",
+  "key": "City_Council_-_11-23-26-i9PUQ0MmFC0",
+  "body": "City Council",
+  "times": 17,
+  "spoke": 16,
+  "min": 34.3,
+  "meeting_min": 184,
+  "avg_s": 129
+ }
+]

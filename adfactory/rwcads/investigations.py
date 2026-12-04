@@ -1,7 +1,7 @@
 """Level 3: hand-verified investigations. Every clip time and caption below was checked against the meeting
 captions word by word; speaker names are only those stated on the recording (self-introductions, the chair
 recognizing a member, or the roll call). Run: python -m rwcads.investigations  -> appends specs to specs.jsonl."""
-import json
+import json, html
 from .core import CFG, path
 
 def T(s):
@@ -413,7 +413,89 @@ def one_person():
                 review=['Counts and minutes are caption-based estimates (data/miller_time.json); April 21 speaker not named because the recording does not name them; May 11 speaker likewise.'],
                 notes='hand-verified', scenes=sc)
 
-ALL = [quiet_votes, thank_you_for_calling, sick_and_tired, two_rooms, one_person]
+# ------------------------------------------------------------------ EVERY BODY (remote comment time across all 2026 public meetings)
+def every_body():
+    import os, collections
+    R = json.load(open(os.path.join(os.path.dirname(__file__), '..', 'data', 'miller_time_all.json')))
+    B = collections.OrderedDict()
+    for name in ['City Council', 'Public Services Committee', 'Finance Committee', 'Planning Commission', 'Work Session', 'Historic Preservation Board', 'Board of Adjustment']:
+        rs = [r for r in R if r['body'] == name]
+        if rs: B[name] = dict(n=len(rs), att=sum(1 for r in rs if r['times'] > 0), mins=sum(r['min'] for r in rs), tot=sum(r['meeting_min'] for r in rs))
+    allm = sum(r['min'] for r in R); allt = sum(r['meeting_min'] for r in R); alln = len(R); att = sum(1 for r in R if r['times'] > 0)
+    pct = 100 * allm / allt
+    rows = ''
+    for i, (k, b) in enumerate(B.items()):
+        sh = 100 * b['mins'] / max(1, b['tot'])
+        rows += (f'<div class="a" style="animation-delay:{.5 + .35 * i:.2f}s;margin:0 0 16px"><div style="display:flex;justify-content:space-between;align-items:baseline">'
+                 f'<div style="font:800 25px Inter">{html.escape(k)} <span style="color:#94a3b8;font-weight:600">&middot; {b["att"]} of {b["n"]} meetings</span></div>'
+                 f'<div style="font:400 40px Anton;color:#fbbf24">{sh:.1f}%</div></div>'
+                 f'<div class="gt" style="height:12px;margin-top:4px"><div class="gb" style="width:{max(1, sh * 10):.1f}%;animation-delay:{.65 + .35 * i:.2f}s"></div></div></div>')
+    EST = EST_SRC.replace('20 CITY COUNCIL MEETINGS', f'{alln} PUBLIC MEETINGS')
+    sc = [
+     card('<div class="k">The Mayor\'s Minute &middot; Nov. 27, 2026</div><div class="t m">"...ADDS AN HOUR<br>TO OUR MEETINGS."</div>', 'Adds an hour to our meetings, the mayor wrote. So we checked every public meeting of the year.', src=MINUTE_SRC, tail=0.8),
+     anim(f'<div class="k a">Every body, every 2026 meeting on video</div><div class="t s a" style="margin-bottom:26px">SHARE OF MEETING TIME:<br>THE REMOTE COMMENTER</div>{rows}'
+          f'<div class="lbl a" style="animation-delay:{.5 + .35 * len(B) + .4:.1f}s;margin-top:10px;font-size:22px">Bar scale: full width = 10% of meeting time</div>',
+          f'City Council: {100 * B["City Council"]["mins"] / B["City Council"]["tot"]:.0f} percent. Public Services: {100 * B["Public Services Committee"]["mins"] / B["Public Services Committee"]["tot"]:.0f} percent. Finance: {100 * B["Finance Committee"]["mins"] / B["Finance Committee"]["tot"]:.0f} percent. Planning: about one percent. Every other board: zero.',
+          src=EST, tail=1.4),
+     anim(f'<div class="row a"><div class="num">{alln}</div><div class="lbl">public meetings on video,<br>January to November</div></div>'
+          f'<div class="row a" style="animation-delay:1s"><div class="num">{att}</div><div class="lbl">where he spoke at all</div></div>'
+          f'<div class="row a" style="animation-delay:2s"><div class="num rd">{pct:.0f}%</div><div class="lbl">of all the meeting time</div></div>',
+          f'{alln} public meetings this year. He spoke at {att} of them. About {pct:.0f} percent of all the meeting time.', src=EST, tail=1.2),
+     card(f'<div class="k">The question</div><div class="t m">{pct:.0f}% OF THE CLOCK.<br><span class="hl">WHO HAS<br>THE OTHER {100 - pct:.0f}%?</span></div>',
+          f'{pct:.0f} percent of the clock. Who has the other {100 - pct:.0f}?', tail=1.2),
+     card(f'<div class="k">Remote comment is on the line</div><div class="cta">{CFG["next_meeting"].replace(" · ", "<br><span class=hl>")}</span></div><div class="em">In the room or on Zoom. {CFG["next_meeting_place"]}</div>',
+          f"Be heard, in the room or on Zoom. {CFG['next_meeting_spoken']}", tail=1.2),
+     dict(kind='end')]
+    return dict(id='investigation-every-body', template='investigation', topic='public_comment', title='Every Body, Every Meeting',
+                post_text=(f'"Adds an hour to our meetings." We checked all {alln} public meetings on video this year, every body: the remote commenter spoke at {att} of them, '
+                           f'about {pct:.0f}% of total meeting time. Who has the other {100 - pct:.0f}%? {CFG["facebook_url"]} #Cheyenne #Wyoming #OpenMeetings'),
+                review=['Caption-based estimates (data/miller_time_all.json); committee counts may miss comments where the speaker was not named.'], notes='estimate', scenes=sc)
+
+# ------------------------------------------------------------------ ON THE TABLE: DECEMBER (preview from the city's Council Corner)
+def on_the_table():
+    J8x = 'City_Council_-_06-08-26'; M9 = 'City_Council_-_03-09-26'
+    src = 'THE COUNCIL CORNER, NOVEMBER 2026 · CHEYENNECITY.ORG · CHECK THE POSTED AGENDA FOR ITEM NUMBERS AND DATES'
+    chip = lambda t, c='#e11d2a': f'<span style="font:800 18px Inter;background:{c};padding:3px 10px;margin-right:12px;letter-spacing:.04em">{t}</span>'
+    items = [('FINAL VOTE', 'Construction-site rules with data center requirements'), ('FINAL VOTE', 'Police terms of employment, from January 2027'),
+             ('$10 MILLION', 'General Fund reserves to the stormwater account'), ('HEARING', 'Annexing 15.94 acres near U.S. 30 and Christensen Road'),
+             ('HEARING', 'Ridge Urban Renewal Plan'), ('PURCHASE', 'Axon hardware and software for the police'),
+             ('RESOLUTION', 'The 1960s airport terminal'), ('CONTRACTS', 'Transit services, Dry Creek, employee benefits, trucks')]
+    led = ''.join(f'<div class="a" style="animation-delay:{.5 + .3 * i:.2f}s;margin:0 0 18px;font:700 27px Inter;display:flex;align-items:center">{chip(a, "#e11d2a" if a in ("FINAL VOTE", "$10 MILLION") else "#475569")}{html.escape(b)}</div>' for i, (a, b) in enumerate(items))
+    sc = [
+     anim('<div class="k a">Cheyenne City Council &middot; December 2026</div><div class="t a" style="font-size:150px">ON THE<br><span class="hl">TABLE</span></div>'
+          '<div class="lbl a" style="animation-delay:1s;margin-top:24px;font-size:32px">What the city says is coming up in December, and what happened the last time.</div>',
+          'On the table. What the city says is coming up in December, and what happened the last time.', tail=1.0),
+     anim(f'<div class="k a">The December list, from the city</div>{led}', 'Final votes on data center standards and police terms. Ten million dollars from reserves to stormwater. An annexation hearing. An urban renewal plan. Police technology. And more.', src=src, tail=1.4),
+     card(f'<div class="k">1 &middot; Final vote</div><div class="t m">DATA CENTER<br><span class="hl">STANDARDS</span></div><div class="lbl" style="margin-top:22px">Construction-site rules in the development code, now carrying data center requirements. Approved on second reading, as amended, Nov. 23.</div>',
+          'One: the final vote on construction-site rules that now carry data center requirements. On November ninth, the council split on whether it had enough time.', src=src),
+     clip('City_Council_-_11-09-26-LspPbRmg9xg', '2:52:43', '2:53:28', 'NOV. 9: <span class="hl">"ENOUGH TIME?"</span>', 'Council members, on a motion to postpone', f'{CC} · Nov. 9, 2026', [
+        ('2:52:44', '"I just want to say I would <span class="hl">respectfully disagree</span> with my colleague from W1."'),
+        ('2:52:51', '"This information was introduced two weeks ago... It\'s not like we have been all of a sudden piled information on us at the last minute."'),
+        ('2:53:19', '"Mr. Wolf." WOLF: "We just got <span class="hl">[the] memo today.</span>"')]),
+     card(f'<div class="k">2 &middot; Final vote</div><div class="t m">POLICE TERMS<br>OF <span class="hl">EMPLOYMENT</span></div><div class="lbl" style="margin-top:22px">The terms and conditions for sworn officers, starting January 2027.</div>',
+          'Two: police terms of employment. The last annual terms, in June, took forty-five seconds on second reading.', src=src),
+     clip(J8x, '2:01:32.8', '2:02:19', 'LAST TIME: <span class="hl">45 SECONDS</span>', 'Cheyenne City Council', 'June 8, 2026 · Item 13, second reading', [
+        ('2:01:33', '"Number 13, ordinance, second reading, defining the terms and conditions of employment for sworn officers of the Cheyenne Police Department..."'),
+        ('2:01:44', '"...this one includes a <span class="hl">3% market adjustment</span>, a new corporal rank, and some updated specialty pay."'),
+        ('2:01:49', '"We\'ll go out to the audience if there\'s anybody wants to speak... <span class="hl">Hearing none.</span>"'),
+        ('2:02:08', '"Comments from members of the governing body on the hearing? None. All those in favor..." "The ordinance is <span class="hl">approved</span>."')], timer={'from': 0, 'label': 'SINCE THE ITEM WAS CALLED'}),
+     card(f'<div class="k">3 &middot; Resolution</div><div class="t m"><span class="hl">$10 MILLION</span><br>FROM RESERVES<br>TO STORMWATER</div><div class="lbl" style="margin-top:22px">A transfer from General Fund reserves to the stormwater runoff account.</div>',
+          'Three: ten million dollars from general fund reserves to the stormwater account. In March, the council voted to repeal the stormwater fee on second reading.', src=src),
+     clip(M9, '5:35:46', '5:36:24', 'MARCH 9: <span class="hl">THE FEE</span>', 'Cheyenne City Council', 'March 9, 2026 · Item 12, second reading', [
+        ('5:35:46', 'CHAIR: "...a substitute before us that would... <span class="hl">repeal the storm runoff fee.</span> Are you guys ready for a vote?"'),
+        ('5:36:02', '"...the substitute is adopted, and we\'re back on the main motion."'),
+        ('5:36:18', '"The ordinance is <span class="hl">approved on second reading as amended</span>..."')]),
+     card('<div class="k">Questions to bring</div><div class="q s" style="font-size:38px;line-height:1.35">1. Data centers: which noise and water limits are in the final text?<br>2. Police terms: what do they cost in 2027?<br>3. $10 million: what is left in reserves, and what pays for stormwater after?<br>4. Axon: how much, and what data does it collect?</div>',
+          'Questions to bring. Which data center limits are in the final text? What do the police terms cost? What is left in reserves after ten million, and what pays for stormwater after that? And the Axon purchase: how much, and what data does it collect?', tail=1.4),
+     card(f'<div class="k">Be there</div><div class="cta">{CFG["next_meeting"].replace(" · ", "<br><span class=hl>")}</span></div><div class="em">In the room or on Zoom. {CFG["next_meeting_place"]}</div>',
+          f"Be there, in the room or on Zoom. {CFG['next_meeting_spoken']}", tail=1.2),
+     dict(kind='end')]
+    return dict(id='preview-on-the-table-december', template='preview', topic='preview', title='On the Table: December',
+                post_text=('On the table in December, per the city: final votes on data center standards and police terms, $10M from reserves to stormwater, an annexation hearing, the Ridge Urban Renewal Plan, an Axon purchase. '
+                           f'Last time police terms came up: 45 seconds. Bring questions. {CFG["facebook_url"]} #Cheyenne #Wyoming'),
+                review=['Items from the Council Corner, Nov. 2026; check the posted Dec. 14 agenda for item numbers.'], notes='hand-verified', scenes=sc)
+
+ALL = [quiet_votes, thank_you_for_calling, sick_and_tired, two_rooms, one_person, every_body, on_the_table]
 
 def write():
     p = path('investigations.jsonl')
