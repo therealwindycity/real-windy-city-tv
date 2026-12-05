@@ -1,0 +1,25 @@
+# The Real Windy City — National Municipal Forensics & Public-Meeting Archive
+
+> Independent civic forensics platform anchored in Cheyenne, Wyoming and scaled nationwide across 44 U.S. states, 428 government-access channels, 490,307 captioned videos (191,463 government meetings), 401+ published municipal statistics pages, a 60-tool forensic MCP engine, and a serverless Cloudflare D1 edge gateway.
+
+## Live Public Endpoints
+- Cheyenne Deep Archive (1,583 meetings, 2008-2026; 6,339 documents; 2,424 speaker clips; 275 ordinances): https://therealwindycity.github.io/real-windy-city-tv/
+- National Places Directory (401+ municipal statistics pages): https://therealwindycity.github.io/real-windy-city-tv/places/
+- Architecture & Methodology Specification: https://therealwindycity.github.io/real-windy-city-tv/architecture.html
+- XML Sitemap: https://therealwindycity.github.io/real-windy-city-tv/sitemap.xml
+
+## Verified Platform Scale (Updated 2026-12-05)
+- National Coverage: 44 U.S. states, 424 finished channels (428 total in Cloudflare D1)
+- Video & Meeting Corpus: 490,307 captioned broadcasts; 191,463 government meeting videos (61,932 city council, 26,198 planning, 10,637 budget, 8,059 county, 5,905 school, 78,732 other meetings)
+- Tracked Civic Patterns: 41 procedural, participation, conflict, transparency, and policy-topic signals
+- Cheyenne Deep Archive: 1,583 meetings (2008-2026), 6,339 indexed documents, 2,424 timestamped speaker clips, 275 tracked ordinances
+- Example Wyoming Benchmarks:
+  - Casper, WY: https://therealwindycity.github.io/real-windy-city-tv/places/cocwy/ | Archive: https://therealwindycity.github.io/real-windy-city-tv/cities/cocwy/
+  - Green River, WY: https://therealwindycity.github.io/real-windy-city-tv/places/cogrwy/ | Archive: https://therealwindycity.github.io/real-windy-city-tv/cities/cogrwy/
+  - Saratoga, WY: https://therealwindycity.github.io/real-windy-city-tv/places/stogawy/ | Archive: https://therealwindycity.github.io/real-windy-city-tv/cities/stogawy/
+- Example National Peer:
+  - Royal Oak, MI: https://therealwindycity.github.io/real-windy-city-tv/places/wrokmi/ | Archive: https://therealwindycity.github.io/real-windy-city-tv/cities/wrokmi/
+
+## Analytical & Infrastructure Architecture
+- Forensic MCP Engine (60+ statistical & legislative tools): Synthetic control causal inference, Kaplan-Meier / Cox ordinance survival curves, Smith-Waterman model-ordinance DNA alignment, Hidden Markov chair-regime switchers, Hawkes self-exciting topic early warning, circular-shift procedural sequence motifs, and statutory reading-sequence checkers.
+- Edge Storage & Gateway: Serverless Cloudflare D1 database (428 municipal channels + deep Cheyenne records) paired with an API-key-gated Cloudflare Worker edge gateway and static GitHub Pages public archives.
