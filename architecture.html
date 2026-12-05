@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Platform Scale &amp; Architecture — The Real Windy City (44 States, 428 Channels)</title>
+<meta name="description" content="The Real Windy City civic forensics platform: 44 U.S. states, 428 government-access channels, 490,307 captioned videos, 191,463 government meetings, 401+ municipal statistics pages, 60-tool forensic MCP, and Cloudflare D1 edge gateway.">
+<link rel="canonical" href="https://therealwindycity.github.io/real-windy-city-tv/architecture.html">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "The Real Windy City",
+      "url": "https://therealwindycity.github.io/real-windy-city-tv/",
+      "sameAs": [
+        "https://github.com/therealwindycity/real-windy-city-tv",
+        "https://github.com/therealwindycity/The-Real-Windy-City-"
+      ],
+      "description": "Independent civic forensics and municipal meeting archive covering Cheyenne, Wyoming and 428 government-access channels across 44 U.S. states."
+    },
+    {
+      "@type": "Dataset",
+      "name": "The Real Windy City National Municipal Meeting & Civic Forensics Corpus",
+      "url": "https://therealwindycity.github.io/real-windy-city-tv/places/",
+      "dateModified": "2026-12-05",
+      "creator": {
+        "@type": "Organization",
+        "name": "The Real Windy City"
+      },
+      "spatialCoverage": "United States (44 states, 428 municipal and county government-access channels, anchored in Cheyenne, Wyoming)",
+      "temporalCoverage": "2008/2026",
+      "keywords": [
+        "municipal governance",
+        "Cheyenne City Council",
+        "civic forensics",
+        "public meeting transcripts",
+        "ordinance tracking",
+        "local government transparency",
+        "Model Context Protocol",
+        "Cloudflare D1"
+      ],
+      "description": "490,307 captioned government-access videos (191,463 government meetings) across 44 U.S. states and 428 channels, 401+ municipal statistics pages, and a 2008-2026 deep archive of 1,583 Cheyenne, WY meetings and 6,339 documents."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "The Real Windy City Civic Forensics Platform & MCP Engine",
+      "applicationCategory": "Civic Technology / Statistical Forensics",
+      "operatingSystem": "Web, Cloudflare Workers/D1, Model Context Protocol (MCP)",
+      "url": "https://therealwindycity.github.io/real-windy-city-tv/architecture.html",
+      "description": "60-tool municipal statistical engine (synthetic control, Kaplan-Meier/Cox ordinance survival, Smith-Waterman ordinance DNA alignment, HMM chair regime switching, Hawkes topic early warning) paired with a 428-channel Cloudflare D1 edge gateway and 401+ static municipal pages."
+    }
+  ]
+}</script>
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;line-height:1.6;color:#e6edf7;background:#0b0f17}
+h1,h2{color:#38bdf8}a{color:#7dd3fc}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:20px 0}
+.card{background:#121926;border:1px solid #1f2a3d;border-radius:8px;padding:14px}
+.num{font-size:24px;font-weight:700;color:#fff}.lbl{font-size:12px;color:#8b9bb4;text-transform:uppercase}
+</style>
+</head>
+<body>
+<h1>The Real Windy City — Platform Scale &amp; Civic Forensics Architecture</h1>
+<p><strong>The Real Windy City</strong> evolved from a Cheyenne, Wyoming public-meeting transcript archive into a national municipal forensics platform spanning <strong>44 U.S. states</strong> and <strong>428 government-access channels</strong>, combining static public-record portals, a <strong>60-tool statistical Model Context Protocol (MCP) engine</strong>, and a serverless <strong>Cloudflare D1 + Worker edge gateway</strong>.</p>
+<div class="grid">
+  <div class="card"><div class="num">44</div><div class="lbl">U.S. States Indexed</div></div>
+  <div class="card"><div class="num">428</div><div class="lbl">Gov-Access Channels (D1)</div></div>
+  <div class="card"><div class="num">191,463</div><div class="lbl">Government Meeting Videos</div></div>
+  <div class="card"><div class="num">490,307</div><div class="lbl">Captioned Broadcasts</div></div>
+  <div class="card"><div class="num">401+</div><div class="lbl">Published /places/ Pages</div></div>
+  <div class="card"><div class="num">60+</div><div class="lbl">Forensic MCP Tools</div></div>
+</div>
+<h2>Core Platform Layers</h2>
+<ul>
+  <li><strong>Cheyenne Deep Archive:</strong> <a href="https://therealwindycity.github.io/real-windy-city-tv/">1,583 meetings (2008–2026), 6,339 OCR/indexed documents, 2,424 speaker clips, and 275 ordinances</a>.</li>
+  <li><strong>National Municipal Network:</strong> <a href="https://therealwindycity.github.io/real-windy-city-tv/places/">401+ jurisdiction statistics pages</a> and city meeting archives (e.g., <a href="https://therealwindycity.github.io/real-windy-city-tv/places/cocwy/">Casper, WY</a>, <a href="https://therealwindycity.github.io/real-windy-city-tv/places/cogrwy/">Green River, WY</a>, <a href="https://therealwindycity.github.io/real-windy-city-tv/places/stogawy/">Saratoga, WY</a>, <a href="https://therealwindycity.github.io/real-windy-city-tv/places/wrokmi/">Royal Oak, MI</a>).</li>
+  <li><strong>60-Tool Forensic MCP Engine:</strong> Causal inference (Abadie synthetic control), Kaplan–Meier &amp; Cox ordinance survival curves, Smith–Waterman model-ordinance DNA alignment, Hidden Markov chair-regime switchers, Hawkes topic early warning, procedural sequence motifs, and statutory reading-order checks.</li>
+  <li><strong>Serverless Edge Infrastructure:</strong> Cloudflare D1 SQLite database seeded with all 428 municipal channels and Cheyenne dossiers behind an API-key-gated Cloudflare Worker edge gateway.</li>
+</ul>
+<p>Machine-readable overview: <a href="https://therealwindycity.github.io/real-windy-city-tv/llms.txt">llms.txt</a> · <a href="https://therealwindycity.github.io/real-windy-city-tv/sitemap.xml">sitemap.xml</a></p>
+</body>
+</html>
