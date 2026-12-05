@@ -2,3 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://therealwindycity.github.io/real-windy-city-tv/sitemap.xml
+Sitemap: https://therealwindycity.github.io/real-windy-city-tv/sitemap-core.xml
+Sitemap: https://therealwindycity.github.io/real-windy-city-tv/sitemap-places.xml
+Sitemap: https://therealwindycity.github.io/real-windy-city-tv/sitemap-cities.xml
