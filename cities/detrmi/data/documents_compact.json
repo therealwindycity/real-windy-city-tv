@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "City Council meeting agenda — January 6, 2015",
+  "url": "http://legistar.granicus.com/Detroit/meetings/2015/1/1501_A_City_Council_15-01-06_Meeting_Agenda.pdf",
+  "pages": 21,
+  "ocr": false,
+  "sha1": "d541a066bf0694941fffbf6d711aac731f47e867",
+  "sha256": "27006741ef239be85b0c4d9d3d0006b054252a4a35c44519e7d00cbfacc7095c",
+  "meetingSlug": "2015-01-06-city-council",
+  "date": "2015-01-06",
+  "season": 2015,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council — January 6, 2015"
+ }
+]

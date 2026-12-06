@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "DeSoto City Council meeting agenda — November 11, 2025",
+  "url": "https://desoto.primegov.com/Public/CompiledDocument?meetingTemplateId=150&compileOutputType=1",
+  "ocr": false,
+  "sha1": "a6432285dc08f865b7bbad66fe5a5f14db5ab561",
+  "sha256": "039828cfa60714711ec35fbee52a3a19f53ae95731a785e70b88a6d15d38ec0c",
+  "meetingSlug": "2025-11-11-city-council",
+  "date": "2025-11-11",
+  "season": 2025,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Test Meeting  (SS) — November 11, 2025",
+  "pages": 4
+ }
+]
