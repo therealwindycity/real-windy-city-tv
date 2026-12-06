@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "attachment",
+  "title": "Approval of Amendment #1 to the Intergovernmental Agreement with Clackamas County for the Arbor Terrace Project \u2014 December 3, 2026",
+  "url": "https://docs.clackamas.us/documents/drupal/aed214f6-93a8-479e-b4e3-1e847cf82404",
+  "pages": 4,
+  "ocr": false,
+  "sha1": "790c0a3f43bab5399079c5736d1f27736d091fe6",
+  "sha256": "b4bbf348848abe065f6889141fdc2471a3575d0e3c23dc9d5dd777f6a4756be2",
+  "meetingSlug": "2026-12-03-county-board",
+  "date": "2026-12-03",
+  "season": 2026,
+  "bodyName": "County board",
+  "episodeTitle": "County board \u2014 December 3, 2026"
+ },
+ {
+  "id": 2,
+  "role": "attachment",
+  "title": "Adoption of a Previously Approved Zone Change in File No. Z0155-26 \u2014 December 3, 2026",
+  "url": "https://docs.clackamas.us/documents/drupal/ce01ba4b-69b2-4355-8bb5-c7dd88242bc7",
+  "pages": 18,
+  "ocr": false,
+  "sha1": "0220b1e2ae1c9238b7f42fc2403d25b8436b59d2",
+  "sha256": "c7464ab21fe2e9ba525200b50eaadbd72e374787edd3c87877c407ccb467ca11",
+  "meetingSlug": "2026-12-03-county-board",
+  "date": "2026-12-03",
+  "season": 2026,
+  "bodyName": "County board",
+  "episodeTitle": "County board \u2014 December 3, 2026"
+ }
+]

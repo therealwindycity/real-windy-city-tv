@@ -1,1 +1,61 @@
-[]
+[
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "Menifee, CA City Council agenda — November 18, 2026",
+  "url": "https://cityofmenifee.primegov.com/Public/CompiledDocument?meetingTemplateId=13290&compileOutputType=1",
+  "ocr": false,
+  "sha1": "aafb6def0eac4a8c078df3ecac8895d1489f9abf",
+  "sha256": "f0354fe8b56070393393437275b310cc2c7e3e1077b4d7e24d894854b30d81f1",
+  "meetingSlug": "2026-11-18-city-council",
+  "date": "2026-11-18",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "Menifee, CA City Council agenda — November 18, 2026",
+  "pages": 7
+ },
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "Menifee, CA City Council agenda — December 2, 2026",
+  "url": "https://cityofmenifee.primegov.com/Public/CompiledDocument?meetingTemplateId=13298&compileOutputType=1",
+  "ocr": false,
+  "sha1": "c009f33f2025c246393a5036010a3e857ae7ab49",
+  "sha256": "70a2e37e59b1267c0f7e0afa29fab7ad6a49e8e7bf3cfc0d4838d4a758d3d111",
+  "meetingSlug": "2026-12-02-city-council",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "Menifee, CA City Council agenda — December 2, 2026",
+  "pages": 8
+ },
+ {
+  "id": 2,
+  "role": "attachment",
+  "title": "Menifee, CA City Council attachment — December 2, 2026",
+  "url": "https://cityofmenifee.primegov.com/Public/CompiledDocument?meetingTemplateId=13300&compileOutputType=1",
+  "ocr": false,
+  "sha1": "09f651e2f6a8a095f07f99d8cc31ea10c9d78e67",
+  "sha256": "f2910f1fde65cb545edef122c6a716b6ca7e57db065577de6bddb80105c84ae9",
+  "meetingSlug": "2026-12-02-city-council-2",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "Menifee, CA City Council attachment — December 2, 2026"
+ },
+ {
+  "id": 4,
+  "role": "attachment",
+  "title": "Packet — City Council — 2026-11-18",
+  "url": "https://cityofmenifee.primegov.com/Public/CompiledDocument?meetingTemplateId=13380&compileOutputType=1",
+  "sha1": "613c238a29d8a0a295095c1166b9fba661b11a80",
+  "sha256": "163920ac6830bf85b1dca9b811697b13280743d358a3c2b2a9ce496866ea6297",
+  "meetingSlug": "2026-11-18-city-council",
+  "date": "2026-11-18",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "Menifee, CA City Council agenda — November 18, 2026",
+  "ocr": false,
+  "pages": 65
+ }
+]

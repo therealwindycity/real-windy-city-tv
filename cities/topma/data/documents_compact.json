@@ -1,1 +1,77 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "Select Board agenda",
+  "url": "https://www.paxtonma.gov/AgendaCenter/ViewFile/Agenda/_12082026-657",
+  "ocr": false,
+  "sha1": "462831d546c12de706818c05ca38789b020bc8f9",
+  "sha256": "a881c4358cef90319abe9efd6c0db2c509036e7fdf57abbc906f79d716e16acf",
+  "meetingSlug": "2026-12-08-select-board",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Select Board",
+  "episodeTitle": "Select Board agenda",
+  "pages": 1
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Board of Assessors Meeting Agenda",
+  "url": "https://www.paxtonma.gov/AgendaCenter/ViewFile/Agenda/_12082026-656",
+  "ocr": false,
+  "sha1": "980bb473426d59ebf6fe94444bb47a67b33eda56",
+  "sha256": "02d3be4829ee433bf54e76f4707953ba6429b24050289fe49e9b1638d6326717",
+  "meetingSlug": "2026-12-08-board-of-assessors",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Board of Assessors",
+  "episodeTitle": "Board of Assessors Meeting Agenda",
+  "pages": 1
+ },
+ {
+  "id": 3,
+  "role": "attachment",
+  "title": "Packet \u2014 Board of Assessors \u2014 2026-12-08",
+  "url": "https://www.paxtonma.gov/AgendaCenter/ViewFile/Agenda/_12082026-656?packet=true",
+  "sha1": "eacefcb6027e44276bb2b08affd8ffe07833f64c",
+  "sha256": "14ed327122da5d60e4f9f466816b6d36772e049bb4e9c34dcc194a7a3d58ce71",
+  "meetingSlug": "2026-12-08-board-of-assessors",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Board of Assessors",
+  "episodeTitle": "Board of Assessors Meeting Agenda",
+  "ocr": false,
+  "pages": 2
+ },
+ {
+  "id": 4,
+  "role": "attachment",
+  "title": "Packet \u2014 Select Board \u2014 2026-12-08",
+  "url": "https://www.paxtonma.gov/AgendaCenter/ViewFile/Agenda/_12082026-657?packet=true",
+  "sha1": "241a85230207a27c96105f2381ea7801808c9136",
+  "sha256": "d49fe8d5133030331bb0f4c9723fa43458312707ded446b27928f8d2b8f96ed4",
+  "meetingSlug": "2026-12-08-select-board",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Select Board",
+  "episodeTitle": "Select Board agenda",
+  "ocr": false,
+  "pages": 2
+ },
+ {
+  "id": 5,
+  "role": "agenda",
+  "title": "Select Board Meeting Agenda",
+  "url": "https://www.paxtonma.gov/AgendaCenter/ViewFile/Agenda/_12082026-667",
+  "ocr": false,
+  "sha1": "542912d6e6708c2eb42c6784bf77800bcfa8819c",
+  "sha256": "fc203d9111adc6d9265485398c45aa16c820943bddd4376702d2c30c9ab4ee6a",
+  "meetingSlug": "2026-12-08-select-board-2",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Select Board",
+  "episodeTitle": "Select Board Meeting Agenda",
+  "pages": 1
+ }
+]

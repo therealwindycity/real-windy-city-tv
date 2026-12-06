@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "role": "agenda",
+    "title": "Agenda 11.19.26",
+    "url": "https://flowermoundtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5593,plainText=false)",
+    "ocr": false,
+    "sha1": "4ec3131ef3eba8d18e7b30168b64f379ac006d21",
+    "sha256": "9c34a9687b02bb3f4dca8568ea3164de5a30b37fccf59e11a11e703fc0becd31",
+    "meetingSlug": "2026-11-19-town-council",
+    "date": "2026-11-19",
+    "season": 2026,
+    "bodyName": "Town Council",
+    "episodeTitle": "Town Council Work Session",
+    "pages": 2,
+    "id": 1
+  },
+  {
+    "role": "minutes",
+    "title": "Minutes Draft 11.19.26",
+    "url": "https://flowermoundtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5610,plainText=false)",
+    "ocr": false,
+    "sha1": "636aea8f2c667138621a82fc969b775b1464b9ce",
+    "sha256": "89d0ccda4c69c16592866b534ef12eb3f8d444aad3b1b6fa67723ac40f27e9d8",
+    "meetingSlug": "2026-11-19-town-council",
+    "date": "2026-11-19",
+    "season": 2026,
+    "bodyName": "Town Council",
+    "episodeTitle": "Town Council Work Session",
+    "pages": 3,
+    "id": 2
+  },
+  {
+    "role": "agenda",
+    "title": "Agenda 11.16.26",
+    "url": "https://flowermoundtx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5576,plainText=false)",
+    "ocr": false,
+    "sha1": "98ed53f48313ac8cffb30243b189818cb199d115",
+    "sha256": "b47fd367426ba4baea45a05efb0e04a546512202be71983067b467c52b2bd8f2",
+    "meetingSlug": "2026-11-16-town-council",
+    "date": "2026-11-16",
+    "season": 2026,
+    "bodyName": "Town Council",
+    "episodeTitle": "Town Council Meeting",
+    "pages": 6,
+    "id": 3
+  }
+]

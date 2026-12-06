@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "City Commission meeting agenda — December 1, 2026",
+  "url": "https://dickinsonnd.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=32,plainText=false)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "f8f9e82546b2a6e01eb0bd3ee21600b5dc000839",
+  "sha256": "9575e0c50720180273186e497ad8857d5cf609dd1249bb4292687aef166ecc6c",
+  "meetingSlug": "2026-12-01-city-commission",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Commission",
+  "episodeTitle": "One Time Event"
+ },
+ {
+  "id": 2,
+  "role": "attachment",
+  "title": "City Commission agenda packet — December 1, 2026",
+  "url": "https://dickinsonnd.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=33,plainText=false)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "308ab5e430819c86317b14b96ece897e48ae8de5",
+  "sha256": "0b9b66c2309e644f3470cd5e290734681fa481efcfe4b9faea41cee614240198",
+  "meetingSlug": "2026-12-01-city-commission",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Commission",
+  "episodeTitle": "One Time Event"
+ }
+]

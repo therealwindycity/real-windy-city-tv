@@ -1,1 +1,47 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "Historical Commission (HC) agenda",
+  "url": "https://lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12162026-4468",
+  "ocr": false,
+  "sha1": "1ae91fac1e743417f0e5283173c052387a83a4bb",
+  "sha256": "72e574a9f87d036c36e737112856b8171b7623a1efc59c6e4bdadc1a3b1ebcd3",
+  "meetingSlug": "2026-12-16-historical-commission",
+  "date": "2026-12-16",
+  "season": 2026,
+  "bodyName": "Historical Commission",
+  "episodeTitle": "Historical Commission (HC) agenda",
+  "pages": 1
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Historical Commission (HC) agenda",
+  "url": "https://lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12162026-4469",
+  "ocr": false,
+  "sha1": "8195c431b23b2f15b0d14063d5953cc911cc3233",
+  "sha256": "4f258d1a50efa157c073935fcd79085df5c503c355f543aaacf51b850aa31928",
+  "meetingSlug": "2026-12-16-historical-commission-2",
+  "date": "2026-12-16",
+  "season": 2026,
+  "bodyName": "Historical Commission",
+  "episodeTitle": "Historical Commission (HC) agenda",
+  "pages": 1
+ },
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "Historical Commission (HC) agenda",
+  "url": "https://lexingtonma.gov/AgendaCenter/ViewFile/Agenda/_12162026-4470",
+  "ocr": false,
+  "sha1": "06bc93a3f97daf23f40a93da83c8b22543cceb55",
+  "sha256": "7f22003e4fd2787880f2c58f7412caebc904e35d5a2ae7c4c7e2211bedb3b73d",
+  "meetingSlug": "2026-12-16-historical-commission-3",
+  "date": "2026-12-16",
+  "season": 2026,
+  "bodyName": "Historical Commission",
+  "episodeTitle": "Historical Commission (HC) agenda",
+  "pages": 1
+ }
+]

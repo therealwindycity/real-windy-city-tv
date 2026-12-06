@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "agenda",
+    "title": "Colleyville City Council agenda — December 1, 2026",
+    "url": "https://colleyvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=12597,plainText=false)",
+    "ocr": false,
+    "sha1": "977469515a2018620f67aebaed764633ffd3f040",
+    "sha256": "2f0eb834ab71b535d41e4b4d51ade150f61d56d0aea522d22ff6b83411af05ff",
+    "meetingSlug": "2026-12-01-council",
+    "date": "2026-12-01",
+    "season": 2026,
+    "bodyName": "City Council",
+    "episodeTitle": "City Council Meeting - 1st — December 1, 2026",
+    "pages": 3
+  }
+]

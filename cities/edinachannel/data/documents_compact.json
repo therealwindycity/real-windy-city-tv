@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "Edina City Council agenda — December 1, 2026",
+  "url": "https://edinamn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4835,plainText=false)",
+  "ocr": false,
+  "sha1": "ed22e501d2fdb2067c779d80fa9e5fc011e1b42b",
+  "sha256": "ddbc6c1ddd7873f049f4ff6efbeb9ba1b638e0d37a7b1009ee45bc2536f20970",
+  "meetingSlug": "2026-12-01-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "pages": 3
+ },
+ {
+  "id": 2,
+  "role": "attachment",
+  "title": "Edina City Council attachment — November 17, 2026",
+  "url": "https://edinamn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4827,plainText=false)",
+  "ocr": false,
+  "sha1": "5ceca80b6274c4ac7f939bc6ebd8e7be5ee345c4",
+  "sha256": "b3c22057c1028c50d982e8cb78c215c473fc8abd96815f3ea74f18c77bbc660b",
+  "meetingSlug": "2026-11-17-council",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 17, 2026",
+  "pages": 105
+ },
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "Edina City Council agenda — November 17, 2026",
+  "url": "https://edinamn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4825,plainText=false)",
+  "ocr": false,
+  "sha1": "7aab8e165bdb592305d4eec6e05b5bd0510afd8c",
+  "sha256": "2dcbfda3fcf612418a69a84204bd220e51753ebb6dc5292f817c34be674a0393",
+  "meetingSlug": "2026-11-17-council",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 17, 2026",
+  "pages": 3
+ },
+ {
+  "id": 4,
+  "role": "agenda",
+  "title": "Edina City Council agenda — November 4, 2026",
+  "url": "https://edinamn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4788,plainText=false)",
+  "ocr": false,
+  "sha1": "1323cd591a257c67df68863b99b54efc20429a8d",
+  "sha256": "080941b01d77f8840dff88872ad0cc536a3ee572861abdc6b16a4dad984a8376",
+  "meetingSlug": "2026-11-04-council",
+  "date": "2026-11-04",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 4, 2026",
+  "pages": 3
+ }
+]

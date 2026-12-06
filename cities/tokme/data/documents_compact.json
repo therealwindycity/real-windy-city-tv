@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "Growth Planning Committee agenda \u2014 July 1, 2025",
+  "url": "https://web.archive.org/web/20250729163845id_/https://kennebunkporttownme.documents-on-demand.com/document/91c1aa4a-bd55-f011-a457-000c29a59557/07-01-2025.PDF",
+  "ocr": false,
+  "sha1": "707e2ffb8e345689905b09218c593471482e25bb",
+  "sha256": "e36b8a74c208c32a4cacfa71d0eb6f8c3f40e3fcbbefed7e5d7e4950cd14ce41",
+  "meetingSlug": "2025-07-01-growth-planning-committee",
+  "date": "2025-07-01",
+  "season": 2025,
+  "bodyName": "Growth Planning Committee",
+  "episodeTitle": "Growth Planning Committee agenda \u2014 July 1, 2025",
+  "pages": 1
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Planning Board agenda \u2014 July 2, 2025",
+  "url": "https://web.archive.org/web/20250729163845id_/https://kennebunkporttownme.documents-on-demand.com/document/8491002b-ae55-f011-a457-000c29a59557/PB%20Hybrid%20agenda%2007-02-25%20(DRAFT).PDF",
+  "ocr": false,
+  "sha1": "ba107a29d54ac0d519013dc952a23bb17fa77a57",
+  "sha256": "bd4ecd41b3e67f0f1c8aaa665bf06f1e8752a7c8643fb7018d580bb6fed8a03f",
+  "meetingSlug": "2025-07-02-planning-board",
+  "date": "2025-07-02",
+  "season": 2025,
+  "bodyName": "Planning Board",
+  "episodeTitle": "Planning Board agenda \u2014 July 2, 2025",
+  "pages": 2
+ }
+]

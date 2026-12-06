@@ -1,1 +1,31 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "agenda",
+    "title": "Pitkin County Board of Adjustment agenda — December 1, 2026",
+    "url": "https://pitkincoco.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10255,plainText=false)",
+    "ocr": false,
+    "sha1": "bb0cb8e2cbd850f8f2f203a43b466f8abfc49aa8",
+    "sha256": "7c5535ccae98dccd9a7a704b2bf92de1fa6e7fcabece7321b9e05c6270b9332e",
+    "meetingSlug": "2026-12-01-board-of-adjustment",
+    "date": "2026-12-01",
+    "season": 2026,
+    "bodyName": "Board of Adjustment",
+    "episodeTitle": "Pitkin County Board of Adjustment agenda — December 1, 2026",
+    "pages": 1
+  },
+  {
+    "id": 2,
+    "role": "attachment",
+    "title": "Pitkin County Board of Adjustment attachment — December 1, 2026",
+    "url": "https://pitkincoco.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=10256,plainText=false)",
+    "ocr": false,
+    "sha1": "45cf3b57b0c211efb03e499e617d68983967f3b4",
+    "sha256": "a04aac379bd280aa286783e242d6734688eb0a3d0d1b7671670795a79b665283",
+    "meetingSlug": "2026-12-01-board-of-adjustment-2",
+    "date": "2026-12-01",
+    "season": 2026,
+    "bodyName": "Board of Adjustment",
+    "episodeTitle": "Pitkin County Board of Adjustment attachment — December 1, 2026"
+  }
+]

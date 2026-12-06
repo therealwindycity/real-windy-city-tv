@@ -1,1 +1,77 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "minutes",
+  "title": "26-10-22 FINAL Minutes Selectboard.pdf",
+  "url": "https://drive.google.com/file/d/1PIFm-bo5pt57o_whOR4BLEEz7QWePkNP/view",
+  "ocr": false,
+  "sha1": "1ad4727b283d416b89fc260005d33299ce87f9af",
+  "sha256": "808c3b930f7b7cc9e73397d1ecf2d4903676fb1020f5ca6ac6643ef7780a8254",
+  "meetingSlug": "2026-10-22-council",
+  "date": "2026-10-22",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "",
+  "pages": 6
+ },
+ {
+  "id": 2,
+  "role": "minutes",
+  "title": "26-10-08 FINAL Minutes Selectboard.pdf",
+  "url": "https://drive.google.com/file/d/1RFRREKU6F5u_NETP3gbZUzmygufuyF8d/view",
+  "ocr": false,
+  "sha1": "f13b8180ca2f0ce2b9b4138ab7568937ac797e65",
+  "sha256": "6485fccb0cb54a76d39223e03c7e7b8177797956e00debf10c7b933f4234ae06",
+  "meetingSlug": "2026-10-08-council",
+  "date": "2026-10-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "",
+  "pages": 4
+ },
+ {
+  "id": 3,
+  "role": "minutes",
+  "title": "26-09-10 Final Minutes Selectboard.pdf",
+  "url": "https://drive.google.com/file/d/1rq780C3-2KKVdBsSPxFy51gxgPQopquG/view",
+  "ocr": false,
+  "sha1": "286755d11321212968bb9c352f1f68f0ee644273",
+  "sha256": "e019344b104e1e48c2bea0271fd62e4ce67d48c9408aed5392bf9ac76f6499a6",
+  "meetingSlug": "2026-09-10-council",
+  "date": "2026-09-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "",
+  "pages": 4
+ },
+ {
+  "id": 4,
+  "role": "minutes",
+  "title": "26-06-25 Final Minutes Selectboard.pdf",
+  "url": "https://drive.google.com/file/d/1-blXIKqzsddbHi0B9uADnvvf3nnMR2tw/view",
+  "ocr": false,
+  "sha1": "9547cd2224efaaa50aba3d8c74d80542ccec9d3b",
+  "sha256": "df5b52b7d3fb23bb63b3afd76b8d8b20e4824a3ad8eeb584cb0a486afce4e40c",
+  "meetingSlug": "2026-06-25-council",
+  "date": "2026-06-25",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "",
+  "pages": 2
+ },
+ {
+  "id": 5,
+  "role": "attachment",
+  "title": "26-01-22 2026 Preliminary Budget Attachment.pdf",
+  "url": "https://drive.google.com/file/d/1BTIqRg9hxUeMZKIjImGFRt6epCW4fayd/view",
+  "ocr": false,
+  "sha1": "4dd00412af7ec3cafa10548c0eaa13d2dcbcabf5",
+  "sha256": "e6a56d48d3a4c127e10613d2083e8dfc6ee0affb87dec5b3fa48ce911b3b23a7",
+  "meetingSlug": "2026-01-22-council",
+  "date": "2026-01-22",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "",
+  "pages": 3
+ }
+]

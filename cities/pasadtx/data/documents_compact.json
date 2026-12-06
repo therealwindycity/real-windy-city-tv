@@ -1,1 +1,77 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "City Council meeting agenda \u2014 December 1, 2026",
+  "url": "https://www.pasadenatx.gov/AgendaCenter/ViewFile/Agenda/_12012026-744",
+  "ocr": false,
+  "sha1": "658d3e9fd12046d66034978eaba50ea7e693abe8",
+  "sha256": "06fa0bad623a6522ec80a611889152c4435e43d7991a8eaf6660a42065145bae",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "Agenda for the December 1st City Council Meeting",
+  "pages": 27
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "City Council meeting agenda \u2014 December 1, 2026",
+  "url": "https://www.pasadenatx.gov/AgendaCenter/ViewFile/Agenda/_12012026-745",
+  "ocr": false,
+  "sha1": "59b94c10cc104c34cee6ad34cf4345d7eb2e4d0c",
+  "sha256": "f4b0983ed07b0b8cbb787cd2dee6b554c7bcb2b4a485ed8f0ca48d34ca70377e",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "Agenda Backup Documents for the December 1st City Council Meeting",
+  "pages": 109
+ },
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "City Council meeting agenda \u2014 November 17, 2026",
+  "url": "https://www.pasadenatx.gov/AgendaCenter/ViewFile/Agenda/_11172026-742",
+  "ocr": false,
+  "sha1": "4b4ffb2052571aabeb0a9013b8b58dbb1cdd4bfb",
+  "sha256": "04a8612ad2b58ca92b518b3cbe3def09b97d9244d6aad20e4117c1ecbeccedfc",
+  "meetingSlug": "2026-11-17-city-council",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "Agenda for the November 17th City Council Meeting",
+  "pages": 8
+ },
+ {
+  "id": 4,
+  "role": "agenda",
+  "title": "City Council meeting agenda \u2014 November 3, 2026",
+  "url": "https://www.pasadenatx.gov/AgendaCenter/ViewFile/Agenda/_11032026-739",
+  "ocr": false,
+  "sha1": "8333bfea09278e9d3c6c3f4387988b7e9da13168",
+  "sha256": "6cea658d8394f39309bc818609ce0cfe621f5af8b0186ca1b26b40bbe8cbf623",
+  "meetingSlug": "2026-11-03-city-council",
+  "date": "2026-11-03",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "Agenda for the November 3rd City Council Meeting",
+  "pages": 31
+ },
+ {
+  "id": 5,
+  "role": "agenda",
+  "title": "City Council meeting agenda \u2014 October 20, 2026",
+  "url": "https://www.pasadenatx.gov/AgendaCenter/ViewFile/Agenda/_10202026-735",
+  "ocr": false,
+  "sha1": "ae3e461cad92a3b0cbbd73348253feecb623e11d",
+  "sha256": "8b6d144533546074b69e2df1686cc726be6bf338461c3be6c4466e930e43a7a4",
+  "meetingSlug": "2026-10-20-city-council",
+  "date": "2026-10-20",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "Agenda for the October 20th City Council Meeting",
+  "pages": 12
+ }
+]

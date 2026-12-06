@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "minutes",
+  "title": "Board of Commissioners minutes \u2014 November 14, 2022",
+  "url": "https://currituckcountync.gov/wp-content/uploads/boc-minutes-22nov14.pdf",
+  "pages": 4,
+  "ocr": false,
+  "sha1": "18d1a34d21103c9a6d85191ab0e2e0a3b6fb9a96",
+  "sha256": "8350831be26a8ec222c426fd7b08f142a24ed729a290518494282d7df4c5e7f8",
+  "meetingSlug": "2022-11-14-other",
+  "date": "2022-11-14",
+  "season": 2022,
+  "bodyName": "Board of Commissioners",
+  "episodeTitle": "Board of Commissioners \u2014 November 14, 2022"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Board of Commissioners agenda \u2014 November 14, 2022",
+  "url": "https://currituckcountync.gov/wp-content/uploads/boc-agenda-22nov14.pdf",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "ff47ab5c9f9f66c9c4b6f6a50552072a0169c0cc",
+  "sha256": "f08f8f978e3419f74174140a2a690390c6194b4d706c6f7dda30befe9cec79c2",
+  "meetingSlug": "2022-11-14-other",
+  "date": "2022-11-14",
+  "season": 2022,
+  "bodyName": "Board of Commissioners",
+  "episodeTitle": "Board of Commissioners \u2014 November 14, 2022"
+ }
+]

@@ -1,1 +1,47 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "County Commission meeting agenda \u2014 September 17, 2026",
+  "url": "https://rutherfordcountytn.gov/vertical/sites/%7B0DE57B3C-95FA-46CF-BF78-CE4E5703EB9C%7D/uploads/Commission_Agenda_09.17.26.pdf",
+  "ocr": false,
+  "sha1": "db1d923fc9a09d848a5d6a424fb561db9a1d9bc7",
+  "sha256": "34235714c5489d3cb6a75ce5c6145d39e12304847dc77b8f1805a3e4fc5103fb",
+  "meetingSlug": "2026-09-17-county-commission",
+  "date": "2026-09-17",
+  "season": 2026,
+  "bodyName": "County Commission",
+  "episodeTitle": "County Commission \u2014 September 17, 2026",
+  "pages": 2
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "County Commission meeting agenda \u2014 October 15, 2026",
+  "url": "https://rutherfordcountytn.gov/vertical/sites/%7B0DE57B3C-95FA-46CF-BF78-CE4E5703EB9C%7D/uploads/Commission_Agenda_10.15.26.pdf",
+  "ocr": false,
+  "sha1": "d7cb6faaa0b61b6d858fab5da2fdd6c555af9a1a",
+  "sha256": "5fe076c9777d04c24df22e2e869c8d4faeff56ec48e50e5e492e6f01374af93b",
+  "meetingSlug": "2026-10-15-county-commission",
+  "date": "2026-10-15",
+  "season": 2026,
+  "bodyName": "County Commission",
+  "episodeTitle": "County Commission \u2014 October 15, 2026",
+  "pages": 5
+ },
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "County Commission meeting agenda \u2014 November 12, 2026",
+  "url": "https://rutherfordcountytn.gov/vertical/sites/%7B0DE57B3C-95FA-46CF-BF78-CE4E5703EB9C%7D/uploads/Commission_Agenda_11.12.26.pdf",
+  "ocr": false,
+  "sha1": "9bee1b6b54c997d286cc4478394973b61e00f168",
+  "sha256": "5b8173368618e5307228f85b9a7ddcc6117c243e223afa39bfdaff3e189eada4",
+  "meetingSlug": "2026-11-12-county-commission",
+  "date": "2026-11-12",
+  "season": 2026,
+  "bodyName": "County Commission",
+  "episodeTitle": "County Commission \u2014 November 12, 2026",
+  "pages": 2
+ }
+]

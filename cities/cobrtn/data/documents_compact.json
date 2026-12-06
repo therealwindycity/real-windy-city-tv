@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "minutes",
+    "title": "Bristol City Council Called Work Session Minutes — January 13, 2026",
+    "url": "https://bristoltn-org.community.diligentoneplatform.com/document/ee8861c7-2fb9-4ce9-932c-4559f1992069/",
+    "ocr": false,
+    "sha1": "a5daad0a97d8b0652f1fce8e23a1e2c375367272",
+    "sha256": "2ba1bfbca7c29f389b5d9448060666e5c2caca62c58e0d0dcdcb7bfec277cfd3",
+    "meetingSlug": "2026-01-13-council",
+    "date": "2026-01-13",
+    "season": 2026,
+    "bodyName": "City Council",
+    "episodeTitle": "City Council Called Work Session Minutes — January 13, 2026",
+    "pages": 1
+  }
+]

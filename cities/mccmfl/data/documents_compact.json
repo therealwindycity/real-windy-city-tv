@@ -1,1 +1,61 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "November 17, 2026 - Special Magistrate Hearing \u2014 Agenda",
+  "url": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Documents/DownloadFileBytes/November_17%2C_2026_-_Special_Magistrate_Hearing_821_Agenda_11_17_2026_1_00_00_PM.pdf?documentType=1&meetingId=821",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "7c346318deb8e3e1f277de04c6707b6560802e2d",
+  "sha256": "53403fa2b8a39855c128395457881d8745ff30e049b0db7ae8fc4ec6a2fc3583",
+  "meetingSlug": "2026-11-17-board-of-county-commissioners",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners",
+  "episodeTitle": "November 17, 2026 - Special Magistrate Hearing \u2014 November 17, 2026"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "October 26, 2026- Hearing Officer \u2014 Agenda",
+  "url": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Documents/DownloadFileBytes/October_26%2C_2026-_Hearing_Officer_819_Agenda_10_26_2026_3_00_00_PM.pdf?documentType=1&meetingId=819",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "a93e0d15b7665b392111da241874cc7f9771b8d5",
+  "sha256": "823a68aa9decfb704172f6175c25a09a04df5e94646b37fc2cdb1f7bf17a0650",
+  "meetingSlug": "2026-10-26-board-of-county-commissioners",
+  "date": "2026-10-26",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners",
+  "episodeTitle": "October 26, 2026- Hearing Officer \u2014 October 26, 2026"
+ },
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "November 12, 2026 - Planning Commission \u2014 Agenda",
+  "url": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Documents/DownloadFileBytes/November_12%2C_2026_-_Planning_Commission_818_Agenda_11_12_2026_9_00_00_AM.pdf?documentType=1&meetingId=818",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "5901a9fc787073d70cfbed40c12a3285672ee415",
+  "sha256": "354fd5b8c421bf4dbc613050093d5d99220b55b9008b20ebf7a366aefa669f56",
+  "meetingSlug": "2026-11-12-board-of-county-commissioners",
+  "date": "2026-11-12",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners",
+  "episodeTitle": "November 12, 2026 - Planning Commission \u2014 November 12, 2026"
+ },
+ {
+  "id": 4,
+  "role": "agenda",
+  "title": "Manatee County Board of County Commissioners agenda \u2014 November 18, 2026",
+  "url": "https://agendaonline.mymanatee.org/OnBaseAgendaOnline/Documents/ViewAgenda?meetingId=813&type=agenda&doctype=1",
+  "ocr": false,
+  "sha1": "03bea900277d10aba86dbe83d1428381beba3f82",
+  "sha256": "11707abb8f1038ef08e39192ce944b86ac620cf3effb3e6ce5821dc654a29753",
+  "meetingSlug": "2026-11-18-commission",
+  "date": "2026-11-18",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners",
+  "episodeTitle": "Manatee County Board of County Commissioners agenda \u2014 November 18, 2026"
+ }
+]

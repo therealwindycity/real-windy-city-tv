@@ -1,1 +1,62 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "Boulder City Council Agenda \u2014 December 3, 2026",
+  "url": "https://bouldercolorado.primegov.com/Public/CompiledDocument?meetingTemplateId=1086&compileOutputType=1",
+  "ocr": false,
+  "sha1": "b6a2f94beb9b831de123a685714688ff6218face",
+  "sha256": "67c5db8ebc61a978d108ad4acfef360d03e85aedb4a5316fd01fb1945202882b",
+  "meetingSlug": "2026-12-03-council",
+  "date": "2026-12-03",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Regular Meeting \u2014 December 3, 2026",
+  "pages": 4
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Boulder City Council Agenda \u2014 November 19, 2026",
+  "url": "https://bouldercolorado.primegov.com/Public/CompiledDocument?meetingTemplateId=1080&compileOutputType=1",
+  "ocr": false,
+  "sha1": "d46002eff33ff44d536a6fadc9c30eb69274ef93",
+  "sha256": "5a4231e51189fb2abb9acfff7c8884785126e2d50ed1abdbbe9fb2c845af0d8d",
+  "meetingSlug": "2026-11-19-council",
+  "date": "2026-11-19",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Regular Meeting \u2014 November 19, 2026",
+  "pages": 4
+ },
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "Boulder City Council Agenda \u2014 November 19, 2026",
+  "url": "https://bouldercolorado.primegov.com/Public/CompiledDocument?meetingTemplateId=1698&compileOutputType=1",
+  "ocr": false,
+  "sha1": "f578cd1b987ce1f4d38f4259bf06ba6b972b3aa9",
+  "sha256": "f75e6dbbb26bfa22ed3534108b162eba128692674c3a96a98197cd28448dfc1d",
+  "meetingSlug": "2026-11-19-council",
+  "date": "2026-11-19",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Special Meeting \u2014 November 19, 2026",
+  "pages": 2
+ },
+ {
+  "id": 4,
+  "role": "attachment",
+  "title": "Boulder City Council Agenda Packet \u2014 December 3, 2026",
+  "url": "https://bouldercolorado.primegov.com/Public/CompiledDocument?meetingTemplateId=1088&compileOutputType=1",
+  "ocr": false,
+  "sha1": "eb6d6d7f1516a18d279caebb97e622213c15c59c",
+  "sha256": "f9313bfd7bbb98c5c30410f2f9e37bf350bb4ce15938c6c8f737833c12daa06f",
+  "meetingSlug": "2026-12-03-council",
+  "date": "2026-12-03",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Regular Meeting \u2014 December 3, 2026",
+  "pages": 774
+ }
+]

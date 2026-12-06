@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "minutes",
+    "title": "Town Meeting minutes \u2014 June 20, 2026",
+    "url": "https://brooklinevt.com/wp-content/uploads/2026/06/Special-Town-Meeting-Minutes-June-20-2026.pdf",
+    "pages": 11,
+    "ocr": false,
+    "sha1": "f853ffc60be99c9c62298c4fd473eb2edb9c33dc",
+    "sha256": "ca44f2bc2cc0de026b7b957c5d4634ce45b6bf749085f91ea25cd86440d29604",
+    "meetingSlug": "2026-06-20-town-meeting",
+    "date": "2026-06-20",
+    "season": 2026,
+    "bodyName": "Town Meeting",
+    "episodeTitle": "Town Meeting \u2014 June 20, 2026"
+  },
+  {
+    "id": 2,
+    "role": "minutes",
+    "title": "Town Meeting minutes \u2014 March 2, 2026",
+    "url": "https://brooklinevt.com/wp-content/uploads/2026/03/Brookline-Annual-Town-Minutes-3-2-2026.pdf",
+    "pages": 7,
+    "ocr": false,
+    "sha1": "079e7db88c4f4f909532ed6b51bb3b194ad2f974",
+    "sha256": "f942161ee867d8b97e16f65023a486e113eb37e2830328d28a12892752719be9",
+    "meetingSlug": "2026-03-02-town-meeting",
+    "date": "2026-03-02",
+    "season": 2026,
+    "bodyName": "Town Meeting",
+    "episodeTitle": "Town Meeting \u2014 March 2, 2026"
+  }
+]

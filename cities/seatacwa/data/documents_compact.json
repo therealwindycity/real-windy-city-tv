@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "minutes",
+    "title": "SeaTac City Council Regular Meeting Minutes — January 13, 2026",
+    "url": "https://public.destinyhosted.com/seatadocs/2026/RCM/20260127_575/6826_20260113_RCMMinutes.pdf",
+    "ocr": false,
+    "sha1": "229bb6824d8af4e407c0e79a395022db7e7ee23a",
+    "sha256": "a1ef117a306214c1a04b4a711567399a791704198ae270d866a1e9aa53b901ba",
+    "meetingSlug": "2026-01-13-city-council",
+    "date": "2026-01-13",
+    "season": 2026,
+    "bodyName": "City Council",
+    "episodeTitle": "City Council Regular Meeting Minutes — January 13, 2026",
+    "pages": 6
+  },
+  {
+    "id": 2,
+    "role": "attachment",
+    "title": "SeaTac City Council Study Session Packet — August 11, 2026",
+    "url": "https://public.destinyhosted.com/seatadocs/2026/CCSTUDY/20260811_594/593_20260811_CSSPacket_withBates.pdf",
+    "ocr": false,
+    "sha1": "5e515e829a95b18be6aacbb4b2d0accd1cc1e8ee",
+    "sha256": "37101d05ac8bd86a13f02dd126c2bd8f05f3e4273873b3ddff54ca2882bb0521",
+    "meetingSlug": "2026-08-11-city-council",
+    "date": "2026-08-11",
+    "season": 2026,
+    "bodyName": "City Council",
+    "episodeTitle": "City Council Study Session Packet — August 11, 2026",
+    "pages": 65
+  },
+  {
+    "id": 3,
+    "role": "attachment",
+    "title": "SeaTac City Council Council Retreat Packet — September 19, 2026",
+    "url": "https://public.destinyhosted.com/seatadocs/2026/CCSTUDY/20260919_615/614_20260919_Retreat_withBates.pdf",
+    "ocr": false,
+    "sha1": "dc7f2ae9e969b6348bc0a321265e8011342e9794",
+    "sha256": "2a4ff8443d461d85259ced3cf7cfe1092339299b150b74b8ffd5d85392407c5c",
+    "meetingSlug": "2026-09-19-city-council",
+    "date": "2026-09-19",
+    "season": 2026,
+    "bodyName": "City Council",
+    "episodeTitle": "City Council Council Retreat Packet — September 19, 2026",
+    "pages": 112
+  },
+  {
+    "id": 4,
+    "role": "attachment",
+    "title": "SeaTac City Council Regular Meeting Packet — August 11, 2026",
+    "url": "https://public.destinyhosted.com/seatadocs/2026/RCM/20260811_595/594_20260811_RCMPacket_withBates.pdf",
+    "ocr": false,
+    "sha1": "9b644165bf21948be909654fe6417875325729a6",
+    "sha256": "45014264ac561e96fbf63a1b99b30edaf30638d07c853bbb3a29eba196d3894d",
+    "meetingSlug": "2026-08-11-city-council",
+    "date": "2026-08-11",
+    "season": 2026,
+    "bodyName": "City Council",
+    "episodeTitle": "City Council Regular Meeting Packet — August 11, 2026",
+    "pages": 296
+  }
+]

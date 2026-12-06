@@ -1,1 +1,47 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "minutes",
+  "title": "City Council meeting minutes \u2014 January 13, 2026",
+  "url": "https://www.utah.gov/pmn/files/1383567.pdf",
+  "ocr": false,
+  "sha1": "413ddb35cead20b9be5ed3011fe0344ad2741f80",
+  "sha256": "8a2386a1964d0b27644df8568c283ee840df493973165172fdcb20ede8950efc",
+  "meetingSlug": "2026-01-13-city-council",
+  "date": "2026-01-13",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council \u2014 January 13, 2026",
+  "pages": 9
+ },
+ {
+  "id": 2,
+  "role": "minutes",
+  "title": "City Council meeting minutes \u2014 July 14, 2026",
+  "url": "https://www.utah.gov/pmn/files/1467259.pdf",
+  "ocr": false,
+  "sha1": "24964b001aa0ec8e1aeaba31a34a0fdbeca850c0",
+  "sha256": "cc7cdf34b116304533f4825e7483769c4055b7d4aae711dc2d5930834c705d3a",
+  "meetingSlug": "2026-07-14-city-council",
+  "date": "2026-07-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council \u2014 July 14, 2026",
+  "pages": 11
+ },
+ {
+  "id": 3,
+  "role": "minutes",
+  "title": "City Council meeting minutes \u2014 December 9, 2025",
+  "url": "https://www.utah.gov/pmn/files/1376891.pdf",
+  "ocr": false,
+  "sha1": "3ca2ac24d58fe5e7a88563675058a5ec37adfa10",
+  "sha256": "013acc1c92828eec50b4a24c075f66e9a4cdc6e1c783e2c25fa2fdac85a105b7",
+  "meetingSlug": "2025-12-09-city-council",
+  "date": "2025-12-09",
+  "season": 2025,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council \u2014 December 9, 2025",
+  "pages": 20
+ }
+]

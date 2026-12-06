@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "CC, Regular Meeting Agenda 2026_11_23",
+  "url": "https://toppenishwa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6354,plainText=false)",
+  "ocr": false,
+  "sha1": "023c08a340f53ba00b2eed34fdfa8aa3985963ea",
+  "sha256": "b5490a443bcb5be65ec32cb7c45173774a00384c50f2781812739795af005911",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council — November 23, 2026",
+  "pages": 2
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "November 18, 2026 Planning Commission",
+  "url": "https://toppenishwa.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5350,plainText=false)",
+  "ocr": false,
+  "sha1": "92842e5d11ab7bbe19e9a4258c17f0eaffe4457a",
+  "sha256": "614280e1c39982b24cd7434cccfb093a0aa11dca2196e33b58e15dcf5b7d8a4f",
+  "meetingSlug": "2026-11-18-planning-commission",
+  "date": "2026-11-18",
+  "season": 2026,
+  "bodyName": "Planning Commission",
+  "episodeTitle": "Planning Commission — November 18, 2026",
+  "pages": 1
+ }
+]
