@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "City Council meeting agenda \u2014 March 11, 2025",
+  "url": "https://www.seminole-oklahoma.net/_files/ugd/268ac3_8b5f5d6bc238495ba7d78c494c9c8b5a.pdf",
+  "pages": 7,
+  "ocr": false,
+  "sha1": "871bd280bf6a4bb1d21b47122f4a8f7a7b5c4d10",
+  "sha256": "21d9bc7a79dab3e069ffcdf133ad93f1523113d927cb792fae8c90818094d069",
+  "meetingSlug": "2025-03-11-city-council",
+  "date": "2025-03-11",
+  "season": 2025,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council \u2014 March 11, 2025"
+ }
+]
