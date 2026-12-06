@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "Selectboard meeting agenda \u2014 Apr 14, 2025",
+  "url": "https://putneyvt.gov/Documents/Government/Boards%20And%20Committees/Planning%20Commission/2025/Agenda/04.14.25%20PC%20HNA%20VCRD%20Collaboration%20Meeting%20Agenda.pdf",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "4d685ccb75c458308e337e34d8c2434ac5b837d5",
+  "sha256": "5a1a12f3d23261fc6b4b60d34982c489572d3bbe7ba9c9e03036e6bd9454fae2",
+  "meetingSlug": "2025-04-14-selectboard",
+  "date": "2025-04-14",
+  "season": 2025,
+  "bodyName": "Selectboard",
+  "episodeTitle": "Selectboard \u2014 Apr 14, 2025"
+ }
+]
