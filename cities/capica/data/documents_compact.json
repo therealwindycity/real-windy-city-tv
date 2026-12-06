@@ -1,1 +1,17 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "Art & Cultural Commission meeting agenda \u2014 March 10, 2026",
+  "url": "https://cityofcapitola.org/AgendaCenter/ViewFile/Agenda/_03102026-1",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "8c824ab6721881cf7de8bbea20c682666efeb9a1",
+  "sha256": "ef5f713566a53cab2b94bc9bfd2c31d682d6c0bd577d30b5a497bb5015c1f045",
+  "meetingSlug": "2026-03-10-art-cultural-commission",
+  "date": "2026-03-10",
+  "season": 2026,
+  "bodyName": "Art & Cultural Commission",
+  "episodeTitle": "Art &amp; Cultural Commission meeting"
+ }
+]

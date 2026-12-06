@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "minutes",
+  "title": "Castle Rock Town Council Minutes \u2014 December 16, 2025",
+  "url": "https://legistar2.granicus.com/castlerock-co/meetings/2025/12/4419_M_Town_Council_25-12-16_Meeting_Minutes.pdf",
+  "ocr": false,
+  "sha1": "a1dbcebfaa29e82a4d8a336ffbb5b83ec4793330",
+  "sha256": "5c3ab8dd42a967efca6955e0d76c0da86ab6b1f9f9796ee56b33839733ba7336",
+  "meetingSlug": "2025-12-16-council",
+  "date": "2025-12-16",
+  "season": 2025,
+  "bodyName": "Town Council",
+  "episodeTitle": "Castle Rock Town Council \u2014 December 16, 2025"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Castle Rock Town Council Agenda \u2014 December 16, 2025",
+  "url": "https://legistar2.granicus.com/castlerock-co/meetings/2025/12/4419_A_Town_Council_25-12-16_Agenda.pdf",
+  "ocr": false,
+  "sha1": "56d4cf38e513f871db6d638b2bad097e614458ec",
+  "sha256": "065fa2c3e9b0f7980ef1b6fa2516aff2eea70c46c6a598f8976d121ef82d82e3",
+  "meetingSlug": "2025-12-16-council",
+  "date": "2025-12-16",
+  "season": 2025,
+  "bodyName": "Town Council",
+  "episodeTitle": "Castle Rock Town Council \u2014 December 16, 2025"
+ }
+]

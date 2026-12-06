@@ -1,1 +1,32 @@
-[]
+[
+ {
+  "id": 1,
+  "role": "agenda",
+  "title": "Parks & Recreation meeting agenda \u2014 May 15, 2018",
+  "url": "https://murfreesborotn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=32,plainText=false)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "d90e392378e24ae42bac56805c10516d75e69fe7",
+  "sha256": "474a773abecb313f609cad6bd72d05c9129e25e0385ba8b4aacce0990e332fbf",
+  "meetingSlug": "2018-05-15-parks-recreation",
+  "date": "2018-05-15",
+  "season": 2018,
+  "bodyName": "Parks & Recreation",
+  "episodeTitle": "Admin Training 1"
+ },
+ {
+  "bodyName": "Parks & Recreation",
+  "date": "2018-05-15",
+  "episodeTitle": "Admin Training 1",
+  "id": 2,
+  "meetingSlug": "2018-05-15-parks-recreation",
+  "ocr": false,
+  "pages": 14,
+  "role": "attachment",
+  "season": 2018,
+  "sha1": "eec0652b483415879814ff929a2ac5d6ce3da119",
+  "sha256": "33b8bc07581faa1dde93d49f25bfbe5f7cb93c9aeb500b4a48e6a55b049b1f87",
+  "title": "Packet 05/15/18",
+  "url": "https://murfreesborotn.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=33,plainText=false)"
+ }
+]
