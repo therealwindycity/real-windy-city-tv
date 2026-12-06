@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "agenda",
+    "title": "Oklahoma City, OK City Council agenda — November 24, 2026",
+    "url": "https://okc.primegov.com/Public/CompiledDocument?meetingTemplateId=68530&compileOutputType=1",
+    "ocr": false,
+    "sha1": "77a6e1a5168ce0f62ec60e411a2742826303e0e5",
+    "sha256": "f367bfb1f51840a25244a5c6f60cd695a019de071f357124c651a36c03529e92",
+    "meetingSlug": "2026-11-24-city-council",
+    "date": "2026-11-24",
+    "season": 2026,
+    "bodyName": "City Council",
+    "episodeTitle": "Oklahoma City, OK City Council agenda — November 24, 2026",
+    "pages": 21
+  },
+  {
+    "id": 2,
+    "role": "minutes",
+    "title": "Oklahoma City, OK City Council minutes — November 24, 2026",
+    "url": "https://okc.primegov.com/Public/CompiledDocument?meetingTemplateId=68531&compileOutputType=1",
+    "ocr": false,
+    "sha1": "17de79ea9abb4e5c6f952698797cd482b01a9720",
+    "sha256": "9c11886760c54e77e2a7e228d20082b1753ebe793641639ba57abe21ce29e08c",
+    "meetingSlug": "2026-11-24-city-council-2",
+    "date": "2026-11-24",
+    "season": 2026,
+    "bodyName": "City Council",
+    "episodeTitle": "Oklahoma City, OK City Council minutes — November 24, 2026",
+    "pages": 37
+  }
+]
