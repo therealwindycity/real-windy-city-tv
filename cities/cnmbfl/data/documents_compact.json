@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "agenda",
+    "title": "North Miami Beach Public Utilities Commission agenda — June 8, 2022",
+    "url": "https://northmiamibeachfl.gov/AgendaCenter/ViewFile/Agenda/_06082022-374",
+    "ocr": false,
+    "sha1": "85223c5bba30b781e9a9291fe8f3f217afd16680",
+    "sha256": "8bcfaf4ca44ab11dbf44ca225d01f18e5a7d158da28543947a34493dc9367444",
+    "meetingSlug": "2022-06-08-commission",
+    "date": "2022-06-08",
+    "season": 2022,
+    "bodyName": "Public Utilities Commission",
+    "episodeTitle": "Public Utilities Commission — June 8, 2022",
+    "pages": 67
+  },
+  {
+    "id": 2,
+    "role": "agenda",
+    "title": "North Miami Beach Public Utilities Commission agenda — February 9, 2022",
+    "url": "https://northmiamibeachfl.gov/AgendaCenter/ViewFile/Agenda/_02092022-373",
+    "ocr": false,
+    "sha1": "b201d687fb960197116153aa7d7674b544d12b4d",
+    "sha256": "a8fc56cafd329e030d93702f292b82c35495d661a3350aaeded9af846917950d",
+    "meetingSlug": "2022-02-09-commission",
+    "date": "2022-02-09",
+    "season": 2022,
+    "bodyName": "Public Utilities Commission",
+    "episodeTitle": "Public Utilities Commission — February 9, 2022",
+    "pages": 57
+  },
+  {
+    "id": 3,
+    "role": "agenda",
+    "title": "North Miami Beach Public Utilities Commission agenda — January 12, 2022",
+    "url": "https://northmiamibeachfl.gov/AgendaCenter/ViewFile/Agenda/_01122022-372",
+    "ocr": false,
+    "sha1": "dfc63c87bf3cdbe37c59f56c632bab65f69f9c50",
+    "sha256": "ce72a0e983f1c4ea9b122df67c939d001e68bf4f4ed145af8af77d04a9caa595",
+    "meetingSlug": "2022-01-12-commission",
+    "date": "2022-01-12",
+    "season": 2022,
+    "bodyName": "Public Utilities Commission",
+    "episodeTitle": "Public Utilities Commission — January 12, 2022",
+    "pages": 49
+  }
+]
