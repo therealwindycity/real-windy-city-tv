@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "agenda",
+    "title": "Lewiston Bailey Public Library Board of Trustees agenda — November 9, 2026",
+    "url": "https://www.cityoflewiston.org/AgendaCenter/ViewFile/Agenda/_11092026-370",
+    "ocr": false,
+    "sha1": "24cb87b6a062576816c44229dd1dc460949531b6",
+    "sha256": "2345670e91db264fed378075a7540702540f953380e67a3e4c9b6d6b69adc7c1",
+    "meetingSlug": "2026-11-09-council",
+    "date": "2026-11-09",
+    "season": 2026,
+    "bodyName": "Bailey Public Library Board of Trustees",
+    "episodeTitle": "Bailey Public Library Board of Trustees — November 9, 2026",
+    "pages": 1
+  }
+]

@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "agenda",
+    "title": "Keene City Council agenda — December 3, 2026",
+    "url": "https://keenenh.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6827,plainText=false)",
+    "ocr": false,
+    "sha1": "a9350581d409acd6d2da7d5828a9025d10b51d49",
+    "sha256": "4a2f08b2f4a5fe256d3e8699d723b8a74f67a06cab3c4612e3c274d015ec9944",
+    "meetingSlug": "2026-12-03-council",
+    "date": "2026-12-03",
+    "season": 2026,
+    "bodyName": "City Council",
+    "episodeTitle": "City Council Meeting — December 3, 2026",
+    "pages": 2
+  }
+]

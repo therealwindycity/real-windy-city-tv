@@ -1,1 +1,30 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "agenda",
+    "title": "Lancaster 06-09-20 City Council/Successor Agency/Financing/Power/Housing/ California Choice Energy Authority Regular Meeting Agenda agenda — June 9, 2020",
+    "url": "https://lancaster.granicus.com/AgendaViewer.php?view_id=2&clip_id=1872",
+    "ocr": false,
+    "sha1": "9568009d62906bd2def351bace4a7b51f301371b",
+    "sha256": "3e4fcdafbc9f2ccd143a42248ee20af65ce6b0307fefd3084c990611a5f92d03",
+    "meetingSlug": "2020-06-09-council",
+    "date": "2020-06-09",
+    "season": 2020,
+    "bodyName": "06-09-20 City Council/Successor Agency/Financing/Power/Housing/ California Choice Energy Authority Regular Meeting Agenda",
+    "episodeTitle": "06-09-20 City Council/Successor Agency/Financing/Power/Housing/ California Choice Energy Authority Regular Meeting Agenda — June 9, 2020"
+  },
+  {
+    "id": 2,
+    "role": "agenda",
+    "title": "Lancaster 06-09-20 City Council/Successor Agency/Financing/Power/Housing/ California Choice Energy Authority Regular Meeting Agenda agenda — June 9, 2020",
+    "url": "https://lancaster.granicus.com/AgendaViewer.php?view_id=4&clip_id=1872",
+    "ocr": false,
+    "sha1": "c90e1cacadc66708a284c851e3a5da7749f296e5",
+    "sha256": "bb86a1c07ef38fc031a5185ff73f6f806b5af82cdc986e0d2090ecfd1e2b6c07",
+    "meetingSlug": "2020-06-09-council-3",
+    "date": "2020-06-09",
+    "season": 2020,
+    "bodyName": "06-09-20 City Council/Successor Agency/Financing/Power/Housing/ California Choice Energy Authority Regular Meeting Agenda",
+    "episodeTitle": "06-09-20 City Council/Successor Agency/Financing/Power/Housing/ California Choice Energy Authority Regular Meeting Agenda — June 9, 2020"
+  }
+]
