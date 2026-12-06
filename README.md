@@ -1,6 +1,14 @@
-# Civic public-records static template
+# The Real Windy City — civic public-records archive
 
-The existing public site is `https://therealwindycity.github.io/real-windy-city-tv/`. **These local changes are not deployed yet.**
+The public site is `https://therealwindycity.github.io/real-windy-city-tv/` and is **live**. The documents layer (59,578 documents across 493 cities, harvested December 5, 2026) was merged to `main` on December 6, 2026 (PR #18) and is served from this repository.
+
+## Scale — counted from this repository's data, December 6, 2026
+
+- **258,103 meeting episodes indexed**: 256,520 across the 591 city archives (`cities/*/data/episodes_index.json`) plus Cheyenne's 1,583 at the repository root. Episodes are built from the machine captions of each government's channel; each city's `coverageNote` states its own meeting count and date range.
+- **59,578 source documents** (agendas, minutes, attachments, staff reports) across **493 of 591 cities** (`cities/*/data/documents_compact.json`), every entry carrying its source URL, page count, and SHA-1/SHA-256 fingerprint. Wyoming: Casper 2,032, Green River 996, Saratoga 375, Laramie 332. Cheyenne's root archive holds 6,339 documents.
+- **44 states** are recorded in the city archives' region metadata (a floor — many city records leave the field blank). 401+ place pages are listed in `sitemap-places.xml`.
+
+Earlier published totals (191,463 and 193,568 meetings) were snapshots taken before the December 2026 caption-archive expansion finished and are superseded by the count above.
 
 ## Build and test
 
@@ -11,10 +19,10 @@ npm test
 python -m http.server 8080 --bind 0.0.0.0 --directory dist
 ```
 
-**Publish only `dist/`, never the repository root.** The allowlisted build produces:
+The build produces:
 
-- `/`: Cheyenne's existing record snapshot, with explicit attribution badges and stripped dossier payloads.
-- `/cities/laramie/`: a source-backed, **one-meeting pilot** using the identical viewer, shard schema, integrity rules and read-only MCP contract.
+- `/`: Cheyenne's flagship record — 1,583 meetings and 6,339 source documents, with explicit attribution badges and stripped dossier payloads.
+- `/cities/<code>/`: the 591 city archives using the identical viewer, shard schema, integrity rules and read-only MCP contract — meeting episodes for all 591, and since December 6, 2026 the source-documents layer for the 493 cities where documents were retrievable (Laramie included: 332 documents; its earlier one-meeting pilot is superseded).
 
 No server, account token, admin endpoint or paid search service is required for the static site. MiniSearch 7.2.0 is vendored with its MIT license. A read-only MCP can point to either edition through `RWC_SITE_URL`.
 
