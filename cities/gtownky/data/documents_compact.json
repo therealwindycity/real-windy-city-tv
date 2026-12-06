@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "agenda",
+    "title": "Georgetown City Council agenda — December 26, 2024",
+    "url": "https://georgetown.granicus.com/AgendaViewer.php?view_id=2&clip_id=580",
+    "ocr": false,
+    "sha1": "6c024985c6d043eaacd80dfb36256b7bdc812e70",
+    "sha256": "e929b5a17bbccf026c2b6b3e2a9fd54baa6caf91e7d9907a263abea74bcd83d0",
+    "meetingSlug": "2024-12-26-council",
+    "date": "2024-12-26",
+    "season": 2024,
+    "bodyName": "City Council",
+    "episodeTitle": "City Council — December 26, 2024",
+    "pages": 1
+  },
+  {
+    "id": 2,
+    "role": "agenda",
+    "title": "Georgetown City Council agenda — May 4, 2023",
+    "url": "https://georgetown.granicus.com/AgendaViewer.php?view_id=2&clip_id=522",
+    "ocr": false,
+    "sha1": "61ea0d2badea9d97aae10e9dba42a219c2db9fe5",
+    "sha256": "1db7b1a48e7de5ed4b4c397e13bafa60ab212227d2c5e8cc21fb60fac5c54ffb",
+    "meetingSlug": "2023-05-04-council",
+    "date": "2023-05-04",
+    "season": 2023,
+    "bodyName": "City Council",
+    "episodeTitle": "City Council — May 4, 2023",
+    "pages": 1
+  },
+  {
+    "id": 3,
+    "role": "agenda",
+    "title": "Georgetown City Council agenda — May 4, 2023",
+    "url": "https://georgetown.granicus.com/AgendaViewer.php?view_id=2&clip_id=524",
+    "ocr": false,
+    "sha1": "61ea0d2badea9d97aae10e9dba42a219c2db9fe5",
+    "sha256": "1db7b1a48e7de5ed4b4c397e13bafa60ab212227d2c5e8cc21fb60fac5c54ffb",
+    "meetingSlug": "2023-05-04-council",
+    "date": "2023-05-04",
+    "season": 2023,
+    "bodyName": "City Council",
+    "episodeTitle": "City Council — May 4, 2023",
+    "pages": 1
+  }
+]
