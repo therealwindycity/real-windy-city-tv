@@ -1,1 +1,62 @@
-[]
+[
+  {
+    "id": 1,
+    "role": "minutes",
+    "title": "Bedford Town Council Minutes — September 23, 2026",
+    "url": "https://www.bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_09232026-3007",
+    "ocr": false,
+    "sha1": "d3e7fc647176fe9ce0defa55768b581594724dd2",
+    "sha256": "edb4b2cea13ad8259363bf16b5a1d29ac4dfe81a48803cf86e3e6ca1514a937f",
+    "meetingSlug": "2026-09-23-town-council",
+    "date": "2026-09-23",
+    "season": 2026,
+    "bodyName": "Town Council",
+    "episodeTitle": "Town Council Meeting — September 23, 2026",
+    "pages": 12
+  },
+  {
+    "id": 2,
+    "role": "minutes",
+    "title": "Bedford Town Council Minutes — June 24, 2026",
+    "url": "https://www.bedfordnh.gov/AgendaCenter/ViewFile/Minutes/_06242026-2974",
+    "ocr": false,
+    "sha1": "69cd8f9e2da0808133758cd8abc30424b620a48e",
+    "sha256": "69ca623c41563af67778b2411df208b80d3556c38ee689eceef2f1b3fd03a9b7",
+    "meetingSlug": "2026-06-24-town-council",
+    "date": "2026-06-24",
+    "season": 2026,
+    "bodyName": "Town Council",
+    "episodeTitle": "Town Council Meeting — June 24, 2026",
+    "pages": 7
+  },
+  {
+    "id": 3,
+    "role": "agenda",
+    "title": "Bedford Town Council Agenda — June 10, 2026",
+    "url": "https://www.bedfordnh.gov/AgendaCenter/ViewFile/Agenda/_06102026-2968",
+    "ocr": false,
+    "sha1": "5e9ce80d8df0c9b7e1052e1cbade0d19b88d5c09",
+    "sha256": "05339db5bf6cdad2ff41ea24ad0603be454dad36b71d9618591e070326148f5b",
+    "meetingSlug": "2026-06-10-town-council",
+    "date": "2026-06-10",
+    "season": 2026,
+    "bodyName": "Town Council",
+    "episodeTitle": "Town Council Meeting — June 10, 2026",
+    "pages": 1
+  },
+  {
+    "id": 4,
+    "role": "agenda",
+    "title": "Bedford Town Council Agenda — August 12, 2026",
+    "url": "https://www.bedfordnh.gov/AgendaCenter/ViewFile/ArchivedAgenda/_08122026-3155",
+    "ocr": false,
+    "sha1": "6bd6857d11dc2e82cacd5cd6c5fed90a05d63177",
+    "sha256": "f2ed26b10996dfba247cb1cfb2fff5dbf52e0e1fa67a3444e64575fd2dcc62e6",
+    "meetingSlug": "2026-08-12-town-council",
+    "date": "2026-08-12",
+    "season": 2026,
+    "bodyName": "Town Council",
+    "episodeTitle": "Town Council Meeting — August 12, 2026",
+    "pages": 1
+  }
+]
