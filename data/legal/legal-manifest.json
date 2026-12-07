@@ -1,6 +1,6 @@
 {
  "layer": "legal",
- "built": "2026-12-06",
+ "built": "2026-12-07",
  "records": 55,
  "withText": 8,
  "jurisdictions": {
@@ -44,7 +44,7 @@
   "legal-000.json"
  ],
  "sources": [
-  "legal-seed-cheyenne.json (Cheyenne seed, v0.2)",
+  "legal-seed-cheyenne.json (Cheyenne seed, v0.4)",
   "legal-text-cheyenne-cmc.md / legal-text-cheyenne-udc-posted2022.md (acquired text)",
   "state-stack.json (Wyoming state stack)",
   "municipal-codes.json (municipal code source registry)"

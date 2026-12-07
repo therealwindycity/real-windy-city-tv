@@ -250,10 +250,10 @@
   "level": "municipal_udc",
   "title": "Definitions / measurement standards (amended by the Item 8 and Item 10 ordinances)",
   "status": "VERIFIED-USED",
-  "textStatus": "TEXT-ACQUIRED (POSTED-2022 UDC — STALE)",
+  "textStatus": "TEXT-ACQUIRED (POSTED-2022 FILING; NARROW CHECKS RE-VERIFIED IN POSTED JULY 9, 2026 COMPILATION)",
   "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/19/departments/planningdevelopment/udc/udc-article1-generalprovisions.pdf",
-  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
-  "useNote": "POSTED TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-udc-posted2022.md): §1.4.3 'Defined Terms' — the UDC glossary; its operative introduction is filed, the full glossary is held at the source PDF. No 'Data Center' defined term exists in posted §1.4.3 (the use description is in §1.4.4), and no numeric dBA noise table was found in the posted Articles 1, 4, or 5 — Charles's spec anchor for a numeric table in §1.4.3 remains unverified against any code text; the verified point stands: the data-center noise standard in the posted code is 'discernable at the property line' with no numeric limit. || PRIOR NOTE: Carries the power-generation definitions used by §5.7.14 (including the emergency-generator carve-out). Charles's spec anchor — a missing '>35 dBA / >55 dBC' numeric noise table in §1.4.3 — remains CANDIDATE-SPEC, not verified against code text; the dossier's verified point is narrower: §5.7.1 itself contains no numeric noise limit.",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city posts article PDFs plus a full compilation whose cover reads 'Last Amended July 9, 2026' (amendment log through Ord. 4680, June 22, 2026); the UDC page's own text still says 'Amended through April 1, 2022,' which its files contradict.",
+  "useNote": "RE-VERIFIED Dec 7, 2026 (narrow checks only, UDC page grab): in the current posted Article 1 (July 9, 2026 export), the §1.4.3 glossary span still contains NO 'Data Center' defined term and no 'dBA' or 'decibel' text. Other glossary entries HAVE been amended since 2022 and the full glossary was not re-filed; the record's currency claim is limited to the checks stated. || POSTED TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-udc-posted2022.md): §1.4.3 'Defined Terms' — the UDC glossary; its operative introduction is filed, the full glossary is held at the source PDF. No 'Data Center' defined term exists in posted §1.4.3 (the use description is in §1.4.4), and no numeric dBA noise table was found in the posted Articles 1, 4, or 5 — Charles's spec anchor for a numeric table in §1.4.3 remains unverified against any code text; the verified point stands: the data-center noise standard in the posted code is 'discernable at the property line' with no numeric limit. || PRIOR NOTE: Carries the power-generation definitions used by §5.7.14 (including the emergency-generator carve-out). Charles's spec anchor — a missing '>35 dBA / >55 dBC' numeric noise table in §1.4.3 — remains CANDIDATE-SPEC, not verified against code text; the dossier's verified point is narrower: §5.7.1 itself contains no numeric noise limit.",
   "usedIn": [
    "dossier-psc-dec07.md Items 8 and 10"
   ],
@@ -268,10 +268,10 @@
   "level": "municipal_udc",
   "title": "Use classifications (Industrial fallback for data centers exceeding the §5.7.1 noise standard, §1.4.4.g; generator provisions §1.4.4.f)",
   "status": "VERIFIED-USED",
-  "textStatus": "TEXT-ACQUIRED (POSTED-2022 UDC — STALE)",
+  "textStatus": "TEXT-ACQUIRED (POSTED-2022 FILING; RE-VERIFIED IDENTICAL IN POSTED JULY 9, 2026 COMPILATION)",
   "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/19/departments/planningdevelopment/udc/udc-article1-generalprovisions.pdf",
-  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
-  "useNote": "POSTED TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-udc-posted2022.md): §1.4.4 'Descriptions of Uses of Land and Buildings' — introduction and the Data Center use description filed verbatim. In the POSTED-2022 lettering the Data Center description sits in subsection f (Industrial Use Category), and the 'Industrial' description itself names 'data centers which consistently produce noise discernable at the property line.' The dossier's '§1.4.4.g' cite tracks the 2026 packet's amended lettering — version difference flagged, never blended. || PRIOR NOTE: A data center that cannot meet §5.7.1's 'no discernable noise' standard is treated as Industrial under §1.4.4.g.",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city posts article PDFs plus a full compilation whose cover reads 'Last Amended July 9, 2026' (amendment log through Ord. 4680, June 22, 2026); the UDC page's own text still says 'Amended through April 1, 2022,' which its files contradict.",
+  "useNote": "RE-VERIFIED Dec 7, 2026 (UDC page grab, ~/workspace/ecosystem-expansion/udc-page-grab/): the §1.4.4 introduction, the Data Center use description, and the Industrial description filed in the companion file are IDENTICAL in the posted July 9, 2026 full compilation and the July 9, 2026 Article 1 export; the Industrial category remains subsection f. Ord. 4680 (June 22, 2026) amended §1.4.4 per the Appendix K log, but not the passages filed here. || POSTED TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-udc-posted2022.md): §1.4.4 'Descriptions of Uses of Land and Buildings' — introduction and the Data Center use description filed verbatim. In the POSTED-2022 lettering the Data Center description sits in subsection f (Industrial Use Category), and the 'Industrial' description itself names 'data centers which consistently produce noise discernable at the property line.' The dossier's '§1.4.4.g' cite tracks the 2026 packet's amended lettering — version difference flagged, never blended. || PRIOR NOTE: A data center that cannot meet §5.7.1's 'no discernable noise' standard is treated as Industrial under §1.4.4.g.",
   "usedIn": [
    "dossier-psc-dec07.md Items 8 and 10"
   ],
@@ -286,10 +286,10 @@
   "level": "municipal_udc",
   "title": "Capacity demonstrations (electricity and natural-gas capacity for data centers, via §5.7.1)",
   "status": "VERIFIED-USED",
-  "textStatus": "TEXT-ACQUIRED (POSTED-2022 UDC — STALE)",
+  "textStatus": "TEXT-ACQUIRED (POSTED-2022 FILING; RE-VERIFIED IDENTICAL IN POSTED JULY 9, 2026 COMPILATION)",
   "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/6/departments/planningdevelopment/udc/udc-article4-subdivisionregulations.pdf",
-  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
-  "useNote": "POSTED TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-udc-posted2022.md): §4.5.4 'Utilities' — full text filed. It is the general plat-approval standard: approval of any plat is contingent on a demonstration of adequate utility systems, with a utility-company ability-to-serve statement as one factor. || PRIOR NOTE: Referenced by §5.7.1 for the utility-capacity showing a data-center applicant must make.",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city posts article PDFs plus a full compilation whose cover reads 'Last Amended July 9, 2026' (amendment log through Ord. 4680, June 22, 2026); the UDC page's own text still says 'Amended through April 1, 2022,' which its files contradict.",
+  "useNote": "RE-VERIFIED Dec 7, 2026 (UDC page grab): the full §4.5.4 text filed in the companion file is IDENTICAL in the posted July 9, 2026 full compilation and the current Article 4 export. || POSTED TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-udc-posted2022.md): §4.5.4 'Utilities' — full text filed. It is the general plat-approval standard: approval of any plat is contingent on a demonstration of adequate utility systems, with a utility-company ability-to-serve statement as one factor. || PRIOR NOTE: Referenced by §5.7.1 for the utility-capacity showing a data-center applicant must make.",
   "usedIn": [
    "dossier-psc-dec07.md Item 8"
   ],
