@@ -1,0 +1,796 @@
+[
+ {
+  "id": "casper-municipal-code",
+  "citation": "Casper Municipal Code (Code of Ordinances)",
+  "jurisdiction": "City of Casper, WY",
+  "jurisdictionId": "casper",
+  "level": "municipal_code",
+  "title": "Code of Ordinances of the City of Casper, Wyoming (Municode Library)",
+  "status": "SOURCE-REGISTERED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://library.municode.com/WY/Casper/codes/Code_of_Ordinances?showChanges",
+  "sourceUrlStatus": "Official portal verified as the 'Municipal Code' link on casperwy.gov (homepage fetched HTTP 200, 2026-12-06); portal itself returns HTTP 403 to automated fetch (Cloudflare bot gate).",
+  "useNote": "Registered for the Wyoming legal layer; Casper is the platform's second-largest Wyoming documents city (2,032 documents)."
+ },
+ {
+  "id": "chy-municipal-code",
+  "citation": "Cheyenne Municipal Code (Code of Ordinances)",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_code",
+  "title": "Code of Ordinances of the City of Cheyenne, Wyoming (Municode Library)",
+  "status": "SOURCE-REGISTERED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://library.municode.com/wy/cheyenne/codes/code_of_ordinances",
+  "sourceUrlStatus": "Official portal verified as the 'City Code' link on cheyennecity.org (fetched live 2026-12-06); portal itself returns HTTP 403 to automated fetch (Cloudflare bot gate). Resolves the publisher GAP in legal-seed-cheyenne.json.",
+  "useNote": "Authoritative source for all CMC citations in the Cheyenne seed (e.g., CMC §§ 2.04.140, 2.04.150, 13.32.060) and the codified UDC.",
+  "usedIn": [
+   "legal-seed-cheyenne.json (GAP resolution)"
+  ]
+ },
+ {
+  "id": "chy-res-4970",
+  "citation": "Cheyenne Resolution 4970",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_resolution",
+  "title": "Write-off procedure (cited with W.S. § 16-4-502)",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": null,
+  "sourceUrlStatus": "GAP — resolution text not yet in the layer.",
+  "useNote": "See ws-16-4-502.",
+  "usedIn": [
+   "dossier-finance-dec08.md (write-off context item)"
+  ]
+ },
+ {
+  "id": "chy-res-6315",
+  "citation": "Cheyenne Resolution No. 6315",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_resolution",
+  "title": "General Fund balance policy (minimum unrestricted balance)",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": null,
+  "sourceUrlStatus": "GAP — resolution text not yet in the layer; acquisition via Granicus packet search.",
+  "useNote": "The Item 20 $10M stormwater transfer must be consistent with this policy and must not reduce the unrestricted General Fund balance below its minimum. Both fund-balance figures are absent from the packet (GAP in the dossier).",
+  "usedIn": [
+   "dossier-finance-dec08.md Item 20"
+  ]
+ },
+ {
+  "id": "cmc-1.24.010",
+  "citation": "CMC § 1.24.010",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_code",
+  "title": "Violations—Penalties (Chapter 1.24, General Penalty)",
+  "status": "VERIFIED-USED",
+  "textStatus": "TEXT-ACQUIRED",
+  "sourceUrl": "https://library.municode.com/wy/cheyenne/codes/code_of_ordinances?nodeId=TIT1GEPR_CH1.24GEPE_1.24.010VIEN",
+  "sourceUrlStatus": "ACQUIRED Dec 6, 2026 via live-browser session on Municode (official publisher; Municode refuses non-browser fetches). Codified through Ordinance 4681, passed June 22, 2026; Supp. No. 74; online version Dec 1, 2026.",
+  "currency": "Codified through Ordinance 4681, passed June 22, 2026; Supp. No. 74; online version Dec 1, 2026",
+  "useNote": "TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-cmc.md): the section EXISTS and is now read — moved from CANDIDATE-SPEC to VERIFIED-USED. The spec's characterization is confirmed verbatim: violation is a misdemeanor punishable by a fine of not more than $750.00 and costs, or imprisonment not to exceed six months, or both; each day a violation continues is a separate offense. Subsection B: designated nuisances may be summarily abated by the police department. (2001 In-house code § 1-10.)",
+  "usedIn": [
+   "Charles's pasted 14-clip locator spec only — NOT found in the pilot dossiers"
+  ],
+  "text": "A. Whenever in this code, or in any ordinance, or rule or regulation or order promulgated by any officer or agency of the city under authority vested in them by law or ordinance, any act is prohibited or is declared to be unlawful, or the doing of any act is required, or the failure to do any act is declared to be unlawful, and no specific penalty is provided therefore, the violation of any such provision of this code, or any such ordinance, rule or regulation shall constitute a misdemeanor punishable by a fine of not more than seven hundred fifty dollars ($750.00) and costs, or by imprisonment for a period not to exceed six months, or both, in the discretion of the court. Each day a violation continues will constitute a separate offense.\n\nB. In the event that any violation is designated as a nuisance under the provisions of this code, such nuisance may be summarily abated by the police department.\n\n(2001 In-house code § 1-10)",
+  "filingNotes": "**Filing note (Dec 6, 2026):** §1.24.010 exists and is now read; the spec's \"$750 / 6-month penalty\" characterization is confirmed verbatim. Record moved from CANDIDATE-SPEC to VERIFIED-USED in the seed."
+ },
+ {
+  "id": "cmc-13.32.060",
+  "citation": "CMC § 13.32.060",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_code",
+  "title": "Stormwater runoff management system account; created",
+  "status": "VERIFIED-USED",
+  "textStatus": "TEXT-ACQUIRED",
+  "sourceUrl": "https://library.municode.com/wy/cheyenne/codes/code_of_ordinances?nodeId=TIT13PUSE_CH13.32STRUMASY_13.32.060STRUMASYACCR",
+  "sourceUrlStatus": "ACQUIRED Dec 6, 2026 via live-browser session on Municode (official publisher; Municode refuses non-browser fetches). Codified through Ordinance 4681, passed June 22, 2026; Supp. No. 74; online version Dec 1, 2026.",
+  "currency": "Codified through Ordinance 4681, passed June 22, 2026; Supp. No. 74; online version Dec 1, 2026",
+  "useNote": "FULL TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-cmc.md). Subsection A: funds in the account 'shall not revert to any other city account or the general fund and may not be transferred for any other purpose.' Subsection B: funds usable only for operation/administration of the stormwater system upon appropriation, incl. Chapter 13.28 Clean Water Act compliance expenses. Enacted by Ord. No. 4602, § 1, 12-9-24. Item 20's $10M transfer must be read against subsection A — flagged in dossier-finance-dec08.md Item 20 as a question for the record, not a legal conclusion.",
+  "usedIn": [
+   "dossier-finance-dec08.md Item 20"
+  ],
+  "text": "A. The stormwater runoff management system account is created. The account shall consist of all revenues from the user fees imposed in accordance with this chapter, any monies directed to the account by the governing body and all monies collected from any federal grants and other contributions, grants, gifts, bequests and donations to the account. The city treasurer shall credit annually to the account interest on funds in the account and is authorized and directed to receive and credit to the account any grant, donation or bequest that is made to the city for the support of the stormwater runoff management system. Funds in the account shall not revert to any other city account or the general fund and may not be transferred for any other purpose. Accounting and reporting procedures shall be consistent with state law and annually reported to the governing body by the manager or the director of the department designated under Section 13.32.030(A) of this chapter.\n\nB. Funds in the stormwater runoff management system account shall only be used to pay for the costs associated with the operation or administration the stormwater runoff management system and upon appropriation by the governing body, including any expenses incurred by the office and any other department of the city related to the operation or administration of the system. Any expense incurred under Chapter 13.28 of city code to ensure compliance under the Clean Water Act, 33 U.S.C. § 1251 et seq., may also be paid using funds in the account.\n\n(Ord. No. 4602, § 1, 12-9-24)"
+ },
+ {
+  "id": "cmc-2.04.140",
+  "citation": "CMC § 2.04.140",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_code",
+  "title": "Rules of order—Modifications—Suspension of rules (Robert's Rules of Order Newly Revised, 10th Edition, Perseus Publishing, governs the governing body and its committees)",
+  "status": "VERIFIED-USED",
+  "textStatus": "TEXT-ACQUIRED",
+  "sourceUrl": "https://library.municode.com/wy/cheyenne/codes/code_of_ordinances?nodeId=TIT2ADPE_CH2.04MACO_2.04.140RUORODUSRU",
+  "sourceUrlStatus": "ACQUIRED Dec 6, 2026 via live-browser session on Municode (official publisher; Municode refuses non-browser fetches). Codified through Ordinance 4681, passed June 22, 2026; Supp. No. 74; online version Dec 1, 2026.",
+  "currency": "Codified through Ordinance 4681, passed June 22, 2026; Supp. No. 74; online version Dec 1, 2026",
+  "useNote": "CURRENT TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-cmc.md) and confirms the dossier's reading: subsection A today adopts the RONR 10th Edition published by Perseus Publishing; subsection C's three-fourths suspension lock is carried in the section itself and cites Wyo. Stat. Section 15-1-115(c) and Section 15-1-105. PSC Dec 7 Item 13 amends subsection A only (10th -> 12th edition). The RONR-edition question is answered at the code level; what the 12th edition changes substantively remains the ask-the-City-Attorney question.",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 13",
+   "Nov 23, 2026 meeting record (Charles's 14 speeches ran under this section)"
+  ],
+  "text": "A. Except as controlled by Wyoming Statute, or modified by ordinance duly enacted by the governing body, the 10th Edition of Robert's Rules of Order, newly revised, published by Perseus Publishing, shall govern the proceedings and deliberations of the governing body and its committees.\n\nB. A motion to reconsider may be made by any member of city council who voted with the prevailing side. A motion to reconsider may be made at the same meeting at which the matter to be reconsidered was acted upon. Except in cases where legislation has been vetoed, a motion to reconsider may be made at the next meeting of the governing body at which official business is or may be conducted. The motion to reconsider requires a second, which may be made by any member of the city council. The motion to reconsider is debatable. The governing body may amend the legislation being reconsidered. Passage of a motion to reconsider requires a simple majority vote.\n\nC. Any motion to suspend the rules of order governing proceedings of the governing body shall be made pursuant to Wyo. Stat. Section 15-1-115(c) and Section 15-1-105 and requires an affirmative three-fourths vote of the qualified members of the governing body.\n\n(2001 In-house code § 2-18)"
+ },
+ {
+  "id": "cmc-2.04.150",
+  "citation": "CMC § 2.04.150",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_code",
+  "title": "Legislation—Ordinances, resolutions and style",
+  "status": "VERIFIED-USED",
+  "textStatus": "TEXT-ACQUIRED",
+  "sourceUrl": "https://library.municode.com/wy/cheyenne/codes/code_of_ordinances?nodeId=TIT2ADPE_CH2.04MACO_2.04.150LERDREST",
+  "sourceUrlStatus": "ACQUIRED Dec 6, 2026 via live-browser session on Municode (official publisher; Municode refuses non-browser fetches). Codified through Ordinance 4681, passed June 22, 2026; Supp. No. 74; online version Dec 1, 2026.",
+  "currency": "Codified through Ordinance 4681, passed June 22, 2026; Supp. No. 74; online version Dec 1, 2026",
+  "useNote": "TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-cmc.md). DISCREPANCY FLAGGED: the section's actual text concerns legislation — ordinances, resolutions, and their style — and contains NO fund-transfer language. The seed's earlier record (from the Item 20 packet) described it as cited authority for inter-fund transfers; what the Item 20 resolution relies on in this section is an open question, not resolved by the acquired text. The section does define a resolution as 'an expression of administrative policy which typically deals with matters of a temporary or special nature.'",
+  "usedIn": [
+   "dossier-finance-dec08.md Item 20"
+  ],
+  "text": "The governing body is authorized to pass ordinances and resolutions. An ordinance is a legislative act prescribing general, uniform and permanent rules of conduct or government, to continue in force until the ordinance is repealed. A resolution is an expression of administrative policy which typically deals with matters of a temporary or special nature.\n\nEvery proposed ordinance and resolution to be considered by the governing body shall be introduced by a member of city council.\n\nA. The style of an ordinance shall be: \" ... BE IT ORDAINED BY THE GOVERNING BODY OF THE CITY OF CHEYENNE ...\".\n\nB. The style of a resolution shall be: \" ... BE IT RESOLVED BY THE GOVERNING BODY OF THE CITY OF CHEYENNE ...\".\n\n(2001 In-house code § 2-19)",
+  "filingNotes": "**Filing note (Dec 6, 2026):** the acquired text of §2.04.150 concerns legislation — ordinances, resolutions, and their style. It contains no fund-transfer language. The Dec 8 Finance packet's Item 20 resolution cites §2.04.150 (per the seed's earlier record); what in this section the resolution relies on is an open question flagged in the seed record, not resolved here."
+ },
+ {
+  "id": "cmc-2.04.160",
+  "citation": "CMC § 2.04.160",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_code",
+  "title": "Readings; committee reports; amendments; contract approval",
+  "status": "VERIFIED-USED",
+  "textStatus": "TEXT-ACQUIRED",
+  "sourceUrl": "https://library.municode.com/wy/cheyenne/codes/code_of_ordinances?nodeId=TIT2ADPE_CH2.04MACO_2.04.150LERDREST",
+  "sourceUrlStatus": "ACQUIRED Dec 6, 2026 via live-browser session on Municode (official publisher; Municode refuses non-browser fetches). Codified through Ordinance 4681, passed June 22, 2026; Supp. No. 74; online version Dec 1, 2026.",
+  "currency": "Codified through Ordinance 4681, passed June 22, 2026; Supp. No. 74; online version Dec 1, 2026",
+  "useNote": "TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-cmc.md): the section EXISTS and is now read — moved from CANDIDATE-SPEC to VERIFIED-USED. The spec's 'bid ceiling ($75k)' characterization is CORRECTED: §2.04.160 is the readings/committee-referral/amendments section; the $75,000 figures are subsection D contract-approval thresholds (contracts generating revenue over $75,000 require governing-body approval before mayoral execution; professional-services contracts of $75,000 or less are excepted from that requirement). Subsection A: ordinances read on three different days per Wyo. Stat. Section 15-1-115, at least ten days between introduction and final passage; tail of subsection A completed verbatim from the Dec 6, 2026 browser re-capture. Subsection E sets the code's contract-modification approval thresholds ($50,000 cumulative / 20% cap): a modification increasing the original contract price by less than $50,000 requires no further governing-body approval, cumulative modifications exceeding $50,000 require approval, and no unapproved modification may increase the total original contract price by more than 20% — E acquired in full in the Dec 6, 2026 re-capture (substance recorded in legal-text-cheyenne-cmc.md; verbatim transcription of E's tail into that file pending delivery of the re-capture text).",
+  "usedIn": [
+   "Charles's pasted 14-clip locator spec only — NOT found in the pilot dossiers"
+  ],
+  "text": "A. Pursuant to Wyo. Stat. Section 15-1-115, every ordinance shall be publicly read on three different days. Public reading may be by title only. At least ten (10) days shall elapse between the introduction and final passage of every ordinance. For an emergency ordinance, the requirements of this section may be suspended by the affirmative vote of three-fourths of the qualified members of the governing body. No franchise may be granted by emergency ordinance. A member of the governing body may request any ordinance be read in full.\n\nB. An ordinance, resolution, approval of a bid for public improvements, contracts or other matters brought before the governing body shall be referred to a city council standing committee prior to final action.\n\nC. An ordinance, resolution, approval of a bid for public improvements, or other matters may be amended by the governing body in whole or in part only after the item has been referred to a standing committee.\n\nD. Contracts requiring governing body approval prior to execution by the mayor are as follows:\n1. Public improvements in excess of the amount proscribed by state statutes;\n2. Purchase of new motor vehicles;\n3. Franchise agreements;\n4. Those which generate revenue for the city in excess of seventy-five thousand dollars ($75,000.00);\n5. For the sale or trade of city property as specified in state statute;\n6. Except that contracts for professional services for seventy-five thousand dollars ($75,000.00) or less shall not require governing body approval prior to execution by the mayor;\n\nE. Notwithstanding the requirements imposed under subsection (D) of this section, any contract previously approved by the governing body shall not require further governing body approval for the contract to be later modified to effectuate a project completion date extension or for a modification that increases the original contract price by less than fifty [tail acquired in the Dec 6, 2026 re-capture; its substance is recorded in the re-capture note below — verbatim transcription of the tail into this file is pending delivery of the re-capture text]",
+  "filingNotes": "**Filing note (Dec 6, 2026):** §2.04.160 exists and is now read. It is not a standalone \"bid ceiling\" section (the seed's CANDIDATE-SPEC characterization, corrected): the $75,000 figures sit in subsection D as contract-approval thresholds (revenue-generating contracts over $75,000 require governing-body approval before mayoral execution; professional-services contracts of $75,000 or less are excepted).\n**Re-capture note (Dec 6, 2026):** a follow-up live-browser re-capture of the Municode page (version Dec 1, 2026, current) obtained the complete tails of subsections A and E. Subsection A's tail is filed verbatim above; that gap is closed. Subsection E's tail, as reported from the re-capture, is the contract-modification provision: a modification that increases the original contract price by less than $50,000 requires no further governing-body approval, subject to two conditions — (1) cumulative modifications exceeding $50,000 require governing-body approval, and (2) no unapproved modification may increase the total original contract price by more than 20 percent. The preceding sentence records the re-capture's reported substance, NOT a verbatim transcription; E's exact wording is to be dropped into the blockquote above when the re-capture text reaches this file."
+ },
+ {
+  "id": "fed-lcri-40cfr141",
+  "citation": "40 CFR Part 141, Subpart I — Lead and Copper Rule, as revised by the Lead and Copper Rule Improvements (LCRI)",
+  "jurisdiction": "United States (EPA)",
+  "jurisdictionId": "federal",
+  "level": "federal_regulation",
+  "title": "Lead and copper in drinking water — action level, service-line inventory, and replacement requirements",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://www.ecfr.gov/current/title-40/chapter-I/subchapter-D/part-141",
+  "sourceUrlStatus": "eCFR (official, continuously updated) for Part 141 text; EPA LCRI program page for rule history. Both to be confirmed at acquisition.",
+  "useNote": "The federal anchors under the verified BOPU figures: action level 15 ppb (dropping to 10 ppb under LCRI); Sep 2025 sampling 30 homes, 3 over 15 ppb, 90th percentile exactly 15 ppb, highest 110 ppb resampled at 4 ppb; replacement plan due Nov 1, 2027; full replacement due Dec 31, 2037; inventory figures sourced from EPA SDWIS 2026 Q2/Q3 (28,255 inventoried, 82 confirmed lead, 28,173 unknown). Section-level pin cites (e.g. the action-level and inventory sections of Part 141) are deliberately NOT asserted here — they are an acquisition-stage extraction from the eCFR text.",
+  "usedIn": [
+   "dossier-leads-dec14.md §3 (the BOPU lead record)",
+   "~/workspace/your_files/lead-inventory-checked-vs-found-2026-11-23.md"
+  ]
+ },
+ {
+  "id": "green-river-municipal-code",
+  "citation": "Green River Municipal Code (Code of Ordinances)",
+  "jurisdiction": "City of Green River, WY",
+  "jurisdictionId": "green-river",
+  "level": "municipal_code",
+  "title": "Code of Ordinances of the City of Green River, Wyoming (Municode Library)",
+  "status": "SOURCE-REGISTERED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://library.municode.com/wy/green_river/codes/code_of_ordinances",
+  "sourceUrlStatus": "Official portal verified as the 'Municipal Code' link on grwyo.org (homepage fetched HTTP 200, 2026-12-06). Portal host is Cloudflare bot-gated (verified on the Casper/Cheyenne portals).",
+  "useNote": "Registered for the Wyoming legal layer; Green River holds 996 documents in the platform."
+ },
+ {
+  "id": "laramie-municipal-code",
+  "citation": "Laramie Municipal Code (Municipal Code of Laramie, Wyoming)",
+  "jurisdiction": "City of Laramie, WY",
+  "jurisdictionId": "laramie",
+  "level": "municipal_code",
+  "title": "Municipal Code of Laramie, Wyoming (Municode Library)",
+  "status": "SOURCE-REGISTERED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "http://library.municode.com/index.aspx?clientID=15042&stateID=50&statename=Wyoming",
+  "sourceUrlStatus": "Official portal verified via the city's own chain: cityoflaramie.org FAQ QID=97 (HTTP 200) states ordinances are 'maintained online with Municode' and links to the city Ordinances page (HTTP 200), which publishes this legacy Municode URL verbatim. Portal host is Cloudflare bot-gated (verified on the Casper/Cheyenne portals).",
+  "useNote": "Registered for the Wyoming legal layer. Laramie's Unified Development Code is distributed via the city website's planning department page per the same FAQ; the codified municipal code is the Municode portal registered here."
+ },
+ {
+  "id": "saratoga-town-code",
+  "citation": "Saratoga Town Code",
+  "jurisdiction": "Town of Saratoga, WY",
+  "jurisdictionId": "saratoga",
+  "level": "municipal_code",
+  "title": "Saratoga Town Code (General Code eCode360)",
+  "status": "SOURCE-REGISTERED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://ecode360.com/SA5011",
+  "sourceUrlStatus": "Official portal verified as the 'Saratoga Municipal Code' link on the town's Ordinances and Resolutions page (townofsaratoga.org, fetched HTTP 200, 2026-12-06); portal verified live the same day (page title 'Table of Contents - Town of Saratoga, WY'); scripted fetch returns HTTP 403 (bot protection) and the TOC tree is JS-rendered.",
+  "useNote": "Registered for the Wyoming legal layer. Codification originally compiled/published by Book Publishing Company (Ch. 1.01, Ord. 490, 1987); current online host is General Code's eCode360."
+ },
+ {
+  "id": "udc-1.1.8",
+  "citation": "UDC § 1.1.8",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_udc",
+  "title": "Public Records; Confidentiality Agreements Prohibited — created by the Item 8 ordinance",
+  "status": "VERIFIED-USED",
+  "textStatus": "NOT-IN-POSTED-2022-UDC",
+  "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/19/departments/planningdevelopment/udc/udc-article1-generalprovisions.pdf",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
+  "useNote": "POSTED-CODE CHECK Dec 6, 2026: §1.1.8 does not exist in the posted UDC — posted Article 1, §1.1 runs 1.1.1–1.1.7 only. The Item 8 ordinance CREATES it, consistent with the dossier. Operative text is the packet (meta_id 152223). || PRIOR NOTE: All development-review records are public records under the Wyoming Public Records Act (W.S. §§ 16-4-201–205); any city agreement purporting to exempt records beyond the Act is void; carve-out preserved for BOPU's separate records authority. Internal tension flagged in the dossier: §5.7.1.j.4 exempts two data-center submittals 'under section 1.1.8' in the same ordinance.",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 8"
+  ]
+ },
+ {
+  "id": "udc-1.1.9",
+  "citation": "UDC § 1.1.9",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_udc",
+  "title": "Development Agreements — created by the Item 8 ordinance",
+  "status": "VERIFIED-USED",
+  "textStatus": "NOT-IN-POSTED-2022-UDC",
+  "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/19/departments/planningdevelopment/udc/udc-article1-generalprovisions.pdf",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
+  "useNote": "POSTED-CODE CHECK Dec 6, 2026: §1.1.9 does not exist in the posted UDC (posted §1.1 ends at 1.1.7). The Item 8 ordinance CREATES it, consistent with the dossier. Operative text is the packet (meta_id 152223). || PRIOR NOTE: Development agreements may not exempt a development from the Code or waive the City's police power; contrary provisions void.",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 8"
+  ]
+ },
+ {
+  "id": "udc-1.4.3",
+  "citation": "UDC § 1.4.3",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_udc",
+  "title": "Definitions / measurement standards (amended by the Item 8 and Item 10 ordinances)",
+  "status": "VERIFIED-USED",
+  "textStatus": "TEXT-ACQUIRED (POSTED-2022 UDC — STALE)",
+  "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/19/departments/planningdevelopment/udc/udc-article1-generalprovisions.pdf",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
+  "useNote": "POSTED TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-udc-posted2022.md): §1.4.3 'Defined Terms' — the UDC glossary; its operative introduction is filed, the full glossary is held at the source PDF. No 'Data Center' defined term exists in posted §1.4.3 (the use description is in §1.4.4), and no numeric dBA noise table was found in the posted Articles 1, 4, or 5 — Charles's spec anchor for a numeric table in §1.4.3 remains unverified against any code text; the verified point stands: the data-center noise standard in the posted code is 'discernable at the property line' with no numeric limit. || PRIOR NOTE: Carries the power-generation definitions used by §5.7.14 (including the emergency-generator carve-out). Charles's spec anchor — a missing '>35 dBA / >55 dBC' numeric noise table in §1.4.3 — remains CANDIDATE-SPEC, not verified against code text; the dossier's verified point is narrower: §5.7.1 itself contains no numeric noise limit.",
+  "usedIn": [
+   "dossier-psc-dec07.md Items 8 and 10"
+  ],
+  "text": "**1.4.3 Defined Terms**\n\nAll words and phrases shall have their ordinary and customary meanings unless the context of the word or phrase indicates otherwise. The following terms shall have the meaning given below, unless the context of the use of the term clearly indicates otherwise based on the Purposes, Intent, Design Objective or other guidance associated with its use in a particular section.",
+  "filingNotes": "Section head and operative introduction, verbatim from the posted PDF:\n**Scope note:** §1.4.3 is the UDC's full alphabetical glossary (several hundred defined terms, Article 1 pp. 1-17 through 1-23 of the posted PDF). The glossary is held at the source PDF above; this file stores the section's operative introduction and the checks below rather than re-typing the entire glossary.\n**Checks run against the posted §1.4.3 (Dec 6, 2026):**\n- No \"Data Center\" defined term appears in §1.4.3 — the data-center use description lives in §1.4.4 (below). (The Dec 7 packet's §5.7.1 carries its own standards; Charles's spec anchor of a numeric \">35 dBA / >55 dBC\" noise table in §1.4.3 remains **not found** in the posted text — the posted UDC contains no numeric dBA standard for data centers anywhere in Articles 1, 4, or 5 as searched.)"
+ },
+ {
+  "id": "udc-1.4.4",
+  "citation": "UDC § 1.4.4",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_udc",
+  "title": "Use classifications (Industrial fallback for data centers exceeding the §5.7.1 noise standard, §1.4.4.g; generator provisions §1.4.4.f)",
+  "status": "VERIFIED-USED",
+  "textStatus": "TEXT-ACQUIRED (POSTED-2022 UDC — STALE)",
+  "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/19/departments/planningdevelopment/udc/udc-article1-generalprovisions.pdf",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
+  "useNote": "POSTED TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-udc-posted2022.md): §1.4.4 'Descriptions of Uses of Land and Buildings' — introduction and the Data Center use description filed verbatim. In the POSTED-2022 lettering the Data Center description sits in subsection f (Industrial Use Category), and the 'Industrial' description itself names 'data centers which consistently produce noise discernable at the property line.' The dossier's '§1.4.4.g' cite tracks the 2026 packet's amended lettering — version difference flagged, never blended. || PRIOR NOTE: A data center that cannot meet §5.7.1's 'no discernable noise' standard is treated as Industrial under §1.4.4.g.",
+  "usedIn": [
+   "dossier-psc-dec07.md Items 8 and 10"
+  ],
+  "text": "**1.4.4 Descriptions of Uses of Land and Buildings**\n\nThis section contains general descriptions associated with the uses of land and buildings. It is organized according to categories of uses and specific types of uses within each category. These categories and types correspond to the Use Table in Article 5, Zoning Regulations. Where a use appears to meet two or more descriptions or where a use is not described, the Director shall make a determination. If a use meets all of the characteristics of a use category and use type, or is so similar to a described use type as to create no anticipated differential impact, the Director may interpret that the described use includes the additional use. In making this determination, the Director shall compare: (a) the intensity and scale of the use relative to the site; (b) the typical site and building designs associated with the use; (c) the functional or operational characteristics and the potential impacts of the use on adjacent property; and (d) the potential contribution of the use to the overall character of the district or districts in which the comparable use is allowed. All other uses which cannot be interpreted in this manner are different from the described uses, are not anticipated by these regulations, and may only be allowed by a zoning text amendment.\n**Data Center.** A use consisting of buildings or structures specifically designed or modified to house networked computers and data and transaction processing equipment and related infrastructure support equipment, including power and cooling equipment. A data center may be used to provide data and transaction processing services, outsource information technology services and/or computer equipment colocation services. A data center may also include buildings or structures that support the operation of the data center including retrofit buildings, warehousing for logistics, independent network buildings, buildings for support staff, and emergency generators. A Data Center shall not include activities which consistently produce noise discernable at the property line. Should a Data Center produce noise discernable at the property line, it shall be classified as an Industrial use.",
+  "filingNotes": "Introduction, verbatim from the posted PDF:\nThe Data Center use description — under subsection **f. (Industrial Use Category)** in the posted-2022 lettering — verbatim from the posted PDF:\nAnd the \"Industrial\" use description in the same subsection includes, verbatim: \"Examples include food-processing involving animals (large-scale), metal or chemical manufacturing, and **data centers which consistently produce noise discernable at the property line**.\"\n**Lettering note:** in the posted-2022 UDC the Industrial category is §1.4.4.**f** and Public Service Uses are §1.4.4.g. The PSC dossier's \"§1.4.4.g\" cite for the Industrial fallback tracks the **2026 packet's** amended lettering, not the posted-2022 lettering — a version difference, flagged here so the two are never blended."
+ },
+ {
+  "id": "udc-4.5.4",
+  "citation": "UDC § 4.5.4",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_udc",
+  "title": "Capacity demonstrations (electricity and natural-gas capacity for data centers, via §5.7.1)",
+  "status": "VERIFIED-USED",
+  "textStatus": "TEXT-ACQUIRED (POSTED-2022 UDC — STALE)",
+  "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/6/departments/planningdevelopment/udc/udc-article4-subdivisionregulations.pdf",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
+  "useNote": "POSTED TEXT ACQUIRED Dec 6, 2026 (legal-text-cheyenne-udc-posted2022.md): §4.5.4 'Utilities' — full text filed. It is the general plat-approval standard: approval of any plat is contingent on a demonstration of adequate utility systems, with a utility-company ability-to-serve statement as one factor. || PRIOR NOTE: Referenced by §5.7.1 for the utility-capacity showing a data-center applicant must make.",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 8"
+  ],
+  "text": "**4.5.4 Utilities**\n\nApproval of any plat shall be contingent upon a demonstration of adequate utility systems. One factor which shall be considered is a statement from the appropriate utility company regarding the ability to provide services. All utilities including gas, electric, power, telecommunication, and cable shall be located underground and placed in the public right-of-way or alleys wherever possible. If placing the utilities in such locations is not practical or possible, or would require compromising the planning and community design standards of other sections in this Article, easements shall be provided for utilities. Landscape and utility plans shall be coordinated according to the Streetscape Design, Planning, and Maintenance Guidelines in Appendix G, Section G-4.",
+  "filingNotes": "Full section, verbatim from the posted PDF:\n**Note:** the posted §4.5.4 is the general plat-approval utility-adequacy standard. The Dec 7 packet's §5.7.1 references §4.5.4 for the data-center capacity demonstration (per the PSC dossier); the posted section itself is written for subdivision plats."
+ },
+ {
+  "id": "udc-5.7.1",
+  "citation": "UDC § 5.7.1",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_udc",
+  "title": "Data Centers (specific use standards) — created by the ordinance at PSC Dec 7, 2026 Item 8",
+  "status": "VERIFIED-USED",
+  "textStatus": "NOT-IN-POSTED-2022-UDC",
+  "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/20/departments/planningdevelopment/udc/udc-article5-zoningregulations.pdf",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
+  "useNote": "POSTED-CODE CHECK Dec 6, 2026: in the city's posted UDC (through Apr 1, 2022) §5.7.1 is '[Reserved]' — the section does not exist in the posted code. Tomorrow's Item 8 ordinance CREATES it, consistent with the dossier. Current text, if enacted, will live in the 2026 amendment ordinance/packet and with Planning staff; the packet text (meta_id 152223) remains the operative source until the city posts an updated UDC. || PRIOR NOTE: Verified from the packet (meta_id 152223): noise standard 'no discernable noise at the property line' with no numeric dBA limit; BOPU approval + closed-loop cooling required, direct evaporative cooling on the potable system prohibited; records clause §5.7.1.i subjecting data-center records to §1.1.8; confidentiality carve-back §5.7.1.j.4 (Fire Protection Engineering Risk Assessment and Interior Fire Protection Mapping exempt from disclosure); NFPA 75/855; grandfathering §5.7.1.m for uses established before Jan 1, 2027.",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 8"
+  ]
+ },
+ {
+  "id": "udc-5.7.14",
+  "citation": "UDC § 5.7.14",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_udc",
+  "title": "Power Generation Facilities — created by PLTA-26-3, PSC Dec 7, 2026 Item 10",
+  "status": "VERIFIED-USED",
+  "textStatus": "NOT-IN-POSTED-2022-UDC",
+  "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/20/departments/planningdevelopment/udc/udc-article5-zoningregulations.pdf",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
+  "useNote": "POSTED-CODE CHECK Dec 6, 2026: §5.7.14 does not exist in the posted UDC (zero occurrences in posted Article 5; the posted §5.7 series runs to §5.7.13). PLTA-26-3 (Item 10) CREATES it, consistent with the dossier. Operative text is the packet (meta_id 152227). || PRIOR NOTE: Verified from the packet (meta_id 152227, 54 pp.): community generation (<0.5 MW) permitted as accessory use in all zone districts, conditional as stand-alone in any district, anti-aggregation clause; full facilities are Industrial — special use in 12 districts, prohibited elsewhere; emergency backup generators carved out entirely; no setback of its own set in text.",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 10"
+  ]
+ },
+ {
+  "id": "udc-5.8.9",
+  "citation": "UDC § 5.8.9",
+  "jurisdiction": "City of Cheyenne, WY",
+  "jurisdictionId": "cheyenne",
+  "level": "municipal_udc",
+  "title": "Temporary Construction Use — created by the Item 8 ordinance",
+  "status": "VERIFIED-USED",
+  "textStatus": "NOT-IN-POSTED-2022-UDC",
+  "sourceUrl": "https://www.cheyennecity.org/files/sharedassets/public/v/20/departments/planningdevelopment/udc/udc-article5-zoningregulations.pdf",
+  "sourceUrlStatus": "The UDC is NOT on Municode. The city's posted article PDFs are amended only through April 1, 2022 (over four years stale).",
+  "useNote": "POSTED-CODE CHECK Dec 6, 2026: §5.8.9 does not exist in the posted UDC (zero occurrences in posted Article 5; §5.8.8 Accessory Buildings is present). The Item 8 ordinance CREATES it, consistent with the dossier. Operative text is the packet (meta_id 152223). || PRIOR NOTE: Standards for all construction sites (right-of-way permit, fire-code storage, screening, dust/stormwater controls); heightened rules for sites ≥5 acres or >100 anticipated trips.",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 8"
+  ]
+ },
+ {
+  "id": "ws-11-44-103",
+  "citation": "W.S. § 11-44-103",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Right to Farm (per Charles's spec)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title11.pdf"
+ },
+ {
+  "id": "ws-11-49-101",
+  "citation": "W.S. § 11-49-101",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Wyoming Food Freedom Act (per Charles's spec)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title11.pdf"
+ },
+ {
+  "id": "ws-15-1-105",
+  "citation": "W.S. § 15-1-105",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Suspension authority referenced by CMC § 2.04.140 (cited with § 15-1-115(c))",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title15.pdf",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 13"
+  ]
+ },
+ {
+  "id": "ws-15-1-112",
+  "citation": "W.S. § 15-1-112(b)(i)(D)",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Conveyance of city property without advertising or bids for economic development, after notice and public hearing",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/Statutes",
+  "sourceUrlStatus": "Wyoming Legislature statutes portal (official publisher). Per-title text is published as title PDFs (Title 15) from the same portal; section-level extraction is an acquisition-stage task.",
+  "useNote": "The authority recited in the LEADS conveyance resolution: appraised value $39,700, consideration $10, parcel 29,848 sq ft (0.685 ac), Dec 14, 2026 hearing. The resolution's recital is verified live from the packet; the statutory text itself is not yet in the layer.",
+  "usedIn": [
+   "dossier-finance-dec08.md Item 21",
+   "dossier-leads-dec14.md"
+  ]
+ },
+ {
+  "id": "ws-15-1-112",
+  "citation": "W.S. § 15-1-112(b)(i)(D)",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Conveyance of city property without advertising or bids for economic development",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title15.pdf",
+  "usedIn": [
+   "dossier-finance-dec08.md Item 21 (LEADS conveyance resolution authority)",
+   "dossier-leads-dec14.md"
+  ]
+ },
+ {
+  "id": "ws-15-1-113",
+  "citation": "W.S. § 15-1-113",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Competitive bidding / no bid splitting (per Charles's spec)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/Statutes",
+  "sourceUrlStatus": "Wyoming Legislature statutes portal (official publisher).",
+  "useNote": "Included on the tasking's named list. Characterization is the spec's; not yet bound to a dossier claim.",
+  "usedIn": [
+   "Charles's pasted 14-clip locator spec; named in the expansion tasking — NOT found in the pilot dossiers"
+  ]
+ },
+ {
+  "id": "ws-15-1-113",
+  "citation": "W.S. § 15-1-113",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Competitive bidding / no bid splitting (per Charles's spec)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title15.pdf"
+ },
+ {
+  "id": "ws-15-1-115c",
+  "citation": "W.S. § 15-1-115(c) (with § 15-1-105)",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Suspension of rules — three-fourths vote (as carried in CMC § 2.04.140.C)",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/Statutes",
+  "sourceUrlStatus": "Wyoming Legislature statutes portal (official publisher).",
+  "useNote": "The PSC Item 13 packet states subsection C's three-fourths suspension lock rests on W.S. §§ 15-1-115(c) and 15-1-105, carried forward unchanged by the RONR edition amendment.",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 13"
+  ]
+ },
+ {
+  "id": "ws-15-1-115c",
+  "citation": "W.S. § 15-1-115(c)",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Suspension of rules — three-fourths vote (as carried in CMC § 2.04.140 packet text)",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title15.pdf",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 13"
+  ]
+ },
+ {
+  "id": "ws-15-1-127",
+  "citation": "W.S. § 15-1-127",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Conflicts of interest (per Charles's spec)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title15.pdf"
+ },
+ {
+  "id": "ws-15-1-402-410",
+  "citation": "W.S. §§ 15-1-402 through 15-1-410",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Annexation — notice, 20-business-day clock, continuous agricultural use (per Charles's spec)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title15.pdf",
+  "usedIn": [
+   "Dec 14, 2026 annexation-compliance hearing (upcoming)"
+  ]
+ },
+ {
+  "id": "ws-15-1-506",
+  "citation": "W.S. § 15-1-506",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Planning commission majority (4/7) (per Charles's spec)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title15.pdf"
+ },
+ {
+  "id": "ws-16-3-114",
+  "citation": "W.S. § 16-3-114(c)(ii)(E)",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Judicial review — substantial evidence (Stuckey v. State standard)",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title16.pdf",
+  "usedIn": [
+   "Nov 28, 2026 time-limit / legal comparison research",
+   "Charles's Promethean memoranda (as presented there, not adjudicated)"
+  ]
+ },
+ {
+  "id": "ws-16-4-103",
+  "citation": "W.S. § 16-4-103",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Open Meetings — meetings open to the public (fiscal-provision distinction noted in research)",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title16.pdf",
+  "usedIn": [
+   "Nov 28, 2026 legal comparison research"
+  ]
+ },
+ {
+  "id": "ws-16-4-108",
+  "citation": "W.S. § 16-4-108(a)",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Open Meetings — cited in public-comment / meeting-procedure research",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title16.pdf",
+  "usedIn": [
+   "Nov 28, 2026 legal comparison research"
+  ]
+ },
+ {
+  "id": "ws-16-4-201-205",
+  "citation": "W.S. §§ 16-4-201 through 16-4-205",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Wyoming Public Records Act",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/Statutes",
+  "sourceUrlStatus": "Wyoming Legislature statutes portal (official publisher).",
+  "useNote": "UDC §1.1.8 declares development-review records public records under this Act and voids agreements exempting records beyond it.",
+  "usedIn": [
+   "dossier-psc-dec07.md Item 8 (as the statutory basis recited in UDC § 1.1.8)"
+  ]
+ },
+ {
+  "id": "ws-16-4-201-205",
+  "citation": "W.S. §§ 16-4-201 through 16-4-205",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Wyoming Public Records Act",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title16.pdf",
+  "usedIn": [
+   "Cheyenne pilot dossier work (records-access claims)"
+  ]
+ },
+ {
+  "id": "ws-16-4-403",
+  "citation": "W.S. § 16-4-403(a)",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Open Meetings — (per Charles's spec: OMA nullity / willful disruption)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title16.pdf"
+ },
+ {
+  "id": "ws-16-4-403a",
+  "citation": "W.S. § 16-4-403(a)",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Wyoming Open Meetings Act (per Charles's spec: OMA nullity / meeting-action provision)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/Statutes",
+  "sourceUrlStatus": "Wyoming Legislature statutes portal (official publisher).",
+  "useNote": "Included on the tasking's named list. Characterization is the spec's; not yet bound to a dossier claim.",
+  "usedIn": [
+   "Charles's pasted 14-clip locator spec; named in the expansion tasking — NOT found in the pilot dossiers"
+  ]
+ },
+ {
+  "id": "ws-16-4-405-406",
+  "citation": "W.S. §§ 16-4-405 and 16-4-406",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Open Meetings — executive sessions / action upon nullity (per Charles's spec grouping)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title16.pdf"
+ },
+ {
+  "id": "ws-16-4-502",
+  "citation": "W.S. § 16-4-502",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Write-off of uncollectible accounts (cited with Cheyenne Resolution 4970)",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/Statutes",
+  "sourceUrlStatus": "Wyoming Legislature statutes portal (official publisher).",
+  "useNote": "$74,695.86 uncollectible: $23,137.73 City accounts + $11,471.63 BOPU sanitation + $40,086.50 unpaid 2022 parking tickets. Debtor schedules are PII and excluded from all public material.",
+  "usedIn": [
+   "dossier-finance-dec08.md (Treasurer's write-off resolution, meta_id 152297 — context item, not on the Dec 8 agenda)"
+  ]
+ },
+ {
+  "id": "ws-16-4-502",
+  "citation": "W.S. § 16-4-502",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Write-off of uncollectible accounts (cited with Cheyenne Resolution 4970)",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title16.pdf",
+  "usedIn": [
+   "dossier-finance-dec08.md (Treasurer write-off context)"
+  ]
+ },
+ {
+  "id": "ws-31-13-101",
+  "citation": "W.S. § 31-13-101",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Abandoned vehicles — definitions / 30-day window argument",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title31.pdf",
+  "usedIn": [
+   "Promethean Gambit defence record (as presented in his memoranda)"
+  ]
+ },
+ {
+  "id": "ws-6-3-204",
+  "citation": "W.S. § 6-3-204(a)",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute",
+  "title": "Littering (the charged offense in State v. Charles Diaz-Miller, CT2025-6049)",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title06.pdf",
+  "usedIn": [
+   "Promethean Gambit defence record (arguments as presented in his memoranda, not adjudicated findings)"
+  ]
+ },
+ {
+  "id": "ws-title-06",
+  "citation": "W.S. Title 6",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute_title",
+  "title": "Crimes and Offenses",
+  "status": "PLATFORM",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title06.pdf"
+ },
+ {
+  "id": "ws-title-09",
+  "citation": "W.S. Title 9",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute_title",
+  "title": "Administration of the Government",
+  "status": "PLATFORM",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title09.pdf",
+  "useNote": "State administration; ch. 12 covers economic development (the state layer behind entities such as Cheyenne LEADS)."
+ },
+ {
+  "id": "ws-title-11",
+  "citation": "W.S. Title 11",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute_title",
+  "title": "Agriculture, Livestock and Other Animals",
+  "status": "PLATFORM",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title11.pdf",
+  "useNote": "Right to Farm and Food Freedom provisions live here (urban-farm agenda items)."
+ },
+ {
+  "id": "ws-title-15",
+  "citation": "W.S. Title 15",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute_title",
+  "title": "Cities and Towns",
+  "status": "PLATFORM",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title15.pdf",
+  "useNote": "The core municipal-governance title: organization, powers, property, bidding, annexation, planning, utilities, urban renewal."
+ },
+ {
+  "id": "ws-title-16",
+  "citation": "W.S. Title 16",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute_title",
+  "title": "City, County, State and Local Powers",
+  "status": "PLATFORM",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title16.pdf",
+  "useNote": "Houses the Administrative Procedure Act (ch. 3), Public Records Act and Open Meetings Act (ch. 4)."
+ },
+ {
+  "id": "ws-title-18",
+  "citation": "W.S. Title 18",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute_title",
+  "title": "Counties",
+  "status": "PLATFORM",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title18.pdf",
+  "useNote": "County government layer above every municipal jurisdiction in the state."
+ },
+ {
+  "id": "ws-title-31",
+  "citation": "W.S. Title 31",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_statute_title",
+  "title": "Motor Vehicles",
+  "status": "PLATFORM",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/statutescompress/title31.pdf"
+ },
+ {
+  "id": "wyconst-art1",
+  "citation": "Wyo. Const. art. 1, §§ 6, 20, 21",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_constitution",
+  "title": "Declaration of Rights — due process / open courts / petition provisions (per Charles's spec)",
+  "status": "CANDIDATE-SPEC",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/stateconstitution.pdf"
+ },
+ {
+  "id": "wyconst-art13",
+  "citation": "Wyo. Const. art. 13",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_constitution",
+  "title": "Municipal corporations",
+  "status": "PLATFORM",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/stateconstitution.pdf",
+  "useNote": "The constitutional layer directly above every Wyoming municipality in the stack."
+ },
+ {
+  "id": "wyconst-art16-7",
+  "citation": "Wyo. Const. art. 16, § 7",
+  "jurisdiction": "State of Wyoming",
+  "jurisdictionId": "wyoming",
+  "level": "state_constitution",
+  "title": "Fiscal provision cited in meeting-procedure research (noted there as a fiscal, not speech, provision)",
+  "status": "VERIFIED-USED",
+  "textStatus": "NEEDS-TEXT",
+  "sourceUrl": "https://wyoleg.gov/stateconstitution.pdf",
+  "usedIn": [
+   "Nov 28, 2026 legal comparison research"
+  ]
+ }
+]
