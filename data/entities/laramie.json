@@ -1,0 +1,126 @@
+{
+ "jurisdiction": "Laramie",
+ "jurisdictionId": "laramie",
+ "region": "Wyoming",
+ "built": "2026-12-06",
+ "source": "entity-registry-laramie.md",
+ "entities": [
+  {
+   "name": "Laramie Regional Airport Joint Powers Board",
+   "evidenceLabel": "CORPUS-EVIDENCED",
+   "type": "Airport joint powers board (organized under the Wyoming Joint Powers Act, W.S. §16-1-101 et seq., confirmed 1965; five members appointed jointly by the Albany County Commissioners and the Laramie City Council).",
+   "relation": "Operates Laramie Regional Airport (Brees Field); its minutes are formally acknowledged by Council, its members are appointed by joint city/county resolution, and airport operations recur on Council work-session agendas — decisions taken there never appear as standalone Council items.",
+   "evidence": "The corpus's own pilot minutes (2026-02-03 council minutes, item 9.C) record Council acknowledging receipt of the **Laramie Regional Airport Joint Powers Board's regular-meeting minutes of December 17, 2025**, and the same minutes schedule a March 10, 2026 work session on **Airport Operations**. Web check tonight confirms the board's page (bylaws, meeting schedule — second Wednesday, 8:00 a.m., City Hall) on the city site.",
+   "sourcesText": "https://www.cityoflaramie.org/327/Laramie-Regional-Airport-Joint-Powers-Bo",
+   "collectionTargets": "board agendas/minutes (also embedded in council packets as acknowledged minutes), capital/grant documents, press releases.",
+   "sources": [
+    "https://www.cityoflaramie.org/327/Laramie-Regional-Airport-Joint-Powers-Bo"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Laramie Chamber Business Alliance (LCBA)",
+   "evidenceLabel": "CANDIDATE (chamber + economic development, combined)",
+   "type": "Chamber of commerce and economic development organization in one (member-based non-profit; the LCBA/LEDC pairing runs the Laramie Rivers Business Park).",
+   "relation": "The city's principal business-advocacy and job-attraction body; administers grants/loans assistance and a revolving loan fund; its projects (business park, incentives) come before Council.",
+   "evidence": "**No corpus hits** in the 332-document title archive tonight. Web-verified: official site live, mission stated as attracting/retaining primary jobs for the City of Laramie and Albany County.",
+   "sourcesText": "https://laramie.org/",
+   "collectionTargets": "press releases, position statements, project announcements, annual reports. **Public meetings: N/A** (private association).",
+   "sources": [
+    "https://laramie.org/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Laramie Main Street Alliance",
+   "evidenceLabel": "CANDIDATE (downtown / urban renewal)",
+   "type": "Downtown Main Street non-profit (501(c)(3), nationally accredited Main Street program) operating within Laramie's Downtown Development Authority boundaries.",
+   "relation": "The city's contracted downtown economic-development provider: a City of Laramie **Agreement for Economic Development Services** pays LMSA **$65,000/year (July 1, 2026 – June 30, 2028)** for downtown revitalization, business recruitment, and support of the city's Economic Development and Downtown plans, including the Empress Lot Redevelopment Project.",
+   "evidence": "**No corpus hits** in the title archive tonight. Web-verified via the city's own published agreement document (cityoflaramie.org AgendaCenter) and the LMSA site.",
+   "sourcesText": "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Item/23058?fileID=32160 (city agreement) · laramiemainstreet.org (named as the official site in nonprofit directories; not fetched tonight)",
+   "collectionTargets": "board minutes, annual reports, façade-grant awards, press releases; the underlying **Laramie DDA** itself (boundaries referenced in LMSA materials) — its own governing records: **GAP**.",
+   "sources": [
+    "https://www.cityoflaramie.org/AgendaCenter/ViewFile/Item/23058?fileID=32160"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Albany County Tourism Board (Visit Laramie)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Convention & visitors bureau / destination marketing organization (county tourism board, funded by the 4% local lodging tax; board members appointed by city and county).",
+   "relation": "Lodging-tax spending and event grants (Jubilee Days, state tournaments, UW events) drive city service and land-use decisions.",
+   "evidence": "**No corpus hits** tonight. Web-verified: the board publishes its meeting schedule (third Monday monthly), agendas/minutes, and annual report on its site.",
+   "sourcesText": "https://www.visitlaramie.org/about-us/",
+   "collectionTargets": "board agendas/minutes, annual reports, grant/sponsorship awards, press releases.",
+   "sources": [
+    "https://www.visitlaramie.org/about-us/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Albany County School District 1 (ACSD1)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "School district (separately elected board; ~3,857 students per NCES-derived sources).",
+   "relation": "Overlapping tax base and land use; school siting, bonds, and UW-adjacent workforce claims interact with city growth decisions.",
+   "evidence": "**No corpus hits** in the Laramie title archive tonight. Web-supported: ACSD1 appears as a named partner in Ivinson Memorial Hospital press releases (Project SEARCH; Jae Boots program).",
+   "sourcesText": "**GAP** — the district's canonical site/board archive URL was not verified tonight.",
+   "collectionTargets": "board agendas/minutes, bond and facilities documents, press releases.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "University of Wyoming",
+   "evidenceLabel": "CANDIDATE (higher education; boundary case)",
+   "type": "State university (Wyoming's only university) — a state body, registered here as a boundary case because it is Laramie's dominant landholder, employer, and development actor.",
+   "relation": "UW construction, housing, and research-park activity (e.g. Cirrus Sky Technology Park, whose partner page lists LMSA) continuously drives city planning, utility, and annexation decisions.",
+   "evidence": "**No corpus hits** in the title archive tonight. Web-verified as the city's anchor institution (uwyo.edu named in education directories).",
+   "sourcesText": "uwyo.edu (domain from directory sources; not fetched tonight)",
+   "collectionTargets": "Board of Trustees agendas/minutes, capital construction documents, press releases. **Priority: medium** (state-layer overlap — coordinate with the legal/state layer to avoid double collection).",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Laramie County Community College",
+   "evidenceLabel": "Albany County Campus (LCCC ACC) — CANDIDATE",
+   "type": "Community college outreach campus (LCCC's Albany County Campus in Laramie).",
+   "relation": "Workforce training and a recreational-facility usage agreement with the City of Laramie appear in LCCC board contracting reports.",
+   "evidence": "**No corpus hits** tonight. Web-supported via LCCC board documents naming the City of Laramie agreement.",
+   "sourcesText": "**GAP** — ACC-specific page not verified tonight.",
+   "collectionTargets": "LCCC board documents touching Albany County, campus announcements. **Priority: low.**",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Ivinson Memorial Hospital",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Hospital (Albany County's hospital; appears as a line item in Albany County's audited financial statements).",
+   "relation": "Major employer and landholder at 255 N 30th St; its Community Health Needs Assessment sets local health priorities the city is asked to support; it contracts with the county for services under W.S. §§25-10-101 et seq.",
+   "evidence": "**No corpus hits** tonight. Web-verified: official site live with an active press-release stream.",
+   "sourcesText": "https://www.ivinsonhospital.org/",
+   "collectionTargets": "board minutes (if publicly posted), CHNA documents, press releases, expansion filings.",
+   "sources": [
+    "https://www.ivinsonhospital.org/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Laramie Plains Civic Center Joint Powers Board",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Joint powers board (city/county civic center).",
+   "relation": "Operates the Laramie Plains Civic Center; its members are appointed by Council resolution.",
+   "evidence": "**No corpus hits** in the 332-document archive tonight. Web-supported: a 2017 City Council resolution appointing three members to the board appears in the city's published minutes.",
+   "sourcesText": "**GAP** — no canonical board page verified tonight.",
+   "collectionTargets": "board agendas/minutes (likely reachable only via council packet embeds), annual reports.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Albany County (county government)",
+   "evidenceLabel": "CORPUS-EVIDENCED (adjacent jurisdiction, not a satellite)",
+   "type": "County government — a separate jurisdiction, listed here because the corpus crosses the city/county line constantly: the airport board is a joint city/county body, and the tourism board is jointly appointed.",
+   "evidence": "**18 document titles** in the Laramie corpus are joint City Council / Albany County Board of Commissioners work sessions (2022-09-13 through 2024-08-13, agendas and minutes) — the largest cross-entity footprint in the Laramie layer. Fleet registry: Albany County, seat Laramie. - **Collection note:** County commissioners' meetings/documents belong to the **jurisdiction layer**, not the satellite layer; registered here only so the boundary is explicit.",
+   "sources": [],
+   "sourcesGap": true
+  }
+ ]
+}

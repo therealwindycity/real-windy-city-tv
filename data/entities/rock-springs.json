@@ -1,0 +1,163 @@
+{
+ "jurisdiction": "Rock Springs",
+ "jurisdictionId": "rock-springs",
+ "region": "Wyoming",
+ "built": "2026-12-06",
+ "source": "entity-registry-rock-springs.md",
+ "entities": [
+  {
+   "name": "Sweetwater Economic Development Coalition (SEDC)",
+   "evidenceLabel": "CANDIDATE (shared county entity)",
+   "type": "Non-profit economic development coalition (joint effort of the City of Rock Springs, City of Green River, and Sweetwater County under a tri-party MOU; staffed through the Sweetwater County Economic Development Department).",
+   "relation": "Rock Springs' economic-development arm: credited with recruiting KelTec CNC Industries' expansion to Rock Springs (announced July 2022); the City of Rock Springs boards page lists its monthly meetings (2nd Thursday, Sweetwater County Courthouse).",
+   "evidence": "Web-verified: the Green River council MOU documents (2021/2024) name Rock Springs as a funding party; SEDC releases are published on its own site.",
+   "sourcesText": "sweetwateredc.org (from SEDC's published releases) · https://www.rswy.net/government/boards_commission/index.php (city boards page listing SEDC)",
+   "collectionTargets": "board minutes, deal announcements, strategic plans, press releases. **Shared with the Green River registry (same entity, one collection stream).**",
+   "sources": [
+    "https://www.rswy.net/government/boards_commission/index.php"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Rock Springs Chamber of Commerce",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Chamber of commerce.",
+   "relation": "Business advocacy and public positions on city policy; runs the Rock Star Awards and a 640-member business directory spanning both Sweetwater County cities.",
+   "evidence": "Web-verified: chamber site and member directory live (business.rockspringschamber.com).",
+   "sourcesText": "https://business.rockspringschamber.com/map (member directory)",
+   "collectionTargets": "press releases, position statements, event announcements. **Public meetings: N/A** (private association).",
+   "sources": [
+    "https://business.rockspringschamber.com/map"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Rock Springs Main Street / Urban Renewal Agency",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Urban renewal agency combined with a nationally certified Main Street program.",
+   "relation": "The city's downtown redevelopment arm; its monthly reports and the Rock Springs Renewal Fund financial report are standing items in City Council consent agendas (e.g. May 19, 2026 council minutes).",
+   "evidence": "Web-verified: council minutes published by the city (towncloud) carry the URA monthly report and Renewal Fund report; the program's site is DowntownRS.com (named in its board releases).",
+   "sourcesText": "https://towncloud.io/go/rock-springs-wy/agendas/751 (council agenda stream carrying URA reports) · DowntownRS.com (named in URA releases; not fetched tonight)",
+   "collectionTargets": "URA board agendas/minutes, Renewal Fund reports, project announcements, press releases.",
+   "sources": [
+    "https://towncloud.io/go/rock-springs-wy/agendas/751"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Memorial Hospital of Sweetwater County",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Hospital (non-profit, 99-bed regional acute-care facility; governed by a Board of Trustees whose regular-meeting minutes are published).",
+   "relation": "Rock Springs' hospital and a top local employer at 1200 College Drive; its expansions and county funding requests intersect city/county decisions.",
+   "evidence": "Web-verified: hospital listing and published Board of Trustees minutes (Nov 1, 2023 regular meeting) found tonight.",
+   "sourcesText": "https://sweetwatermedicalcenter.com/contact_us/about_the_area/ (hospital site) · Board minutes via the hospital site (cloudinary-hosted PDFs)",
+   "collectionTargets": "board of trustees agendas/minutes, annual reports, press releases, expansion filings.",
+   "sources": [
+    "https://sweetwatermedicalcenter.com/contact_us/about_the_area/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Rock Springs–Sweetwater County Airport Board (Southwest Wyoming Regional Airport)",
+   "evidenceLabel": "CANDIDATE (shared county entity)",
+   "type": "Joint powers airport board (five members: 3 appointed by Sweetwater County, 2 by the City of Rock Springs; Green River holds a liaison seat).",
+   "relation": "Operates Southwest Wyoming Regional Airport (RKS/flyrks.com); its capital program (commercial terminal modernization, multi-million-dollar FAA grants) and board appointments are recurring City Council business.",
+   "evidence": "Web-verified: the airport's own site states the board's joint-powers composition; city council minutes record board appointments (May 19, 2026).",
+   "sourcesText": "https://flyrks.com/about/",
+   "collectionTargets": "board agendas/minutes, capital grant documents, press releases. **Shared with the Green River registry (same entity, one collection stream).**",
+   "sources": [
+    "https://flyrks.com/about/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Green River–Rock Springs–Sweetwater County Joint Powers Water Board (JPWB)",
+   "evidenceLabel": "CANDIDATE (shared county entity)",
+   "type": "Joint powers water utility (five-member board: 2 appointed by Rock Springs, 2 by Green River, 1 by Sweetwater County; independent publicly owned utility).",
+   "relation": "Supplies Rock Springs' treated water from the Green River; operates under EPA Safe Drinking Water Act Administrative Order SDWA-08-2017-0036 (2017 turbidity violations) — the class of satellite record this layer exists to catch.",
+   "evidence": "Web-verified: the board's own site (jpwb.org) states composition, service area, and meeting schedule (alternating Green River / Rock Springs City Council Chambers).",
+   "sourcesText": "https://jpwb.org/",
+   "collectionTargets": "board agendas/minutes, budgets and rate actions, WWDC filings, EPA/state compliance records. **Shared with the Green River registry (same entity, one collection stream).**",
+   "sources": [
+    "https://jpwb.org/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Western Wyoming Community College (WWCC)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Community college (main campus in Rock Springs, 2250 College Dr; district covers Sweetwater County, with a Green River campus).",
+   "relation": "The county's workforce pipeline for trona/energy employers; its Board of Trustees is separately elected; campus capital projects (e.g. the Powerline Technology Facility, in state procurement in 2026) intersect city infrastructure.",
+   "evidence": "Web-supported: WWCC appears in state construction procurement notices and hosts the Joint Travel & Tourism Board's alternating meetings.",
+   "sourcesText": "**GAP** — the college's canonical URL was not verified tonight.",
+   "collectionTargets": "board of trustees agendas/minutes, capital project documents, press releases. **Primary entry for the shared WWCC entity; the Green River registry cross-references this one.**",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Sweetwater County School District 1",
+   "evidenceLabel": "CANDIDATE",
+   "type": "School district (separately elected board; Rock Springs' district).",
+   "relation": "Overlapping tax base and land use; school siting and bonds interact with city growth decisions.",
+   "evidence": "Not web-verified tonight beyond general knowledge that SCSD1 is Rock Springs' district.",
+   "sourcesText": "**GAP** — canonical district site/board archive URL not verified tonight.",
+   "collectionTargets": "board agendas/minutes, bond and facilities documents, press releases.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Rock Springs Housing Authority",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Housing authority.",
+   "relation": "Its bills and claims are approved in City Council consent agendas (\"Rock Springs Housing Authority Bills and Claims,\" May 19, 2026 council minutes) — a satellite body whose financial record currently surfaces only through the council stream.",
+   "evidence": "Web-verified as a functioning body via the city's published council minutes.",
+   "sourcesText": "**GAP** — no canonical housing-authority site/archive verified tonight; records presently reachable via https://towncloud.io/go/rock-springs-wy/agendas/751 (council agenda stream).",
+   "collectionTargets": "board agendas/minutes, HUD plan documents, bills/claims as filed with Council.",
+   "sources": [
+    "https://towncloud.io/go/rock-springs-wy/agendas/751"
+   ],
+   "sourcesGap": true
+  },
+  {
+   "name": "Sweetwater County Joint Travel & Tourism Board",
+   "evidenceLabel": "CANDIDATE (shared county entity)",
+   "type": "Joint travel & tourism board (lodging-tax body; 11 members: 6 appointed by Rock Springs, 2 by Green River, 1 each by the county, Superior, and Wamsutter).",
+   "relation": "Lodging-tax spending and event recruitment drive city service decisions; Rock Springs is the board's largest appointing authority; meetings alternate between the WWCC Rock Springs and Green River campuses.",
+   "evidence": "Web-verified via Sweetwater County's boards page.",
+   "sourcesText": "https://sweetwatercountywy.granicus.com/boards/w/76d764a108856afc/boards/44922 (county boards listing) · tourwyoming.com is the board's published contact domain; canonical site **GAP**.",
+   "collectionTargets": "board agendas/minutes, annual reports, grant/event announcements. **Shared with the Green River registry (same entity, one collection stream).**",
+   "sources": [
+    "https://sweetwatercountywy.granicus.com/boards/w/76d764a108856afc/boards/44922"
+   ],
+   "sourcesGap": true
+  },
+  {
+   "name": "Sweetwater County Solid Waste District #1",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Solid waste district.",
+   "relation": "Countywide landfill/ recycling governance; the Southwest Wyoming Regional Airport director serves as its Vice-Chairman (per his published airport biography) — an interlock worth tracking for the red-team layer.",
+   "evidence": "Web-supported via the airport's official biography page (flyrks.com/about).",
+   "sourcesText": "**GAP** — district site/archive not verified tonight.",
+   "collectionTargets": "board agendas/minutes, budgets, rate actions.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Watch list",
+   "evidenceLabel": "joint powers boards named in council minutes — CANDIDATE",
+   "sourcesText": "https://towncloud.io/go/rock-springs-wy/agendas/751",
+   "sources": [
+    "https://towncloud.io/go/rock-springs-wy/agendas/751"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Sweetwater County (county government)",
+   "evidenceLabel": "CANDIDATE (adjacent jurisdiction, not a satellite)",
+   "type": "County government — a separate jurisdiction; Rock Springs is not the county seat (Green River is), but the county co-appoints the airport, water, and tourism boards and co-funds the SEDC.",
+   "evidence": "Fleet registry: Sweetwater County, seat Green River. - **Collection note:** County commissioners' meetings/documents belong to the **jurisdiction layer**, not the satellite layer; registered here only so the boundary is explicit.",
+   "sources": [],
+   "sourcesGap": true
+  }
+ ]
+}

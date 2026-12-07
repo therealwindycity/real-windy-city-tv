@@ -1,0 +1,128 @@
+{
+ "jurisdiction": "Green River",
+ "jurisdictionId": "green-river",
+ "region": "Wyoming",
+ "built": "2026-12-06",
+ "source": "entity-registry-green-river.md",
+ "entities": [
+  {
+   "name": "Green River Chamber of Commerce",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Chamber of commerce (also the city's visitor-information point).",
+   "relation": "Gives regular updates to City Council (a standing agenda presentation item in the city's own agenda archive); the city lists it as an official area partnership.",
+   "evidence": "Corpus: 0 hits (see header). Web-verified: chamber newsletter and site (grchamber.com, 1155 W Flaming Gorge Way); the Sept 3, 2019 council agenda in the city's AgendaCenter carries a \"Green River Chamber of Commerce Update\" presentation and a Castle Rock Hospital District item (entry 3).",
+   "sourcesText": "https://www.grwyo.org/AgendaCenter/ViewFile/Agenda/_09032019-253 (council agenda naming the chamber) · grchamber.com (named in chamber publications; not fetched tonight)",
+   "collectionTargets": "press releases, position statements, newsletters, event announcements. **Public meetings: N/A** (private association).",
+   "sources": [
+    "https://www.grwyo.org/AgendaCenter/ViewFile/Agenda/_09032019-253"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Green River Urban Renewal / Main Street Agency (URA/Main Street)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Urban renewal agency combined with a nationally accredited Main Street program (established by Resolution R11-53 under the Wyoming Urban Renewal Code, W.S. §§15-9-101–137; board appointed by the Mayor/Council).",
+   "relation": "The city's downtown and riverfront redevelopment arm: author of the **2016 M.E.E.T. in Green River Urban Renewal Plan** for the Central Business District and River Corridor District (adopted by Resolution R16-25); operates under an MOU with the city; its board appointments and updates are standing council business.",
+   "evidence": "Corpus: 0 hits. Web-verified extensively through the city's own AgendaCenter documents (MOU, urban renewal plan, board appointments, council liaison assignments).",
+   "sourcesText": "https://www.grwyo.org/AgendaCenter/ViewFile/Item/3219?fileID=2756 (2016 Urban Renewal Plan agenda item)",
+   "collectionTargets": "agency board agendas/minutes, urban renewal plans and amendments, façade/project announcements, press releases.",
+   "sources": [
+    "https://www.grwyo.org/AgendaCenter/ViewFile/Item/3219?fileID=2756"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Castle Rock Hospital District",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Hospital district (elected board; operates Castle Rock Medical Center, Green River).",
+   "relation": "The city's hospital provider; its facility projects come before Council for plan review (a 2019 council budget amendment funded plan-review charges for the new Castle Rock Hospital District facility), and it receives Sweetwater County budget allocations.",
+   "evidence": "Corpus: 0 hits. Web-verified: named in the city's Sept 3, 2019 council agenda; county warrant records show recurring budget allocations to the district.",
+   "sourcesText": "**GAP** — the district's canonical site/board archive URL was not verified tonight (the city lists it as an area partnership at cityofgreenriver.com).",
+   "collectionTargets": "board agendas/minutes, budgets, annual reports, press releases.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Sweetwater Economic Development Coalition (SEDC)",
+   "evidenceLabel": "CANDIDATE (shared county entity)",
+   "type": "Non-profit economic development coalition (joint effort of the City of Green River, City of Rock Springs, and Sweetwater County, under a tri-party MOU).",
+   "relation": "Green River's economic-development arm: the city funds it by MOU (**$70,000 budgeted in the July 16, 2024 MOU** approved in the city's agenda archive; $30,000 in the 2021 round) for countywide business recruitment and diversification.",
+   "evidence": "Corpus: 0 hits. Web-verified via the city's own agenda documents (2021 and 2024 MOUs) and the coalition's site.",
+   "sourcesText": "http://www.grwyo.org/AgendaCenter/ViewFile/Item/10012?fileID=85388 (2024 MOU agenda item) · sweetwateredc.org (coalition site, from its published releases)",
+   "collectionTargets": "board minutes, deal announcements, strategic plans, press releases. **Shared with the Rock Springs registry (same entity, one collection stream).**",
+   "sources": [
+    "http://www.grwyo.org/AgendaCenter/ViewFile/Item/10012?fileID=85388"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Green River–Rock Springs–Sweetwater County Joint Powers Water Board (JPWB)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Joint powers water utility (five-member board: 2 appointed by Green River, 2 by Rock Springs, 1 by Sweetwater County; independent publicly owned utility).",
+   "relation": "Owns and operates the raw-water supply and treatment system drawn from the Green River that supplies both cities plus the White Mountain, Ten Mile, Clearview, and Jamestown–Rio Vista service districts and industrial customer Simplot Phosphates. Its rates and capital projects (WWDC-funded pump-station work) bind city utility finances without appearing on a council agenda. It was the respondent in EPA Safe Drinking Water Act Administrative Order SDWA-08-2017-0036 (turbidity exceedances, March 2017) — exactly the class of satellite record this layer exists to catch.",
+   "evidence": "Corpus: 0 hits. Web-verified: the board's own site (jpwb.org) states its composition, service area, and monthly meeting schedule; WWDC legislative reports document its projects since the 1990s.",
+   "sourcesText": "https://jpwb.org/",
+   "collectionTargets": "board agendas/minutes, budgets and rate actions, WWDC project filings, EPA/state compliance records, press releases. **Shared with the Rock Springs registry (same entity, one collection stream).**",
+   "sources": [
+    "https://jpwb.org/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Sweetwater County School District 2",
+   "evidenceLabel": "CANDIDATE",
+   "type": "School district (separately elected board; Green River's district).",
+   "relation": "Overlapping tax base and land use; school facilities and bonds interact with city growth decisions.",
+   "evidence": "Corpus: 0 hits (only generic high-school references in captions). Web-supported: listed among Green River government services.",
+   "sourcesText": "**GAP** — canonical district site/board archive URL not verified tonight.",
+   "collectionTargets": "board agendas/minutes, bond and facilities documents, press releases.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Western Wyoming Community College (WWCC)",
+   "evidenceLabel": "Green River Campus — CANDIDATE",
+   "type": "Community college (main campus in Rock Springs; Green River Center/campus in Green River).",
+   "relation": "Workforce pipeline for the trona/energy employers; a WWCC Green River Campus representative sits on the Green River Chamber board (per the chamber's published board list).",
+   "evidence": "Corpus: 0 hits. Web-supported via the chamber newsletter board listing.",
+   "sourcesText": "**GAP** — college canonical URL not verified tonight (see the Rock Springs registry, where WWCC is headquartered).",
+   "collectionTargets": "board of trustees agendas/minutes (collected once, at the Rock Springs registry), Green River campus announcements. **Priority: low locally; primary entry lives in the Rock Springs registry.**",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Rock Springs–Sweetwater County Airport Board (Southwest Wyoming Regional Airport)",
+   "evidenceLabel": "CANDIDATE (shared county entity)",
+   "type": "Joint powers airport board (appointed by Rock Springs and Sweetwater County; Green River's council assigns a liaison to it).",
+   "relation": "Green River's commercial air service runs through this airport; a Green River councilman has held the city's liaison seat on the board (documented in the Feb 4, 2014 council liaison assignments in the city's agenda archive).",
+   "evidence": "Corpus: 0 hits. Web-verified via the city's own agenda documents and the airport's site.",
+   "sourcesText": "https://flyrks.com/about/ (airport/board page)",
+   "collectionTargets": "board agendas/minutes, capital grant documents, press releases. **Shared with the Rock Springs registry (same entity, one collection stream).**",
+   "sources": [
+    "https://flyrks.com/about/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Sweetwater County Joint Travel & Tourism Board",
+   "evidenceLabel": "CANDIDATE (shared county entity)",
+   "type": "Joint travel & tourism board (lodging-tax body; 11 members: 6 appointed by Rock Springs, 2 by Green River, 1 each by the county, Superior, and Wamsutter).",
+   "relation": "Lodging-tax spending and event recruitment (Flaming Gorge tourism) drive Green River service and land-use decisions; Green River appoints two members.",
+   "evidence": "Corpus: 0 hits. Web-verified via Sweetwater County's boards page (composition and meeting schedule).",
+   "sourcesText": "https://sweetwatercountywy.granicus.com/boards/w/76d764a108856afc/boards/44922 (county boards listing) · tourwyoming.com is the board's published contact domain; canonical site **GAP**.",
+   "collectionTargets": "board agendas/minutes, annual reports, grant/event announcements. **Shared with the Rock Springs registry (same entity, one collection stream).**",
+   "sources": [
+    "https://sweetwatercountywy.granicus.com/boards/w/76d764a108856afc/boards/44922"
+   ],
+   "sourcesGap": true
+  },
+  {
+   "name": "Sweetwater County (county government)",
+   "evidenceLabel": "CANDIDATE (adjacent jurisdiction, not a satellite)",
+   "type": "County government — a separate jurisdiction, listed here because Green River is its county seat and the JPWB, SEDC, airport board, and tourism board are all city/county joint bodies.",
+   "evidence": "Corpus: 0 entity hits (1 caption mention of a Sweetwater County food bank). Fleet registry: Sweetwater County, seat Green River. - **Collection note:** County commissioners' meetings/documents belong to the **jurisdiction layer**, not the satellite layer; registered here only so the boundary is explicit.",
+   "sources": [],
+   "sourcesGap": true
+  }
+ ]
+}

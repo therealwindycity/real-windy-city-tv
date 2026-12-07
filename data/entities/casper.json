@@ -1,0 +1,158 @@
+{
+ "jurisdiction": "Casper",
+ "jurisdictionId": "casper",
+ "region": "Wyoming",
+ "built": "2026-12-06",
+ "source": "entity-registry-casper.md",
+ "entities": [
+  {
+   "name": "Casper Housing Authority",
+   "evidenceLabel": "CORPUS-EVIDENCED",
+   "type": "Housing authority (public housing agency, HUD code WY004).",
+   "relation": "The city's housing counterparty: the City contracts with CHA for housing services and CHA is property manager of the Life Steps Campus.",
+   "evidence": "Caption layer, **2 hits**: a council resolution \"amending the December 15th 2014 property management contract with the Casper Housing Authority to include building beyond the life steps campus,\" and a Seton House speaker stating \"we partner with the casper housing authority.\" Web check tonight confirms the official site is live and CHA's board is appointed by Casper City Council.",
+   "sourcesText": "https://www.chaoffice.org/",
+   "collectionTargets": "board agendas/minutes, HUD plan documents, press releases, waitlist notices.",
+   "sources": [
+    "https://www.chaoffice.org/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Casper Downtown Development Authority (DDA)",
+   "evidenceLabel": "CORPUS-EVIDENCED",
+   "type": "Downtown development authority (special district; 16-mill levy on district properties, renewed by owner vote every four years).",
+   "relation": "Runs downtown revitalization, façade/sponsorship grants (DDA Boost), and David Street Station (spun off as an independent 501(c)(3) in mid-2024); a City Council liaison sits on its board.",
+   "evidence": "Caption layer, **2 hits**: council discussion of Downtown Development Authority board selection (\"they're selected by an outside selection group\"). Web check tonight confirms the entity's legal name is the Casper Downtown Development **Authority** and its minutes are posted on its own site.",
+   "sourcesText": "https://downtowncasper.com/about/",
+   "collectionTargets": "board agendas/minutes, annual budget filings (also filed with Natrona County), grant awards, press releases.",
+   "sources": [
+    "https://downtowncasper.com/about/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Visit Casper",
+   "evidenceLabel": "CORPUS-EVIDENCED",
+   "type": "Convention & visitors bureau / destination marketing organization (Natrona County).",
+   "relation": "Lodging-tax funded tourism promotion; partners with the city on events and facilities marketing.",
+   "evidence": "Caption layer, **1 hit**: council discussion of \"the new partnership that we've discussed … with visit casper.\" Web check tonight confirms the official site is live.",
+   "sourcesText": "https://www.visitcasper.com/",
+   "collectionTargets": "board minutes (lodging-tax body), annual reports, press releases.",
+   "sources": [
+    "https://www.visitcasper.com/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Wyoming Medical Center (now Banner Wyoming Medical Center)",
+   "evidenceLabel": "CORPUS-EVIDENCED (boundary case)",
+   "type": "Hospital. Formerly the Memorial Hospital of Natrona County; reorganized as Wyoming Medical Center in 1986; affiliated with / acquired by Banner Health in 2020 — it is **no longer a public hospital district**, so it is registered as a boundary case: a major civic actor whose predecessor was a county institution.",
+   "relation": "Wyoming's largest hospital (249 beds) and only ACS-verified Level II trauma center; its campus drives city traffic/zoning decisions.",
+   "evidence": "**3 hits in `ordinances.json`** (Casper Municipal Code speed-zone ordinances \"near the wyoming medical center\") and **4 caption hits** on the same ordinances.",
+   "sourcesText": "https://www.bannerhealth.com/locations/casper/wyoming-medical-center",
+   "collectionTargets": "press releases, community health needs assessments, expansion/land-use filings. **Priority: low-medium** (private-system publications only; no public meetings).",
+   "sources": [
+    "https://www.bannerhealth.com/locations/casper/wyoming-medical-center"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Advance Casper (Casper Area Economic Development Alliance, CAEDA)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Non-profit economic development corporation (public-private partnership; \"Advance Casper\" adopted as successor brand to CAEDA in January 2020).",
+   "relation": "Contracted by the City of Casper, Natrona County, and the EDJPB (entry 6) as the county's principal economic-development catalyst; operates Wyoming's only Foreign Trade Zone (FTZ 157) at the Casper airport.",
+   "evidence": "**No corpus hits** in titles, captions, or ordinances tonight. Web-verified only: organization profile states the city/county/EDJPB contracts and the advancecasper.com web presence.",
+   "sourcesText": "advancecasper.com (named in web profile; page not fetched tonight — canonical URL to be pinned at acquisition).",
+   "collectionTargets": "board materials, deal announcements, annual reports, Form 990s.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Casper–Natrona County Economic Development Joint Powers Board (EDJPB)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Joint powers board (quasi-governmental, created 1987) — the public funding body behind entry 5.",
+   "relation": "Receives and disperses city/county/state/federal economic-development funds; city council members sit on its board. Its minutes have surfaced inside a City of Casper meeting packet (Nov 15, 2024, per web source) — a satellite body whose records may only be reachable through city/county packets.",
+   "evidence": "**No corpus hits** tonight (the Casper documents layer is council packets, so EDJPB minutes embedded in packets would not appear in titles — an undercount caveat). Web-verified as existing via Natrona County budget documents and third-party research; **its own public meeting archive: GAP**.",
+   "sourcesText": "**GAP** — no canonical EDJPB site verified tonight; Natrona County (https://natrona.net per fleet registry) publishes its budget under special-district budgets.",
+   "collectionTargets": "minutes and budgets wherever filed (county special-district budget postings, city packet embeds), the 1987 joint powers agreement and amendments.",
+   "sources": [
+    "https://natrona.net"
+   ],
+   "sourcesGap": true
+  },
+  {
+   "name": "Casper Area Chamber of Commerce",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Business association (non-profit, founded 1903).",
+   "relation": "Advocacy and public positions on city development and tax policy for Natrona County businesses.",
+   "evidence": "**No corpus hits** tonight. Web-verified: official site and member directory live.",
+   "sourcesText": "https://business.casperwyoming.org/ (chamber directory portal; main site casperwyoming.org)",
+   "collectionTargets": "press releases, position statements, candidate forums. **Public meetings: N/A** (private association).",
+   "sources": [
+    "https://business.casperwyoming.org/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Casper Area Metropolitan Planning Organization (MPO)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Metropolitan planning organization (federally designated since the 1980 census; also acts as a council of governments). Members: Bar Nunn, Casper, Evansville, Mills, Natrona County, WYDOT.",
+   "relation": "Controls the long-range transportation plan (Navigating 2055) and the Metropolitan Transportation Improvement Program that city projects depend on; its Policy Committee decisions bind city projects without appearing as standalone Council items.",
+   "evidence": "**No corpus hits** in titles/captions tonight (MPO documents live on the city's own site under Government/MPO, outside the collected council stream). Web-verified: MPO pages and the FY27 Unified Planning Work Program are published on casperwy.gov; the UPWP gives the MPO's web address as casperareampo.org.",
+   "sourcesText": "https://www.casperwy.gov/government/mpo/index.php",
+   "collectionTargets": "Policy/Technical/Citizens committee agendas and minutes, LRTP and MTIP documents, UPWPs, public notices.",
+   "sources": [
+    "https://www.casperwy.gov/government/mpo/index.php"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Natrona County School District 1 (NCSD1)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "School district (separately elected board; 26 schools, ~2,064 staff per NCES).",
+   "relation": "Overlapping tax base and land use; school siting and bonds interact with city growth decisions.",
+   "evidence": "Caption layer, **1 generic hit** (\"school district property\" in a pre-meeting discussion of an encroachment) — the district is present in the corpus only incidentally, so this entry stays CANDIDATE. Web-verified: district site live.",
+   "sourcesText": "https://www.natronaschools.org/",
+   "collectionTargets": "board agendas/minutes, bond and facilities documents, press releases.",
+   "sources": [
+    "https://www.natronaschools.org/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Casper College",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Community college (public; Wyoming Community College Commission system).",
+   "relation": "Major employer and workforce pipeline; joint BOCES programs with NCSD1; campus expansion interacts with city land use.",
+   "evidence": "**No corpus hits** tonight. Web-verified via NCES College Navigator (website caspercollege.edu).",
+   "sourcesText": "https://www.caspercollege.edu/",
+   "collectionTargets": "board of trustees agendas/minutes, capital project documents, press releases.",
+   "sources": [
+    "https://www.caspercollege.edu/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Casper/Natrona County International Airport",
+   "evidenceLabel": "Board of Trustees — CANDIDATE",
+   "type": "Airport authority (five-member Board of Trustees appointed by the Natrona County Commissioners; Wyoming's only international airport, CPR).",
+   "relation": "Airport land use, leases, and the FTZ 157 operation (entry 5) intersect city economic-development decisions.",
+   "evidence": "**No corpus hits** tonight. Web-verified: the airport publishes board agendas/minutes on its own site.",
+   "sourcesText": "https://iflycasper.com/board-of-trustees/",
+   "collectionTargets": "board agendas/minutes, master plan documents, lease agreements, press releases.",
+   "sources": [
+    "https://iflycasper.com/board-of-trustees/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Natrona County (county government)",
+   "evidenceLabel": "CORPUS-EVIDENCED (adjacent jurisdiction, not a satellite)",
+   "type": "County government — a separate jurisdiction, listed here because the corpus constantly crosses the city/county line (the MPO and EDJPB are joint city/county bodies; the airport board is county-appointed).",
+   "evidence": "Caption layer, **2 hits** (council discussion of putting a resolution \"in front of the County Commissioners\"; a member absent \"talking to the county commissioners\"). Fleet registry: Natrona County, seat Casper, county URL https://natrona.net (registry marks it unverified). - **Collection note:** County commissioners' meetings/documents belong to the **jurisdiction layer**, not the satellite layer; registered here only so the boundary is explicit.",
+   "sources": [],
+   "sourcesGap": true
+  }
+ ]
+}

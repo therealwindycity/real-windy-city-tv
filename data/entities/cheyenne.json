@@ -1,0 +1,122 @@
+{
+ "jurisdiction": "Cheyenne",
+ "jurisdictionId": "cheyenne",
+ "region": "Wyoming",
+ "built": "2026-12-06",
+ "source": "entity-registry-cheyenne.md",
+ "entities": [
+  {
+   "name": "Cheyenne LEADS",
+   "evidenceLabel": "CORPUS-EVIDENCED",
+   "type": "Non-profit economic development corporation.",
+   "relation": "The city's economic-development counterparty: asks the city for business-park and industrial rezonings, data-center land deals, agreements, and road/utility extensions; counterparty to the Dec 14, 2026 conveyance (appraised value $39,700, consideration $10, W.S. § 15-1-112(b)(i)(D)).",
+   "evidence": "`osint_entities.json` slug `cheyenne-leads`, **43 meetings** in its contracts/bids tracking, incl. the Jul 28, 2025 MOU resolution; the FY2026–27 City↔LEADS services agreement appears in the documents layer under two meetings with identical SHA-1 (June 8, 2026 doc 345 / June 23, 2026 doc 242); \"LEADS\" in 4 Cheyenne document titles. Shares an office with the Chamber of Commerce at 1 Depot Square.",
+   "sourcesText": "https://cheyenneleads.org/about-us/leads-staff/ · https://www.facebook.com/cheyenneleads/",
+   "collectionTargets": "board meeting agendas/minutes, press releases, annual reports, land-holding and deal announcements. **Board-meeting public source: GAP** (no public meetings page verified tonight).",
+   "sources": [
+    "https://cheyenneleads.org/about-us/leads-staff/",
+    "https://www.facebook.com/cheyenneleads/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Greater Cheyenne Chamber of Commerce",
+   "evidenceLabel": "CORPUS-EVIDENCED",
+   "type": "Business association (501(c)(6)).",
+   "relation": "Co-located with LEADS at 1 Depot Square; advocacy and public positions on city development policy.",
+   "evidence": "`osint_entities.json` slug entry with **7 meetings** touching Chamber matters. Title count in the documents layer: 0 — the Chamber's footprint is in meeting content, not packet titles (a known undercount caveat for all title counts here).",
+   "sourcesText": "https://www.cheyennechamber.org/ · https://www.facebook.com/GreaterCheyenneChamber/",
+   "collectionTargets": "press releases, position statements, event/delegation announcements (e.g. DC fly-in), candidate forums. **Public meetings: N/A** (private association — releases and statements only).",
+   "sources": [
+    "https://www.cheyennechamber.org/",
+    "https://www.facebook.com/GreaterCheyenneChamber/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Cheyenne Metropolitan Planning Organization (MPO)",
+   "evidenceLabel": "CHARLES-NAMED, corpus-supported",
+   "type": "Metropolitan planning organization (federally designated transportation planning body for the Cheyenne urbanized area).",
+   "relation": "Controls the transportation planning documents (long-range plan, TIP) that city projects depend on; its Policy Council includes city/county officials — decisions taken there bind city projects without ever appearing on a Council agenda.",
+   "evidence": "\"metropolitan planning / MPO\" in **4 Cheyenne document titles** in the corpus. No dedicated entity entry in `osint_entities.json` — this registry entry is the gap it fills.",
+   "sourcesText": "**GAP** — the MPO's official site (hosted under the City of Cheyenne planning pages in past practice) was not verified tonight; acquisition stage must pin the canonical URL and its Policy Council / Technical Committee meeting archive.",
+   "collectionTargets": "Policy Council and Technical Committee agendas/minutes, TIP and long-range plan documents, public notices.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Laramie County School District 1 (LCSD1)",
+   "evidenceLabel": "CHARLES-NAMED, corpus-supported",
+   "type": "School district (separately elected board; the county's largest public employer).",
+   "relation": "Overlapping tax base and land use; school siting, closures, and bonds interact with city growth decisions (annexations, data-center workforce claims).",
+   "evidence": "\"school district / LCSD / Laramie County School\" in **7 Cheyenne document titles**.",
+   "sourcesText": "**GAP** — district board meeting archive URL not verified tonight (district site: laramie1.org is the known domain from general knowledge — labeled CANDIDATE until fetched and verified).",
+   "collectionTargets": "board agendas/minutes, bond and facilities documents, press releases.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Cheyenne Board of Public Utilities (BOPU)",
+   "evidenceLabel": "CORPUS-EVIDENCED (boundary case)",
+   "type": "Municipal board / city water & sewer utility.",
+   "relation": "A city board, so it sits on the boundary of \"satellite\" — but it already functions as one in the corpus: it holds its own meetings, issues its own notices, and its records authority is separately carved out in UDC § 1.1.8. Included here because its document production (CCR, exceedance notices, inventory filings) is collected through satellite-style adapters, not the Council packet stream.",
+   "evidence": "`osint_entities.json` entry, **88 meetings**; issuer of the Sept. 26, 2025 lead-exceedance notice and the June–July 2026 *Cupriavidus gilardii* notices (Charles's spec corpus); EPA SDWIS inventory data (28,255 lines) is BOPU-filed.",
+   "sourcesText": "https://www.cheyennebopu.org/",
+   "collectionTargets": "board packets/minutes, CCRs, public notices, SDWIS filings, rate and capital-plan documents.",
+   "sources": [
+    "https://www.cheyennebopu.org/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Cheyenne Downtown Development Authority (DDA)",
+   "evidenceLabel": "CORPUS-EVIDENCED (subject-matter entity)",
+   "type": "Downtown public authority.",
+   "relation": "Tax-increment / mill-levy downtown authority; its budget and plans come before Council and Finance (Apr. 21, 2026 DDA budget fight is in the meeting corpus).",
+   "evidence": "`osint_entities.json` entry, **70 meetings**; \"downtown development authority / DDA\" in **18 Cheyenne document titles** (the largest satellite title footprint in the corpus).",
+   "sourcesText": "https://downtowncheyenne.com/ · board listing via https://www.cheyennecity.org/Your-Government/Boards-and-Commissions",
+   "collectionTargets": "board agendas/minutes, annual budget, plan documents, press releases.",
+   "sources": [
+    "https://downtowncheyenne.com/",
+    "https://www.cheyennecity.org/Your-Government/Boards-and-Commissions"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Visit Cheyenne (Laramie County tourism authority)",
+   "evidenceLabel": "CHARLES-NAMED / CANDIDATE, corpus-supported",
+   "type": "Convention & visitors bureau / tourism nonprofit.",
+   "relation": "Lodging-tax funded; its events (incl. Cheyenne Frontier Days adjacency) drive city service and land-use decisions.",
+   "evidence": "\"visit cheyenne / frontier days\" in **4 Cheyenne document titles**. No `osint_entities.json` entry.",
+   "sourcesText": "**GAP** — canonical URL not verified tonight.",
+   "collectionTargets": "board minutes (lodging-tax body), annual reports, press releases.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Cheyenne Botanic Gardens",
+   "evidenceLabel": "CHARLES-NAMED / CANDIDATE, corpus-supported",
+   "type": "City-owned facility operated with nonprofit friends-group support (hybrid).",
+   "relation": "Appears in city budgets and capital decisions; included at Charles's naming in the tasking, with the hybrid status stated plainly.",
+   "evidence": "\"botanic\" in **2 Cheyenne document titles**.",
+   "sourcesText": "**GAP** — not verified tonight.",
+   "collectionTargets": "capital project documents, friends-group releases. **Priority: low** (weakest decision-making footprint in this registry).",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Laramie County (county government)",
+   "evidenceLabel": "CORPUS-EVIDENCED (adjacent jurisdiction, not a satellite)",
+   "type": "County government — a separate jurisdiction, listed here because the corpus constantly crosses the city/county line (LEADS is a city/county corporation; the MPO is joint; county documents explain city outcomes).",
+   "evidence": "\"Laramie County\" in **75 Cheyenne document titles** — the largest cross-entity footprint in the corpus. - **Collection note:** County commissioners' meetings/documents belong to the **jurisdiction layer** (Laramie County is itself one of the 591 registry cities' county seats in the platform's terms), not the satellite layer; it is registered here only so the boundary is explicit and nothing is double-collected.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Recurring private applicants/agents",
+   "evidenceLabel": "CORPUS-EVIDENCED (watch list, not collection targets)",
+   "sources": [],
+   "sourcesGap": true
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "layer": "entities",
+ "built": "2026-12-06",
+ "entities": 64,
+ "jurisdictions": [
+  {
+   "jurisdictionId": "cheyenne",
+   "name": "Cheyenne",
+   "entities": 10,
+   "file": "cheyenne.json"
+  },
+  {
+   "jurisdictionId": "casper",
+   "name": "Casper",
+   "entities": 12,
+   "file": "casper.json"
+  },
+  {
+   "jurisdictionId": "laramie",
+   "name": "Laramie",
+   "entities": 10,
+   "file": "laramie.json"
+  },
+  {
+   "jurisdictionId": "green-river",
+   "name": "Green River",
+   "entities": 10,
+   "file": "green-river.json"
+  },
+  {
+   "jurisdictionId": "rock-springs",
+   "name": "Rock Springs",
+   "entities": 13,
+   "file": "rock-springs.json"
+  },
+  {
+   "jurisdictionId": "gillette",
+   "name": "Gillette",
+   "entities": 9,
+   "file": "gillette.json"
+  }
+ ],
+ "note": "Satellite-entity registries: organizations outside each city's own governing body that make decisions, hold documents, or issue public statements affecting the jurisdiction. evidenceLabel is the registry's own label, carried verbatim (CORPUS-EVIDENCED, CHARLES-NAMED, CANDIDATE, or a combination)."
+}

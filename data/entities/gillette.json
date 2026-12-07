@@ -1,0 +1,115 @@
+{
+ "jurisdiction": "Gillette",
+ "jurisdictionId": "gillette",
+ "region": "Wyoming",
+ "built": "2026-12-06",
+ "source": "entity-registry-gillette.md",
+ "entities": [
+  {
+   "name": "Energy Capital Economic Development (ECED)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Non-profit economic development corporation (publicly and privately funded).",
+   "relation": "Gillette's principal economic-diversification body for the Powder River Basin coal economy; partner (with Campbell County, the City of Gillette, UW's School of Energy Resources, the EDA, and the State) in the **Wyoming Innovation Center**, a coal-products scale-up facility; advises Gillette College on industry needs.",
+   "evidence": "Web-verified: ECED appears in the Wyoming Community College Commission's 2024–2025 partnership report (partnership with Gillette College since 2021) and in U.S. Chamber coverage of the Wyoming Innovation Center partnership.",
+   "sourcesText": "**GAP** — ECED's canonical site URL was not verified tonight (its office is listed at 2001 W. Lakeway Road, Ste C, Gillette, in employer directories).",
+   "collectionTargets": "board materials, project announcements (Wyoming Innovation Center above all), annual reports, press releases.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Campbell County Chamber of Commerce",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Chamber of commerce.",
+   "relation": "Business advocacy for the Gillette/Campbell County energy economy; named partner of Gillette College and a steering-committee member of the Campbell County Travel & Tourism Master Plan.",
+   "evidence": "Web-verified via employer/partnership directories and the tourism master plan (314 S. Gillette Ave).",
+   "sourcesText": "**GAP** — canonical chamber site URL not verified tonight.",
+   "collectionTargets": "press releases, position statements, candidate forums. **Public meetings: N/A** (private association).",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Gillette Main Street",
+   "evidenceLabel": "CANDIDATE (downtown)",
+   "type": "Downtown Main Street program.",
+   "relation": "Downtown revitalization for the Gillette Ave corridor; a Gillette Main Street representative and board members sat on the Campbell County Travel & Tourism Master Plan steering committee.",
+   "evidence": "Web-verified as an operating body via the Campbell County Convention & Visitors Bureau's published 2022 Travel & Tourism Master Plan.",
+   "sourcesText": "https://visitgillettewright.com/wp-content/uploads/2022/04/CCTTMP_booklet_print.pdf (master plan naming Gillette Main Street officers) · program's own site: **GAP**.",
+   "collectionTargets": "board minutes, project announcements, press releases.",
+   "sources": [
+    "https://visitgillettewright.com/wp-content/uploads/2022/04/CCTTMP_booklet_print.pdf"
+   ],
+   "sourcesGap": true
+  },
+  {
+   "name": "Campbell County School District 1",
+   "evidenceLabel": "CANDIDATE",
+   "type": "School district (separately elected board; the county's only district).",
+   "relation": "Overlapping tax base and land use; a district representative sat on the tourism master plan steering committee; school bonds and siting interact with city growth.",
+   "evidence": "Web-supported via the tourism master plan and community guides naming Campbell County School District No. 1 as Gillette's district.",
+   "sourcesText": "**GAP** — canonical district site/board archive URL not verified tonight.",
+   "collectionTargets": "board agendas/minutes, bond and facilities documents, press releases.",
+   "sources": [],
+   "sourcesGap": true
+  },
+  {
+   "name": "Gillette College",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Community college (Gillette College Community District — formerly the Gillette campus of the Northern Wyoming Community College District; partnership reports now list it as GCCD).",
+   "relation": "The city's workforce pipeline for mining/energy trades; its campus was financed jointly by the county (special purpose excise tax), the college district, the city, and Campbell County Health (health sciences facility, 2008) under a multi-party MOU — a standing example of city money flowing through a satellite body.",
+   "evidence": "Web-verified: the Wyoming Community College Commission's 2024–2025 partnership report catalogs Gillette College's partnerships (Campbell County Health, ECED, Campbell County Chamber, all dated from 2021); the 2013 NWCCD/Gillette campus MOU is published in a City of Gillette agenda packet.",
+   "sourcesText": "https://files.eric.ed.gov/fulltext/ED676782.pdf (WY Community College Commission partnership report) · college's canonical site: **GAP**.",
+   "collectionTargets": "district board agendas/minutes, capital project documents, press releases.",
+   "sources": [
+    "https://files.eric.ed.gov/fulltext/ED676782.pdf"
+   ],
+   "sourcesGap": true
+  },
+  {
+   "name": "Campbell County Health (CCH)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Hospital system / hospital district (Campbell County Memorial Hospital, 90 beds, plus The Legacy Living & Rehabilitation Center and Campbell County Medical Group clinics).",
+   "relation": "Gillette's hospital and largest healthcare employer (501 S Burma Ave); funds nursing faculty at Gillette College and co-built the campus health sciences facility with the city and county.",
+   "evidence": "Web-verified: CCH's official site (cchwyo.org) is live; its Gillette College partnership is documented in the state partnership report.",
+   "sourcesText": "https://www.cchwyo.org/",
+   "collectionTargets": "board agendas/minutes, community health needs assessments, annual reports, press releases.",
+   "sources": [
+    "https://www.cchwyo.org/"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Northeast Wyoming Regional Airport Board",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Airport board (Campbell County body governing the Northeast Wyoming Regional Airport, GCC — formerly Gillette–Campbell County Airport).",
+   "relation": "Gillette's commercial air service (United to Denver); the board's agendas and minutes are published in Campbell County's Agenda Center on a monthly cycle.",
+   "evidence": "Web-verified: the county Agenda Center carries a dedicated Northeast Wyoming Regional Airport Board category with 2026 agendas/minutes.",
+   "sourcesText": "https://www.campbellcountywy.gov/AgendaCenter/PreviousVersions/_09152026-3965 (Agenda Center, Airport Board category)",
+   "collectionTargets": "board agendas/minutes, capital grant documents, press releases.",
+   "sources": [
+    "https://www.campbellcountywy.gov/AgendaCenter/PreviousVersions/_09152026-3965"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Campbell County Convention & Visitors Bureau (Visit Gillette Wright)",
+   "evidenceLabel": "CANDIDATE",
+   "type": "Convention & visitors bureau (lodging-tax funded; board includes city/county appointees and hospitality members).",
+   "relation": "Author of the 2022 Campbell County Travel & Tourism Master Plan; tourism spending and event recruitment drive city service decisions.",
+   "evidence": "Web-verified: the CVB's master plan is published on its site (visitgillettewright.com).",
+   "sourcesText": "https://visitgillettewright.com/wp-content/uploads/2022/04/CCTTMP_booklet_print.pdf",
+   "collectionTargets": "board agendas/minutes, annual reports, master plan updates, press releases.",
+   "sources": [
+    "https://visitgillettewright.com/wp-content/uploads/2022/04/CCTTMP_booklet_print.pdf"
+   ],
+   "sourcesGap": false
+  },
+  {
+   "name": "Campbell County (county government)",
+   "evidenceLabel": "CANDIDATE (adjacent jurisdiction, not a satellite)",
+   "type": "County government — a separate jurisdiction, listed here because Gillette is its county seat and the airport board and CVB are county-anchored bodies; the county also co-financed Gillette College.",
+   "evidence": "Fleet registry: Campbell County, seat Gillette, Board of County Commissioners. - **Collection note:** County commissioners' meetings/documents belong to the **jurisdiction layer**, not the satellite layer; registered here only so the boundary is explicit.",
+   "sources": [],
+   "sourcesGap": true
+  }
+ ]
+}
