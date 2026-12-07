@@ -1,5 +1,5 @@
 {
- "documents": 68251,
+ "documents": 68276,
  "citiesWithDocuments": 495,
  "registryCities": 591,
  "dateRange": {
@@ -1750,7 +1750,7 @@
   "laramie": {
    "name": "Laramie",
    "region": "Wyoming",
-   "documents": 332
+   "documents": 357
   },
   "lavne": {
    "name": "La Vista",
