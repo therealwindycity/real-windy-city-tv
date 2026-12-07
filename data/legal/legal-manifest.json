@@ -49,5 +49,5 @@
   "state-stack.json (Wyoming state stack)",
   "municipal-codes.json (municipal code source registry)"
  ],
- "note": "Every record carries its own status and textStatus exactly as recorded at acquisition. A record whose textStatus is NEEDS-TEXT or NOT-IN-POSTED-2022-UDC has no text in this layer; text is present only where textStatus is TEXT-ACQUIRED."
+ "note": "Every record carries its own status and textStatus exactly as recorded at acquisition. A record whose textStatus is NEEDS-TEXT or NOT-IN-POSTED-2022-UDC has no text in this layer; text is present only where textStatus is TEXT-ACQUIRED or COMPLETE-VERIFIED."
 }
