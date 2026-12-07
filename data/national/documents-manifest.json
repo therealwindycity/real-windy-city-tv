@@ -7,597 +7,2961 @@
   "latest": "2091-11-01"
  },
  "perCity": {
-  "22cvma": 12,
-  "5ctvne": 7,
-  "ChelmsGovArchive": 89,
-  "acova": 0,
-  "aghillca": 289,
-  "alextva": 2200,
-  "altvmn": 9,
-  "arcoco": 1054,
-  "aruntvmd": 85,
-  "aubca": 8,
-  "aubwa": 0,
-  "auscitx": 237,
-  "avalca": 0,
-  "avdaz": 124,
-  "avtvca": 12,
-  "bangome": 31,
-  "bastrla": 207,
-  "bc18ma": 0,
-  "bcamma": 17,
-  "bcoco": 894,
-  "bconm": 135,
-  "bctvid": 207,
-  "bctvnh": 4,
-  "belcitx": 345,
-  "bfcoco": 98,
-  "bldcks": 106,
-  "blmtwpmiv": 0,
-  "boiseid": 25,
-  "bradenfl": 211,
-  "brkfma": 0,
-  "btvwa": 1656,
-  "burnsmn": 0,
-  "cacica": 268,
-  "calchannel": 0,
-  "caldid": 18,
-  "calisca": 138,
-  "canlkca": 0,
-  "capica": 1,
-  "caroltx": 517,
-  "carsonca": 739,
-  "catv6ct": 0,
-  "cbaytx": 14,
-  "cblvil": 220,
-  "cc4ia": 228,
-  "ccgnc": 12,
-  "ccpghpa": 61,
-  "cctvia": 266,
-  "cctvvt": 0,
-  "cdrpktx": 22,
-  "ceil": 71,
-  "cg_0130": 31,
-  "cg_0142": 96,
-  "cg_0146": 196,
-  "cg_0148": 55,
-  "cg_0158": 295,
-  "cg_0258": 52,
-  "cg_0444": 150,
-  "cg_0740": 7,
-  "cg_0768": 26,
-  "cg_0838": 2,
-  "cg_0852": 13,
-  "cg_0862": 339,
-  "cg_0936": 229,
-  "cg_0960": 114,
-  "cgtvfl": 99,
-  "chrltma": 776,
-  "cicctx": 15,
-  "cicrco": 432,
-  "cig_0130": 74,
-  "cig_0148": 2,
-  "cig_0152": 50,
-  "cig_0158": 26,
-  "cig_0342": 627,
-  "cig_0450": 18,
-  "cig_0452": 136,
-  "cig_0632": 31,
-  "cig_0642": 281,
-  "cig_0644": 21,
-  "cig_0646": 259,
-  "cig_0734": 192,
-  "cig_0756": 2,
-  "cilco": 42,
-  "ciopks": 61,
-  "cirmnc": 0,
-  "citiohv": 675,
-  "claytnc": 31,
-  "cleveoh": 45,
-  "clvisca": 27,
-  "clvmn": 79,
-  "clvrdca": 11,
-  "clyvtx": 1,
-  "cmmn": 0,
-  "cnbma": 190,
-  "cnmbfl": 3,
-  "coaltx": 0,
-  "coaor": 64,
-  "coarltx": 71,
-  "coatx": 11,
-  "coatxv": 2,
-  "coaugga": 61,
-  "cobcov": 5,
-  "cobeaz": 75,
-  "cobeca": 97,
-  "cobermi": 451,
-  "cobgoh": 26,
-  "cobma": 488,
-  "cobmev": 0,
-  "cobmn": 0,
-  "cobok": 438,
-  "cobpca": 0,
-  "cobpmn": 100,
-  "cobral": 47,
-  "cobrtn": 1,
-  "cobtn": 26,
-  "cobva": 203,
-  "cocamca": 273,
-  "cocgaz": 54,
-  "cocia": 17,
-  "cocme": 47,
-  "cocnc": 96,
-  "cocnh": 169,
-  "cocoh": 199,
-  "cocorv": 0,
-  "cocrkfl": 71,
-  "cocsv": 293,
-  "coctvca": 97,
-  "cocwy": 2032,
-  "codbqia": 119,
-  "codfl": 59,
-  "codhmi": 291,
-  "codky": 11,
-  "codrtx": 21,
-  "codtx": 225,
-  "coeal": 0,
-  "coelmi": 76,
-  "coelptx": 100,
-  "coeme": 0,
-  "coewa": 124,
-  "cofallil": 305,
-  "coflwa": 0,
-  "cofmo": 22,
-  "cofnd": 148,
-  "cofrmd": 111,
-  "cofsks": 11,
-  "coftn": 1216,
-  "cofvtn": 30,
-  "cofyar": 9,
-  "cogal": 29,
-  "cogbnc": 194,
-  "cogdca": 0,
-  "cogmd": 80,
-  "cogok": 255,
-  "cogptx": 16,
-  "cogrwy": 996,
-  "cohal": 0,
-  "cohla": 23,
-  "cohwi": 46,
-  "coibca": 0,
-  "coitx": 12,
-  "cojia": 145,
-  "cojms": 56,
-  "cokaz": 39,
-  "cokin": 37,
-  "coknh": 1,
-  "colanmi": 459,
-  "colbca": 30,
-  "colcav": 2,
-  "colco": 21,
-  "coleefl": 96,
-  "collco": 11,
-  "colme": 1,
-  "coltcav": 144,
-  "coltx": 431,
-  "colvnv": 358,
-  "comaca": 176,
-  "comal": 0,
-  "comatx": 1226,
-  "comaz": 33,
-  "comfl": 6,
-  "commi": 0,
-  "commiv": 130,
-  "commn": 0,
-  "comvmn": 0,
-  "comvwa": 22,
-  "conaz": 59,
-  "concav": 0,
-  "concnc": 364,
-  "conct": 23,
-  "conflv": 110,
-  "conlia": 75,
-  "conpfl": 117,
-  "copaks": 15,
-  "copco": 23,
-  "copipfl": 162,
-  "copks": 91,
-  "copoflv": 282,
-  "copok": 28,
-  "coprca": 0,
-  "coprfl": 836,
-  "copsca": 38,
-  "coptx": 204,
-  "corga": 0,
-  "coriaca": 15,
-  "coriil": 319,
-  "corilv": 388,
-  "cormd": 98,
-  "corvav": 20,
-  "corvmi": 280,
-  "corwmn": 341,
-  "cosame": 0,
-  "cosawa": 21,
-  "cosbca": 29,
-  "cosbfl": 45,
-  "cosflv": 13,
-  "coshks": 0,
-  "cosmca": 0,
-  "cosncv": 20,
-  "cosok": 1,
-  "cosor": 32,
-  "cospfl": 15,
-  "cosphks": 55,
-  "costca": 15,
-  "cotct": 66,
-  "cotfl": 7,
-  "cotga": 0,
-  "cotmi": 55,
-  "cottfl": 42,
-  "cotwa": 163,
-  "cotwboh": 32,
-  "coupwa": 70,
-  "covcks": 27,
-  "covmn": 141,
-  "cowct": 21,
-  "cowfl": 0,
-  "cowhct": 0,
-  "cowks": 76,
-  "cowmev": 18,
-  "cowtxv": 61,
-  "coxca": 125,
-  "cpaz": 48,
-  "cpnh": 43,
-  "cppltx": 267,
-  "crescica": 244,
-  "crnc": 25,
-  "csatx": 0,
-  "csdca": 94,
-  "csf15mi": 0,
-  "csgfmo": 116,
-  "cstlmo": 294,
-  "ctoca": 122,
-  "ctv3in": 91,
-  "ctvcoh": 113,
-  "ctvwi": 0,
-  "culvcica": 238,
-  "curconc": 2,
-  "cuyoh": 5,
-  "cwpbflv": 0,
-  "d8tvco": 875,
-  "dbtvca": 10,
-  "dc19mn": 2,
-  "dcsdga": 58,
-  "dctvga": 149,
-  "decga": 33,
-  "deltfl": 672,
-  "desotx": 1,
-  "detrmi": 1,
-  "dfwiv": 60,
-  "dgsvga": 102,
-  "dicouks": 0,
-  "dkctvga": 66,
-  "dmccia": 66,
-  "dmtvia": 27,
-  "dnwdga": 100,
-  "dtv79ct": 11,
-  "dubloh": 9,
-  "ebctvwv": 24,
-  "ecgfl": 19,
-  "ectvks": 0,
-  "ectvma": 7,
-  "edinachannel": 4,
-  "eliznj": 276,
-  "elsca": 0,
-  "enidok": 54,
-  "epcga": 37,
-  "erieco": 385,
-  "eskrks": 51,
-  "etvct": 28,
-  "factvmi": 77,
-  "factvwi": 0,
-  "fairfct": 0,
-  "fcoga": 114,
-  "fernmi": 368,
-  "flwrmntx": 3,
-  "fmtvmn": 224,
-  "fpdkcil": 37,
-  "frankky": 76,
-  "fredtoco": 28,
-  "fremca": 0,
-  "fresnoca": 950,
-  "frtil": 498,
-  "ftvntx": 196,
-  "fvpctca": 2,
-  "garltx": 932,
-  "gcomnv": 318,
-  "gcpsgav": 0,
-  "gctvmi": 7,
-  "ggovco": 64,
-  "ggtv3ca": 0,
-  "girarks": 29,
-  "gmtvct": 8,
-  "grassvca": 30,
-  "grfldma": 18,
-  "grwctct": 41,
-  "gtownky": 3,
-  "gtv16nm": 195,
-  "hagmd": 15,
-  "haywca": 18,
-  "hcgga": 28,
-  "hctmt": 0,
-  "hctvnh": 11,
-  "hctvva": 0,
-  "hillsbks": 12,
-  "hnpcomn": 138,
-  "hoboknj": 8,
-  "holmma": 71,
-  "hpkvky": 29,
-  "hrsbgva": 521,
-  "htwpil": 0,
-  "htwpnj": 358,
-  "hutchks": 0,
-  "ictvil": 0,
-  "indioca": 0,
-  "ioalaks": 11,
-  "ircoflv": 218,
-  "jcatwi": 24,
-  "jcowiv": 57,
-  "jctvwiv": 45,
-  "jeffcoco": 0,
-  "kentwa": 0,
-  "kerrtx": 293,
-  "kfontvca": 15,
-  "kirktvwa": 0,
-  "klegks": 0,
-  "koct": 30,
-  "kpaone": 0,
-  "labosca": 15,
-  "laccca": 0,
-  "lakewoodcoloradogovernmentmeetings": 156,
-  "laramie": 332,
-  "lavne": 17,
-  "lctvma": 0,
-  "lfpaz": 156,
-  "lftvfl": 49,
-  "lhcaz": 119,
-  "lhtvnj": 280,
-  "lictvma": 67,
-  "livingca": 15,
-  "lkfil": 36,
-  "lkfrstca": 8,
-  "lmmtwppa": 56,
-  "lmtvtn": 370,
-  "lmtvwi": 137,
-  "loswor": 0,
-  "loucova": 0,
-  "lrksprca": 0,
-  "lrmcoco": 9,
-  "ltvnh": 27,
-  "lwdks": 42,
-  "lwvga": 434,
-  "lwvtca": 165,
-  "manava": 30,
-  "mariks": 13,
-  "maril": 20,
-  "mbcut": 5,
-  "mcciaz": 19,
-  "mccmd": 131,
-  "mccmfl": 4,
-  "mcmd": 46,
-  "mcnj": 0,
-  "mcpsfl": 5,
-  "mctpa": 46,
-  "mctvmd": 227,
-  "mctvmi": 12,
-  "menifca": 4,
-  "merrks": 6,
-  "mesqtx": 717,
-  "mg_0254": 69,
-  "mgntn": 823,
-  "milpitca": 10,
-  "miotmi": 3,
-  "mirmfl": 213,
-  "moaak": 35,
-  "montbca": 6,
-  "morrobca": 0,
-  "msdme": 23,
-  "mviewca": 15,
-  "mvtvma": 0,
-  "mvtvwa": 2,
-  "natchila": 30,
-  "nbrftx": 90,
-  "nccde": 8,
-  "nctvct": 0,
-  "ngtvma": 267,
-  "nhctvnc": 9,
-  "nixamo": 265,
-  "nm13nh": 18,
-  "ntvva": 9,
-  "nwrkca": 8,
-  "oakca": 28,
-  "ocgfl": 57,
-  "ocogav": 18,
-  "ocouks": 15,
-  "okcok": 2,
-  "okcouok": 130,
-  "olywa": 16,
-  "ottwks": 0,
-  "pasadtx": 5,
-  "pccut": 105,
-  "pcgfl": 243,
-  "pctvfl": 0,
-  "pflugtx": 117,
-  "pmpnc": 0,
-  "portvlca": 15,
-  "qactvmd": 96,
-  "raymmo": 122,
-  "raytmo": 95,
-  "rbtvfl": 286,
-  "rcgtn": 3,
-  "rcogav": 71,
-  "recouks": 5,
-  "rentwa": 18,
-  "richky": 82,
-  "ridgecnj": 32,
-  "rocny": 109,
-  "rvrbnkca": 18,
-  "sacoca": 0,
-  "sandisca": 46,
-  "sc21wa": 18,
-  "sciut": 1176,
-  "scpla": 232,
-  "sctvme": 0,
-  "scvlca": 13,
-  "sdlcfl": 0,
-  "sdppa": 8,
-  "seatacwa": 4,
-  "sflkva": 269,
-  "sfulga": 231,
-  "shentx": 67,
-  "shhoh": 44,
-  "shrevpla": 16,
-  "sjcga": 42,
-  "slcsfl": 0,
-  "sltca": 25,
-  "smcca": 10,
-  "sngbrlca": 142,
-  "sntanca": 29,
-  "sntclaca": 15,
-  "stafcova": 248,
-  "stjomo": 110,
-  "stltv": 118,
-  "stogawy": 375,
-  "swciut": 9,
-  "swgct": 0,
-  "tccca": 716,
-  "templtx": 0,
-  "thrnco": 25,
-  "tndcco": 66,
-  "toaksca": 88,
-  "toalnh": 26,
-  "toanh": 146,
-  "toasme": 51,
-  "tobame": 40,
-  "tobect": 0,
-  "tobma": 0,
-  "tobme": 0,
-  "tobrame": 52,
-  "tobri": 24,
-  "tobrme": 181,
-  "tobroct": 0,
-  "tobroovt": 2,
-  "tobucme": 104,
-  "tobume": 0,
-  "tochct": 76,
-  "tochnc": 155,
-  "tocnc": 176,
-  "tocnh": 58,
-  "tococt": 8,
-  "tocri": 9,
-  "toefnh": 128,
-  "toehct": 61,
-  "toewct": 0,
-  "tofavt": 70,
-  "toffca": 377,
-  "toftn": 39,
-  "tognc": 0,
-  "tognh": 68,
-  "togrvt": 123,
-  "tohome": 113,
-  "tohuma": 62,
-  "tohvt": 201,
-  "toime": 12,
-  "tojvt": 435,
-  "tokict": 8,
-  "tokme": 2,
-  "tolbva": 0,
-  "tolict": 25,
-  "tolinme": 217,
-  "tolma": 3,
-  "tolny": 77,
-  "tolomil": 620,
-  "tomenma": 300,
-  "tomfme": 50,
-  "tomnh": 243,
-  "tomoct": 69,
-  "tomoma": 0,
-  "tomome": 6,
-  "toneme": 5,
-  "tonenh": 48,
-  "tonhme": 302,
-  "toniskny": 137,
-  "tonpri": 139,
-  "tonvt": 240,
-  "topime": 21,
-  "toplma": 0,
-  "toplnh": 23,
-  "topma": 5,
-  "topnh": 162,
-  "topvt": 501,
-  "toqcaz": 0,
-  "torame": 40,
-  "toreme": 21,
-  "torovt": 70,
-  "torvt": 100,
-  "tosct": 10,
-  "tosme": 25,
-  "tosmyrtn": 20,
-  "tostct": 0,
-  "tosthme": 217,
-  "totme": 193,
-  "totnh": 0,
-  "totvt": 199,
-  "tovbgil": 6,
-  "towame": 165,
-  "towatct": 8,
-  "towavt": 40,
-  "towbma": 119,
-  "towilvt": 141,
-  "towincct": 60,
-  "towinco": 35,
-  "towme": 307,
-  "towovt": 30,
-  "tracyca": 22,
-  "ttopme": 7,
-  "tufsdny": 0,
-  "turlca": 6,
-  "uctvma": 35,
-  "ugwckcks": 47,
-  "uticany": 0,
-  "vbcny": 0,
-  "vcatca": 25,
-  "vistaca": 5,
-  "vohwi": 11,
-  "vojvt": 166,
-  "vopil": 196,
-  "vortvil": 80,
-  "voskil": 22,
-  "vvilleca": 20,
-  "washmo": 463,
-  "wauwi": 369,
-  "wccctvtx": 31,
-  "wcmwi": 0,
-  "wconv": 344,
-  "wcoor": 28,
-  "wcovca": 7,
-  "wctvtn": 152,
-  "wctyin": 268,
-  "wcwrmi": 86,
-  "weedca": 13,
-  "westmco": 21,
-  "wgc79ctv": 0,
-  "whctvct": 344,
-  "wilmnc": 66,
-  "winstmn": 76,
-  "witnde": 34,
-  "wmtpa": 19,
-  "wmwdca": 19,
-  "wrokmi": 7,
-  "wtvnj": 19,
-  "wvcut": 3,
-  "yarmma": 12,
-  "yukok": 12
+  "22cvma": {
+   "name": "Cambridge",
+   "region": "Massachusetts",
+   "documents": 12
+  },
+  "5ctvne": {
+   "name": "Omaha, NE (5 City TV)",
+   "region": "Nebraska",
+   "documents": 7
+  },
+  "ChelmsGovArchive": {
+   "name": "Chelmsford",
+   "region": "Massachusetts",
+   "documents": 89
+  },
+  "acova": {
+   "name": "Arlington County",
+   "region": "Virginia",
+   "documents": 0
+  },
+  "aghillca": {
+   "name": "aghillca",
+   "region": "",
+   "documents": 289
+  },
+  "alextva": {
+   "name": "Alexandria",
+   "region": "Virginia",
+   "documents": 2200
+  },
+  "altvmn": {
+   "name": "altvmn",
+   "region": "",
+   "documents": 9
+  },
+  "arcoco": {
+   "name": "Arapahoe County",
+   "region": "Colorado",
+   "documents": 1054
+  },
+  "aruntvmd": {
+   "name": "Anne Arundel County",
+   "region": "Maryland",
+   "documents": 85
+  },
+  "aubca": {
+   "name": "Auburn",
+   "region": "California",
+   "documents": 8
+  },
+  "aubwa": {
+   "name": "Auburn",
+   "region": "Washington",
+   "documents": 0
+  },
+  "auscitx": {
+   "name": "auscitx",
+   "region": "",
+   "documents": 237
+  },
+  "avalca": {
+   "name": "Avalon",
+   "region": "California",
+   "documents": 0
+  },
+  "avdaz": {
+   "name": "Avondale",
+   "region": "Arizona",
+   "documents": 124
+  },
+  "avtvca": {
+   "name": "Apple Valley",
+   "region": "California",
+   "documents": 12
+  },
+  "bangome": {
+   "name": "Bangor",
+   "region": "Maine",
+   "documents": 31
+  },
+  "bastrla": {
+   "name": "bastrla",
+   "region": "",
+   "documents": 207
+  },
+  "bc18ma": {
+   "name": "Barnstable",
+   "region": "Massachusetts",
+   "documents": 0
+  },
+  "bcamma": {
+   "name": "Burlington, MA (BCAM)",
+   "region": "Massachusetts",
+   "documents": 17
+  },
+  "bcoco": {
+   "name": "Boulder County",
+   "region": "Colorado",
+   "documents": 894
+  },
+  "bconm": {
+   "name": "Bernalillo County",
+   "region": "New Mexico",
+   "documents": 135
+  },
+  "bctvid": {
+   "name": "Boise",
+   "region": "Idaho",
+   "documents": 207
+  },
+  "bctvnh": {
+   "name": "bctvnh",
+   "region": "",
+   "documents": 4
+  },
+  "belcitx": {
+   "name": "belcitx",
+   "region": "",
+   "documents": 345
+  },
+  "bfcoco": {
+   "name": "Broomfield",
+   "region": "Colorado",
+   "documents": 98
+  },
+  "bldcks": {
+   "name": "Baldwin City",
+   "region": "Kansas",
+   "documents": 106
+  },
+  "blmtwpmiv": {
+   "name": "Bloomfield Township",
+   "region": "Michigan",
+   "documents": 0
+  },
+  "boiseid": {
+   "name": "boiseid",
+   "region": "",
+   "documents": 25
+  },
+  "bradenfl": {
+   "name": "bradenfl",
+   "region": "",
+   "documents": 211
+  },
+  "brkfma": {
+   "name": "Brookfield",
+   "region": "Massachusetts",
+   "documents": 0
+  },
+  "btvwa": {
+   "name": "Bellevue",
+   "region": "Washington",
+   "documents": 1656
+  },
+  "burnsmn": {
+   "name": "burnsmn",
+   "region": "",
+   "documents": 0
+  },
+  "cacica": {
+   "name": "cacica",
+   "region": "",
+   "documents": 268
+  },
+  "calchannel": {
+   "name": "calchannel",
+   "region": "",
+   "documents": 0
+  },
+  "caldid": {
+   "name": "Caldwell",
+   "region": "Idaho",
+   "documents": 18
+  },
+  "calisca": {
+   "name": "calisca",
+   "region": "",
+   "documents": 138
+  },
+  "canlkca": {
+   "name": "Canyon Lake",
+   "region": "California",
+   "documents": 0
+  },
+  "capica": {
+   "name": "capica",
+   "region": "",
+   "documents": 1
+  },
+  "caroltx": {
+   "name": "Carrollton",
+   "region": "Texas",
+   "documents": 517
+  },
+  "carsonca": {
+   "name": "Carson",
+   "region": "California",
+   "documents": 739
+  },
+  "catv6ct": {
+   "name": "catv6ct",
+   "region": "",
+   "documents": 0
+  },
+  "cbaytx": {
+   "name": "Baytown",
+   "region": "Texas",
+   "documents": 14
+  },
+  "cblvil": {
+   "name": "cblvil",
+   "region": "",
+   "documents": 220
+  },
+  "cc4ia": {
+   "name": "Des Moines, IA (CityChannel4)",
+   "region": "Iowa",
+   "documents": 228
+  },
+  "ccgnc": {
+   "name": "ccgnc",
+   "region": "",
+   "documents": 12
+  },
+  "ccpghpa": {
+   "name": "Pittsburgh",
+   "region": "Pennsylvania",
+   "documents": 61
+  },
+  "cctvia": {
+   "name": "cctvia",
+   "region": "",
+   "documents": 266
+  },
+  "cctvvt": {
+   "name": "Burlington, VT (Town Meeting TV)",
+   "region": "Vermont",
+   "documents": 0
+  },
+  "cdrpktx": {
+   "name": "cdrpktx",
+   "region": "",
+   "documents": 22
+  },
+  "ceil": {
+   "name": "ceil",
+   "region": "",
+   "documents": 71
+  },
+  "cg_0130": {
+   "name": "Fairfax County",
+   "region": "Virginia",
+   "documents": 31
+  },
+  "cg_0142": {
+   "name": "cg_0142",
+   "region": "",
+   "documents": 96
+  },
+  "cg_0146": {
+   "name": "Baltimore County",
+   "region": "Maryland",
+   "documents": 196
+  },
+  "cg_0148": {
+   "name": "cg_0148",
+   "region": "",
+   "documents": 55
+  },
+  "cg_0158": {
+   "name": "St. Mary's County",
+   "region": "Maryland",
+   "documents": 295
+  },
+  "cg_0258": {
+   "name": "cg_0258",
+   "region": "",
+   "documents": 52
+  },
+  "cg_0444": {
+   "name": "Alexander County",
+   "region": "North Carolina",
+   "documents": 150
+  },
+  "cg_0740": {
+   "name": "cg_0740",
+   "region": "",
+   "documents": 7
+  },
+  "cg_0768": {
+   "name": "Morrison County",
+   "region": "Minnesota",
+   "documents": 26
+  },
+  "cg_0838": {
+   "name": "Clackamas County",
+   "region": "Oregon",
+   "documents": 2
+  },
+  "cg_0852": {
+   "name": "Marin County",
+   "region": "California",
+   "documents": 13
+  },
+  "cg_0862": {
+   "name": "cg_0862",
+   "region": "",
+   "documents": 339
+  },
+  "cg_0936": {
+   "name": "Allen County",
+   "region": "Indiana",
+   "documents": 229
+  },
+  "cg_0960": {
+   "name": "cg_0960",
+   "region": "",
+   "documents": 114
+  },
+  "cgtvfl": {
+   "name": "cgtvfl",
+   "region": "",
+   "documents": 99
+  },
+  "chrltma": {
+   "name": "chrltma",
+   "region": "",
+   "documents": 776
+  },
+  "cicctx": {
+   "name": "cicctx",
+   "region": "",
+   "documents": 15
+  },
+  "cicrco": {
+   "name": "Castle Rock",
+   "region": "Colorado",
+   "documents": 432
+  },
+  "cig_0130": {
+   "name": "Hot Springs",
+   "region": "Arkansas",
+   "documents": 74
+  },
+  "cig_0148": {
+   "name": "Murfreesboro",
+   "region": "Tennessee",
+   "documents": 2
+  },
+  "cig_0152": {
+   "name": "cig_0152",
+   "region": "",
+   "documents": 50
+  },
+  "cig_0158": {
+   "name": "cig_0158",
+   "region": "",
+   "documents": 26
+  },
+  "cig_0342": {
+   "name": "cig_0342",
+   "region": "",
+   "documents": 627
+  },
+  "cig_0450": {
+   "name": "cig_0450",
+   "region": "",
+   "documents": 18
+  },
+  "cig_0452": {
+   "name": "Winston-Salem",
+   "region": "North Carolina",
+   "documents": 136
+  },
+  "cig_0632": {
+   "name": "Bristol",
+   "region": "Connecticut",
+   "documents": 31
+  },
+  "cig_0642": {
+   "name": "Durham",
+   "region": "North Carolina",
+   "documents": 281
+  },
+  "cig_0644": {
+   "name": "Savannah",
+   "region": "Georgia",
+   "documents": 21
+  },
+  "cig_0646": {
+   "name": "Blaine",
+   "region": "Minnesota",
+   "documents": 259
+  },
+  "cig_0734": {
+   "name": "Madison",
+   "region": "Wisconsin",
+   "documents": 192
+  },
+  "cig_0756": {
+   "name": "Pitkin County",
+   "region": "Colorado",
+   "documents": 2
+  },
+  "cilco": {
+   "name": "Lafayette",
+   "region": "Colorado",
+   "documents": 42
+  },
+  "ciopks": {
+   "name": "Overland Park",
+   "region": "Kansas",
+   "documents": 61
+  },
+  "cirmnc": {
+   "name": "Rocky Mount",
+   "region": "North Carolina",
+   "documents": 0
+  },
+  "citiohv": {
+   "name": "citiohv",
+   "region": "",
+   "documents": 675
+  },
+  "claytnc": {
+   "name": "claytnc",
+   "region": "",
+   "documents": 31
+  },
+  "cleveoh": {
+   "name": "Cleveland",
+   "region": "Ohio",
+   "documents": 45
+  },
+  "clvisca": {
+   "name": "Clovis",
+   "region": "California",
+   "documents": 27
+  },
+  "clvmn": {
+   "name": "clvmn",
+   "region": "",
+   "documents": 79
+  },
+  "clvrdca": {
+   "name": "Cloverdale",
+   "region": "California",
+   "documents": 11
+  },
+  "clyvtx": {
+   "name": "clyvtx",
+   "region": "",
+   "documents": 1
+  },
+  "cmmn": {
+   "name": "Minneapolis",
+   "region": "Minnesota",
+   "documents": 0
+  },
+  "cnbma": {
+   "name": "cnbma",
+   "region": "",
+   "documents": 190
+  },
+  "cnmbfl": {
+   "name": "cnmbfl",
+   "region": "",
+   "documents": 3
+  },
+  "coaltx": {
+   "name": "coaltx",
+   "region": "",
+   "documents": 0
+  },
+  "coaor": {
+   "name": "Albany",
+   "region": "Oregon",
+   "documents": 64
+  },
+  "coarltx": {
+   "name": "Arlington",
+   "region": "Texas",
+   "documents": 71
+  },
+  "coatx": {
+   "name": "Allen",
+   "region": "Texas",
+   "documents": 11
+  },
+  "coatxv": {
+   "name": "coatxv",
+   "region": "",
+   "documents": 2
+  },
+  "coaugga": {
+   "name": "Augusta",
+   "region": "Georgia",
+   "documents": 61
+  },
+  "cobcov": {
+   "name": "Boulder",
+   "region": "Colorado",
+   "documents": 5
+  },
+  "cobeaz": {
+   "name": "cobeaz",
+   "region": "",
+   "documents": 75
+  },
+  "cobeca": {
+   "name": "Beaumont",
+   "region": "California",
+   "documents": 97
+  },
+  "cobermi": {
+   "name": "Berkley",
+   "region": "Michigan",
+   "documents": 451
+  },
+  "cobgoh": {
+   "name": "Bowling Green",
+   "region": "Ohio",
+   "documents": 26
+  },
+  "cobma": {
+   "name": "Boston",
+   "region": "Massachusetts",
+   "documents": 488
+  },
+  "cobmev": {
+   "name": "Belfast",
+   "region": "Maine",
+   "documents": 0
+  },
+  "cobmn": {
+   "name": "Bloomington",
+   "region": "Minnesota",
+   "documents": 0
+  },
+  "cobok": {
+   "name": "Broken Arrow",
+   "region": "Oklahoma",
+   "documents": 438
+  },
+  "cobpca": {
+   "name": "Buena Park",
+   "region": "California",
+   "documents": 0
+  },
+  "cobpmn": {
+   "name": "cobpmn",
+   "region": "",
+   "documents": 100
+  },
+  "cobral": {
+   "name": "Brewton",
+   "region": "Alabama",
+   "documents": 47
+  },
+  "cobrtn": {
+   "name": "Bristol",
+   "region": "Tennessee",
+   "documents": 1
+  },
+  "cobtn": {
+   "name": "cobtn",
+   "region": "",
+   "documents": 26
+  },
+  "cobva": {
+   "name": "cobva",
+   "region": "",
+   "documents": 203
+  },
+  "cocamca": {
+   "name": "Camarillo",
+   "region": "California",
+   "documents": 273
+  },
+  "cocgaz": {
+   "name": "cocgaz",
+   "region": "",
+   "documents": 54
+  },
+  "cocia": {
+   "name": "Carroll",
+   "region": "Iowa",
+   "documents": 17
+  },
+  "cocme": {
+   "name": "Caribou",
+   "region": "Maine",
+   "documents": 47
+  },
+  "cocnc": {
+   "name": "cocnc",
+   "region": "",
+   "documents": 96
+  },
+  "cocnh": {
+   "name": "Concord",
+   "region": "New Hampshire",
+   "documents": 169
+  },
+  "cocoh": {
+   "name": "Columbus",
+   "region": "Ohio",
+   "documents": 199
+  },
+  "cocorv": {
+   "name": "cocorv",
+   "region": "",
+   "documents": 0
+  },
+  "cocrkfl": {
+   "name": "Coconut Creek",
+   "region": "Florida",
+   "documents": 71
+  },
+  "cocsv": {
+   "name": "Colorado Springs",
+   "region": "Colorado",
+   "documents": 293
+  },
+  "coctvca": {
+   "name": "coctvca",
+   "region": "",
+   "documents": 97
+  },
+  "cocwy": {
+   "name": "Casper",
+   "region": "Wyoming",
+   "documents": 2032
+  },
+  "codbqia": {
+   "name": "codbqia",
+   "region": "",
+   "documents": 119
+  },
+  "codfl": {
+   "name": "Destin",
+   "region": "Florida",
+   "documents": 59
+  },
+  "codhmi": {
+   "name": "Dearborn Heights",
+   "region": "Michigan",
+   "documents": 291
+  },
+  "codky": {
+   "name": "Danville",
+   "region": "Kentucky",
+   "documents": 11
+  },
+  "codrtx": {
+   "name": "Del Rio",
+   "region": "Texas",
+   "documents": 21
+  },
+  "codtx": {
+   "name": "Denton",
+   "region": "Texas",
+   "documents": 225
+  },
+  "coeal": {
+   "name": "Enterprise",
+   "region": "Alabama",
+   "documents": 0
+  },
+  "coelmi": {
+   "name": "coelmi",
+   "region": "",
+   "documents": 76
+  },
+  "coelptx": {
+   "name": "coelptx",
+   "region": "",
+   "documents": 100
+  },
+  "coeme": {
+   "name": "coeme",
+   "region": "",
+   "documents": 0
+  },
+  "coewa": {
+   "name": "coewa",
+   "region": "",
+   "documents": 124
+  },
+  "cofallil": {
+   "name": "O'Fallon",
+   "region": "Illinois",
+   "documents": 305
+  },
+  "coflwa": {
+   "name": "coflwa",
+   "region": "",
+   "documents": 0
+  },
+  "cofmo": {
+   "name": "cofmo",
+   "region": "",
+   "documents": 22
+  },
+  "cofnd": {
+   "name": "cofnd",
+   "region": "",
+   "documents": 148
+  },
+  "cofrmd": {
+   "name": "Frederick",
+   "region": "Maryland",
+   "documents": 111
+  },
+  "cofsks": {
+   "name": "cofsks",
+   "region": "",
+   "documents": 11
+  },
+  "coftn": {
+   "name": "Franklin",
+   "region": "Tennessee",
+   "documents": 1216
+  },
+  "cofvtn": {
+   "name": "cofvtn",
+   "region": "",
+   "documents": 30
+  },
+  "cofyar": {
+   "name": "Fayetteville",
+   "region": "Arkansas",
+   "documents": 9
+  },
+  "cogal": {
+   "name": "cogal",
+   "region": "",
+   "documents": 29
+  },
+  "cogbnc": {
+   "name": "Greensboro",
+   "region": "North Carolina",
+   "documents": 194
+  },
+  "cogdca": {
+   "name": "cogdca",
+   "region": "",
+   "documents": 0
+  },
+  "cogmd": {
+   "name": "Gaithersburg",
+   "region": "Maryland",
+   "documents": 80
+  },
+  "cogok": {
+   "name": "Guthrie",
+   "region": "Oklahoma",
+   "documents": 255
+  },
+  "cogptx": {
+   "name": "Grand Prairie",
+   "region": "Texas",
+   "documents": 16
+  },
+  "cogrwy": {
+   "name": "Green River",
+   "region": "Wyoming",
+   "documents": 996
+  },
+  "cohal": {
+   "name": "cohal",
+   "region": "",
+   "documents": 0
+  },
+  "cohla": {
+   "name": "cohla",
+   "region": "",
+   "documents": 23
+  },
+  "cohwi": {
+   "name": "Hartford",
+   "region": "Wisconsin",
+   "documents": 46
+  },
+  "coibca": {
+   "name": "coibca",
+   "region": "",
+   "documents": 0
+  },
+  "coitx": {
+   "name": "Irving",
+   "region": "Texas",
+   "documents": 12
+  },
+  "cojia": {
+   "name": "Johnston",
+   "region": "Iowa",
+   "documents": 145
+  },
+  "cojms": {
+   "name": "Jackson",
+   "region": "Mississippi",
+   "documents": 56
+  },
+  "cokaz": {
+   "name": "Kingman",
+   "region": "Arizona",
+   "documents": 39
+  },
+  "cokin": {
+   "name": "Kokomo",
+   "region": "Indiana",
+   "documents": 37
+  },
+  "coknh": {
+   "name": "coknh",
+   "region": "",
+   "documents": 1
+  },
+  "colanmi": {
+   "name": "Lansing",
+   "region": "Michigan",
+   "documents": 459
+  },
+  "colbca": {
+   "name": "colbca",
+   "region": "",
+   "documents": 30
+  },
+  "colcav": {
+   "name": "colcav",
+   "region": "",
+   "documents": 2
+  },
+  "colco": {
+   "name": "colco",
+   "region": "",
+   "documents": 21
+  },
+  "coleefl": {
+   "name": "coleefl",
+   "region": "",
+   "documents": 96
+  },
+  "collco": {
+   "name": "collco",
+   "region": "",
+   "documents": 11
+  },
+  "colme": {
+   "name": "Lewiston",
+   "region": "Maine",
+   "documents": 1
+  },
+  "coltcav": {
+   "name": "Lathrop",
+   "region": "California",
+   "documents": 144
+  },
+  "coltx": {
+   "name": "Laredo",
+   "region": "Texas",
+   "documents": 431
+  },
+  "colvnv": {
+   "name": "Las Vegas",
+   "region": "Nevada",
+   "documents": 358
+  },
+  "comaca": {
+   "name": "comaca",
+   "region": "",
+   "documents": 176
+  },
+  "comal": {
+   "name": "comal",
+   "region": "",
+   "documents": 0
+  },
+  "comatx": {
+   "name": "McAllen",
+   "region": "Texas",
+   "documents": 1226
+  },
+  "comaz": {
+   "name": "comaz",
+   "region": "",
+   "documents": 33
+  },
+  "comfl": {
+   "name": "Miami",
+   "region": "Florida",
+   "documents": 6
+  },
+  "commi": {
+   "name": "commi",
+   "region": "",
+   "documents": 0
+  },
+  "commiv": {
+   "name": "commiv",
+   "region": "",
+   "documents": 130
+  },
+  "commn": {
+   "name": "Minnetrista",
+   "region": "Minnesota",
+   "documents": 0
+  },
+  "comvmn": {
+   "name": "comvmn",
+   "region": "",
+   "documents": 0
+  },
+  "comvwa": {
+   "name": "Mount Vernon",
+   "region": "Washington",
+   "documents": 22
+  },
+  "conaz": {
+   "name": "Nogales",
+   "region": "Arizona",
+   "documents": 59
+  },
+  "concav": {
+   "name": "Newman",
+   "region": "California",
+   "documents": 0
+  },
+  "concnc": {
+   "name": "concnc",
+   "region": "",
+   "documents": 364
+  },
+  "conct": {
+   "name": "Norwich",
+   "region": "Connecticut",
+   "documents": 23
+  },
+  "conflv": {
+   "name": "conflv",
+   "region": "",
+   "documents": 110
+  },
+  "conlia": {
+   "name": "conlia",
+   "region": "",
+   "documents": 75
+  },
+  "conpfl": {
+   "name": "North Port",
+   "region": "Florida",
+   "documents": 117
+  },
+  "copaks": {
+   "name": "Paola",
+   "region": "Kansas",
+   "documents": 15
+  },
+  "copco": {
+   "name": "Pueblo",
+   "region": "Colorado",
+   "documents": 23
+  },
+  "copipfl": {
+   "name": "Pinellas Park",
+   "region": "Florida",
+   "documents": 162
+  },
+  "copks": {
+   "name": "copks",
+   "region": "",
+   "documents": 91
+  },
+  "copoflv": {
+   "name": "Port Orange",
+   "region": "Florida",
+   "documents": 282
+  },
+  "copok": {
+   "name": "Perry",
+   "region": "Oklahoma",
+   "documents": 28
+  },
+  "coprca": {
+   "name": "Paso Robles",
+   "region": "California",
+   "documents": 0
+  },
+  "coprfl": {
+   "name": "coprfl",
+   "region": "",
+   "documents": 836
+  },
+  "copsca": {
+   "name": "Palm Springs",
+   "region": "California",
+   "documents": 38
+  },
+  "coptx": {
+   "name": "Plano",
+   "region": "Texas",
+   "documents": 204
+  },
+  "corga": {
+   "name": "corga",
+   "region": "",
+   "documents": 0
+  },
+  "coriaca": {
+   "name": "Rialto",
+   "region": "California",
+   "documents": 15
+  },
+  "coriil": {
+   "name": "Rock Island",
+   "region": "Illinois",
+   "documents": 319
+  },
+  "corilv": {
+   "name": "corilv",
+   "region": "",
+   "documents": 388
+  },
+  "cormd": {
+   "name": "cormd",
+   "region": "",
+   "documents": 98
+  },
+  "corvav": {
+   "name": "corvav",
+   "region": "",
+   "documents": 20
+  },
+  "corvmi": {
+   "name": "Riverview",
+   "region": "Michigan",
+   "documents": 280
+  },
+  "corwmn": {
+   "name": "Red Wing",
+   "region": "Minnesota",
+   "documents": 341
+  },
+  "cosame": {
+   "name": "cosame",
+   "region": "",
+   "documents": 0
+  },
+  "cosawa": {
+   "name": "cosawa",
+   "region": "",
+   "documents": 21
+  },
+  "cosbca": {
+   "name": "Santa Barbara",
+   "region": "California",
+   "documents": 29
+  },
+  "cosbfl": {
+   "name": "cosbfl",
+   "region": "",
+   "documents": 45
+  },
+  "cosflv": {
+   "name": "cosflv",
+   "region": "",
+   "documents": 13
+  },
+  "coshks": {
+   "name": "coshks",
+   "region": "",
+   "documents": 0
+  },
+  "cosmca": {
+   "name": "cosmca",
+   "region": "",
+   "documents": 0
+  },
+  "cosncv": {
+   "name": "cosncv",
+   "region": "",
+   "documents": 20
+  },
+  "cosok": {
+   "name": "Seminole",
+   "region": "Oklahoma",
+   "documents": 1
+  },
+  "cosor": {
+   "name": "Sherwood",
+   "region": "Oregon",
+   "documents": 32
+  },
+  "cospfl": {
+   "name": "cospfl",
+   "region": "",
+   "documents": 15
+  },
+  "cosphks": {
+   "name": "Spring Hill",
+   "region": "Kansas",
+   "documents": 55
+  },
+  "costca": {
+   "name": "Stockton",
+   "region": "California",
+   "documents": 15
+  },
+  "cotct": {
+   "name": "cotct",
+   "region": "",
+   "documents": 66
+  },
+  "cotfl": {
+   "name": "cotfl",
+   "region": "",
+   "documents": 7
+  },
+  "cotga": {
+   "name": "Tucker",
+   "region": "Georgia",
+   "documents": 0
+  },
+  "cotmi": {
+   "name": "Troy",
+   "region": "Michigan",
+   "documents": 55
+  },
+  "cottfl": {
+   "name": "Temple Terrace",
+   "region": "Florida",
+   "documents": 42
+  },
+  "cotwa": {
+   "name": "Tacoma",
+   "region": "Washington",
+   "documents": 163
+  },
+  "cotwboh": {
+   "name": "Twinsburg",
+   "region": "Ohio",
+   "documents": 32
+  },
+  "coupwa": {
+   "name": "coupwa",
+   "region": "",
+   "documents": 70
+  },
+  "covcks": {
+   "name": "Valley Center",
+   "region": "Kansas",
+   "documents": 27
+  },
+  "covmn": {
+   "name": "covmn",
+   "region": "",
+   "documents": 141
+  },
+  "cowct": {
+   "name": "cowct",
+   "region": "",
+   "documents": 21
+  },
+  "cowfl": {
+   "name": "cowfl",
+   "region": "",
+   "documents": 0
+  },
+  "cowhct": {
+   "name": "West Haven",
+   "region": "Connecticut",
+   "documents": 0
+  },
+  "cowks": {
+   "name": "Wichita",
+   "region": "Kansas",
+   "documents": 76
+  },
+  "cowmev": {
+   "name": "Westbrook",
+   "region": "Maine",
+   "documents": 18
+  },
+  "cowtxv": {
+   "name": "cowtxv",
+   "region": "",
+   "documents": 61
+  },
+  "coxca": {
+   "name": "coxca",
+   "region": "",
+   "documents": 125
+  },
+  "cpaz": {
+   "name": "Phoenix",
+   "region": "Arizona",
+   "documents": 48
+  },
+  "cpnh": {
+   "name": "Portsmouth",
+   "region": "New Hampshire",
+   "documents": 43
+  },
+  "cppltx": {
+   "name": "cppltx",
+   "region": "",
+   "documents": 267
+  },
+  "crescica": {
+   "name": "Crescent City",
+   "region": "California",
+   "documents": 244
+  },
+  "crnc": {
+   "name": "crnc",
+   "region": "",
+   "documents": 25
+  },
+  "csatx": {
+   "name": "csatx",
+   "region": "",
+   "documents": 0
+  },
+  "csdca": {
+   "name": "San Diego",
+   "region": "California",
+   "documents": 94
+  },
+  "csf15mi": {
+   "name": "Southfield",
+   "region": "Michigan",
+   "documents": 0
+  },
+  "csgfmo": {
+   "name": "csgfmo",
+   "region": "",
+   "documents": 116
+  },
+  "cstlmo": {
+   "name": "St. Louis",
+   "region": "Missouri",
+   "documents": 294
+  },
+  "ctoca": {
+   "name": "ctoca",
+   "region": "",
+   "documents": 122
+  },
+  "ctv3in": {
+   "name": "Connersville",
+   "region": "Indiana",
+   "documents": 91
+  },
+  "ctvcoh": {
+   "name": "ctvcoh",
+   "region": "",
+   "documents": 113
+  },
+  "ctvwi": {
+   "name": "ctvwi",
+   "region": "",
+   "documents": 0
+  },
+  "culvcica": {
+   "name": "culvcica",
+   "region": "",
+   "documents": 238
+  },
+  "curconc": {
+   "name": "Currituck County",
+   "region": "North Carolina",
+   "documents": 2
+  },
+  "cuyoh": {
+   "name": "Cuyahoga County",
+   "region": "Ohio",
+   "documents": 5
+  },
+  "cwpbflv": {
+   "name": "West Palm Beach",
+   "region": "Florida",
+   "documents": 0
+  },
+  "d8tvco": {
+   "name": "Denver",
+   "region": "Colorado",
+   "documents": 875
+  },
+  "dbtvca": {
+   "name": "Diamond Bar",
+   "region": "California",
+   "documents": 10
+  },
+  "dc19mn": {
+   "name": "dc19mn",
+   "region": "",
+   "documents": 2
+  },
+  "dcsdga": {
+   "name": "DeKalb County Schools",
+   "region": "Georgia",
+   "documents": 58
+  },
+  "dctvga": {
+   "name": "Douglas County",
+   "region": "Georgia",
+   "documents": 149
+  },
+  "decga": {
+   "name": "Decatur",
+   "region": "Georgia",
+   "documents": 33
+  },
+  "deltfl": {
+   "name": "deltfl",
+   "region": "",
+   "documents": 672
+  },
+  "desotx": {
+   "name": "desotx",
+   "region": "",
+   "documents": 1
+  },
+  "detrmi": {
+   "name": "Detroit",
+   "region": "Michigan",
+   "documents": 1
+  },
+  "dfwiv": {
+   "name": "Deerfield",
+   "region": "Wisconsin",
+   "documents": 60
+  },
+  "dgsvga": {
+   "name": "dgsvga",
+   "region": "",
+   "documents": 102
+  },
+  "dicouks": {
+   "name": "dicouks",
+   "region": "",
+   "documents": 0
+  },
+  "dkctvga": {
+   "name": "dkctvga",
+   "region": "",
+   "documents": 66
+  },
+  "dmccia": {
+   "name": "Des Moines",
+   "region": "Washington",
+   "documents": 66
+  },
+  "dmtvia": {
+   "name": "dmtvia",
+   "region": "",
+   "documents": 27
+  },
+  "dnwdga": {
+   "name": "dnwdga",
+   "region": "",
+   "documents": 100
+  },
+  "dtv79ct": {
+   "name": "Darien",
+   "region": "Connecticut",
+   "documents": 11
+  },
+  "dubloh": {
+   "name": "Dublin",
+   "region": "Ohio",
+   "documents": 9
+  },
+  "ebctvwv": {
+   "name": "ebctvwv",
+   "region": "",
+   "documents": 24
+  },
+  "ecgfl": {
+   "name": "ecgfl",
+   "region": "",
+   "documents": 19
+  },
+  "ectvks": {
+   "name": "Eagle Media",
+   "region": "Kansas",
+   "documents": 0
+  },
+  "ectvma": {
+   "name": "Everett",
+   "region": "Massachusetts",
+   "documents": 7
+  },
+  "edinachannel": {
+   "name": "Edina",
+   "region": "Minnesota",
+   "documents": 4
+  },
+  "eliznj": {
+   "name": "Elizabeth",
+   "region": "New Jersey",
+   "documents": 276
+  },
+  "elsca": {
+   "name": "elsca",
+   "region": "",
+   "documents": 0
+  },
+  "enidok": {
+   "name": "enidok",
+   "region": "",
+   "documents": 54
+  },
+  "epcga": {
+   "name": "East Point",
+   "region": "Georgia",
+   "documents": 37
+  },
+  "erieco": {
+   "name": "Erie",
+   "region": "Colorado",
+   "documents": 385
+  },
+  "eskrks": {
+   "name": "eskrks",
+   "region": "",
+   "documents": 51
+  },
+  "etvct": {
+   "name": "Enfield",
+   "region": "Connecticut",
+   "documents": 28
+  },
+  "factvmi": {
+   "name": "factvmi",
+   "region": "",
+   "documents": 77
+  },
+  "factvwi": {
+   "name": "Fitchburg",
+   "region": "Wisconsin",
+   "documents": 0
+  },
+  "fairfct": {
+   "name": "Fairfield",
+   "region": "Connecticut",
+   "documents": 0
+  },
+  "fcoga": {
+   "name": "Fulton County",
+   "region": "Georgia",
+   "documents": 114
+  },
+  "fernmi": {
+   "name": "Ferndale",
+   "region": "Michigan",
+   "documents": 368
+  },
+  "flwrmntx": {
+   "name": "flwrmntx",
+   "region": "",
+   "documents": 3
+  },
+  "fmtvmn": {
+   "name": "Fridley",
+   "region": "Minnesota",
+   "documents": 224
+  },
+  "fpdkcil": {
+   "name": "fpdkcil",
+   "region": "",
+   "documents": 37
+  },
+  "frankky": {
+   "name": "Frankfort",
+   "region": "Kentucky",
+   "documents": 76
+  },
+  "fredtoco": {
+   "name": "Frederick",
+   "region": "Colorado",
+   "documents": 28
+  },
+  "fremca": {
+   "name": "Fremont",
+   "region": "California",
+   "documents": 0
+  },
+  "fresnoca": {
+   "name": "Fresno",
+   "region": "California",
+   "documents": 950
+  },
+  "frtil": {
+   "name": "Freeport",
+   "region": "Illinois",
+   "documents": 498
+  },
+  "ftvntx": {
+   "name": "Frisco",
+   "region": "Texas",
+   "documents": 196
+  },
+  "fvpctca": {
+   "name": "fvpctca",
+   "region": "",
+   "documents": 2
+  },
+  "garltx": {
+   "name": "Garland",
+   "region": "Texas",
+   "documents": 932
+  },
+  "gcomnv": {
+   "name": "Goodhue County",
+   "region": "Minnesota",
+   "documents": 318
+  },
+  "gcpsgav": {
+   "name": "Gwinnett County Public Schools",
+   "region": "Georgia",
+   "documents": 0
+  },
+  "gctvmi": {
+   "name": "gctvmi",
+   "region": "",
+   "documents": 7
+  },
+  "ggovco": {
+   "name": "Golden",
+   "region": "Colorado",
+   "documents": 64
+  },
+  "ggtv3ca": {
+   "name": "Garden Grove",
+   "region": "California",
+   "documents": 0
+  },
+  "girarks": {
+   "name": "girarks",
+   "region": "",
+   "documents": 29
+  },
+  "gmtvct": {
+   "name": "Groton",
+   "region": "Connecticut",
+   "documents": 8
+  },
+  "grassvca": {
+   "name": "Grass Valley",
+   "region": "California",
+   "documents": 30
+  },
+  "grfldma": {
+   "name": "grfldma",
+   "region": "",
+   "documents": 18
+  },
+  "grwctct": {
+   "name": "grwctct",
+   "region": "",
+   "documents": 41
+  },
+  "gtownky": {
+   "name": "Georgetown",
+   "region": "Kentucky",
+   "documents": 3
+  },
+  "gtv16nm": {
+   "name": "gtv16nm",
+   "region": "",
+   "documents": 195
+  },
+  "hagmd": {
+   "name": "Hagerstown",
+   "region": "Maryland",
+   "documents": 15
+  },
+  "haywca": {
+   "name": "Hayward",
+   "region": "California",
+   "documents": 18
+  },
+  "hcgga": {
+   "name": "hcgga",
+   "region": "",
+   "documents": 28
+  },
+  "hctmt": {
+   "name": "hctmt",
+   "region": "",
+   "documents": 0
+  },
+  "hctvnh": {
+   "name": "hctvnh",
+   "region": "",
+   "documents": 11
+  },
+  "hctvva": {
+   "name": "hctvva",
+   "region": "",
+   "documents": 0
+  },
+  "hillsbks": {
+   "name": "Hillsboro",
+   "region": "Kansas",
+   "documents": 12
+  },
+  "hnpcomn": {
+   "name": "hnpcomn",
+   "region": "",
+   "documents": 138
+  },
+  "hoboknj": {
+   "name": "Hoboken",
+   "region": "New Jersey",
+   "documents": 8
+  },
+  "holmma": {
+   "name": "holmma",
+   "region": "",
+   "documents": 71
+  },
+  "hpkvky": {
+   "name": "Hopkinsville",
+   "region": "Kentucky",
+   "documents": 29
+  },
+  "hrsbgva": {
+   "name": "hrsbgva",
+   "region": "",
+   "documents": 521
+  },
+  "htwpil": {
+   "name": "Hanover Township",
+   "region": "Illinois",
+   "documents": 0
+  },
+  "htwpnj": {
+   "name": "Hopewell Township",
+   "region": "New Jersey",
+   "documents": 358
+  },
+  "hutchks": {
+   "name": "Hutchinson",
+   "region": "Kansas",
+   "documents": 0
+  },
+  "ictvil": {
+   "name": "Illinois Channel (statewide)",
+   "region": "Illinois",
+   "documents": 0
+  },
+  "indioca": {
+   "name": "Indio",
+   "region": "California",
+   "documents": 0
+  },
+  "ioalaks": {
+   "name": "Iola",
+   "region": "Kansas",
+   "documents": 11
+  },
+  "ircoflv": {
+   "name": "Indian River County",
+   "region": "Florida",
+   "documents": 218
+  },
+  "jcatwi": {
+   "name": "jcatwi",
+   "region": "",
+   "documents": 24
+  },
+  "jcowiv": {
+   "name": "Jefferson County",
+   "region": "Wisconsin",
+   "documents": 57
+  },
+  "jctvwiv": {
+   "name": "Jefferson",
+   "region": "Wisconsin",
+   "documents": 45
+  },
+  "jeffcoco": {
+   "name": "jeffcoco",
+   "region": "",
+   "documents": 0
+  },
+  "kentwa": {
+   "name": "Kent",
+   "region": "Washington",
+   "documents": 0
+  },
+  "kerrtx": {
+   "name": "kerrtx",
+   "region": "",
+   "documents": 293
+  },
+  "kfontvca": {
+   "name": "Fontana, CA (KFON)",
+   "region": "California",
+   "documents": 15
+  },
+  "kirktvwa": {
+   "name": "kirktvwa",
+   "region": "",
+   "documents": 0
+  },
+  "klegks": {
+   "name": "Kansas Legislature, Topeka",
+   "region": "Kansas",
+   "documents": 0
+  },
+  "koct": {
+   "name": "koct",
+   "region": "",
+   "documents": 30
+  },
+  "kpaone": {
+   "name": "kpaone",
+   "region": "",
+   "documents": 0
+  },
+  "labosca": {
+   "name": "LA County Board of Supervisors",
+   "region": "California",
+   "documents": 15
+  },
+  "laccca": {
+   "name": "Los Angeles City Clerk",
+   "region": "California",
+   "documents": 0
+  },
+  "lakewoodcoloradogovernmentmeetings": {
+   "name": "Lakewood",
+   "region": "Colorado",
+   "documents": 156
+  },
+  "laramie": {
+   "name": "Laramie",
+   "region": "Wyoming",
+   "documents": 332
+  },
+  "lavne": {
+   "name": "La Vista",
+   "region": "Nebraska",
+   "documents": 17
+  },
+  "lctvma": {
+   "name": "Lynn",
+   "region": "Massachusetts",
+   "documents": 0
+  },
+  "lfpaz": {
+   "name": "Litchfield Park",
+   "region": "Arizona",
+   "documents": 156
+  },
+  "lftvfl": {
+   "name": "lftvfl",
+   "region": "",
+   "documents": 49
+  },
+  "lhcaz": {
+   "name": "lhcaz",
+   "region": "",
+   "documents": 119
+  },
+  "lhtvnj": {
+   "name": "Long Hill",
+   "region": "New Jersey",
+   "documents": 280
+  },
+  "lictvma": {
+   "name": "Littleton",
+   "region": "Massachusetts",
+   "documents": 67
+  },
+  "livingca": {
+   "name": "Livingston",
+   "region": "California",
+   "documents": 15
+  },
+  "lkfil": {
+   "name": "Lake Forest",
+   "region": "Illinois",
+   "documents": 36
+  },
+  "lkfrstca": {
+   "name": "lkfrstca",
+   "region": "",
+   "documents": 8
+  },
+  "lmmtwppa": {
+   "name": "lmmtwppa",
+   "region": "",
+   "documents": 56
+  },
+  "lmtvtn": {
+   "name": "Louisville",
+   "region": "Tennessee",
+   "documents": 370
+  },
+  "lmtvwi": {
+   "name": "Lake Mills",
+   "region": "Wisconsin",
+   "documents": 137
+  },
+  "loswor": {
+   "name": "Lake Oswego",
+   "region": "Oregon",
+   "documents": 0
+  },
+  "loucova": {
+   "name": "Loudoun County",
+   "region": "Virginia",
+   "documents": 0
+  },
+  "lrksprca": {
+   "name": "Larkspur",
+   "region": "California",
+   "documents": 0
+  },
+  "lrmcoco": {
+   "name": "Larimer County",
+   "region": "Colorado",
+   "documents": 9
+  },
+  "ltvnh": {
+   "name": "Litchfield",
+   "region": "New Hampshire",
+   "documents": 27
+  },
+  "lwdks": {
+   "name": "Leawood",
+   "region": "Kansas",
+   "documents": 42
+  },
+  "lwvga": {
+   "name": "Lawrenceville",
+   "region": "Georgia",
+   "documents": 434
+  },
+  "lwvtca": {
+   "name": "Laguna Woods",
+   "region": "California",
+   "documents": 165
+  },
+  "manava": {
+   "name": "Manassas",
+   "region": "Virginia",
+   "documents": 30
+  },
+  "mariks": {
+   "name": "Marion",
+   "region": "Kansas",
+   "documents": 13
+  },
+  "maril": {
+   "name": "maril",
+   "region": "",
+   "documents": 20
+  },
+  "mbcut": {
+   "name": "mbcut",
+   "region": "",
+   "documents": 5
+  },
+  "mcciaz": {
+   "name": "mcciaz",
+   "region": "",
+   "documents": 19
+  },
+  "mccmd": {
+   "name": "Montgomery County Council",
+   "region": "Maryland",
+   "documents": 131
+  },
+  "mccmfl": {
+   "name": "Manatee County",
+   "region": "Florida",
+   "documents": 4
+  },
+  "mcmd": {
+   "name": "Montgomery County, MD (County Cable)",
+   "region": "Maryland",
+   "documents": 46
+  },
+  "mcnj": {
+   "name": "Monmouth County",
+   "region": "New Jersey",
+   "documents": 0
+  },
+  "mcpsfl": {
+   "name": "Marion County Schools",
+   "region": "Florida",
+   "documents": 5
+  },
+  "mctpa": {
+   "name": "Millcreek Township",
+   "region": "Pennsylvania",
+   "documents": 46
+  },
+  "mctvmd": {
+   "name": "mctvmd",
+   "region": "",
+   "documents": 227
+  },
+  "mctvmi": {
+   "name": "mctvmi",
+   "region": "",
+   "documents": 12
+  },
+  "menifca": {
+   "name": "menifca",
+   "region": "",
+   "documents": 4
+  },
+  "merrks": {
+   "name": "Merriam",
+   "region": "Kansas",
+   "documents": 6
+  },
+  "mesqtx": {
+   "name": "Mesquite",
+   "region": "Texas",
+   "documents": 717
+  },
+  "mg_0254": {
+   "name": "Spokane",
+   "region": "Washington",
+   "documents": 69
+  },
+  "mgntn": {
+   "name": "Nashville",
+   "region": "Tennessee",
+   "documents": 823
+  },
+  "milpitca": {
+   "name": "milpitca",
+   "region": "",
+   "documents": 10
+  },
+  "miotmi": {
+   "name": "miotmi",
+   "region": "",
+   "documents": 3
+  },
+  "mirmfl": {
+   "name": "Miramar",
+   "region": "Florida",
+   "documents": 213
+  },
+  "moaak": {
+   "name": "Anchorage",
+   "region": "Alaska",
+   "documents": 35
+  },
+  "montbca": {
+   "name": "Montebello",
+   "region": "California",
+   "documents": 6
+  },
+  "morrobca": {
+   "name": "Morro Bay",
+   "region": "California",
+   "documents": 0
+  },
+  "msdme": {
+   "name": "msdme",
+   "region": "",
+   "documents": 23
+  },
+  "mviewca": {
+   "name": "Mountain View",
+   "region": "California",
+   "documents": 15
+  },
+  "mvtvma": {
+   "name": "Martha's Vineyard",
+   "region": "Massachusetts",
+   "documents": 0
+  },
+  "mvtvwa": {
+   "name": "mvtvwa",
+   "region": "",
+   "documents": 2
+  },
+  "natchila": {
+   "name": "Natchitoches",
+   "region": "Louisiana",
+   "documents": 30
+  },
+  "nbrftx": {
+   "name": "nbrftx",
+   "region": "",
+   "documents": 90
+  },
+  "nccde": {
+   "name": "nccde",
+   "region": "",
+   "documents": 8
+  },
+  "nctvct": {
+   "name": "New Canaan",
+   "region": "Connecticut",
+   "documents": 0
+  },
+  "ngtvma": {
+   "name": "Nantucket",
+   "region": "Massachusetts",
+   "documents": 267
+  },
+  "nhctvnc": {
+   "name": "nhctvnc",
+   "region": "",
+   "documents": 9
+  },
+  "nixamo": {
+   "name": "Nixa",
+   "region": "Missouri",
+   "documents": 265
+  },
+  "nm13nh": {
+   "name": "nm13nh",
+   "region": "",
+   "documents": 18
+  },
+  "ntvva": {
+   "name": "Norfolk",
+   "region": "Virginia",
+   "documents": 9
+  },
+  "nwrkca": {
+   "name": "nwrkca",
+   "region": "",
+   "documents": 8
+  },
+  "oakca": {
+   "name": "Oakland",
+   "region": "California",
+   "documents": 28
+  },
+  "ocgfl": {
+   "name": "Orange County",
+   "region": "Florida",
+   "documents": 57
+  },
+  "ocogav": {
+   "name": "ocogav",
+   "region": "",
+   "documents": 18
+  },
+  "ocouks": {
+   "name": "Osage County",
+   "region": "Kansas",
+   "documents": 15
+  },
+  "okcok": {
+   "name": "okcok",
+   "region": "",
+   "documents": 2
+  },
+  "okcouok": {
+   "name": "okcouok",
+   "region": "",
+   "documents": 130
+  },
+  "olywa": {
+   "name": "Olympia",
+   "region": "Washington",
+   "documents": 16
+  },
+  "ottwks": {
+   "name": "Ottawa",
+   "region": "Kansas",
+   "documents": 0
+  },
+  "pasadtx": {
+   "name": "pasadtx",
+   "region": "",
+   "documents": 5
+  },
+  "pccut": {
+   "name": "Provo",
+   "region": "Utah",
+   "documents": 105
+  },
+  "pcgfl": {
+   "name": "Polk County",
+   "region": "Florida",
+   "documents": 243
+  },
+  "pctvfl": {
+   "name": "Pierce County (Channel)",
+   "region": "Washington",
+   "documents": 0
+  },
+  "pflugtx": {
+   "name": "pflugtx",
+   "region": "",
+   "documents": 117
+  },
+  "pmpnc": {
+   "name": "pmpnc",
+   "region": "",
+   "documents": 0
+  },
+  "portvlca": {
+   "name": "portvlca",
+   "region": "",
+   "documents": 15
+  },
+  "qactvmd": {
+   "name": "Queen Anne's County",
+   "region": "Maryland",
+   "documents": 96
+  },
+  "raymmo": {
+   "name": "Raymore",
+   "region": "Missouri",
+   "documents": 122
+  },
+  "raytmo": {
+   "name": "Raytown",
+   "region": "Missouri",
+   "documents": 95
+  },
+  "rbtvfl": {
+   "name": "Riviera Beach",
+   "region": "Florida",
+   "documents": 286
+  },
+  "rcgtn": {
+   "name": "Rutherford County",
+   "region": "Tennessee",
+   "documents": 3
+  },
+  "rcogav": {
+   "name": "Rockdale County",
+   "region": "Georgia",
+   "documents": 71
+  },
+  "recouks": {
+   "name": "Reno County",
+   "region": "Kansas",
+   "documents": 5
+  },
+  "rentwa": {
+   "name": "Renton",
+   "region": "Washington",
+   "documents": 18
+  },
+  "richky": {
+   "name": "richky",
+   "region": "",
+   "documents": 82
+  },
+  "ridgecnj": {
+   "name": "ridgecnj",
+   "region": "",
+   "documents": 32
+  },
+  "rocny": {
+   "name": "rocny",
+   "region": "",
+   "documents": 109
+  },
+  "rvrbnkca": {
+   "name": "rvrbnkca",
+   "region": "",
+   "documents": 18
+  },
+  "sacoca": {
+   "name": "Sacramento County",
+   "region": "California",
+   "documents": 0
+  },
+  "sandisca": {
+   "name": "sandisca",
+   "region": "",
+   "documents": 46
+  },
+  "sc21wa": {
+   "name": "Seattle",
+   "region": "Washington",
+   "documents": 18
+  },
+  "sciut": {
+   "name": "Sandy",
+   "region": "Utah",
+   "documents": 1176
+  },
+  "scpla": {
+   "name": "St. Charles Parish",
+   "region": "Louisiana",
+   "documents": 232
+  },
+  "sctvme": {
+   "name": "sctvme",
+   "region": "",
+   "documents": 0
+  },
+  "scvlca": {
+   "name": "Scotts Valley",
+   "region": "California",
+   "documents": 13
+  },
+  "sdlcfl": {
+   "name": "sdlcfl",
+   "region": "",
+   "documents": 0
+  },
+  "sdppa": {
+   "name": "School District of Philadelphia",
+   "region": "Pennsylvania",
+   "documents": 8
+  },
+  "seatacwa": {
+   "name": "SeaTac",
+   "region": "Washington",
+   "documents": 4
+  },
+  "sflkva": {
+   "name": "Suffolk",
+   "region": "Virginia",
+   "documents": 269
+  },
+  "sfulga": {
+   "name": "sfulga",
+   "region": "",
+   "documents": 231
+  },
+  "shentx": {
+   "name": "Shenandoah",
+   "region": "Texas",
+   "documents": 67
+  },
+  "shhoh": {
+   "name": "Shaker Heights",
+   "region": "Ohio",
+   "documents": 44
+  },
+  "shrevpla": {
+   "name": "shrevpla",
+   "region": "",
+   "documents": 16
+  },
+  "sjcga": {
+   "name": "sjcga",
+   "region": "",
+   "documents": 42
+  },
+  "slcsfl": {
+   "name": "slcsfl",
+   "region": "",
+   "documents": 0
+  },
+  "sltca": {
+   "name": "South Lake Tahoe",
+   "region": "California",
+   "documents": 25
+  },
+  "smcca": {
+   "name": "Sacramento Metro Cable",
+   "region": "California",
+   "documents": 10
+  },
+  "sngbrlca": {
+   "name": "San Gabriel",
+   "region": "California",
+   "documents": 142
+  },
+  "sntanca": {
+   "name": "sntanca",
+   "region": "",
+   "documents": 29
+  },
+  "sntclaca": {
+   "name": "Santa Clara",
+   "region": "California",
+   "documents": 15
+  },
+  "stafcova": {
+   "name": "stafcova",
+   "region": "",
+   "documents": 248
+  },
+  "stjomo": {
+   "name": "St. Joseph",
+   "region": "Missouri",
+   "documents": 110
+  },
+  "stltv": {
+   "name": "St. Louis",
+   "region": "Missouri",
+   "documents": 118
+  },
+  "stogawy": {
+   "name": "Saratoga",
+   "region": "Wyoming",
+   "documents": 375
+  },
+  "swciut": {
+   "name": "South Weber",
+   "region": "Utah",
+   "documents": 9
+  },
+  "swgct": {
+   "name": "South Windsor",
+   "region": "Connecticut",
+   "documents": 0
+  },
+  "tccca": {
+   "name": "Torrance",
+   "region": "California",
+   "documents": 716
+  },
+  "templtx": {
+   "name": "Temple",
+   "region": "Texas",
+   "documents": 0
+  },
+  "thrnco": {
+   "name": "Thornton",
+   "region": "Colorado",
+   "documents": 25
+  },
+  "tndcco": {
+   "name": "Douglas County, CO (The Network)",
+   "region": "Colorado",
+   "documents": 66
+  },
+  "toaksca": {
+   "name": "Thousand Oaks",
+   "region": "California",
+   "documents": 88
+  },
+  "toalnh": {
+   "name": "toalnh",
+   "region": "",
+   "documents": 26
+  },
+  "toanh": {
+   "name": "toanh",
+   "region": "",
+   "documents": 146
+  },
+  "toasme": {
+   "name": "Ashland",
+   "region": "Maine",
+   "documents": 51
+  },
+  "tobame": {
+   "name": "Baldwin",
+   "region": "Maine",
+   "documents": 40
+  },
+  "tobect": {
+   "name": "Bethany",
+   "region": "Connecticut",
+   "documents": 0
+  },
+  "tobma": {
+   "name": "Berlin",
+   "region": "Massachusetts",
+   "documents": 0
+  },
+  "tobme": {
+   "name": "tobme",
+   "region": "",
+   "documents": 0
+  },
+  "tobrame": {
+   "name": "Bradley",
+   "region": "Maine",
+   "documents": 52
+  },
+  "tobri": {
+   "name": "Bristol",
+   "region": "Rhode Island",
+   "documents": 24
+  },
+  "tobrme": {
+   "name": "Brownfield",
+   "region": "Maine",
+   "documents": 181
+  },
+  "tobroct": {
+   "name": "tobroct",
+   "region": "",
+   "documents": 0
+  },
+  "tobroovt": {
+   "name": "Brookline",
+   "region": "Vermont",
+   "documents": 2
+  },
+  "tobucme": {
+   "name": "Buckfield",
+   "region": "Maine",
+   "documents": 104
+  },
+  "tobume": {
+   "name": "tobume",
+   "region": "",
+   "documents": 0
+  },
+  "tochct": {
+   "name": "tochct",
+   "region": "",
+   "documents": 76
+  },
+  "tochnc": {
+   "name": "Chapel Hill",
+   "region": "North Carolina",
+   "documents": 155
+  },
+  "tocnc": {
+   "name": "Cary",
+   "region": "North Carolina",
+   "documents": 176
+  },
+  "tocnh": {
+   "name": "Canaan",
+   "region": "New Hampshire",
+   "documents": 58
+  },
+  "tococt": {
+   "name": "tococt",
+   "region": "",
+   "documents": 8
+  },
+  "tocri": {
+   "name": "tocri",
+   "region": "",
+   "documents": 9
+  },
+  "toefnh": {
+   "name": "Effingham",
+   "region": "New Hampshire",
+   "documents": 128
+  },
+  "toehct": {
+   "name": "toehct",
+   "region": "",
+   "documents": 61
+  },
+  "toewct": {
+   "name": "toewct",
+   "region": "",
+   "documents": 0
+  },
+  "tofavt": {
+   "name": "Fayston",
+   "region": "Vermont",
+   "documents": 70
+  },
+  "toffca": {
+   "name": "Fairfax",
+   "region": "California",
+   "documents": 377
+  },
+  "toftn": {
+   "name": "toftn",
+   "region": "",
+   "documents": 39
+  },
+  "tognc": {
+   "name": "tognc",
+   "region": "",
+   "documents": 0
+  },
+  "tognh": {
+   "name": "Gorham",
+   "region": "New Hampshire",
+   "documents": 68
+  },
+  "togrvt": {
+   "name": "Granville",
+   "region": "Vermont",
+   "documents": 123
+  },
+  "tohome": {
+   "name": "Hollis",
+   "region": "Maine",
+   "documents": 113
+  },
+  "tohuma": {
+   "name": "Hull",
+   "region": "Massachusetts",
+   "documents": 62
+  },
+  "tohvt": {
+   "name": "Halifax",
+   "region": "Vermont",
+   "documents": 201
+  },
+  "toime": {
+   "name": "toime",
+   "region": "",
+   "documents": 12
+  },
+  "tojvt": {
+   "name": "Johnson",
+   "region": "Vermont",
+   "documents": 435
+  },
+  "tokict": {
+   "name": "tokict",
+   "region": "",
+   "documents": 8
+  },
+  "tokme": {
+   "name": "tokme",
+   "region": "",
+   "documents": 2
+  },
+  "tolbva": {
+   "name": "Leesburg",
+   "region": "Virginia",
+   "documents": 0
+  },
+  "tolict": {
+   "name": "Lisbon",
+   "region": "Connecticut",
+   "documents": 25
+  },
+  "tolinme": {
+   "name": "Lincolnville",
+   "region": "Maine",
+   "documents": 217
+  },
+  "tolma": {
+   "name": "tolma",
+   "region": "",
+   "documents": 3
+  },
+  "tolny": {
+   "name": "Lansing",
+   "region": "New York",
+   "documents": 77
+  },
+  "tolomil": {
+   "name": "Lombard",
+   "region": "Illinois",
+   "documents": 620
+  },
+  "tomenma": {
+   "name": "Mendon",
+   "region": "Massachusetts",
+   "documents": 300
+  },
+  "tomfme": {
+   "name": "Mechanic Falls",
+   "region": "Maine",
+   "documents": 50
+  },
+  "tomnh": {
+   "name": "Middleton",
+   "region": "New Hampshire",
+   "documents": 243
+  },
+  "tomoct": {
+   "name": "tomoct",
+   "region": "",
+   "documents": 69
+  },
+  "tomoma": {
+   "name": "tomoma",
+   "region": "",
+   "documents": 0
+  },
+  "tomome": {
+   "name": "tomome",
+   "region": "",
+   "documents": 6
+  },
+  "toneme": {
+   "name": "Newcastle",
+   "region": "Maine",
+   "documents": 5
+  },
+  "tonenh": {
+   "name": "Newfields",
+   "region": "New Hampshire",
+   "documents": 48
+  },
+  "tonhme": {
+   "name": "North Haven",
+   "region": "Maine",
+   "documents": 302
+  },
+  "toniskny": {
+   "name": "toniskny",
+   "region": "",
+   "documents": 137
+  },
+  "tonpri": {
+   "name": "North Providence",
+   "region": "Rhode Island",
+   "documents": 139
+  },
+  "tonvt": {
+   "name": "tonvt",
+   "region": "",
+   "documents": 240
+  },
+  "topime": {
+   "name": "topime",
+   "region": "",
+   "documents": 21
+  },
+  "toplma": {
+   "name": "Plainfield",
+   "region": "Massachusetts",
+   "documents": 0
+  },
+  "toplnh": {
+   "name": "Plainfield",
+   "region": "New Hampshire",
+   "documents": 23
+  },
+  "topma": {
+   "name": "topma",
+   "region": "",
+   "documents": 5
+  },
+  "topnh": {
+   "name": "Peterborough",
+   "region": "New Hampshire",
+   "documents": 162
+  },
+  "topvt": {
+   "name": "Putney",
+   "region": "Vermont",
+   "documents": 501
+  },
+  "toqcaz": {
+   "name": "toqcaz",
+   "region": "",
+   "documents": 0
+  },
+  "torame": {
+   "name": "torame",
+   "region": "",
+   "documents": 40
+  },
+  "toreme": {
+   "name": "Readfield",
+   "region": "Maine",
+   "documents": 21
+  },
+  "torovt": {
+   "name": "Royalton",
+   "region": "Vermont",
+   "documents": 70
+  },
+  "torvt": {
+   "name": "torvt",
+   "region": "",
+   "documents": 100
+  },
+  "tosct": {
+   "name": "Stafford",
+   "region": "Connecticut",
+   "documents": 10
+  },
+  "tosme": {
+   "name": "Scarborough",
+   "region": "Maine",
+   "documents": 25
+  },
+  "tosmyrtn": {
+   "name": "tosmyrtn",
+   "region": "",
+   "documents": 20
+  },
+  "tostct": {
+   "name": "Sterling",
+   "region": "Connecticut",
+   "documents": 0
+  },
+  "tosthme": {
+   "name": "South Thomaston",
+   "region": "Maine",
+   "documents": 217
+  },
+  "totme": {
+   "name": "Tremont",
+   "region": "Maine",
+   "documents": 193
+  },
+  "totnh": {
+   "name": "Tilton",
+   "region": "New Hampshire",
+   "documents": 0
+  },
+  "totvt": {
+   "name": "Tunbridge",
+   "region": "Vermont",
+   "documents": 199
+  },
+  "tovbgil": {
+   "name": "tovbgil",
+   "region": "",
+   "documents": 6
+  },
+  "towame": {
+   "name": "Waldoboro",
+   "region": "Maine",
+   "documents": 165
+  },
+  "towatct": {
+   "name": "Watertown",
+   "region": "Connecticut",
+   "documents": 8
+  },
+  "towavt": {
+   "name": "Waterford",
+   "region": "Vermont",
+   "documents": 40
+  },
+  "towbma": {
+   "name": "West Boylston",
+   "region": "Massachusetts",
+   "documents": 119
+  },
+  "towilvt": {
+   "name": "towilvt",
+   "region": "",
+   "documents": 141
+  },
+  "towincct": {
+   "name": "Winchester",
+   "region": "Connecticut",
+   "documents": 60
+  },
+  "towinco": {
+   "name": "towinco",
+   "region": "",
+   "documents": 35
+  },
+  "towme": {
+   "name": "Winthrop",
+   "region": "Maine",
+   "documents": 307
+  },
+  "towovt": {
+   "name": "Woodstock",
+   "region": "Vermont",
+   "documents": 30
+  },
+  "tracyca": {
+   "name": "Tracy",
+   "region": "California",
+   "documents": 22
+  },
+  "ttopme": {
+   "name": "Topsham",
+   "region": "Maine",
+   "documents": 7
+  },
+  "tufsdny": {
+   "name": "Tuckahoe Schools",
+   "region": "New York",
+   "documents": 0
+  },
+  "turlca": {
+   "name": "Turlock",
+   "region": "California",
+   "documents": 6
+  },
+  "uctvma": {
+   "name": "Upton",
+   "region": "Massachusetts",
+   "documents": 35
+  },
+  "ugwckcks": {
+   "name": "Kansas City / Wyandotte County",
+   "region": "Kansas",
+   "documents": 47
+  },
+  "uticany": {
+   "name": "Utica",
+   "region": "New York",
+   "documents": 0
+  },
+  "vbcny": {
+   "name": "vbcny",
+   "region": "",
+   "documents": 0
+  },
+  "vcatca": {
+   "name": "vcatca",
+   "region": "",
+   "documents": 25
+  },
+  "vistaca": {
+   "name": "vistaca",
+   "region": "",
+   "documents": 5
+  },
+  "vohwi": {
+   "name": "vohwi",
+   "region": "",
+   "documents": 11
+  },
+  "vojvt": {
+   "name": "Johnson Village",
+   "region": "Vermont",
+   "documents": 166
+  },
+  "vopil": {
+   "name": "vopil",
+   "region": "",
+   "documents": 196
+  },
+  "vortvil": {
+   "name": "vortvil",
+   "region": "",
+   "documents": 80
+  },
+  "voskil": {
+   "name": "voskil",
+   "region": "",
+   "documents": 22
+  },
+  "vvilleca": {
+   "name": "vvilleca",
+   "region": "",
+   "documents": 20
+  },
+  "washmo": {
+   "name": "Washington",
+   "region": "Missouri",
+   "documents": 463
+  },
+  "wauwi": {
+   "name": "Wausau",
+   "region": "Wisconsin",
+   "documents": 369
+  },
+  "wccctvtx": {
+   "name": "wccctvtx",
+   "region": "",
+   "documents": 31
+  },
+  "wcmwi": {
+   "name": "Wisconsin Community Media (Madison)",
+   "region": "Wisconsin",
+   "documents": 0
+  },
+  "wconv": {
+   "name": "Washoe County",
+   "region": "Nevada",
+   "documents": 344
+  },
+  "wcoor": {
+   "name": "Washington County",
+   "region": "Oregon",
+   "documents": 28
+  },
+  "wcovca": {
+   "name": "wcovca",
+   "region": "",
+   "documents": 7
+  },
+  "wctvtn": {
+   "name": "Williamson County",
+   "region": "Tennessee",
+   "documents": 152
+  },
+  "wctyin": {
+   "name": "Indianapolis",
+   "region": "Indiana",
+   "documents": 268
+  },
+  "wcwrmi": {
+   "name": "Washtenaw County",
+   "region": "Michigan",
+   "documents": 86
+  },
+  "weedca": {
+   "name": "weedca",
+   "region": "",
+   "documents": 13
+  },
+  "westmco": {
+   "name": "Westminster",
+   "region": "Colorado",
+   "documents": 21
+  },
+  "wgc79ctv": {
+   "name": "wgc79ctv",
+   "region": "",
+   "documents": 0
+  },
+  "whctvct": {
+   "name": "West Hartford",
+   "region": "Connecticut",
+   "documents": 344
+  },
+  "wilmnc": {
+   "name": "Wilmington",
+   "region": "North Carolina",
+   "documents": 66
+  },
+  "winstmn": {
+   "name": "Winsted",
+   "region": "Minnesota",
+   "documents": 76
+  },
+  "witnde": {
+   "name": "Wilmington",
+   "region": "Delaware",
+   "documents": 34
+  },
+  "wmtpa": {
+   "name": "Whitemarsh Township",
+   "region": "Pennsylvania",
+   "documents": 19
+  },
+  "wmwdca": {
+   "name": "Western Municipal Water District",
+   "region": "California",
+   "documents": 19
+  },
+  "wrokmi": {
+   "name": "Royal Oak",
+   "region": "Michigan",
+   "documents": 7
+  },
+  "wtvnj": {
+   "name": "Woodbridge",
+   "region": "New Jersey",
+   "documents": 19
+  },
+  "wvcut": {
+   "name": "West Valley City",
+   "region": "Utah",
+   "documents": 3
+  },
+  "yarmma": {
+   "name": "Yarmouth",
+   "region": "Massachusetts",
+   "documents": 12
+  },
+  "yukok": {
+   "name": "Yukon",
+   "region": "Oklahoma",
+   "documents": 12
+  }
  },
  "shards": [
   "documents-000.json",
