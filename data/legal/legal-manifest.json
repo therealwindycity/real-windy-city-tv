@@ -1,8 +1,8 @@
 {
  "layer": "legal",
- "built": "2026-12-07",
- "records": 55,
- "withText": 8,
+ "built": "2026-12-08",
+ "records": 61,
+ "withText": 14,
  "jurisdictions": {
   "casper": {
    "name": "City of Casper, WY",
@@ -11,8 +11,8 @@
   },
   "cheyenne": {
    "name": "City of Cheyenne, WY",
-   "records": 16,
-   "withText": 8
+   "records": 22,
+   "withText": 14
   },
   "federal": {
    "name": "United States (EPA)",
@@ -44,7 +44,7 @@
   "legal-000.json"
  ],
  "sources": [
-  "legal-seed-cheyenne.json (Cheyenne seed, v0.4)",
+  "legal-seed-cheyenne.json (Cheyenne seed, v0.5)",
   "legal-text-cheyenne-cmc.md / legal-text-cheyenne-udc-posted2022.md (acquired text)",
   "state-stack.json (Wyoming state stack)",
   "municipal-codes.json (municipal code source registry)"
