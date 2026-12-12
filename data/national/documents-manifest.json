@@ -1,5 +1,5 @@
 {
- "documents": 68276,
+ "documents": 68285,
  "citiesWithDocuments": 495,
  "registryCities": 591,
  "dateRange": {
@@ -640,7 +640,7 @@
   "cocwy": {
    "name": "Casper",
    "region": "Wyoming",
-   "documents": 2032
+   "documents": 2036
   },
   "codbqia": {
    "name": "codbqia",
@@ -775,7 +775,7 @@
   "cogrwy": {
    "name": "Green River",
    "region": "Wyoming",
-   "documents": 996
+   "documents": 999
   },
   "cohal": {
    "name": "cohal",
@@ -1750,7 +1750,7 @@
   "laramie": {
    "name": "Laramie",
    "region": "Wyoming",
-   "documents": 357
+   "documents": 359
   },
   "lavne": {
    "name": "La Vista",
