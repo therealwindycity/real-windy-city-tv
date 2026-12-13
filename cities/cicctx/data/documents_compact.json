@@ -2,7 +2,97 @@
  {
   "id": 1,
   "role": "agenda",
-  "title": "Senior Corps Advisory Committee meeting agenda \u2014 December 10, 2026",
+  "title": "Landmark Commission meeting agenda — December 17, 2026",
+  "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4499_A_Landmark_Commission_26-12-17_Meeting_Agenda.pdf",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "44cfc0861410d47582fe18ed4ed06b8421d10f65",
+  "sha256": "59b78e99377223699b38268ceac6811fe308129abc7622a7e368b792bab68e23",
+  "meetingSlug": "2026-12-17-landmark-commission",
+  "date": "2026-12-17",
+  "season": 2026,
+  "bodyName": "Landmark Commission",
+  "episodeTitle": "Landmark Commission — December 17, 2026"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Animal Care Advisory Committee meeting agenda — December 16, 2026",
+  "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4509_A_Animal_Care_Advisory_Committee_26-12-16_Meeting_Agenda.pdf",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "61238ed172b8db2651c04e3e83ba7022ed9c6ac9",
+  "sha256": "1899f3c0106c8ad5ed9d98cbf0ecd1c7580e678b918c37d922cec15a158dbace",
+  "meetingSlug": "2026-12-16-animal-care-advisory-committee",
+  "date": "2026-12-16",
+  "season": 2026,
+  "bodyName": "Animal Care Advisory Committee",
+  "episodeTitle": "Animal Care Advisory Committee — December 16, 2026"
+ },
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "City Council meeting agenda — December 15, 2026",
+  "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4470_A_City_Council_26-12-15_Meeting_Agenda.pdf",
+  "pages": 9,
+  "ocr": true,
+  "sha1": "a6c8236848690c8a0168ccdea904414ff4b5a3fe",
+  "sha256": "687fbc38ed1a8d42b766fd7c50c4895a30c4c10a630d66a2f5d1c75a9d7f5776",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council — December 15, 2026"
+ },
+ {
+  "id": 4,
+  "role": "agenda",
+  "title": "City Council Ceremonial Meeting meeting agenda — December 15, 2026",
+  "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4471_A_City_Council_Ceremonial_Meeting_26-12-15_Meeting_Agenda.pdf",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "abfa268e86aa81c26cd540cf5ace7eb178f79336",
+  "sha256": "1229cac8863e692936f581c4f13dbc57bac10b94f022fef9a63e48647bf9ee5c",
+  "meetingSlug": "2026-12-15-city-council-ceremonial-meeting",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council Ceremonial Meeting",
+  "episodeTitle": "City Council Ceremonial Meeting — December 15, 2026"
+ },
+ {
+  "id": 5,
+  "role": "agenda",
+  "title": "Corpus Christi B Corporation - Type B meeting agenda — December 14, 2026",
+  "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4475_A_Corpus_Christi_B_Corporation_-_Type_B_26-12-14_Meeting_Agenda.pdf",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "9f7900c2218e465c2cae74d4b3399bb3a53d851d",
+  "sha256": "a9559ceb7f5e7945458637b0cdc2664e75ff2eee45a90fd910808a75ae1e3c39",
+  "meetingSlug": "2026-12-14-corpus-christi-b-corporation-type-b",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Corpus Christi B Corporation - Type B",
+  "episodeTitle": "Corpus Christi B Corporation - Type B — December 14, 2026"
+ },
+ {
+  "id": 6,
+  "role": "agenda",
+  "title": "Corpus Christi Business and Job Development Corporation - Type A meeting agenda — December 14, 2026",
+  "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4476_A_Corpus_Christi_Business_and_Job_Development_Corporation_-_Type_A_26-12-14_Meeting_Agenda.pdf",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "96b11654306be739fa0acd1d243c1bf97ea10558",
+  "sha256": "3065311c20fe5282d3f45e310ce4ed8adb7a610e33af5bf745e9b965bde8d19c",
+  "meetingSlug": "2026-12-14-corpus-christi-business-and-job-development-corporation-type-a",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Corpus Christi Business and Job Development Corporation - Type A",
+  "episodeTitle": "Corpus Christi Business and Job Development Corporation - Type A — December 14, 2026"
+ },
+ {
+  "id": 7,
+  "role": "agenda",
+  "title": "Senior Corps Advisory Committee meeting agenda — December 10, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4506_A_Senior_Corps_Advisory_Committee_26-12-10_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -12,12 +102,12 @@
   "date": "2026-12-10",
   "season": 2026,
   "bodyName": "Senior Corps Advisory Committee",
-  "episodeTitle": "Senior Corps Advisory Committee \u2014 December 10, 2026"
+  "episodeTitle": "Senior Corps Advisory Committee — December 10, 2026"
  },
  {
-  "id": 2,
+  "id": 8,
   "role": "agenda",
-  "title": "Planning Commission meeting agenda \u2014 December 9, 2026",
+  "title": "Planning Commission meeting agenda — December 9, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4480_A_Planning_Commission_26-12-09_Meeting_Agenda.pdf",
   "pages": 5,
   "ocr": false,
@@ -27,12 +117,12 @@
   "date": "2026-12-09",
   "season": 2026,
   "bodyName": "Planning Commission",
-  "episodeTitle": "Planning Commission \u2014 December 9, 2026"
+  "episodeTitle": "Planning Commission — December 9, 2026"
  },
  {
-  "id": 3,
+  "id": 9,
   "role": "agenda",
-  "title": "Parks and Recreation Advisory Committee meeting agenda \u2014 December 9, 2026",
+  "title": "Parks and Recreation Advisory Committee meeting agenda — December 9, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4495_A_Parks_and_Recreation_Advisory_Committee_26-12-09_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -42,12 +132,12 @@
   "date": "2026-12-09",
   "season": 2026,
   "bodyName": "Parks and Recreation Advisory Committee",
-  "episodeTitle": "Parks and Recreation Advisory Committee \u2014 December 9, 2026"
+  "episodeTitle": "Parks and Recreation Advisory Committee — December 9, 2026"
  },
  {
-  "id": 4,
+  "id": 10,
   "role": "agenda",
-  "title": "Airport Board meeting agenda \u2014 December 9, 2026",
+  "title": "Airport Board meeting agenda — December 9, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4496_A_Airport_Board_26-12-09_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -57,12 +147,12 @@
   "date": "2026-12-09",
   "season": 2026,
   "bodyName": "Airport Board",
-  "episodeTitle": "Airport Board \u2014 December 9, 2026"
+  "episodeTitle": "Airport Board — December 9, 2026"
  },
  {
-  "id": 5,
+  "id": 11,
   "role": "agenda",
-  "title": "Marina Advisory Committee meeting agenda \u2014 December 7, 2026",
+  "title": "Marina Advisory Committee meeting agenda — December 7, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4459_A_Marina_Advisory_Committee_26-12-07_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -72,12 +162,12 @@
   "date": "2026-12-07",
   "season": 2026,
   "bodyName": "Marina Advisory Committee",
-  "episodeTitle": "Marina Advisory Committee \u2014 December 7, 2026"
+  "episodeTitle": "Marina Advisory Committee — December 7, 2026"
  },
  {
-  "id": 6,
+  "id": 12,
   "role": "agenda",
-  "title": "Water, Shore, and Beach Advisory Committee meeting agenda \u2014 December 3, 2026",
+  "title": "Water, Shore, and Beach Advisory Committee meeting agenda — December 3, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4498_A_Water%2C_Shore%2C_and_Beach_Advisory_Committee_26-12-03_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -87,12 +177,12 @@
   "date": "2026-12-03",
   "season": 2026,
   "bodyName": "Water, Shore, and Beach Advisory Committee",
-  "episodeTitle": "Water, Shore, and Beach Advisory Committee \u2014 December 3, 2026"
+  "episodeTitle": "Water, Shore, and Beach Advisory Committee — December 3, 2026"
  },
  {
-  "id": 7,
+  "id": 13,
   "role": "agenda",
-  "title": "Island Strategic Action Committee meeting agenda \u2014 December 2, 2026",
+  "title": "Island Strategic Action Committee meeting agenda — December 2, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4497_A_Island_Strategic_Action_Committee_26-12-02_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -102,12 +192,12 @@
   "date": "2026-12-02",
   "season": 2026,
   "bodyName": "Island Strategic Action Committee",
-  "episodeTitle": "Island Strategic Action Committee \u2014 December 2, 2026"
+  "episodeTitle": "Island Strategic Action Committee — December 2, 2026"
  },
  {
-  "id": 8,
+  "id": 14,
   "role": "agenda",
-  "title": "Committee for Persons with Disabilities meeting agenda \u2014 December 2, 2026",
+  "title": "Committee for Persons with Disabilities meeting agenda — December 2, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4500_A_Committee_for_Persons_with_Disabilities_26-12-02_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -117,12 +207,12 @@
   "date": "2026-12-02",
   "season": 2026,
   "bodyName": "Committee for Persons with Disabilities",
-  "episodeTitle": "Committee for Persons with Disabilities \u2014 December 2, 2026"
+  "episodeTitle": "Committee for Persons with Disabilities — December 2, 2026"
  },
  {
-  "id": 9,
+  "id": 15,
   "role": "agenda",
-  "title": "Library Board meeting agenda \u2014 December 1, 2026",
+  "title": "Library Board meeting agenda — December 1, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4404_A_Library_Board_26-12-01_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -132,12 +222,12 @@
   "date": "2026-12-01",
   "season": 2026,
   "bodyName": "Library Board",
-  "episodeTitle": "Library Board \u2014 December 1, 2026"
+  "episodeTitle": "Library Board — December 1, 2026"
  },
  {
-  "id": 10,
+  "id": 16,
   "role": "agenda",
-  "title": "City Council Ceremonial Meeting meeting agenda \u2014 December 1, 2026",
+  "title": "City Council Ceremonial Meeting meeting agenda — December 1, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4469_A_City_Council_Ceremonial_Meeting_26-12-01_Meeting_Agenda.pdf",
   "pages": 1,
   "ocr": false,
@@ -147,12 +237,12 @@
   "date": "2026-12-01",
   "season": 2026,
   "bodyName": "City Council Ceremonial Meeting",
-  "episodeTitle": "City Council Ceremonial Meeting \u2014 December 1, 2026"
+  "episodeTitle": "City Council Ceremonial Meeting — December 1, 2026"
  },
  {
-  "id": 11,
+  "id": 17,
   "role": "agenda",
-  "title": "City Council meeting agenda \u2014 December 1, 2026",
+  "title": "City Council meeting agenda — December 1, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/12/4486_A_City_Council_26-12-01_Meeting_Agenda.pdf",
   "pages": 8,
   "ocr": false,
@@ -162,12 +252,12 @@
   "date": "2026-12-01",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 1, 2026"
+  "episodeTitle": "City Council — December 1, 2026"
  },
  {
-  "id": 12,
+  "id": 18,
   "role": "agenda",
-  "title": "Audit Committee meeting agenda \u2014 November 19, 2026",
+  "title": "Audit Committee meeting agenda — November 19, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/11/4456_A_Audit_Committee_26-11-19_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -177,12 +267,12 @@
   "date": "2026-11-19",
   "season": 2026,
   "bodyName": "Audit Committee",
-  "episodeTitle": "Audit Committee \u2014 November 19, 2026"
+  "episodeTitle": "Audit Committee — November 19, 2026"
  },
  {
-  "id": 13,
+  "id": 19,
   "role": "agenda",
-  "title": "Landmark Commission meeting agenda \u2014 November 19, 2026",
+  "title": "Landmark Commission meeting agenda — November 19, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/11/4472_A_Landmark_Commission_26-11-19_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -192,12 +282,12 @@
   "date": "2026-11-19",
   "season": 2026,
   "bodyName": "Landmark Commission",
-  "episodeTitle": "Landmark Commission \u2014 November 19, 2026"
+  "episodeTitle": "Landmark Commission — November 19, 2026"
  },
  {
-  "id": 14,
+  "id": 20,
   "role": "agenda",
-  "title": "Building Standards Board meeting agenda \u2014 November 19, 2026",
+  "title": "Building Standards Board meeting agenda — November 19, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/11/4474_A_Building_Standards_Board_26-11-19_Meeting_Agenda.pdf",
   "pages": 4,
   "ocr": false,
@@ -207,12 +297,12 @@
   "date": "2026-11-19",
   "season": 2026,
   "bodyName": "Building Standards Board",
-  "episodeTitle": "Building Standards Board \u2014 November 19, 2026"
+  "episodeTitle": "Building Standards Board — November 19, 2026"
  },
  {
-  "id": 15,
+  "id": 21,
   "role": "agenda",
-  "title": "Arts and Cultural Commission meeting agenda \u2014 November 19, 2026",
+  "title": "Arts and Cultural Commission meeting agenda — November 19, 2026",
   "url": "https://legistar.granicus.com/CorpusChristi/meetings/2026/11/4490_A_Arts_and_Cultural_Commission_26-11-19_Meeting_Agenda.pdf",
   "pages": 2,
   "ocr": false,
@@ -222,6 +312,6 @@
   "date": "2026-11-19",
   "season": 2026,
   "bodyName": "Arts and Cultural Commission",
-  "episodeTitle": "Arts and Cultural Commission \u2014 November 19, 2026"
+  "episodeTitle": "Arts and Cultural Commission — November 19, 2026"
  }
 ]
