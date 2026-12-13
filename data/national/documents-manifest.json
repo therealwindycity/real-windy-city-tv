@@ -1,5 +1,5 @@
 {
- "documents": 68285,
+ "documents": 68414,
  "citiesWithDocuments": 495,
  "registryCities": 591,
  "dateRange": {
@@ -340,7 +340,7 @@
   "cicctx": {
    "name": "cicctx",
    "region": "",
-   "documents": 15
+   "documents": 21
   },
   "cicrco": {
    "name": "Castle Rock",
@@ -1020,7 +1020,7 @@
   "coriaca": {
    "name": "Rialto",
    "region": "California",
-   "documents": 15
+   "documents": 23
   },
   "coriil": {
    "name": "Rock Island",
@@ -1065,7 +1065,7 @@
   "cosbca": {
    "name": "Santa Barbara",
    "region": "California",
-   "documents": 29
+   "documents": 31
   },
   "cosbfl": {
    "name": "cosbfl",
@@ -1115,7 +1115,7 @@
   "costca": {
    "name": "Stockton",
    "region": "California",
-   "documents": 15
+   "documents": 25
   },
   "cotct": {
    "name": "cotct",
@@ -1560,7 +1560,7 @@
   "grassvca": {
    "name": "Grass Valley",
    "region": "California",
-   "documents": 30
+   "documents": 83
   },
   "grfldma": {
    "name": "grfldma",
@@ -1590,7 +1590,7 @@
   "haywca": {
    "name": "Hayward",
    "region": "California",
-   "documents": 18
+   "documents": 24
   },
   "hcgga": {
    "name": "hcgga",
@@ -1710,7 +1710,7 @@
   "kfontvca": {
    "name": "Fontana, CA (KFON)",
    "region": "California",
-   "documents": 15
+   "documents": 24
   },
   "kirktvwa": {
    "name": "kirktvwa",
@@ -1735,7 +1735,7 @@
   "labosca": {
    "name": "LA County Board of Supervisors",
    "region": "California",
-   "documents": 15
+   "documents": 16
   },
   "laccca": {
    "name": "Los Angeles City Clerk",
@@ -1985,7 +1985,7 @@
   "mviewca": {
    "name": "Mountain View",
    "region": "California",
-   "documents": 15
+   "documents": 32
   },
   "mvtvma": {
    "name": "Martha's Vineyard",
@@ -2050,7 +2050,7 @@
   "oakca": {
    "name": "Oakland",
    "region": "California",
-   "documents": 28
+   "documents": 44
   },
   "ocgfl": {
    "name": "Orange County",
@@ -2290,7 +2290,7 @@
   "sntclaca": {
    "name": "Santa Clara",
    "region": "California",
-   "documents": 15
+   "documents": 16
   },
   "stafcova": {
    "name": "stafcova",
