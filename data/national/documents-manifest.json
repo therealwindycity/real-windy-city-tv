@@ -1,5 +1,5 @@
 {
- "documents": 68414,
+ "documents": 68477,
  "citiesWithDocuments": 495,
  "registryCities": 591,
  "dateRange": {
@@ -1300,7 +1300,7 @@
   "dbtvca": {
    "name": "Diamond Bar",
    "region": "California",
-   "documents": 10
+   "documents": 73
   },
   "dc19mn": {
    "name": "dc19mn",
