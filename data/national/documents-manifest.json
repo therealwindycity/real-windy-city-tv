@@ -1,5 +1,5 @@
 {
- "documents": 68477,
+ "documents": 68541,
  "citiesWithDocuments": 495,
  "registryCities": 591,
  "dateRange": {
@@ -1970,7 +1970,7 @@
   "montbca": {
    "name": "Montebello",
    "region": "California",
-   "documents": 6
+   "documents": 70
   },
   "morrobca": {
    "name": "Morro Bay",
