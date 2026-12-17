@@ -2,6 +2,900 @@
  {
   "id": 1,
   "role": "agenda",
+  "title": "holmma City Council agenda — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=236,plainText=false)",
+  "pages": 12,
+  "ocr": true,
+  "sha1": "bcc34333a3805d2bc64558a0a7791bb013d7cabf",
+  "sha256": "ae1e074f6e83ca4770471c8f5b4286c136fce300bbc98550bd4e2a7aa92a2aa5",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "holmma City Council agenda — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=238,plainText=false)",
+  "pages": 180,
+  "ocr": true,
+  "sha1": "6673974acfe4c2a6b213b273c8e000596923b0e6",
+  "sha256": "9f66cc7cff15f22fe88f953454a18e731a52c68d8616388869629d9a016ae439",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026"
+ },
+ {
+  "id": 3,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1926)",
+  "pages": 17,
+  "ocr": true,
+  "sha1": "b954e8582254bec79bc142a5fc91435d6426261c",
+  "sha256": "9a2ff8462e47c9680c0e105d83fb8f995a5f26b810b09946625479fe8165dcef",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-846"
+ },
+ {
+  "id": 4,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1921)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "b31552bb3de8fd04e3d54ed32d468703880f291d",
+  "sha256": "9705bcc9cecbdc53c73cc290e47d758c35e5e9f50315206f68eefcfd0b363fc2",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-789"
+ },
+ {
+  "id": 5,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1938)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "7c3ee6621decadff0d65a96351108001c0c1cb10",
+  "sha256": "ac734c80df630d868253c03e53aa5e840814b5c243be04e11392d705e0f30e3b",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-862"
+ },
+ {
+  "id": 6,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1952)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "a77838e63f38fe08b99710cacb62f1b13db40eae",
+  "sha256": "e619094b6bc4c9c6016dc1084693105ae49bdabe31fcf2c0a11a6c76b85fa85a",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-871"
+ },
+ {
+  "id": 7,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1941)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "801e270efdf82e838c102ebed0e402f378bec2e2",
+  "sha256": "a8e269935ddb5920178e98cdf7e75d1c7120b3ca8713978bbf402e6f9ed44334",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-864"
+ },
+ {
+  "id": 8,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1922)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "9075745b7e301a6a791596da4a7f8e541c493b64",
+  "sha256": "bb1637cc92fe067681292d0ac0400fdc8f958cc62f2ca3c4646604608a33b4eb",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-836"
+ },
+ {
+  "id": 9,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1932)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "68de727b1bd631440cfa00ee59fa88c5fca4b707",
+  "sha256": "3c7e3dd3798e3aa85ae535426adce1daa30004d450cbab106d3f008a857cb748",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-858"
+ },
+ {
+  "id": 10,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1937)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "92a52bdb3f61e325db78be151f208807a7e285dd",
+  "sha256": "3734f39b765a95cd912cccbdb5a237dd67a6607fe62529a0055c4ad9f5ef7e91",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-861"
+ },
+ {
+  "id": 11,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1923)",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "539880ea122bc2d4722ac2c3573e2a74d143ae41",
+  "sha256": "bdae7429d5ab04b36f54d19ff5cddacfa1a17a7563fbbdf6c120ca9c9b15bf76",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-837"
+ },
+ {
+  "id": 12,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1949)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "a3e3df1b53abf6c8b9b590cf05936329acd15bfc",
+  "sha256": "7266199505728bf7333d9118c8b63c3c0d7a45293d646ed52a8c61620a86a056",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-870"
+ },
+ {
+  "id": 13,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1933)",
+  "pages": 34,
+  "ocr": true,
+  "sha1": "c741a81026b8fc520a23ef0560346a677ccbcb40",
+  "sha256": "7ca896861c21e318c33de8fa624afb0ef3236b10cb073b778b15decbef298db1",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-859"
+ },
+ {
+  "id": 14,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1934)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "eeca3adec1ff0bdf62fe1598e8a6b55b1c391f41",
+  "sha256": "54a668b7230aa405b41cca9cf7951a652776e78e7e19cdd142ba2e8e89fa8ed9",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-859"
+ },
+ {
+  "id": 15,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1935)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "949d8bb7f9901a1d99db99fe4a691355a674e436",
+  "sha256": "ff9086bae378b048fb3aa747eb1f0f32f37149583adada9e620fd96f268bc931",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-859"
+ },
+ {
+  "id": 16,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1936)",
+  "pages": 7,
+  "ocr": true,
+  "sha1": "d73b79a73e3f48a2af02f0218e2706bde97f0646",
+  "sha256": "e90e5d82f4966ecb214bcd49ea80486105222091296a46f9db65c04dce092bee",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-860"
+ },
+ {
+  "id": 17,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1940)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "c2d8cc76cc4ee5d4b0c39634e53b88171f98d99f",
+  "sha256": "1355b1f22854c05acbeb993e7988f5c6cb8ef090dda067e046941d4909cf8b53",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-863"
+ },
+ {
+  "id": 18,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1942)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "7fd70ba16c46ef67b96f69f3054d99fed91e4146",
+  "sha256": "5aece7f8ab33ee2e492e85007fab92596590153d46276f5d115b9044a477bb6f",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-866"
+ },
+ {
+  "id": 19,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1950)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "f92f8ec78ad4083fea2e3634a7a5ef317dafa732",
+  "sha256": "2d79edd3ba4d956b5ed3c41c43f0e4fdc27b60f2502ad150c7300a64c5302bbd",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-802"
+ },
+ {
+  "id": 20,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1951)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "1f704339b1995622145ff6d2fbbd458b6d6bb4a1",
+  "sha256": "130f80cc9e6c0842200aea20fceb51a05e5f6f59821f9231b1f0be6bb6f53a77",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-802"
+ },
+ {
+  "id": 21,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1924)",
+  "pages": 17,
+  "ocr": true,
+  "sha1": "3a90650c84a5825b687aa45156d19adbf9509131",
+  "sha256": "8c1590f78074d8ebbbb69d4b00c70399f100cf6f6640deff0902922cdcebe757",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-838"
+ },
+ {
+  "id": 22,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1925)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "a8fbcc382ee33248116403b1fa8548279c8c3777",
+  "sha256": "c6f80cef7e49d05bb7842da3732e94404698e60e9d155d3791371dda9f6cbeca",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-844"
+ },
+ {
+  "id": 23,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1943)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "c91fed14b1029b56c9c99e291773a72b6f64c3aa",
+  "sha256": "16697177ef996579b4777ea33075321232137c3bbc6e3bcf130264f75c3e9192",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-867"
+ },
+ {
+  "id": 24,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1944)",
+  "pages": 12,
+  "ocr": true,
+  "sha1": "5062a3013003893a62446ea09d20c890787bc834",
+  "sha256": "12bcb669005a08307812a26e2887796a3c7894f6117ad4b81754d7c1ab13b65d",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-867"
+ },
+ {
+  "id": 25,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1927)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "0eaff0e2a9dd35c09b5af3b3ee034c22f7b8f14d",
+  "sha256": "f39059eea7c852532cf3f1538df01e0af507e4ddeb3dc61b224a9d7efb734272",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-848"
+ },
+ {
+  "id": 26,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1929)",
+  "pages": 10,
+  "ocr": false,
+  "sha1": "b1841bd3976496d0c814a05ed7dea574d7deaaea",
+  "sha256": "cc4f95a3c123ffdf1ab22fa71804ccaf29c7eb2e5f747fa9f5b99b391e5da4af",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-851"
+ },
+ {
+  "id": 27,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1945)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "50c55707949e24a5f9b65b7b200fa1b3bd72a211",
+  "sha256": "69f13a9dafcc37bf89e088ee9987990ecc373adbd6ebd9767f8134c289378904",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-851"
+ },
+ {
+  "id": 28,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1930)",
+  "pages": 11,
+  "ocr": false,
+  "sha1": "73fe42d356b2c71b5b30499b3a5bca0bbfa6b514",
+  "sha256": "be489a64d5dfdf99d3f389d8eb146fa911b5a729998c9d260f755cf0c342f144",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-855"
+ },
+ {
+  "id": 29,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1947)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "39bb9dbb4d629598198ba5fcbbd0e19b1aa54d75",
+  "sha256": "371fa79ac75acd024cb87a4ccb81245f01217a7bcfd9375aff57b812d1f5728b",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-855"
+ },
+ {
+  "id": 30,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1931)",
+  "pages": 6,
+  "ocr": false,
+  "sha1": "6a4e7f014b676e89a0fe6f673630fe61ac52ee1b",
+  "sha256": "1840a7e6d4f07ce68a85f892ce080d7ca382011ba6ddbadf092eff227cd3d7f6",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-856"
+ },
+ {
+  "id": 31,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1946)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "db6b2295ce2d7b648e207a52f7a5299a7de451df",
+  "sha256": "1d9e1fe94d2553f450ac9a2dd9b9aec4532a418ed15515e74c51114eed044f85",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-856"
+ },
+ {
+  "id": 32,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1939)",
+  "pages": 8,
+  "ocr": false,
+  "sha1": "8a5658d52b64939c6758b80c26f2c3b224f7440c",
+  "sha256": "dccf29e095e3083afd6db8e7d058f0a8e53530180a0dc60a610c1f21396d3d48",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-863"
+ },
+ {
+  "id": 33,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1948)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "5b7086fadb3121105ccc51172318e17527537bb3",
+  "sha256": "df78f6ed65471d6355f62258c56c93029bf424eac36b044a64763be02444da33",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-863"
+ },
+ {
+  "id": 34,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 15, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1953)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "2ca2e5ec9c2bcd26d0fafac5db39623a50e08221",
+  "sha256": "6bef8a291c2f88eaec7cac362c9f9ea2f5e6004ffd039a1ada18bcceb18699e0",
+  "meetingSlug": "2026-12-15-city-council",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 15, 2026",
+  "itemNo": "2026-872"
+ },
+ {
+  "id": 35,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1913)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "44f58de43e9b3705fee5665909f7c65493084e6b",
+  "sha256": "ebc48ac2e3556fad1666cb406d1a00314353227d9f9db957b5f8a6e641d14970",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-817"
+ },
+ {
+  "id": 36,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1915)",
+  "pages": 33,
+  "ocr": true,
+  "sha1": "385d70a5170810fd41d46172ff5bc604eb10f8fd",
+  "sha256": "8c692b385656ad34e24a275774959cfba9a1a46e09c5eb535562289cc4bf76be",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-819"
+ },
+ {
+  "id": 37,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1916)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "18dff9f88b63df0d9e2835c67250d02ed677cf20",
+  "sha256": "dadede1f30ff7fe1a92dbe5ac8a022d47004fcb407f9c355e591ebbd9d25c837",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-820"
+ },
+ {
+  "id": 38,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1917)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "70013d6723f4b64b2d270488aa1d03b1cd4172a8",
+  "sha256": "690fec219b7782d6cf84ce41b8b4727de45ea87b6fe749b13e4bb5271eebf31e",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-822"
+ },
+ {
+  "id": 39,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1901)",
+  "pages": 3,
+  "ocr": false,
+  "sha1": "32de0f6fa3d80ffd0e0321f7c84402bdc1734bbe",
+  "sha256": "91f46c1d701a0946e9d87d2bd1a14bc2a9f68b915681b1f5aca28514424a8cd1",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-791"
+ },
+ {
+  "id": 40,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1896)",
+  "pages": 3,
+  "ocr": false,
+  "sha1": "441d0aabd55abaee449f4303484d5d25e7c0b758",
+  "sha256": "4794fbac77ace5c8da562e174ed402b3f03456467dc075b58ba0a52c112b4e2b",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-792"
+ },
+ {
+  "id": 41,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1897)",
+  "pages": 54,
+  "ocr": true,
+  "sha1": "4668019c916c8b1faa531e7848f4a885ed6ca519",
+  "sha256": "530ee03b91a1f2921bd75aeac7f1d327d7e699a5116da2417b2bfaaaebdb45c3",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-793"
+ },
+ {
+  "id": 42,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1898)",
+  "pages": 58,
+  "ocr": true,
+  "sha1": "9e6a54df066f8877709d24b3675b4a249ee1550b",
+  "sha256": "4ee204e29622c302b1c3721b3af4b63e6a773c42b524d3a8f7db6441fe4a052c",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-794"
+ },
+ {
+  "id": 43,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1904)",
+  "pages": 91,
+  "ocr": true,
+  "sha1": "267c56ddbcc71e5ce3215ae467070bdcbecb3fef",
+  "sha256": "f23c27600b6db2ceb8da95638242b36b39a388bbd7315f856611f443dc3961d8",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-797"
+ },
+ {
+  "id": 44,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1903)",
+  "pages": 94,
+  "ocr": true,
+  "sha1": "2b612a996f55d7c95efba3deca47239c88149000",
+  "sha256": "6bceb39f09676e134f46c66a116859f29f8d086a12bc985ebcfbe9ce6aa6e64d",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-798"
+ },
+ {
+  "id": 45,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1911)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "ba0b29cea9255d96005e70f351f21af76ea82117",
+  "sha256": "23b1b8d11ce02373317251cace193c285116aa61e9ab15ae4eca7087506ef440",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-810"
+ },
+ {
+  "id": 46,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1910)",
+  "pages": 12,
+  "ocr": true,
+  "sha1": "b57eee59f4f1b7914a517fb8e719e930fbe32eec",
+  "sha256": "dd2ca02784a33b15f74e0a1994ad917a8d510e8580135729974f8680810c8289",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-809"
+ },
+ {
+  "id": 47,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1899)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "92079d22bf6e6bf936766a91177e64c0d3449bf7",
+  "sha256": "802a32f605da7a3a760a34170c86604702abb3e3fd94ee4b95c33981fe735a4a",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-795"
+ },
+ {
+  "id": 48,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1900)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "5d11335cc776d8a4f5e348747d21fe190894d1f0",
+  "sha256": "84fa80d1185b5e7eb1ef9d00e3f8a9be6af44f2304cfe667d90c6785e2c03331",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-796"
+ },
+ {
+  "id": 49,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1905)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "c587d0a4af772f8a4217a4500e87845018e79d34",
+  "sha256": "9f00c99967d8265aa7a1e3773feca20d427de130543eea843558da80c636dfa2",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-800"
+ },
+ {
+  "id": 50,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1914)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "e3a4c37a09ce307b62aeaea1cbc889c929745e2f",
+  "sha256": "595c575a935b491be2e08e538fc4d64c77c69bdc341b404f059933e0b984122f",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-818"
+ },
+ {
+  "id": 51,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1906)",
+  "pages": 9,
+  "ocr": false,
+  "sha1": "85308ac9f65653b907c579f4defba0607735238e",
+  "sha256": "b9a62dc93ff0df4fa52e72a1bbf6602bf22b9d871a63a4a71ecb172d68cda52f",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-805"
+ },
+ {
+  "id": 52,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1907)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "99ce993f342e2b09a09a0e1cace7d14e2e286264",
+  "sha256": "3ff3a31a6b4627920692d9dc002e70e20a9b6137d503c271efcca47b70313d15",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-805"
+ },
+ {
+  "id": 53,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1908)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "c58e335baadda73d497bad4d5474466119ba9051",
+  "sha256": "42f80c5173d87f8cff38cc393d537bd29dfb0bccc8762e0663cbd2e9743daecb",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-806"
+ },
+ {
+  "id": 54,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1918)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "bd796960449a37211ccc22fb2f467cbc792e5cea",
+  "sha256": "70bbbfe00948c5b294c7d01bd2140f6d3289debb259062bb587dc010decdb176",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-827"
+ },
+ {
+  "id": 55,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1909)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "15a2fcf861fa83e0ec74cb1f1ae903fb7a04c100",
+  "sha256": "dbfdac473145f7f732bde16bd086dc073aa7cf3c8f6a43bb5839a176eb7927d4",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-808"
+ },
+ {
+  "id": 56,
+  "role": "attachment",
+  "title": "holmma City Council attachment — December 1, 2026",
+  "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=1919)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "a266ae6a4e9ecd42b30bf34cfadaad9f362ba9a8",
+  "sha256": "3df9f8ec05c0da37186ad6279e46d9040a1fcb7ffe06a3b04bd10cbb69f1f7c0",
+  "meetingSlug": "2026-12-01-city-council",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 1, 2026",
+  "itemNo": "2026-829"
+ },
+ {
+  "id": 57,
+  "role": "agenda",
   "title": "Agenda December 1, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=235,plainText=false)",
   "pages": 6,
@@ -12,10 +906,10 @@
   "date": "2026-12-01",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 1, 2026"
+  "episodeTitle": "City Council — December 1, 2026"
  },
  {
-  "id": 2,
+  "id": 58,
   "role": "attachment",
   "title": "Agenda Packet December 1, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=234,plainText=false)",
@@ -27,10 +921,10 @@
   "date": "2026-12-01",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 1, 2026"
+  "episodeTitle": "City Council — December 1, 2026"
  },
  {
-  "id": 3,
+  "id": 59,
   "role": "agenda",
   "title": "Regular Meeting November 17, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=231,plainText=false)",
@@ -42,10 +936,10 @@
   "date": "2026-11-17",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 17, 2026"
+  "episodeTitle": "General — November 17, 2026"
  },
  {
-  "id": 4,
+  "id": 60,
   "role": "agenda",
   "title": "Regular Meeting November 5, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=227,plainText=false)",
@@ -57,10 +951,10 @@
   "date": "2026-11-05",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 5, 2026"
+  "episodeTitle": "City Council — November 5, 2026"
  },
  {
-  "id": 5,
+  "id": 61,
   "role": "attachment",
   "title": "Agenda Packet November 5, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=228,plainText=false)",
@@ -72,10 +966,10 @@
   "date": "2026-11-05",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 5, 2026"
+  "episodeTitle": "City Council — November 5, 2026"
  },
  {
-  "id": 6,
+  "id": 62,
   "role": "agenda",
   "title": "Regular Meeting October 20, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=223,plainText=false)",
@@ -87,10 +981,10 @@
   "date": "2026-10-20",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 20, 2026"
+  "episodeTitle": "City Council — October 20, 2026"
  },
  {
-  "id": 7,
+  "id": 63,
   "role": "attachment",
   "title": "Agenda Packet October 20, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=224,plainText=false)",
@@ -102,10 +996,10 @@
   "date": "2026-10-20",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 20, 2026"
+  "episodeTitle": "City Council — October 20, 2026"
  },
  {
-  "id": 8,
+  "id": 64,
   "role": "agenda",
   "title": "Regular Meeting October 6, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=221,plainText=false)",
@@ -117,10 +1011,10 @@
   "date": "2026-10-06",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 6, 2026"
+  "episodeTitle": "City Council — October 6, 2026"
  },
  {
-  "id": 9,
+  "id": 65,
   "role": "attachment",
   "title": "Agenda Packet October 6, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=222,plainText=false)",
@@ -132,10 +1026,10 @@
   "date": "2026-10-06",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 6, 2026"
+  "episodeTitle": "City Council — October 6, 2026"
  },
  {
-  "id": 10,
+  "id": 66,
   "role": "agenda",
   "title": "Regular Meeting September 15, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=219,plainText=false)",
@@ -150,7 +1044,7 @@
   "episodeTitle": "Development and Governmental Relations Committee Meeting 9/14/26"
  },
  {
-  "id": 11,
+  "id": 67,
   "role": "attachment",
   "title": "Agenda Packet September 15, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=220,plainText=false)",
@@ -165,7 +1059,7 @@
   "episodeTitle": "Development and Governmental Relations Committee Meeting 9/14/26"
  },
  {
-  "id": 12,
+  "id": 68,
   "role": "agenda",
   "title": "Regular Meeting September 2, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=217,plainText=false)",
@@ -177,10 +1071,10 @@
   "date": "2026-09-02",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 2, 2026"
+  "episodeTitle": "City Council — September 2, 2026"
  },
  {
-  "id": 13,
+  "id": 69,
   "role": "attachment",
   "title": "Agenda Packet September 2, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=218,plainText=false)",
@@ -192,10 +1086,10 @@
   "date": "2026-09-02",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 2, 2026"
+  "episodeTitle": "City Council — September 2, 2026"
  },
  {
-  "id": 14,
+  "id": 70,
   "role": "agenda",
   "title": "Regular Meeting August 4, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=210,plainText=false)",
@@ -207,10 +1101,10 @@
   "date": "2026-08-04",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 4, 2026"
+  "episodeTitle": "City Council — August 4, 2026"
  },
  {
-  "id": 15,
+  "id": 71,
   "role": "agenda",
   "title": "Regular Meeting June 16, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=208,plainText=false)",
@@ -225,7 +1119,7 @@
   "episodeTitle": "Development and Governmental Relations Committee Meeting June 15, 2026"
  },
  {
-  "id": 16,
+  "id": 72,
   "role": "agenda",
   "title": "Regular Meeting June 2, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=202,plainText=false)",
@@ -237,10 +1131,10 @@
   "date": "2026-06-02",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 2, 2026"
+  "episodeTitle": "City Council — June 2, 2026"
  },
  {
-  "id": 17,
+  "id": 73,
   "role": "agenda",
   "title": "Regular Meeting May 19, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=198,plainText=false)",
@@ -255,7 +1149,7 @@
   "episodeTitle": "ASK: Interview with Eric Nakajima, Director of Holyoke's Office of Planning and Economic Development"
  },
  {
-  "id": 18,
+  "id": 74,
   "role": "agenda",
   "title": "Regular Meeting May 5, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=196,plainText=false)",
@@ -267,10 +1161,10 @@
   "date": "2026-05-05",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 5, 2026"
+  "episodeTitle": "City Council — May 5, 2026"
  },
  {
-  "id": 19,
+  "id": 75,
   "role": "agenda",
   "title": "Regular Meeting April 21, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=190,plainText=false)",
@@ -282,10 +1176,10 @@
   "date": "2026-04-21",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 April 21, 2026"
+  "episodeTitle": "General — April 21, 2026"
  },
  {
-  "id": 20,
+  "id": 76,
   "role": "agenda",
   "title": "Regular Meeting April 7, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=188,plainText=false)",
@@ -297,10 +1191,10 @@
   "date": "2026-04-07",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 7, 2026"
+  "episodeTitle": "City Council — April 7, 2026"
  },
  {
-  "id": 21,
+  "id": 77,
   "role": "agenda",
   "title": "Regular Meeting March 17, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=186,plainText=false)",
@@ -315,7 +1209,7 @@
   "episodeTitle": "Biking & Pedestrian Committee 3/11/2026"
  },
  {
-  "id": 22,
+  "id": 78,
   "role": "agenda",
   "title": "Regular Meeting March 3, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=184,plainText=false)",
@@ -330,7 +1224,7 @@
   "episodeTitle": "Charter and Rules Committee 3/2/2026"
  },
  {
-  "id": 23,
+  "id": 79,
   "role": "agenda",
   "title": "Regular Meeting February 17, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=182,plainText=false)",
@@ -342,10 +1236,10 @@
   "date": "2026-02-17",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 17, 2026"
+  "episodeTitle": "City Council — February 17, 2026"
  },
  {
-  "id": 24,
+  "id": 80,
   "role": "agenda",
   "title": "Regular Meeting February 3, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=179,plainText=false)",
@@ -357,10 +1251,10 @@
   "date": "2026-02-03",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 3, 2026"
+  "episodeTitle": "City Council — February 3, 2026"
  },
  {
-  "id": 25,
+  "id": 81,
   "role": "agenda",
   "title": "Regular Meeting January 20, 2026",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=177,plainText=false)",
@@ -375,7 +1269,7 @@
   "episodeTitle": "Public Service Committee 1/15/2026"
  },
  {
-  "id": 26,
+  "id": 82,
   "role": "agenda",
   "title": "Regular Meeting December 16, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=169,plainText=false)",
@@ -387,10 +1281,10 @@
   "date": "2025-12-16",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 16, 2025"
+  "episodeTitle": "City Council — December 16, 2025"
  },
  {
-  "id": 27,
+  "id": 83,
   "role": "agenda",
   "title": "Regular Meeting December 2, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=167,plainText=false)",
@@ -402,10 +1296,10 @@
   "date": "2025-12-02",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 2, 2025"
+  "episodeTitle": "City Council — December 2, 2025"
  },
  {
-  "id": 28,
+  "id": 84,
   "role": "agenda",
   "title": "Regular Meeting November 18, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=161,plainText=false)",
@@ -417,10 +1311,10 @@
   "date": "2025-11-18",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 18, 2025"
+  "episodeTitle": "City Council — November 18, 2025"
  },
  {
-  "id": 29,
+  "id": 85,
   "role": "agenda",
   "title": "Regular Meeting November 6, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=158,plainText=false)",
@@ -435,7 +1329,7 @@
   "episodeTitle": "Charter and Rules Committee 10/19/2025"
  },
  {
-  "id": 30,
+  "id": 86,
   "role": "agenda",
   "title": "Regular Meeting October 21, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=156,plainText=false)",
@@ -447,10 +1341,10 @@
   "date": "2025-10-21",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 21, 2025"
+  "episodeTitle": "City Council — October 21, 2025"
  },
  {
-  "id": 31,
+  "id": 87,
   "role": "agenda",
   "title": "Regular Meeting October 7, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=153,plainText=false)",
@@ -462,10 +1356,10 @@
   "date": "2025-10-07",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 7, 2025"
+  "episodeTitle": "City Council — October 7, 2025"
  },
  {
-  "id": 32,
+  "id": 88,
   "role": "agenda",
   "title": "Regular Meeting September 17, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=152,plainText=false)",
@@ -477,10 +1371,10 @@
   "date": "2025-09-17",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 17, 2025"
+  "episodeTitle": "City Council — September 17, 2025"
  },
  {
-  "id": 33,
+  "id": 89,
   "role": "agenda",
   "title": "Regular Meeting September 2, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=146,plainText=false)",
@@ -495,7 +1389,7 @@
   "episodeTitle": "Charter and Rules Committee 8/27/2025"
  },
  {
-  "id": 34,
+  "id": 90,
   "role": "agenda",
   "title": "Regular Meeting August 5, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=144,plainText=false)",
@@ -507,10 +1401,10 @@
   "date": "2025-08-05",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 5, 2025"
+  "episodeTitle": "City Council — August 5, 2025"
  },
  {
-  "id": 35,
+  "id": 91,
   "role": "agenda",
   "title": "Regular Meeting June 17, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=142,plainText=false)",
@@ -522,10 +1416,10 @@
   "date": "2025-06-17",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 17, 2025"
+  "episodeTitle": "City Council — June 17, 2025"
  },
  {
-  "id": 36,
+  "id": 92,
   "role": "agenda",
   "title": "Regular Meeting June 3, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=140,plainText=false)",
@@ -540,7 +1434,7 @@
   "episodeTitle": "Development and Government Relations Committee 6/2/2025"
  },
  {
-  "id": 37,
+  "id": 93,
   "role": "agenda",
   "title": "Regular Meeting April 15, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=131,plainText=false)",
@@ -555,7 +1449,7 @@
   "episodeTitle": "City Council Executive Session 4/15/2025"
  },
  {
-  "id": 38,
+  "id": 94,
   "role": "agenda",
   "title": "Regular Meeting April 1, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=128,plainText=false)",
@@ -570,7 +1464,7 @@
   "episodeTitle": "Commission on Disabilities March 27, 2025"
  },
  {
-  "id": 39,
+  "id": 95,
   "role": "agenda",
   "title": "Regular Meeting March 18, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=125,plainText=false)",
@@ -582,10 +1476,10 @@
   "date": "2025-03-18",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 18, 2025"
+  "episodeTitle": "City Council — March 18, 2025"
  },
  {
-  "id": 40,
+  "id": 96,
   "role": "agenda",
   "title": "Regular Meeting February 18, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=118,plainText=false)",
@@ -597,10 +1491,10 @@
   "date": "2025-02-18",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 18, 2025"
+  "episodeTitle": "City Council — February 18, 2025"
  },
  {
-  "id": 41,
+  "id": 97,
   "role": "agenda",
   "title": "Regular Meeting February 4, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=115,plainText=false)",
@@ -612,10 +1506,10 @@
   "date": "2025-02-04",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 4, 2025"
+  "episodeTitle": "City Council — February 4, 2025"
  },
  {
-  "id": 42,
+  "id": 98,
   "role": "agenda",
   "title": "Regular Meeting January 21, 2025",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=113,plainText=false)",
@@ -627,10 +1521,10 @@
   "date": "2025-01-21",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 21, 2025"
+  "episodeTitle": "City Council — January 21, 2025"
  },
  {
-  "id": 43,
+  "id": 99,
   "role": "agenda",
   "title": "Regular Meeting December 17, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=108,plainText=false)",
@@ -642,10 +1536,10 @@
   "date": "2024-12-17",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 17, 2024"
+  "episodeTitle": "City Council — December 17, 2024"
  },
  {
-  "id": 44,
+  "id": 100,
   "role": "agenda",
   "title": "Regular Meeting December 3, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=104,plainText=false)",
@@ -657,10 +1551,10 @@
   "date": "2024-12-03",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 3, 2024"
+  "episodeTitle": "City Council — December 3, 2024"
  },
  {
-  "id": 45,
+  "id": 101,
   "role": "agenda",
   "title": "November 19, 2024 Agenda",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=102,plainText=false)",
@@ -672,10 +1566,10 @@
   "date": "2024-11-19",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 19, 2024"
+  "episodeTitle": "City Council — November 19, 2024"
  },
  {
-  "id": 46,
+  "id": 102,
   "role": "agenda",
   "title": "Regular Meeting November 7, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=101,plainText=false)",
@@ -687,10 +1581,10 @@
   "date": "2024-11-07",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 7, 2024"
+  "episodeTitle": "City Council — November 7, 2024"
  },
  {
-  "id": 47,
+  "id": 103,
   "role": "agenda",
   "title": "Regular Meeting October 15, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=95,plainText=false)",
@@ -702,10 +1596,10 @@
   "date": "2024-10-15",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 15, 2024"
+  "episodeTitle": "City Council — October 15, 2024"
  },
  {
-  "id": 48,
+  "id": 104,
   "role": "agenda",
   "title": "Regular Meeting October 1, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=88,plainText=false)",
@@ -720,7 +1614,7 @@
   "episodeTitle": "Ordinance Committee 9/25/2024"
  },
  {
-  "id": 49,
+  "id": 105,
   "role": "agenda",
   "title": "Regular Meeting September 4, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=83,plainText=false)",
@@ -732,10 +1626,10 @@
   "date": "2024-09-04",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 4, 2024"
+  "episodeTitle": "City Council — September 4, 2024"
  },
  {
-  "id": 50,
+  "id": 106,
   "role": "agenda",
   "title": "Regular Meeting August 6, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=80,plainText=false)",
@@ -750,7 +1644,7 @@
   "episodeTitle": "Development and Government Relations Committee 8/5/2024"
  },
  {
-  "id": 51,
+  "id": 107,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda June 27, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=79,plainText=false)",
@@ -762,10 +1656,10 @@
   "date": "2024-06-27",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 27, 2024"
+  "episodeTitle": "City Council — June 27, 2024"
  },
  {
-  "id": 52,
+  "id": 108,
   "role": "agenda",
   "title": "June 18, 2024 Agenda",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=77,plainText=false)",
@@ -777,10 +1671,10 @@
   "date": "2024-06-18",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 18, 2024"
+  "episodeTitle": "City Council — June 18, 2024"
  },
  {
-  "id": 53,
+  "id": 109,
   "role": "agenda",
   "title": "Agenda Packet June 4, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=75,plainText=false)",
@@ -792,10 +1686,10 @@
   "date": "2024-06-04",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 4, 2024"
+  "episodeTitle": "City Council — June 4, 2024"
  },
  {
-  "id": 54,
+  "id": 110,
   "role": "agenda",
   "title": "Regular Meeting May 21, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=69,plainText=false)",
@@ -807,10 +1701,10 @@
   "date": "2024-05-21",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 21, 2024"
+  "episodeTitle": "City Council — May 21, 2024"
  },
  {
-  "id": 55,
+  "id": 111,
   "role": "agenda",
   "title": "Special Meeting Agenda",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=59,plainText=false)",
@@ -825,7 +1719,7 @@
   "episodeTitle": "Community Preservation Act Committee 5/8/2024"
  },
  {
-  "id": 56,
+  "id": 112,
   "role": "agenda",
   "title": "Agenda May 7, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=60,plainText=false)",
@@ -837,10 +1731,10 @@
   "date": "2024-05-07",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 7, 2024"
+  "episodeTitle": "City Council — May 7, 2024"
  },
  {
-  "id": 57,
+  "id": 113,
   "role": "agenda",
   "title": "Regular Meeting April 16, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=56,plainText=false)",
@@ -852,10 +1746,10 @@
   "date": "2024-04-16",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 16, 2024"
+  "episodeTitle": "City Council — April 16, 2024"
  },
  {
-  "id": 58,
+  "id": 114,
   "role": "agenda",
   "title": "Regular Meeting April 2, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=53,plainText=false)",
@@ -867,10 +1761,10 @@
   "date": "2024-04-02",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 2, 2024"
+  "episodeTitle": "City Council — April 2, 2024"
  },
  {
-  "id": 59,
+  "id": 115,
   "role": "agenda",
   "title": "Regular Meeting March 19, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=47,plainText=false)",
@@ -882,10 +1776,10 @@
   "date": "2024-03-19",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 19, 2024"
+  "episodeTitle": "City Council — March 19, 2024"
  },
  {
-  "id": 60,
+  "id": 116,
   "role": "agenda",
   "title": "Regular Meeting March 5, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=43,plainText=false)",
@@ -900,7 +1794,7 @@
   "episodeTitle": "Development and Governmental Relations Committee 2/27/2024"
  },
  {
-  "id": 61,
+  "id": 117,
   "role": "agenda",
   "title": "Ordinance Committee Meeting Agenda February 28, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=41,plainText=false)",
@@ -915,7 +1809,7 @@
   "episodeTitle": "Public Safety Committee 2/26/2024"
  },
  {
-  "id": 62,
+  "id": 118,
   "role": "agenda",
   "title": "Regular Meeting February 20, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=37,plainText=false)",
@@ -927,10 +1821,10 @@
   "date": "2024-02-20",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 20, 2024"
+  "episodeTitle": "City Council — February 20, 2024"
  },
  {
-  "id": 63,
+  "id": 119,
   "role": "agenda",
   "title": "Regular Meeting February 6, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=35,plainText=false)",
@@ -945,7 +1839,7 @@
   "episodeTitle": "Charter and Rules Committee 2/5/2024"
  },
  {
-  "id": 64,
+  "id": 120,
   "role": "agenda",
   "title": "Regular Meeting January 2, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=39,plainText=false)",
@@ -957,10 +1851,10 @@
   "date": "2024-01-02",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 2, 2024"
+  "episodeTitle": "City Council — January 2, 2024"
  },
  {
-  "id": 65,
+  "id": 121,
   "role": "attachment",
   "title": "Item 3 - 2023-12-05 City Council Meeting Minutes",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=60)",
@@ -970,13 +1864,13 @@
   "date": "2024-01-02",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 2, 2024",
+  "episodeTitle": "City Council — January 2, 2024",
   "ocr": false,
   "pages": 37,
   "itemNo": "2024-207"
  },
  {
-  "id": 66,
+  "id": 122,
   "role": "attachment",
   "title": "Item 3 - 2023-12-14 Special City Council Meeting Minutes",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=61)",
@@ -986,13 +1880,13 @@
   "date": "2024-01-02",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 2, 2024",
+  "episodeTitle": "City Council — January 2, 2024",
   "ocr": false,
   "pages": 8,
   "itemNo": "2024-207"
  },
  {
-  "id": 67,
+  "id": 123,
   "role": "attachment",
   "title": "Item 3 - 2023-12-19 City Council Meeting Minutes",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=62)",
@@ -1002,13 +1896,13 @@
   "date": "2024-01-02",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 2, 2024",
+  "episodeTitle": "City Council — January 2, 2024",
   "ocr": false,
   "pages": 35,
   "itemNo": "2024-207"
  },
  {
-  "id": 68,
+  "id": 124,
   "role": "attachment",
   "title": "Item 1 - City Council Rules - Amended 9-5-2023",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=63)",
@@ -1018,13 +1912,13 @@
   "date": "2024-01-02",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 2, 2024",
+  "episodeTitle": "City Council — January 2, 2024",
   "ocr": false,
   "pages": 15,
   "itemNo": "2024-205"
  },
  {
-  "id": 69,
+  "id": 125,
   "role": "attachment",
   "title": "Item 2 - Proposed rule change 9Q for public hearings",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=64)",
@@ -1034,13 +1928,13 @@
   "date": "2024-01-02",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 2, 2024",
+  "episodeTitle": "City Council — January 2, 2024",
   "ocr": false,
   "pages": 1,
   "itemNo": "2024-206"
  },
  {
-  "id": 70,
+  "id": 126,
   "role": "attachment",
   "title": "Item 4 - List of City Council appointments for 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=65)",
@@ -1050,13 +1944,13 @@
   "date": "2024-01-02",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 2, 2024",
+  "episodeTitle": "City Council — January 2, 2024",
   "ocr": false,
   "pages": 1,
   "itemNo": "2024-208"
  },
  {
-  "id": 71,
+  "id": 127,
   "role": "attachment",
   "title": "Agenda Packet January 2, 2024",
   "url": "https://holyokema.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=40,plainText=false)",
@@ -1066,7 +1960,7 @@
   "date": "2024-01-02",
   "season": 2024,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 2, 2024",
+  "episodeTitle": "City Council — January 2, 2024",
   "ocr": false,
   "pages": 101
  }
