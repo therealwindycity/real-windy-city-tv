@@ -1,5 +1,5 @@
 {
- "documents": 68541,
+ "documents": 69158,
  "citiesWithDocuments": 495,
  "registryCities": 591,
  "dateRange": {
@@ -180,7 +180,7 @@
   "caldid": {
    "name": "Caldwell",
    "region": "Idaho",
-   "documents": 18
+   "documents": 165
   },
   "calisca": {
    "name": "calisca",
@@ -640,7 +640,7 @@
   "cocwy": {
    "name": "Casper",
    "region": "Wyoming",
-   "documents": 2036
+   "documents": 2043
   },
   "codbqia": {
    "name": "codbqia",
@@ -1310,7 +1310,7 @@
   "dcsdga": {
    "name": "DeKalb County Schools",
    "region": "Georgia",
-   "documents": 58
+   "documents": 73
   },
   "dctvga": {
    "name": "Douglas County",
@@ -1460,7 +1460,7 @@
   "fcoga": {
    "name": "Fulton County",
    "region": "Georgia",
-   "documents": 114
+   "documents": 115
   },
   "fernmi": {
    "name": "Ferndale",
@@ -1630,7 +1630,7 @@
   "holmma": {
    "name": "holmma",
    "region": "",
-   "documents": 71
+   "documents": 127
   },
   "hpkvky": {
    "name": "Hopkinsville",
@@ -1750,7 +1750,7 @@
   "laramie": {
    "name": "Laramie",
    "region": "Wyoming",
-   "documents": 359
+   "documents": 360
   },
   "lavne": {
    "name": "La Vista",
@@ -1835,7 +1835,7 @@
   "lrmcoco": {
    "name": "Larimer County",
    "region": "Colorado",
-   "documents": 9
+   "documents": 310
   },
   "ltvnh": {
    "name": "Litchfield",
@@ -2215,7 +2215,7 @@
   "scvlca": {
    "name": "Scotts Valley",
    "region": "California",
-   "documents": 13
+   "documents": 76
   },
   "sdlcfl": {
    "name": "sdlcfl",
@@ -2310,7 +2310,7 @@
   "stogawy": {
    "name": "Saratoga",
    "region": "Wyoming",
-   "documents": 375
+   "documents": 379
   },
   "swciut": {
    "name": "South Weber",
@@ -2765,7 +2765,7 @@
   "tracyca": {
    "name": "Tracy",
    "region": "California",
-   "documents": 22
+   "documents": 44
   },
   "ttopme": {
    "name": "Topsham",
