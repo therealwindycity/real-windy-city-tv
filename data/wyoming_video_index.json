@@ -3,7 +3,7 @@
  "collections": {
   "whlanwy": {
    "jurisdiction": "Town of Wheatland WY",
-   "items": 96
+   "items": 97
   },
   "stogawy": {
    "jurisdiction": "Town of Saratoga WY",
@@ -15,7 +15,7 @@
   },
   "rawlwy": {
    "jurisdiction": "City of Rawlins WY",
-   "items": 287
+   "items": 288
   },
   "lcccwy": {
    "jurisdiction": "Laramie County Community College - Ch 191",
@@ -23,7 +23,7 @@
   },
   "larawy": {
    "jurisdiction": "City of Laramie WY",
-   "items": 610
+   "items": 612
   },
   "gpatwy": {
    "jurisdiction": "Gillette Public Access Television",
@@ -31,23 +31,182 @@
   },
   "corswy": {
    "jurisdiction": "City of Rock Springs WY",
-   "items": 484
+   "items": 487
   },
   "cogrwy": {
    "jurisdiction": "City of Green River",
-   "items": 156
+   "items": 157
   },
   "cocwy": {
    "jurisdiction": "City of Casper, WY",
-   "items": 721
+   "items": 723
   },
   "cochwy": {
    "jurisdiction": "City of Cheyenne - Ch192",
-   "items": 816
+   "items": 819
   }
  },
- "count": 4388,
+ "count": 4401,
  "items": [
+  {
+   "collection": "larawy",
+   "jurisdiction": "City of Laramie WY",
+   "identifier": "larawy-December_15th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-AEvO6dCpWsY",
+   "title": "December 15th, 2026, Laramie, Wyoming - City Government Live Stream",
+   "date": "2026-12-16",
+   "year": "2026",
+   "source": "https://archive.org/details/larawy-December_15th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-AEvO6dCpWsY",
+   "video": "https://archive.org/download/larawy-December_15th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-AEvO6dCpWsY/December_15th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-AEvO6dCpWsY.mp4",
+   "length_sec": 10753.77,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "cogrwy",
+   "jurisdiction": "City of Green River",
+   "identifier": "cogrwy-Council_Meeting_12_15_2026-AtNA7y5rIpU",
+   "title": "Council Meeting 12/15/2026",
+   "date": "2026-12-16",
+   "year": "2026",
+   "source": "https://archive.org/details/cogrwy-Council_Meeting_12_15_2026-AtNA7y5rIpU",
+   "video": "https://archive.org/download/cogrwy-Council_Meeting_12_15_2026-AtNA7y5rIpU/Council_Meeting_12_15_2026-AtNA7y5rIpU.mp4",
+   "length_sec": 4404.53,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "cocwy",
+   "jurisdiction": "City of Casper, WY",
+   "identifier": "cocwy-City_of_Casper_December_15th_2026_City_Council_Pre-Meeting-inkMq5CSXWw",
+   "title": "City of Casper - December 15th, 2026 - City Council Pre-Meeting",
+   "date": "2026-12-16",
+   "year": "2026",
+   "source": "https://archive.org/details/cocwy-City_of_Casper_December_15th_2026_City_Council_Pre-Meeting-inkMq5CSXWw",
+   "video": "https://archive.org/download/cocwy-City_of_Casper_December_15th_2026_City_Council_Pre-Meeting-inkMq5CSXWw/City_of_Casper_December_15th_2026_City_Council_Pre-Meeting-inkMq5CSXWw.mp4",
+   "length_sec": 2533.14,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "cocwy",
+   "jurisdiction": "City of Casper, WY",
+   "identifier": "cocwy-City_of_Casper_December_15th_2026_City_Council_Meeting-Od2EIfHa2Mo",
+   "title": "City of Casper - December 15th, 2026 - City Council Meeting",
+   "date": "2026-12-16",
+   "year": "2026",
+   "source": "https://archive.org/details/cocwy-City_of_Casper_December_15th_2026_City_Council_Meeting-Od2EIfHa2Mo",
+   "video": "https://archive.org/download/cocwy-City_of_Casper_December_15th_2026_City_Council_Meeting-Od2EIfHa2Mo/City_of_Casper_December_15th_2026_City_Council_Meeting-Od2EIfHa2Mo.mp4",
+   "length_sec": 2883.52,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "cochwy",
+   "jurisdiction": "City of Cheyenne - Ch192",
+   "identifier": "cochwy-The_City_at_Work_-_Cheyenne_s_comprehensive_plan_is_getting_an_update-FJ7U7CJ_vGI",
+   "title": "The City at Work - Cheyenne's comprehensive plan is getting an update",
+   "date": "2026-12-16",
+   "year": "2026",
+   "source": "https://archive.org/details/cochwy-The_City_at_Work_-_Cheyenne_s_comprehensive_plan_is_getting_an_update-FJ7U7CJ_vGI",
+   "video": "https://archive.org/download/cochwy-The_City_at_Work_-_Cheyenne_s_comprehensive_plan_is_getting_an_update-FJ7U7CJ_vGI/The_City_at_Work_-_Cheyenne_s_comprehensive_plan_is_getting_an_update-FJ7U7CJ_vGI.mp4",
+   "length_sec": 324.41,
+   "captions_release": "captions-cochwy-2026",
+   "captions_asset": "cochwy-The_City_at_Work_-_Cheyenne_s_comprehensive_plan_is_getting_an_update-FJ7U7CJ_vGI.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-cochwy-2026/cochwy-The_City_at_Work_-_Cheyenne_s_comprehensive_plan_is_getting_an_update-FJ7U7CJ_vGI.srt"
+  },
+  {
+   "collection": "whlanwy",
+   "jurisdiction": "Town of Wheatland WY",
+   "identifier": "whlanwy-Council_Meeting_12_14_2026-D0naX6y-nHA",
+   "title": "Council Meeting 12/14/2026",
+   "date": "2026-12-15",
+   "year": "2026",
+   "source": "https://archive.org/details/whlanwy-Council_Meeting_12_14_2026-D0naX6y-nHA",
+   "video": "https://archive.org/download/whlanwy-Council_Meeting_12_14_2026-D0naX6y-nHA/Council_Meeting_12_14_2026-D0naX6y-nHA.HD.mov",
+   "length_sec": 3642.75,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "rawlwy",
+   "jurisdiction": "City of Rawlins WY",
+   "identifier": "rawlwy-City_Council_Regular_Meeting_of_December_15_2026-S7vh6NFMB50",
+   "title": "City Council Regular Meeting of December 15, 2026",
+   "date": "2026-12-15",
+   "year": "2026",
+   "source": "https://archive.org/details/rawlwy-City_Council_Regular_Meeting_of_December_15_2026-S7vh6NFMB50",
+   "video": "https://archive.org/download/rawlwy-City_Council_Regular_Meeting_of_December_15_2026-S7vh6NFMB50/City_Council_Regular_Meeting_of_December_15_2026-S7vh6NFMB50.mp4",
+   "length_sec": 4940.6,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "larawy",
+   "jurisdiction": "City of Laramie WY",
+   "identifier": "larawy-Laramie_Streets_Rahab_2026_-_Completed_Project-rbyiQ7eKLok",
+   "title": "Laramie Streets Rahab 2026 - Completed Project",
+   "date": "2026-12-15",
+   "year": "2026",
+   "source": "https://archive.org/details/larawy-Laramie_Streets_Rahab_2026_-_Completed_Project-rbyiQ7eKLok",
+   "video": "https://archive.org/download/larawy-Laramie_Streets_Rahab_2026_-_Completed_Project-rbyiQ7eKLok/Laramie_Streets_Rahab_2026_-_Completed_Project-rbyiQ7eKLok.mp4",
+   "length_sec": 159.68,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "corswy",
+   "jurisdiction": "City of Rock Springs WY",
+   "identifier": "corswy-Who_We_Are_-_Bi-Rite-tg8lUX_iJkY",
+   "title": "Who We Are: Bi-Rite",
+   "date": "2026-12-15",
+   "year": "2026",
+   "source": "https://archive.org/details/corswy-Who_We_Are_-_Bi-Rite-tg8lUX_iJkY",
+   "video": "https://archive.org/download/corswy-Who_We_Are_-_Bi-Rite-tg8lUX_iJkY/Who_We_Are_-_Bi-Rite-tg8lUX_iJkY.mp4",
+   "length_sec": 208.28,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "corswy",
+   "jurisdiction": "City of Rock Springs WY",
+   "identifier": "corswy-City_of_Rock_Springs_Council_Meeting_December_15_2026-ilg8-BZhKt4",
+   "title": "City of Rock Springs Council Meeting December 15, 2026",
+   "date": "2026-12-15",
+   "year": "2026",
+   "source": "https://archive.org/details/corswy-City_of_Rock_Springs_Council_Meeting_December_15_2026-ilg8-BZhKt4",
+   "video": "https://archive.org/download/corswy-City_of_Rock_Springs_Council_Meeting_December_15_2026-ilg8-BZhKt4/City_of_Rock_Springs_Council_Meeting_December_15_2026-ilg8-BZhKt4.HD.mov",
+   "length_sec": 3555.0,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "cochwy",
+   "jurisdiction": "City of Cheyenne - Ch192",
+   "identifier": "cochwy-City_Council_-_12-14-26-k86Dcx_kBkw",
+   "title": "City Council - 12-14-26",
+   "date": "2026-12-14",
+   "year": "2026",
+   "source": "https://archive.org/details/cochwy-City_Council_-_12-14-26-k86Dcx_kBkw",
+   "video": "https://archive.org/download/cochwy-City_Council_-_12-14-26-k86Dcx_kBkw/City_Council_-_12-14-26-k86Dcx_kBkw.mp4",
+   "length_sec": 7747.13,
+   "captions_release": "captions-cochwy-2026",
+   "captions_asset": "cochwy-City_Council_-_12-14-26-k86Dcx_kBkw.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-cochwy-2026/cochwy-City_Council_-_12-14-26-k86Dcx_kBkw.srt"
+  },
+  {
+   "collection": "cochwy",
+   "jurisdiction": "City of Cheyenne - Ch192",
+   "identifier": "cochwy-Work_Session_-_12-11-26_-_American_Fertilizer-y3HC-9zzp7c",
+   "title": "Work Session - 12-11-26 - American Fertilizer",
+   "date": "2026-12-11",
+   "year": "2026",
+   "source": "https://archive.org/details/cochwy-Work_Session_-_12-11-26_-_American_Fertilizer-y3HC-9zzp7c",
+   "video": "https://archive.org/download/cochwy-Work_Session_-_12-11-26_-_American_Fertilizer-y3HC-9zzp7c/Work_Session_-_12-11-26_-_American_Fertilizer-y3HC-9zzp7c.mp4",
+   "length_sec": 4409.19,
+   "captions_release": "captions-cochwy-2026",
+   "captions_asset": "cochwy-Work_Session_-_12-11-26_-_American_Fertilizer-y3HC-9zzp7c.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-cochwy-2026/cochwy-Work_Session_-_12-11-26_-_American_Fertilizer-y3HC-9zzp7c.srt"
+  },
   {
    "collection": "larawy",
    "jurisdiction": "City of Laramie WY",
@@ -58,6 +217,19 @@
    "source": "https://archive.org/details/larawy-December_8th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-SDKLtUZIWtM",
    "video": "https://archive.org/download/larawy-December_8th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-SDKLtUZIWtM/December_8th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-SDKLtUZIWtM.mp4",
    "length_sec": 6670.14,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "corswy",
+   "jurisdiction": "City of Rock Springs WY",
+   "identifier": "corswy-How_Rock_Springs_Works_-_Taser_Demo-oSiepcb_vOE",
+   "title": "How Rock Springs Works: Taser Demo",
+   "date": "2026-12-09",
+   "year": "2026",
+   "source": "https://archive.org/details/corswy-How_Rock_Springs_Works_-_Taser_Demo-oSiepcb_vOE",
+   "video": "https://archive.org/download/corswy-How_Rock_Springs_Works_-_Taser_Demo-oSiepcb_vOE/How_Rock_Springs_Works_-_Taser_Demo-oSiepcb_vOE.mp4",
+   "length_sec": 655.94,
    "captions_release": null,
    "captions_asset": null
   },
@@ -772,8 +944,9 @@
    "source": "https://archive.org/details/larawy-Laramie_Planning_Commission_Meeting_-_November_9_2026-4AJ5-DPyKHU",
    "video": "https://archive.org/download/larawy-Laramie_Planning_Commission_Meeting_-_November_9_2026-4AJ5-DPyKHU/Laramie_Planning_Commission_Meeting_-_November_9_2026-4AJ5-DPyKHU.mpeg4",
    "length_sec": 4944.34,
-   "captions_release": null,
-   "captions_asset": null
+   "captions_release": "captions-larawy-2026",
+   "captions_asset": "larawy-Laramie_Planning_Commission_Meeting_-_November_9_2026-4AJ5-DPyKHU.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-larawy-2026/larawy-Laramie_Planning_Commission_Meeting_-_November_9_2026-4AJ5-DPyKHU.srt"
   },
   {
    "collection": "cochwy",
@@ -813,8 +986,9 @@
    "source": "https://archive.org/details/larawy-November_4th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-dqZpkFspp8Y",
    "video": "https://archive.org/download/larawy-November_4th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-dqZpkFspp8Y/November_4th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-dqZpkFspp8Y.HD.mov",
    "length_sec": 8380.2,
-   "captions_release": null,
-   "captions_asset": null
+   "captions_release": "captions-larawy-2026",
+   "captions_asset": "larawy-November_4th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-dqZpkFspp8Y.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-larawy-2026/larawy-November_4th_2026_Laramie_Wyoming_-_City_Government_Live_Stream-dqZpkFspp8Y.srt"
   },
   {
    "collection": "corswy",
