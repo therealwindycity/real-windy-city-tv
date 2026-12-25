@@ -1,5 +1,5 @@
 {
- "documents": 69158,
+ "documents": 74883,
  "citiesWithDocuments": 495,
  "registryCities": 591,
  "dateRange": {
@@ -365,7 +365,7 @@
   "cig_0158": {
    "name": "cig_0158",
    "region": "",
-   "documents": 26
+   "documents": 268
   },
   "cig_0342": {
    "name": "cig_0342",
@@ -375,17 +375,17 @@
   "cig_0450": {
    "name": "cig_0450",
    "region": "",
-   "documents": 18
+   "documents": 107
   },
   "cig_0452": {
    "name": "Winston-Salem",
    "region": "North Carolina",
-   "documents": 136
+   "documents": 141
   },
   "cig_0632": {
    "name": "Bristol",
    "region": "Connecticut",
-   "documents": 31
+   "documents": 199
   },
   "cig_0642": {
    "name": "Durham",
@@ -410,7 +410,7 @@
   "cig_0756": {
    "name": "Pitkin County",
    "region": "Colorado",
-   "documents": 2
+   "documents": 195
   },
   "cilco": {
    "name": "Lafayette",
@@ -435,22 +435,22 @@
   "claytnc": {
    "name": "claytnc",
    "region": "",
-   "documents": 31
+   "documents": 195
   },
   "cleveoh": {
    "name": "Cleveland",
    "region": "Ohio",
-   "documents": 45
+   "documents": 62
   },
   "clvisca": {
    "name": "Clovis",
    "region": "California",
-   "documents": 27
+   "documents": 201
   },
   "clvmn": {
    "name": "clvmn",
    "region": "",
-   "documents": 79
+   "documents": 236
   },
   "clvrdca": {
    "name": "Cloverdale",
@@ -460,7 +460,7 @@
   "clyvtx": {
    "name": "clyvtx",
    "region": "",
-   "documents": 1
+   "documents": 199
   },
   "cmmn": {
    "name": "Minneapolis",
@@ -500,7 +500,7 @@
   "coatxv": {
    "name": "coatxv",
    "region": "",
-   "documents": 2
+   "documents": 408
   },
   "coaugga": {
    "name": "Augusta",
@@ -535,7 +535,7 @@
   "cobma": {
    "name": "Boston",
    "region": "Massachusetts",
-   "documents": 488
+   "documents": 512
   },
   "cobmev": {
    "name": "Belfast",
@@ -610,7 +610,7 @@
   "cocnh": {
    "name": "Concord",
    "region": "New Hampshire",
-   "documents": 169
+   "documents": 175
   },
   "cocoh": {
    "name": "Columbus",
@@ -740,7 +740,7 @@
   "cofyar": {
    "name": "Fayetteville",
    "region": "Arkansas",
-   "documents": 9
+   "documents": 168
   },
   "cogal": {
    "name": "cogal",
@@ -825,7 +825,7 @@
   "coknh": {
    "name": "coknh",
    "region": "",
-   "documents": 1
+   "documents": 88
   },
   "colanmi": {
    "name": "Lansing",
@@ -845,7 +845,7 @@
   "colco": {
    "name": "colco",
    "region": "",
-   "documents": 21
+   "documents": 72
   },
   "coleefl": {
    "name": "coleefl",
@@ -970,7 +970,7 @@
   "copco": {
    "name": "Pueblo",
    "region": "Colorado",
-   "documents": 23
+   "documents": 193
   },
   "copipfl": {
    "name": "Pinellas Park",
@@ -1040,7 +1040,7 @@
   "corvav": {
    "name": "corvav",
    "region": "",
-   "documents": 20
+   "documents": 131
   },
   "corvmi": {
    "name": "Riverview",
@@ -1050,7 +1050,7 @@
   "corwmn": {
    "name": "Red Wing",
    "region": "Minnesota",
-   "documents": 341
+   "documents": 774
   },
   "cosame": {
    "name": "cosame",
@@ -1140,7 +1140,7 @@
   "cottfl": {
    "name": "Temple Terrace",
    "region": "Florida",
-   "documents": 42
+   "documents": 109
   },
   "cotwa": {
    "name": "Tacoma",
@@ -1375,12 +1375,12 @@
   "dtv79ct": {
    "name": "Darien",
    "region": "Connecticut",
-   "documents": 11
+   "documents": 206
   },
   "dubloh": {
    "name": "Dublin",
    "region": "Ohio",
-   "documents": 9
+   "documents": 18
   },
   "ebctvwv": {
    "name": "ebctvwv",
@@ -1390,7 +1390,7 @@
   "ecgfl": {
    "name": "ecgfl",
    "region": "",
-   "documents": 19
+   "documents": 252
   },
   "ectvks": {
    "name": "Eagle Media",
@@ -1405,7 +1405,7 @@
   "edinachannel": {
    "name": "Edina",
    "region": "Minnesota",
-   "documents": 4
+   "documents": 136
   },
   "eliznj": {
    "name": "Elizabeth",
@@ -1440,7 +1440,7 @@
   "etvct": {
    "name": "Enfield",
    "region": "Connecticut",
-   "documents": 28
+   "documents": 301
   },
   "factvmi": {
    "name": "factvmi",
@@ -1470,12 +1470,12 @@
   "flwrmntx": {
    "name": "flwrmntx",
    "region": "",
-   "documents": 3
+   "documents": 125
   },
   "fmtvmn": {
    "name": "Fridley",
    "region": "Minnesota",
-   "documents": 224
+   "documents": 387
   },
   "fpdkcil": {
    "name": "fpdkcil",
@@ -1595,7 +1595,7 @@
   "hcgga": {
    "name": "hcgga",
    "region": "",
-   "documents": 28
+   "documents": 132
   },
   "hctmt": {
    "name": "hctmt",
@@ -1625,7 +1625,7 @@
   "hoboknj": {
    "name": "Hoboken",
    "region": "New Jersey",
-   "documents": 8
+   "documents": 10
   },
   "holmma": {
    "name": "holmma",
@@ -1705,7 +1705,7 @@
   "kerrtx": {
    "name": "kerrtx",
    "region": "",
-   "documents": 293
+   "documents": 325
   },
   "kfontvca": {
    "name": "Fontana, CA (KFON)",
@@ -1755,7 +1755,7 @@
   "lavne": {
    "name": "La Vista",
    "region": "Nebraska",
-   "documents": 17
+   "documents": 94
   },
   "lctvma": {
    "name": "Lynn",
@@ -1800,7 +1800,7 @@
   "lkfrstca": {
    "name": "lkfrstca",
    "region": "",
-   "documents": 8
+   "documents": 23
   },
   "lmmtwppa": {
    "name": "lmmtwppa",
@@ -1870,7 +1870,7 @@
   "maril": {
    "name": "maril",
    "region": "",
-   "documents": 20
+   "documents": 23
   },
   "mbcut": {
    "name": "mbcut",
@@ -1920,7 +1920,7 @@
   "mctvmi": {
    "name": "mctvmi",
    "region": "",
-   "documents": 12
+   "documents": 56
   },
   "menifca": {
    "name": "menifca",
@@ -1950,7 +1950,7 @@
   "milpitca": {
    "name": "milpitca",
    "region": "",
-   "documents": 10
+   "documents": 105
   },
   "miotmi": {
    "name": "miotmi",
@@ -1995,7 +1995,7 @@
   "mvtvwa": {
    "name": "mvtvwa",
    "region": "",
-   "documents": 2
+   "documents": 120
   },
   "natchila": {
    "name": "Natchitoches",
@@ -2010,7 +2010,7 @@
   "nccde": {
    "name": "nccde",
    "region": "",
-   "documents": 8
+   "documents": 115
   },
   "nctvct": {
    "name": "New Canaan",
@@ -2060,7 +2060,7 @@
   "ocogav": {
    "name": "ocogav",
    "region": "",
-   "documents": 18
+   "documents": 57
   },
   "ocouks": {
    "name": "Osage County",
@@ -2070,7 +2070,7 @@
   "okcok": {
    "name": "okcok",
    "region": "",
-   "documents": 2
+   "documents": 59
   },
   "okcouok": {
    "name": "okcouok",
@@ -2120,7 +2120,7 @@
   "portvlca": {
    "name": "portvlca",
    "region": "",
-   "documents": 15
+   "documents": 133
   },
   "qactvmd": {
    "name": "Queen Anne's County",
@@ -2130,12 +2130,12 @@
   "raymmo": {
    "name": "Raymore",
    "region": "Missouri",
-   "documents": 122
+   "documents": 222
   },
   "raytmo": {
    "name": "Raytown",
    "region": "Missouri",
-   "documents": 95
+   "documents": 203
   },
   "rbtvfl": {
    "name": "Riviera Beach",
@@ -2180,7 +2180,7 @@
   "rvrbnkca": {
    "name": "rvrbnkca",
    "region": "",
-   "documents": 18
+   "documents": 97
   },
   "sacoca": {
    "name": "Sacramento County",
@@ -2300,12 +2300,12 @@
   "stjomo": {
    "name": "St. Joseph",
    "region": "Missouri",
-   "documents": 110
+   "documents": 269
   },
   "stltv": {
    "name": "St. Louis",
    "region": "Missouri",
-   "documents": 118
+   "documents": 303
   },
   "stogawy": {
    "name": "Saratoga",
@@ -2335,12 +2335,12 @@
   "thrnco": {
    "name": "Thornton",
    "region": "Colorado",
-   "documents": 25
+   "documents": 38
   },
   "tndcco": {
    "name": "Douglas County, CO (The Network)",
    "region": "Colorado",
-   "documents": 66
+   "documents": 89
   },
   "toaksca": {
    "name": "Thousand Oaks",
@@ -2420,12 +2420,12 @@
   "tochct": {
    "name": "tochct",
    "region": "",
-   "documents": 76
+   "documents": 131
   },
   "tochnc": {
    "name": "Chapel Hill",
    "region": "North Carolina",
-   "documents": 155
+   "documents": 162
   },
   "tocnc": {
    "name": "Cary",
@@ -2475,7 +2475,7 @@
   "toftn": {
    "name": "toftn",
    "region": "",
-   "documents": 39
+   "documents": 143
   },
   "tognc": {
    "name": "tognc",
@@ -2840,7 +2840,7 @@
   "vvilleca": {
    "name": "vvilleca",
    "region": "",
-   "documents": 20
+   "documents": 53
   },
   "washmo": {
    "name": "Washington",
@@ -2982,6 +2982,8 @@
   "documents-015.json",
   "documents-016.json",
   "documents-017.json",
-  "documents-018.json"
+  "documents-018.json",
+  "documents-019.json",
+  "documents-020.json"
  ]
 }
