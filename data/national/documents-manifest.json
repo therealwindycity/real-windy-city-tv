@@ -1,5 +1,5 @@
 {
- "documents": 74883,
+ "documents": 75661,
  "citiesWithDocuments": 495,
  "registryCities": 591,
  "dateRange": {
@@ -75,7 +75,7 @@
   "avdaz": {
    "name": "Avondale",
    "region": "Arizona",
-   "documents": 124
+   "documents": 238
   },
   "avtvca": {
    "name": "Apple Valley",
@@ -310,7 +310,7 @@
   "cg_0852": {
    "name": "Marin County",
    "region": "California",
-   "documents": 13
+   "documents": 15
   },
   "cg_0862": {
    "name": "cg_0862",
@@ -650,7 +650,7 @@
   "codfl": {
    "name": "Destin",
    "region": "Florida",
-   "documents": 59
+   "documents": 256
   },
   "codhmi": {
    "name": "Dearborn Heights",
@@ -850,7 +850,7 @@
   "coleefl": {
    "name": "coleefl",
    "region": "",
-   "documents": 96
+   "documents": 209
   },
   "collco": {
    "name": "collco",
@@ -875,7 +875,7 @@
   "colvnv": {
    "name": "Las Vegas",
    "region": "Nevada",
-   "documents": 358
+   "documents": 395
   },
   "comaca": {
    "name": "comaca",
@@ -2020,7 +2020,7 @@
   "ngtvma": {
    "name": "Nantucket",
    "region": "Massachusetts",
-   "documents": 267
+   "documents": 415
   },
   "nhctvnc": {
    "name": "nhctvnc",
@@ -2790,7 +2790,7 @@
   "ugwckcks": {
    "name": "Kansas City / Wyandotte County",
    "region": "Kansas",
-   "documents": 47
+   "documents": 214
   },
   "uticany": {
    "name": "Utica",
