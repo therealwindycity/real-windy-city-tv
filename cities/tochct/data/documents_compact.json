@@ -1,5 +1,851 @@
 [
  {
+  "id": 1,
+  "role": "agenda",
+  "title": "tochct Inland Wetlands and Watercourses Commission agenda — December 28, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5722,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "9d08a7dc346696310ca4d7829b5ce565002b8d0b",
+  "sha256": "8351d92356c5b7d152ee8da1bcfb84581e434b0dd349844d6887c40219bcf4c9",
+  "meetingSlug": "2026-12-28-inland-wetlands-and-watercourses-commission",
+  "date": "2026-12-28",
+  "season": 2026,
+  "bodyName": "Inland Wetlands and Watercourses Commission",
+  "episodeTitle": "Inland Wetlands and Watercourses Commission Meeting — December 28, 2026"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "tochct Planning and Zoning Commission agenda — December 28, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5715,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "8f83d789aa5d31fdf401592d3d5773972f8e1369",
+  "sha256": "510f547d2b7176eb92287068ac41c3aa1c0a0b21ecd4abbc7bf93b5f99ed5ab1",
+  "meetingSlug": "2026-12-28-planning-and-zoning-commission",
+  "date": "2026-12-28",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 28, 2026"
+ },
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "tochct Library Advisory Board agenda — December 21, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5703,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "1e0371b7a3b3dd4f6e1fcdcc81f410c4782bdd88",
+  "sha256": "86d27ab1cc53396c0866973c532e0f49654f084beb413c357b29f0ed556e8862",
+  "meetingSlug": "2026-12-21-library-advisory-board",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Library Advisory Board",
+  "episodeTitle": "Library Advisory Board Meeting — December 21, 2026"
+ },
+ {
+  "id": 4,
+  "role": "agenda",
+  "title": "tochct Library Advisory Board agenda — December 21, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5704,plainText=false)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "3ff576ae785d4d81f5ea52ccdec66a6fa93bfd16",
+  "sha256": "200a505761345f29179746c0ccb6679155459166a8ea711294c44e0ca4d7cff1",
+  "meetingSlug": "2026-12-21-library-advisory-board",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Library Advisory Board",
+  "episodeTitle": "Library Advisory Board Meeting — December 21, 2026"
+ },
+ {
+  "id": 5,
+  "role": "attachment",
+  "title": "tochct Library Advisory Board attachment — December 21, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2305)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "19f08adcac97035c06174e2f8f577a04b107c472",
+  "sha256": "7d667fb69bf49db566a81c43cc152acfdbf60f0e7f2e842fea01cb969c1a9570",
+  "meetingSlug": "2026-12-21-library-advisory-board",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Library Advisory Board",
+  "episodeTitle": "Library Advisory Board Meeting — December 21, 2026",
+  "itemNo": "2026-2268"
+ },
+ {
+  "id": 6,
+  "role": "attachment",
+  "title": "tochct Library Advisory Board attachment — December 21, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2306)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "9ba5cb93927aa5e48777fdd998bead1d27778aba",
+  "sha256": "f4f87f77e791303f9b4d09510c5f66d325cbc76ac0747dfb25a20faef3ef99dc",
+  "meetingSlug": "2026-12-21-library-advisory-board",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Library Advisory Board",
+  "episodeTitle": "Library Advisory Board Meeting — December 21, 2026",
+  "itemNo": "2026-2269"
+ },
+ {
+  "id": 7,
+  "role": "agenda",
+  "title": "tochct Next Generation School Building Committee agenda — December 17, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5700,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "1c16260773131301f103876e044bf012eb54675b",
+  "sha256": "decfd87e1fb86c70ad7a95cd0695209635a1965272268192103f5e9f037ea83d",
+  "meetingSlug": "2026-12-17-next-generation-school-building-committee",
+  "date": "2026-12-17",
+  "season": 2026,
+  "bodyName": "Next Generation School Building Committee",
+  "episodeTitle": "Next Generation School Building Committee Meeting — December 17, 2026"
+ },
+ {
+  "id": 8,
+  "role": "agenda",
+  "title": "tochct Water Pollution Control Authority agenda — December 17, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5695,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "b75104481bcc103825519bcd68e553734206339f",
+  "sha256": "4613f29b3658d3cd456aa34b9dccf2e54f132246073e584aa6cb64724d60c5a1",
+  "meetingSlug": "2026-12-17-water-pollution-control-authority",
+  "date": "2026-12-17",
+  "season": 2026,
+  "bodyName": "Water Pollution Control Authority",
+  "episodeTitle": "Water Pollution Control Authority Meeting — December 17, 2026"
+ },
+ {
+  "id": 9,
+  "role": "agenda",
+  "title": "tochct Public Building Commission agenda — December 16, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5694,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "4537b4a7053a009deeb92cce4c05046c9ce8b5ef",
+  "sha256": "c16089f82ea75a0d663fbe78deb44d40dc63a9a304821e704d5872efc1e5c85a",
+  "meetingSlug": "2026-12-16-public-building-commission",
+  "date": "2026-12-16",
+  "season": 2026,
+  "bodyName": "Public Building Commission",
+  "episodeTitle": "Public Building Commission Meeting — December 16, 2026"
+ },
+ {
+  "id": 10,
+  "role": "agenda",
+  "title": "tochct Economic Development Commission agenda — December 15, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5686,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "6a039551e95ecc9fef35e4adfefd96282570bf68",
+  "sha256": "60f046cdf1d7d86039b0e936818eb3ead8dc8416b829e2be07284007564117dd",
+  "meetingSlug": "2026-12-15-economic-development-commission",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Economic Development Commission",
+  "episodeTitle": "Economic Development Commission Meeting — December 15, 2026"
+ },
+ {
+  "id": 11,
+  "role": "agenda",
+  "title": "tochct Economic Development Commission agenda — December 15, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5688,plainText=false)",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "880a4fbef898ba52e7a8ac6f0282f5cbd432f2e5",
+  "sha256": "7dadbf6f071f18281f367e179fb92d9d576a168d1d8713e491cf068d26789626",
+  "meetingSlug": "2026-12-15-economic-development-commission",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Economic Development Commission",
+  "episodeTitle": "Economic Development Commission Meeting — December 15, 2026"
+ },
+ {
+  "id": 12,
+  "role": "minutes",
+  "title": "tochct Economic Development Commission minutes — December 15, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5721,plainText=false)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "a3174c5b47ed4aac835e1bfb19f9ba48f29c8c44",
+  "sha256": "13ab191e08ff2deceea79e687693814a2303cafca8e1745f66b68ca06f31b7b9",
+  "meetingSlug": "2026-12-15-economic-development-commission",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Economic Development Commission",
+  "episodeTitle": "Economic Development Commission Meeting — December 15, 2026"
+ },
+ {
+  "id": 13,
+  "role": "attachment",
+  "title": "tochct Economic Development Commission attachment — December 15, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2298)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "625b390eaae93a9c267f95959fc37e365eb60afd",
+  "sha256": "a5334e9635d34e262b0cf4e15737f7cb7a2909cc3d4e43f817674f1c7de10934",
+  "meetingSlug": "2026-12-15-economic-development-commission",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Economic Development Commission",
+  "episodeTitle": "Economic Development Commission Meeting — December 15, 2026",
+  "itemNo": "2026-2254"
+ },
+ {
+  "id": 14,
+  "role": "attachment",
+  "title": "tochct Economic Development Commission attachment — December 15, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2299)",
+  "pages": 4,
+  "ocr": false,
+  "sha1": "45b4b4df98ef77fe92256e49b0c9e5d64150b0af",
+  "sha256": "1d37e35c3aba6cb318e6ce3b95a68108d2a1b130a4e28288bc3bd0c118ccda6b",
+  "meetingSlug": "2026-12-15-economic-development-commission",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Economic Development Commission",
+  "episodeTitle": "Economic Development Commission Meeting — December 15, 2026",
+  "itemNo": "2026-2254"
+ },
+ {
+  "id": 15,
+  "role": "attachment",
+  "title": "tochct Economic Development Commission attachment — December 15, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2301)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "7ab05c681969fbed76d4d4824b5a57d528e8f8b0",
+  "sha256": "aec7004b7681f9898b7555e3d705eb8b9bd3e2d3873ef2542e955642a02a3894",
+  "meetingSlug": "2026-12-15-economic-development-commission",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Economic Development Commission",
+  "episodeTitle": "Economic Development Commission Meeting — December 15, 2026",
+  "itemNo": "2026-2258"
+ },
+ {
+  "id": 16,
+  "role": "agenda",
+  "title": "tochct Planning and Zoning Commission agenda — December 14, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5698,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "1eafbf04f4d1c0921b0cee6a318b8254a69b5b44",
+  "sha256": "86032e6ffdec9df7f484d2990dd355f0b8ec7625a6707c0f714fa659ee289bc6",
+  "meetingSlug": "2026-12-14-planning-and-zoning-commission",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 14, 2026"
+ },
+ {
+  "id": 17,
+  "role": "minutes",
+  "title": "tochct Planning and Zoning Commission minutes — December 14, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5714,plainText=false)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "f598525c7a265624754bf1a3104024b5408f4957",
+  "sha256": "399981b5cf521e14d8a1c2edd040385dd5c6df7d78c35c2cc460eb9887cabf3c",
+  "meetingSlug": "2026-12-14-planning-and-zoning-commission",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 14, 2026"
+ },
+ {
+  "id": 18,
+  "role": "attachment",
+  "title": "tochct Planning and Zoning Commission attachment — December 14, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2248)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "9e787eab38578a8eee5aa7230cc675add659d696",
+  "sha256": "23f05aa1080ec693f6586cc6225ba2720bb246f85909efed2543ce1eaca225d0",
+  "meetingSlug": "2026-12-14-planning-and-zoning-commission",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 14, 2026",
+  "itemNo": "2026-2187"
+ },
+ {
+  "id": 19,
+  "role": "attachment",
+  "title": "tochct Planning and Zoning Commission attachment — December 14, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2302)",
+  "pages": 239,
+  "ocr": true,
+  "sha1": "42d298d219ea28315db4966e5fc8b702aeb4b5b5",
+  "sha256": "fde3a72cc17f5df43e878825153b48e5f0b21d97642edfc6e5d7f1fb1b0baf5b",
+  "meetingSlug": "2026-12-14-planning-and-zoning-commission",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 14, 2026",
+  "itemNo": "2026-2189"
+ },
+ {
+  "id": 20,
+  "role": "attachment",
+  "title": "tochct Planning and Zoning Commission attachment — December 14, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2295)",
+  "pages": 13,
+  "ocr": false,
+  "sha1": "e6e294785ec447360f962d81104e82e4d53d8f27",
+  "sha256": "6a9cfc8e3f7a777c44b914be8dc0a67b0451802624c7bd545e7eda58fe5e01cb",
+  "meetingSlug": "2026-12-14-planning-and-zoning-commission",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 14, 2026",
+  "itemNo": "2026-2192"
+ },
+ {
+  "id": 21,
+  "role": "attachment",
+  "title": "tochct Planning and Zoning Commission attachment — December 14, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2258)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "5e8d447c4dab3f06c80eaef7f6b85b0fcd00bd3c",
+  "sha256": "97fd17e463f758ea35cd981e7943e721749982052c5fb1effae607f0d3d471c6",
+  "meetingSlug": "2026-12-14-planning-and-zoning-commission",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 14, 2026",
+  "itemNo": "2026-2196"
+ },
+ {
+  "id": 22,
+  "role": "agenda",
+  "title": "tochct Planning and Zoning Commission agenda — December 14, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5696,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "8b452fec42e02ba8d112468c4ddac8dd4d80c834",
+  "sha256": "e2f2d37e4dad9029494f31e425ef2d280ff3cba999cba3e556afa2787fb5493a",
+  "meetingSlug": "2026-12-14-planning-and-zoning-commission",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 14, 2026"
+ },
+ {
+  "id": 23,
+  "role": "minutes",
+  "title": "tochct Planning and Zoning Commission minutes — December 14, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5713,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "cdea700245baae3e91d0c33623158ad9f36a870a",
+  "sha256": "eb1503324f7b2216df80c623086629309fe3bc38574810afb41c9935c6fc2ff8",
+  "meetingSlug": "2026-12-14-planning-and-zoning-commission",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 14, 2026"
+ },
+ {
+  "id": 24,
+  "role": "agenda",
+  "title": "tochct Planning and Zoning Commission agenda — December 14, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5669,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "d4e58ce50d1115035d250d114f8b6d1c8a77e57e",
+  "sha256": "b9985d1d1e8faad6717ff3e39062a6b26242c209a8f16508ff8a85cb9a140405",
+  "meetingSlug": "2026-12-14-planning-and-zoning-commission",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 14, 2026"
+ },
+ {
+  "id": 25,
+  "role": "minutes",
+  "title": "tochct Planning and Zoning Commission minutes — December 14, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5711,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "ec18bb6d29c0ac54d36daf9c62438462d25e0a25",
+  "sha256": "2d3f514eecd67e34b38d06c6519dda964974564d4e5e9987b6bbf3ae94145eca",
+  "meetingSlug": "2026-12-14-planning-and-zoning-commission",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 14, 2026"
+ },
+ {
+  "id": 26,
+  "role": "agenda",
+  "title": "tochct Public Safety Commission agenda — December 10, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5689,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "2dacaf988057e2dba1dc0b25c778a1d9a83ea4cf",
+  "sha256": "854f6b806831971d7fd6342b3d38a3fe113e7a02c2f8ad5c8a0d71ef504c10e4",
+  "meetingSlug": "2026-12-10-public-safety-commission",
+  "date": "2026-12-10",
+  "season": 2026,
+  "bodyName": "Public Safety Commission",
+  "episodeTitle": "Public Safety Commission Meeting — December 10, 2026"
+ },
+ {
+  "id": 27,
+  "role": "agenda",
+  "title": "tochct Public Safety Commission agenda — December 10, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5684,plainText=false)",
+  "pages": 29,
+  "ocr": true,
+  "sha1": "e61c741e85ea410f7794ddb2e7452ada88a4e5f8",
+  "sha256": "bfdfc0b0daf2f4f4f6b54dfce7f6efaf3783f2f9e3597e50cb6495d639ea21f8",
+  "meetingSlug": "2026-12-10-public-safety-commission",
+  "date": "2026-12-10",
+  "season": 2026,
+  "bodyName": "Public Safety Commission",
+  "episodeTitle": "Public Safety Commission Meeting — December 10, 2026"
+ },
+ {
+  "id": 28,
+  "role": "minutes",
+  "title": "tochct Public Safety Commission minutes — December 10, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5719,plainText=false)",
+  "pages": 13,
+  "ocr": false,
+  "sha1": "df4f73bdfff4885bb9045c2573f65f25f32ac98a",
+  "sha256": "3c79b6e037cd5aeef84105786ce3111b7847b9c69926afb2dbc6756ad0a54a2d",
+  "meetingSlug": "2026-12-10-public-safety-commission",
+  "date": "2026-12-10",
+  "season": 2026,
+  "bodyName": "Public Safety Commission",
+  "episodeTitle": "Public Safety Commission Meeting — December 10, 2026"
+ },
+ {
+  "id": 29,
+  "role": "attachment",
+  "title": "tochct Public Safety Commission attachment — December 10, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2296)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "cebf410b243c37e5e13f54e842551cfa570a9581",
+  "sha256": "1e8ba7bad32c93e45114715353ecdea27df29e99521ca722c2e8ccbb6c7e4c57",
+  "meetingSlug": "2026-12-10-public-safety-commission",
+  "date": "2026-12-10",
+  "season": 2026,
+  "bodyName": "Public Safety Commission",
+  "episodeTitle": "Public Safety Commission Meeting — December 10, 2026",
+  "itemNo": "2026-2253"
+ },
+ {
+  "id": 30,
+  "role": "attachment",
+  "title": "tochct Public Safety Commission attachment — December 10, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2297)",
+  "pages": 5,
+  "ocr": false,
+  "sha1": "0fda8dc6c0f7dc0c7861528fcfdcc54e6d62a1d3",
+  "sha256": "71f1a7dbd2895426c185c2a0abcf75ab9875d6059d8dd96574a700d1dac65ce2",
+  "meetingSlug": "2026-12-10-public-safety-commission",
+  "date": "2026-12-10",
+  "season": 2026,
+  "bodyName": "Public Safety Commission",
+  "episodeTitle": "Public Safety Commission Meeting — December 10, 2026",
+  "itemNo": "2026-2253"
+ },
+ {
+  "id": 31,
+  "role": "attachment",
+  "title": "tochct Public Safety Commission attachment — December 10, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2293)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "fdf8a6d223fe88570b194f99f9818f1a39a44c50",
+  "sha256": "a029bdce7de975bffd095523ea1db0c9773847c0f3ff5fb79f1ade57da2721a6",
+  "meetingSlug": "2026-12-10-public-safety-commission",
+  "date": "2026-12-10",
+  "season": 2026,
+  "bodyName": "Public Safety Commission",
+  "episodeTitle": "Public Safety Commission Meeting — December 10, 2026",
+  "itemNo": "2026-2245"
+ },
+ {
+  "id": 32,
+  "role": "agenda",
+  "title": "tochct Environment Commission agenda — December 9, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5670,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "9a53a3fe1f90db3a38e5ecbc29741c6c29cf2b1c",
+  "sha256": "96b4429916e3f1f5680c1c19d0527fea7fd03547d979728faeea6c796f806231",
+  "meetingSlug": "2026-12-09-environment-commission",
+  "date": "2026-12-09",
+  "season": 2026,
+  "bodyName": "Environment Commission",
+  "episodeTitle": "Environment Commission Meeting — December 9, 2026"
+ },
+ {
+  "id": 33,
+  "role": "agenda",
+  "title": "tochct Environment Commission agenda — December 9, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5672,plainText=false)",
+  "pages": 12,
+  "ocr": true,
+  "sha1": "de8b431afb6094d5b7c972311d5a461adae939c6",
+  "sha256": "e7019152579d6a6b4f2aabcb58b43c54df170cfdd8536a0f8b121c3fd4bd5a9d",
+  "meetingSlug": "2026-12-09-environment-commission",
+  "date": "2026-12-09",
+  "season": 2026,
+  "bodyName": "Environment Commission",
+  "episodeTitle": "Environment Commission Meeting — December 9, 2026"
+ },
+ {
+  "id": 34,
+  "role": "minutes",
+  "title": "tochct Environment Commission minutes — December 9, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5712,plainText=false)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "ca59dba039a064498cd8dd89ae582932df0623d2",
+  "sha256": "565518af2e5ce09c89012ef5395d278446e626b1b6ef0d8845b4a418ae004766",
+  "meetingSlug": "2026-12-09-environment-commission",
+  "date": "2026-12-09",
+  "season": 2026,
+  "bodyName": "Environment Commission",
+  "episodeTitle": "Environment Commission Meeting — December 9, 2026"
+ },
+ {
+  "id": 35,
+  "role": "attachment",
+  "title": "tochct Environment Commission attachment — December 9, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2260)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "93a5b7881d0bc24142bf42e811122659df731aee",
+  "sha256": "1025e17eaee360e0488222519e2aa3a4c293d6cb235c7b9b545fc3d14b497130",
+  "meetingSlug": "2026-12-09-environment-commission",
+  "date": "2026-12-09",
+  "season": 2026,
+  "bodyName": "Environment Commission",
+  "episodeTitle": "Environment Commission Meeting — December 9, 2026",
+  "itemNo": "2026-2223"
+ },
+ {
+  "id": 36,
+  "role": "attachment",
+  "title": "tochct Environment Commission attachment — December 9, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2261)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "e08ddb0c730b76aad904fbd98d68c6b0024e26f8",
+  "sha256": "a4ba13539786f4515c227d75b7e0117d3af2568ff2396890b53194f5ee901bd5",
+  "meetingSlug": "2026-12-09-environment-commission",
+  "date": "2026-12-09",
+  "season": 2026,
+  "bodyName": "Environment Commission",
+  "episodeTitle": "Environment Commission Meeting — December 9, 2026",
+  "itemNo": "2026-2224"
+ },
+ {
+  "id": 37,
+  "role": "agenda",
+  "title": "tochct Inland Wetlands and Watercourses Commission agenda — December 9, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5692,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "0191a6b4ad822e87eeb7c2644af7d2a9b87b6d5b",
+  "sha256": "2f440611b2678944cb0cc2658f4021d746247506de9defc2f48ab52d9835dcfc",
+  "meetingSlug": "2026-12-09-inland-wetlands-and-watercourses-commission",
+  "date": "2026-12-09",
+  "season": 2026,
+  "bodyName": "Inland Wetlands and Watercourses Commission",
+  "episodeTitle": "Inland Wetlands and Watercourses Commission Meeting — December 9, 2026"
+ },
+ {
+  "id": 38,
+  "role": "agenda",
+  "title": "tochct Town Council agenda — December 8, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5675,plainText=false)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "c9cf2282ed01236f2bcf46ad4c78cde96b6aaf24",
+  "sha256": "45d9bcb6902b23e24efa442c315705029237a2be34289b90f0619102d7d925e7",
+  "meetingSlug": "2026-12-08-town-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Town Council",
+  "episodeTitle": "Town Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 39,
+  "role": "minutes",
+  "title": "tochct Town Council minutes — December 8, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5705,plainText=false)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "1d4bd35e6b8c39c40220beb8094c6c399127227c",
+  "sha256": "a9846a18611bff14bc1a61c73ac29d00a789626bd347c0de9bae3f0062de1a60",
+  "meetingSlug": "2026-12-08-town-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Town Council",
+  "episodeTitle": "Town Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 40,
+  "role": "agenda",
+  "title": "tochct Town Council Budget Committee agenda — December 8, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5678,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "97c6ba4d636922d4ae346bf7481674856c3e96e5",
+  "sha256": "f7e98e66ff30a44b9d0b27c71cb8e531f2c01299c2e6fe5a07af90319142ad25",
+  "meetingSlug": "2026-12-08-town-council-budget-committee",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Town Council Budget Committee",
+  "episodeTitle": "Town Council Budget Committee Meeting — December 8, 2026"
+ },
+ {
+  "id": 41,
+  "role": "agenda",
+  "title": "tochct Performing and Fine Arts Committee agenda — December 8, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5657,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "29f47f9673c924f30d8a334faeef0f33ce37fb05",
+  "sha256": "fc02d1eaeeb07a00bc6ea62fab5ea62ef4be65b1380c7b69749af398461a0de6",
+  "meetingSlug": "2026-12-08-performing-and-fine-arts-committee",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Performing and Fine Arts Committee",
+  "episodeTitle": "Performing and Fine Arts Committee Meeting — December 8, 2026"
+ },
+ {
+  "id": 42,
+  "role": "agenda",
+  "title": "tochct Performing and Fine Arts Committee agenda — December 8, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5668,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "8eab2f0d100cd5edf30805fbb95e9601dad6378d",
+  "sha256": "bac767c6bd90b9a41401fc1d6d5a94f50fb0bb4b3d10119b3336d461678ec3d8",
+  "meetingSlug": "2026-12-08-performing-and-fine-arts-committee",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Performing and Fine Arts Committee",
+  "episodeTitle": "Performing and Fine Arts Committee Meeting — December 8, 2026"
+ },
+ {
+  "id": 43,
+  "role": "minutes",
+  "title": "tochct Performing and Fine Arts Committee minutes — December 8, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5706,plainText=false)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "4c7d3c7b51d57d780fe4fcca266eebccf3b52932",
+  "sha256": "534aead5f2809b5f4a0abf326ad2630124cc462546bfb0fcca0498a1f8d1576d",
+  "meetingSlug": "2026-12-08-performing-and-fine-arts-committee",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Performing and Fine Arts Committee",
+  "episodeTitle": "Performing and Fine Arts Committee Meeting — December 8, 2026"
+ },
+ {
+  "id": 44,
+  "role": "agenda",
+  "title": "tochct Historic District Commission agenda — December 7, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5665,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "1f2a91449d151388be877da6655dc09191dc757f",
+  "sha256": "cf5def525afd701cbac5a980d350b8b73e68ac61fe368af25c5224f1d7bbaaff",
+  "meetingSlug": "2026-12-07-historic-district-commission",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "Historic District Commission",
+  "episodeTitle": "Historic District Commission Meeting — December 7, 2026"
+ },
+ {
+  "id": 45,
+  "role": "agenda",
+  "title": "tochct Historic District Commission agenda — December 7, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5666,plainText=false)",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "818e11404b6be511a0e3396621a165847b723bad",
+  "sha256": "beb4cd20056c28f9e37431489287aa73490a4027e37e34cfafd9256b71801f13",
+  "meetingSlug": "2026-12-07-historic-district-commission",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "Historic District Commission",
+  "episodeTitle": "Historic District Commission Meeting — December 7, 2026"
+ },
+ {
+  "id": 46,
+  "role": "minutes",
+  "title": "tochct Historic District Commission minutes — December 7, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5701,plainText=false)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "e13ad430dbae7e7bff9a5b3b64b4a418afb43fab",
+  "sha256": "f542035d4c01db09103590bbab6d582ed55b40ee0a00dc0a03709ea3d8663e6e",
+  "meetingSlug": "2026-12-07-historic-district-commission",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "Historic District Commission",
+  "episodeTitle": "Historic District Commission Meeting — December 7, 2026"
+ },
+ {
+  "id": 47,
+  "role": "attachment",
+  "title": "tochct Historic District Commission attachment — December 7, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2257)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "0d4562b023c99c2925cdcee8dbe06c760372d5b7",
+  "sha256": "9846b4689db57829a3a3ccc9e5786260088103202ea1d595ff0aeeb8dd1f6bd1",
+  "meetingSlug": "2026-12-07-historic-district-commission",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "Historic District Commission",
+  "episodeTitle": "Historic District Commission Meeting — December 7, 2026",
+  "itemNo": "2026-2115"
+ },
+ {
+  "id": 48,
+  "role": "attachment",
+  "title": "tochct Historic District Commission attachment — December 7, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2246)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "f367dfaf6fac9b292000f1fbeb56c3a09b25ccb3",
+  "sha256": "15008976aef6afed9944e9abfcdadf8943cc3153aa90b83e3c69f74ea75ad523",
+  "meetingSlug": "2026-12-07-historic-district-commission",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "Historic District Commission",
+  "episodeTitle": "Historic District Commission Meeting — December 7, 2026",
+  "itemNo": "2026-2116"
+ },
+ {
+  "id": 49,
+  "role": "attachment",
+  "title": "tochct Historic District Commission attachment — December 7, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2243)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "5c3996077c8decd9fcb4b494ce46cfc023837f3d",
+  "sha256": "bc56ac20dd2d47f5d7d696d4950704a96e5e98fce8bf8b49a66271a23ec90a81",
+  "meetingSlug": "2026-12-07-historic-district-commission",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "Historic District Commission",
+  "episodeTitle": "Historic District Commission Meeting — December 7, 2026",
+  "itemNo": "2026-2117"
+ },
+ {
+  "id": 50,
+  "role": "agenda",
+  "title": "tochct Zoning Board of Appeals agenda — December 7, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5667,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "1f2ff9bc402fb00a32b9c27b90edda2ee31f1d58",
+  "sha256": "256b28c14ec990f4da9393940e2475bdfe194288be2c44a87556421dedb53806",
+  "meetingSlug": "2026-12-07-zoning-board-of-appeals",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "Zoning Board of Appeals",
+  "episodeTitle": "Zoning Board of Appeals Meeting — December 7, 2026"
+ },
+ {
+  "id": 51,
+  "role": "minutes",
+  "title": "tochct Town Beautification Committee minutes — December 2, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5693,plainText=false)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "c9c3c2a56270708c554db63187d31fdcae08a2fe",
+  "sha256": "ac0587ad8349437672d4e45c87f7e511cb87cf76ccfd07e5827f45dd7fc9810b",
+  "meetingSlug": "2026-12-02-town-beautification-committee",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "Town Beautification Committee",
+  "episodeTitle": "Town Beautification Committee Meeting — December 2, 2026"
+ },
+ {
+  "id": 52,
+  "role": "attachment",
+  "title": "tochct Town Beautification Committee attachment — December 2, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2229)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "134b82e0b8d97cdfedd9621acec5628f584bce48",
+  "sha256": "f47b4c87e0a9ceefa1afd4c70188e6c7456208b14ec9160764e56638dba99fe0",
+  "meetingSlug": "2026-12-02-town-beautification-committee",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "Town Beautification Committee",
+  "episodeTitle": "Town Beautification Committee Meeting — December 2, 2026",
+  "itemNo": "2026-2105"
+ },
+ {
+  "id": 53,
+  "role": "attachment",
+  "title": "tochct Town Beautification Committee attachment — December 2, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2230)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "1aecbd03aae7163b4f497054d1902eb80a3a4ecf",
+  "sha256": "ddd319ff8def0faf6e12ea8c4f06537a6302864f5e59edb2742f8a7a6c6dfb38",
+  "meetingSlug": "2026-12-02-town-beautification-committee",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "Town Beautification Committee",
+  "episodeTitle": "Town Beautification Committee Meeting — December 2, 2026",
+  "itemNo": "2026-2106"
+ },
+ {
+  "id": 54,
+  "role": "minutes",
+  "title": "tochct Energy Commission minutes — November 30, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5685,plainText=false)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "5f8ed1e7bae7ea28ad4448971e05125eb1959ae7",
+  "sha256": "e59be03d93ab6414915e0fe57b264e9823f972a45d54711c4c6d48e3de131681",
+  "meetingSlug": "2026-11-30-energy-commission",
+  "date": "2026-11-30",
+  "season": 2026,
+  "bodyName": "Energy Commission",
+  "episodeTitle": "Energy Commission Meeting — November 30, 2026"
+ },
+ {
+  "id": 55,
+  "role": "attachment",
+  "title": "tochct Planning and Zoning Commission attachment — November 23, 2026",
+  "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2236)",
+  "pages": 48,
+  "ocr": true,
+  "sha1": "ba90cfe0ca3954e3a71bd617b2c1f569c08a5263",
+  "sha256": "b44c9874e1191621338b6dc20d02000aa001bd9ba8b881e826f6b7027285a0b6",
+  "meetingSlug": "2026-11-23-planning-and-zoning-commission",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — November 23, 2026",
+  "itemNo": "2026-2089"
+ },
+ {
+  "id": 56,
   "role": "agenda",
   "title": "NGSBC Agenda 12-3-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5679,plainText=false)",
@@ -11,10 +857,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Next Generation School Building Committee 12/3/2026",
-  "pages": 1,
-  "id": 1
+  "pages": 1
  },
  {
+  "id": 57,
   "role": "minutes",
   "title": "NGSBC Minutes 12-3-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5680,plainText=false)",
@@ -26,10 +872,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Next Generation School Building Committee 12/3/2026",
-  "pages": 4,
-  "id": 2
+  "pages": 4
  },
  {
+  "id": 58,
   "role": "agenda",
   "title": "Parks & Recreation Commission Agenda 12/2/26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5651,plainText=false)",
@@ -41,10 +887,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Parks & Recreation Commission Agenda 12/2/26",
-  "pages": 2,
-  "id": 3
+  "pages": 2
  },
  {
+  "id": 59,
   "role": "attachment",
   "title": "Parks & Recreation Commission Agenda Packet 12/2/26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5653,plainText=false)",
@@ -56,10 +902,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Parks & Recreation Commission Agenda 12/2/26",
-  "pages": 7,
-  "id": 4
+  "pages": 7
  },
  {
+  "id": 60,
   "role": "agenda",
   "title": "TC Planning Committee Agenda 12-2-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5662,plainText=false)",
@@ -71,10 +917,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Town Council Planning Committee 12/2/2026",
-  "pages": 1,
-  "id": 5
+  "pages": 1
  },
  {
+  "id": 61,
   "role": "minutes",
   "title": "TC Planning Minutes 12-2-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5674,plainText=false)",
@@ -86,10 +932,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Town Council Planning Committee 12/2/2026",
-  "pages": 2,
-  "id": 6
+  "pages": 2
  },
  {
+  "id": 62,
   "role": "agenda",
   "title": "TBC AGENDA 12.02.26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5654,plainText=false)",
@@ -101,10 +947,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "TBC AGENDA 12.02.26",
-  "pages": 1,
-  "id": 7
+  "pages": 1
  },
  {
+  "id": 63,
   "role": "attachment",
   "title": "PACKET TBC 12.02.26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5655,plainText=false)",
@@ -116,10 +962,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "TBC AGENDA 12.02.26",
-  "pages": 20,
-  "id": 8
+  "pages": 20
  },
  {
+  "id": 64,
   "role": "agenda",
   "title": "Cancelled IWWC",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5656,plainText=false)",
@@ -131,10 +977,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "CANCELLED: Inland Wetland and Watercourses Commission",
-  "pages": 1,
-  "id": 9
+  "pages": 1
  },
  {
+  "id": 65,
   "role": "agenda",
   "title": "Veterans Advisory Committee Agenda 12-01-26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5659,plainText=false)",
@@ -146,10 +992,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Veterans' Advisory Committee Agenda 12-01-2026",
-  "pages": 1,
-  "id": 10
+  "pages": 1
  },
  {
+  "id": 66,
   "role": "agenda",
   "title": "Energy Commission Meeting Agenda 11/30/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5648,plainText=false)",
@@ -161,10 +1007,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Energy Commission Meeting 11/30/2026",
-  "pages": 1,
-  "id": 11
+  "pages": 1
  },
  {
+  "id": 67,
   "role": "agenda",
   "title": "Planning and Zoning Commission: Public Hearing",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5629,plainText=false)",
@@ -176,11 +1022,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Planning and Zoning Commission: Public Hearing",
-  "pages": 1,
-  "id": 12
+  "pages": 1
  },
  {
-  "id": 13,
+  "id": 68,
   "role": "attachment",
   "title": "minutes 11.4.2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2244)",
@@ -196,7 +1041,7 @@
   "itemNo": "2026-2118"
  },
  {
-  "id": 14,
+  "id": 69,
   "role": "attachment",
   "title": "2027 meeting dates tentative",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2245)",
@@ -212,6 +1057,7 @@
   "itemNo": "2026-2119"
  },
  {
+  "id": 70,
   "role": "agenda",
   "title": "Planning and Zoning Commission: Regular Meeting",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5637,plainText=false)",
@@ -223,10 +1069,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Planning and Zoning Commission: Regular Meeting",
-  "pages": 1,
-  "id": 15
+  "pages": 1
  },
  {
+  "id": 71,
   "role": "minutes",
   "title": "Planning and Zoning Commission",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5661,plainText=false)",
@@ -238,10 +1084,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Planning and Zoning Commission: Regular Meeting",
-  "pages": 3,
-  "id": 16
+  "pages": 3
  },
  {
+  "id": 72,
   "role": "agenda",
   "title": "NGSBC 11-19-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5618,plainText=false)",
@@ -253,10 +1099,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Next Generation School Building Committee 11/19/2026",
-  "pages": 1,
-  "id": 17
+  "pages": 1
  },
  {
+  "id": 73,
   "role": "agenda",
   "title": "WPCA Agenda 11/19/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5610,plainText=false)",
@@ -268,10 +1114,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "WPCA Meeting 11/19/2026",
-  "pages": 1,
-  "id": 18
+  "pages": 1
  },
  {
+  "id": 74,
   "role": "minutes",
   "title": "WPCA Meeting Minutes 11/19/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5658,plainText=false)",
@@ -283,10 +1129,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "WPCA Meeting 11/19/2026",
-  "pages": 5,
-  "id": 19
+  "pages": 5
  },
  {
+  "id": 75,
   "role": "agenda",
   "title": "Environment Commission Agenda 11/18/26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5611,plainText=false)",
@@ -298,10 +1144,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Environment Commission Agenda 11/18/26",
-  "pages": 2,
-  "id": 20
+  "pages": 2
  },
  {
+  "id": 76,
   "role": "minutes",
   "title": "Environment Commission Meeting Minutes 11/18/26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5647,plainText=false)",
@@ -313,10 +1159,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Environment Commission Agenda 11/18/26",
-  "pages": 3,
-  "id": 21
+  "pages": 3
  },
  {
+  "id": 77,
   "role": "agenda",
   "title": "PBC Meeting Agenda 11/18/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5615,plainText=false)",
@@ -328,10 +1174,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "PBC Meeting 11/18/2026",
-  "pages": 2,
-  "id": 22
+  "pages": 2
  },
  {
+  "id": 78,
   "role": "minutes",
   "title": "PBC Meeting Minutes 11/18/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5646,plainText=false)",
@@ -343,10 +1189,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "PBC Meeting 11/18/2026",
-  "pages": 2,
-  "id": 23
+  "pages": 2
  },
  {
+  "id": 79,
   "role": "agenda",
   "title": "Personnel Committee 11/18/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5631,plainText=false)",
@@ -358,10 +1204,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Town Council Personnel Committee 11/18/2026",
-  "pages": 1,
-  "id": 24
+  "pages": 1
  },
  {
+  "id": 80,
   "role": "minutes",
   "title": "TC Personnel Cmte Minutes 11-18-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5652,plainText=false)",
@@ -373,10 +1219,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Town Council Personnel Committee 11/18/2026",
-  "pages": 2,
-  "id": 25
+  "pages": 2
  },
  {
+  "id": 81,
   "role": "agenda",
   "title": "Cancelled IWWC",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5613,plainText=false)",
@@ -388,10 +1234,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "CANCELLED: IWWC",
-  "pages": 1,
-  "id": 26
+  "pages": 1
  },
  {
+  "id": 82,
   "role": "agenda",
   "title": "Cheshire Performing and Fine Arts Committee Meeting 11/17/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5605,plainText=false)",
@@ -403,10 +1249,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Cheshire Performing and Fine Arts Committee Meeting Agenda 11/17/2026",
-  "pages": 2,
-  "id": 27
+  "pages": 2
  },
  {
+  "id": 83,
   "role": "minutes",
   "title": "TC Minutes 11-17-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5641,plainText=false)",
@@ -418,10 +1264,10 @@
   "season": 2026,
   "bodyName": "City Council (special)",
   "episodeTitle": "Town Council Special Meeting 11/17/2026",
-  "pages": 2,
-  "id": 28
+  "pages": 2
  },
  {
+  "id": 84,
   "role": "attachment",
   "title": "CANCELLED EDC MEETING 11.17.26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5604,plainText=false)",
@@ -433,10 +1279,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "CANCELLED EDC MEETING 11.17.26",
-  "pages": 1,
-  "id": 29
+  "pages": 1
  },
  {
+  "id": 85,
   "role": "agenda",
   "title": "Library Advisory Board Meeting Agenda 11/16/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5606,plainText=false)",
@@ -448,10 +1294,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Library Advisory Board Meeting Agenda",
-  "pages": 1,
-  "id": 30
+  "pages": 1
  },
  {
+  "id": 86,
   "role": "agenda",
   "title": "PSC Nov 12",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5601,plainText=false)",
@@ -463,10 +1309,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Public Safety Commission",
-  "pages": 1,
-  "id": 31
+  "pages": 1
  },
  {
+  "id": 87,
   "role": "attachment",
   "title": "Meeting Cancelled Lack of Quorum",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5616,plainText=false)",
@@ -478,10 +1324,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Public Safety Commission",
-  "pages": 1,
-  "id": 32
+  "pages": 1
  },
  {
+  "id": 88,
   "role": "agenda",
   "title": "TC Agenda 11-10-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5596,plainText=false)",
@@ -493,10 +1339,10 @@
   "season": 2026,
   "bodyName": "City Council",
   "episodeTitle": "Town Council Regular Meeting 11/10/2026",
-  "pages": 3,
-  "id": 33
+  "pages": 3
  },
  {
+  "id": 89,
   "role": "minutes",
   "title": "TC Minutes 11-10-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5633,plainText=false)",
@@ -508,10 +1354,10 @@
   "season": 2026,
   "bodyName": "City Council",
   "episodeTitle": "Town Council Regular Meeting 11/10/2026",
-  "pages": 12,
-  "id": 34
+  "pages": 12
  },
  {
+  "id": 90,
   "role": "agenda",
   "title": "TC Budget Committee Agenda 11-10-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5599,plainText=false)",
@@ -523,10 +1369,10 @@
   "season": 2026,
   "bodyName": "City Council",
   "episodeTitle": "TC Budget Committee Meeting 11/10/2026",
-  "pages": 2,
-  "id": 35
+  "pages": 2
  },
  {
+  "id": 91,
   "role": "agenda",
   "title": "Planning and Zoning Commission: Regular Meeting",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5586,plainText=false)",
@@ -538,10 +1384,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Planning and Zoning Commission Meeting",
-  "pages": 1,
-  "id": 36
+  "pages": 1
  },
  {
+  "id": 92,
   "role": "minutes",
   "title": "Planning and Zoning Commission",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5614,plainText=false)",
@@ -553,10 +1399,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Planning and Zoning Commission Meeting",
-  "pages": 3,
-  "id": 37
+  "pages": 3
  },
  {
+  "id": 93,
   "role": "agenda",
   "title": "Inland Wetlands and Watercourses Commission",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5572,plainText=false)",
@@ -568,10 +1414,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Inland Wetland and Watercourses Commission",
-  "pages": 1,
-  "id": 38
+  "pages": 1
  },
  {
+  "id": 94,
   "role": "minutes",
   "title": "Inland Wetlands and Watercourses Commission",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5600,plainText=false)",
@@ -583,10 +1429,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Inland Wetland and Watercourses Commission",
-  "pages": 2,
-  "id": 39
+  "pages": 2
  },
  {
+  "id": 95,
   "role": "agenda",
   "title": "NGSBC Agenda 11-5-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5585,plainText=false)",
@@ -598,10 +1444,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Next Generation School Building Committee 11/5/2026",
-  "pages": 1,
-  "id": 40
+  "pages": 1
  },
  {
+  "id": 96,
   "role": "agenda",
   "title": "Parks & Recreation Commission Agenda 11/4/26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5574,plainText=false)",
@@ -613,10 +1459,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Parks & Recreation Commission Agenda 11/4/26",
-  "pages": 1,
-  "id": 41
+  "pages": 1
  },
  {
+  "id": 97,
   "role": "minutes",
   "title": "Parks & Recreation Commission Meeting Minutes 11/04/26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5603,plainText=false)",
@@ -628,10 +1474,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Parks & Recreation Commission Agenda 11/4/26",
-  "pages": 4,
-  "id": 42
+  "pages": 4
  },
  {
+  "id": 98,
   "role": "agenda",
   "title": "Retirement Board Meeting Agenda 11-4-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5624,plainText=false)",
@@ -643,10 +1489,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Retirement Board Meeting 11-4-2026",
-  "pages": 1,
-  "id": 43
+  "pages": 1
  },
  {
+  "id": 99,
   "role": "agenda",
   "title": "Youth & Human Services Agenda 11-4-26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5568,plainText=false)",
@@ -658,10 +1504,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Youth & Human Services Committee 11-4-26",
-  "pages": 1,
-  "id": 44
+  "pages": 1
  },
  {
+  "id": 100,
   "role": "minutes",
   "title": "Youth & Human Services Minutes 11-4-26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5645,plainText=false)",
@@ -673,10 +1519,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Youth & Human Services Committee 11-4-26",
-  "pages": 11,
-  "id": 45
+  "pages": 11
  },
  {
+  "id": 101,
   "role": "agenda",
   "title": "TBC AGENDA 11.04.26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5564,plainText=false)",
@@ -688,10 +1534,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Town Beautification Committee Regular Meeting 11.04.26",
-  "pages": 1,
-  "id": 46
+  "pages": 1
  },
  {
+  "id": 102,
   "role": "minutes",
   "title": "TBC MINUTES 11.04.26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5630,plainText=false)",
@@ -703,10 +1549,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Town Beautification Committee Regular Meeting 11.04.26",
-  "pages": 7,
-  "id": 47
+  "pages": 7
  },
  {
+  "id": 103,
   "role": "agenda",
   "title": "Veterans Advisory Committee 11/3/26  Agenda",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5577,plainText=false)",
@@ -718,10 +1564,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Veterans' Advisory Committee Agenda 11-3-26",
-  "pages": 1,
-  "id": 48
+  "pages": 1
  },
  {
+  "id": 104,
   "role": "agenda",
   "title": "CANCELLED: HDC",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5563,plainText=false)",
@@ -733,10 +1579,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "CANCELLED: Historic District Commission",
-  "pages": 1,
-  "id": 49
+  "pages": 1
  },
  {
+  "id": 105,
   "role": "agenda",
   "title": "CANCELLED: ZBA",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5558,plainText=false)",
@@ -748,10 +1594,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "CANCELLED: Zoning Board of Appeals",
-  "pages": 1,
-  "id": 50
+  "pages": 1
  },
  {
+  "id": 106,
   "role": "agenda",
   "title": "Veterans Advisory Meeting 10-28-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5560,plainText=false)",
@@ -763,10 +1609,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Veterans Advisory Meeting 10/28/2026",
-  "pages": 1,
-  "id": 51
+  "pages": 1
  },
  {
+  "id": 107,
   "role": "agenda",
   "title": "Inland Wetlands and Watercourses Commission",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5553,plainText=false)",
@@ -778,10 +1624,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Inland Wetland and Watercourses Commission: Executive Session",
-  "pages": 1,
-  "id": 52
+  "pages": 1
  },
  {
+  "id": 108,
   "role": "agenda",
   "title": "Energy Commission Meeting Agenda 10/26/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5554,plainText=false)",
@@ -793,10 +1639,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Energy Commission Meeting 10/26/2026",
-  "pages": 1,
-  "id": 53
+  "pages": 1
  },
  {
+  "id": 109,
   "role": "minutes",
   "title": "Energy Commission Meeting Minutes 10/26/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5584,plainText=false)",
@@ -808,10 +1654,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Energy Commission Meeting 10/26/2026",
-  "pages": 4,
-  "id": 54
+  "pages": 4
  },
  {
+  "id": 110,
   "role": "agenda",
   "title": "Planning and Zoning Commission: Public Hearing",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5550,plainText=false)",
@@ -823,10 +1669,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Planning and Zoning Commission: Public Hearing",
-  "pages": 1,
-  "id": 55
+  "pages": 1
  },
  {
+  "id": 111,
   "role": "agenda",
   "title": "Planning and Zoning Commission: Regular Meeting",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5547,plainText=false)",
@@ -838,10 +1684,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Planning and Zoning Commission Meeting",
-  "pages": 1,
-  "id": 56
+  "pages": 1
  },
  {
+  "id": 112,
   "role": "minutes",
   "title": "Planning and Zoning Commission",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5562,plainText=false)",
@@ -853,10 +1699,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Planning and Zoning Commission Meeting",
-  "pages": 5,
-  "id": 57
+  "pages": 5
  },
  {
+  "id": 113,
   "role": "agenda",
   "title": "NGSBC Agenda 10-22-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5542,plainText=false)",
@@ -868,10 +1714,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "NGSBC Meeting 10/22/2026",
-  "pages": 1,
-  "id": 58
+  "pages": 1
  },
  {
+  "id": 114,
   "role": "minutes",
   "title": "NGSBC Minutes 10-22-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5569,plainText=false)",
@@ -883,10 +1729,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "NGSBC Meeting 10/22/2026",
-  "pages": 8,
-  "id": 59
+  "pages": 8
  },
  {
+  "id": 115,
   "role": "agenda",
   "title": "WPCA Meeting Agenda 10/22/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5538,plainText=false)",
@@ -898,10 +1744,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "WPCA Meeting 10/22/2026",
-  "pages": 1,
-  "id": 60
+  "pages": 1
  },
  {
+  "id": 116,
   "role": "minutes",
   "title": "WPCA Meeting Minutes 10/22/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5579,plainText=false)",
@@ -913,10 +1759,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "WPCA Meeting 10/22/2026",
-  "pages": 4,
-  "id": 61
+  "pages": 4
  },
  {
+  "id": 117,
   "role": "agenda",
   "title": "PBC Meeting Agenda 10/21/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5540,plainText=false)",
@@ -928,10 +1774,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "PBC Meeting 10/21/2026",
-  "pages": 2,
-  "id": 62
+  "pages": 2
  },
  {
+  "id": 118,
   "role": "minutes",
   "title": "PBC Meeting Minutes 10/21/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5559,plainText=false)",
@@ -943,10 +1789,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "PBC Meeting 10/21/2026",
-  "pages": 4,
-  "id": 63
+  "pages": 4
  },
  {
+  "id": 119,
   "role": "agenda",
   "title": "Inland Wetlands and Watercourses Commission",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5534,plainText=false)",
@@ -958,10 +1804,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Inland Wetland and Watercourses Commission",
-  "pages": 1,
-  "id": 64
+  "pages": 1
  },
  {
+  "id": 120,
   "role": "minutes",
   "title": "Inland Wetlands and Watercourses Commission",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5552,plainText=false)",
@@ -973,10 +1819,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Inland Wetland and Watercourses Commission",
-  "pages": 2,
-  "id": 65
+  "pages": 2
  },
  {
+  "id": 121,
   "role": "agenda",
   "title": "Cheshire Performing and Fine Arts Committee Meeting 10/20/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5533,plainText=false)",
@@ -988,10 +1834,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Cheshire Performing and Fine Arts Committee Meeting Agenda 10/20/2026",
-  "pages": 2,
-  "id": 66
+  "pages": 2
  },
  {
+  "id": 122,
   "role": "agenda",
   "title": "EDC REGULAR MEETING AGENDA 10.20.26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5525,plainText=false)",
@@ -1003,10 +1849,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Economic Development Commission Regular Meeting 10.20.26",
-  "pages": 1,
-  "id": 67
+  "pages": 1
  },
  {
+  "id": 123,
   "role": "minutes",
   "title": "Library Advisory Board Meeting Minutes 10/19/2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5583,plainText=false)",
@@ -1018,10 +1864,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Library Advisory Board Meeting Agenda",
-  "pages": 2,
-  "id": 68
+  "pages": 2
  },
  {
+  "id": 124,
   "role": "agenda",
   "title": "Environment Commission Meeting Agenda 10/14/26",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5512,plainText=false)",
@@ -1033,10 +1879,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Environment Commission Meeting Agenda 10/14/26",
-  "pages": 2,
-  "id": 69
+  "pages": 2
  },
  {
+  "id": 125,
   "role": "minutes",
   "title": "Environment Commission Meeting Minutes",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5541,plainText=false)",
@@ -1048,10 +1894,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Environment Commission Meeting Agenda 10/14/26",
-  "pages": 4,
-  "id": 70
+  "pages": 4
  },
  {
+  "id": 126,
   "role": "agenda",
   "title": "CANCELLED: Planning and Zoning Commission: Public Hearing",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5522,plainText=false)",
@@ -1063,10 +1909,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "CANCELLED: Planning and Zoning Commission: Public Hearing",
-  "pages": 1,
-  "id": 71
+  "pages": 1
  },
  {
+  "id": 127,
   "role": "agenda",
   "title": "CANCELLED: Planning and Zoning Commission",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5523,plainText=false)",
@@ -1078,10 +1924,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "CANCELLED: Planning and Zoning Commission Meeting",
-  "pages": 1,
-  "id": 72
+  "pages": 1
  },
  {
+  "id": 128,
   "role": "agenda",
   "title": "TC Agenda 10-13-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5519,plainText=false)",
@@ -1093,10 +1939,10 @@
   "season": 2026,
   "bodyName": "City Council",
   "episodeTitle": "Town Council Regular Meeting 10/13/2026",
-  "pages": 3,
-  "id": 73
+  "pages": 3
  },
  {
+  "id": 129,
   "role": "minutes",
   "title": "Minutes 10-13-2026",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5546,plainText=false)",
@@ -1108,10 +1954,10 @@
   "season": 2026,
   "bodyName": "City Council",
   "episodeTitle": "Town Council Regular Meeting 10/13/2026",
-  "pages": 14,
-  "id": 74
+  "pages": 14
  },
  {
+  "id": 130,
   "role": "agenda",
   "title": "PSC OCT 8",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5494,plainText=false)",
@@ -1123,10 +1969,10 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Public Safety Commission October 8",
-  "pages": 1,
-  "id": 75
+  "pages": 1
  },
  {
+  "id": 131,
   "role": "minutes",
   "title": "OCT MINUTES",
   "url": "https://cheshirect.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5588,plainText=false)",
@@ -1138,7 +1984,6 @@
   "season": 2026,
   "bodyName": "Board / commission / committee",
   "episodeTitle": "Public Safety Commission October 8",
-  "pages": 19,
-  "id": 76
+  "pages": 19
  }
 ]
