@@ -2,6 +2,1577 @@
  {
   "id": 1,
   "role": "agenda",
+  "title": "Raymore Park Board agenda — December 22, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2054,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "d200b16e10d6c901ed5706c7d74b641a27766680",
+  "sha256": "601955f0608c057fca97918abfbe92e30255dac93a9a7082a7cb4a9b7039920d",
+  "meetingSlug": "2026-12-22-park-board",
+  "date": "2026-12-22",
+  "season": 2026,
+  "bodyName": "Park Board",
+  "episodeTitle": "Park Board Meeting — December 22, 2026"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Raymore City Council Work Session agenda — December 21, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2053,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "5b263f4fc4916fb2d80c2e7f90541331fed33ba0",
+  "sha256": "276588a96a5f35316f72ccb28bfe58baaa75a0191d32f6f2dd73a1f131a3d47d",
+  "meetingSlug": "2026-12-21-city-council-work-session",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — December 21, 2026"
+ },
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "Raymore City Council Work Session agenda — December 21, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2055,plainText=false)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "e90097f35a5f21a4724b465bfff554228b298e65",
+  "sha256": "a9b850eeb3b0693e5146dec56a2d529497332e46f4ae92d37201f61377af6061",
+  "meetingSlug": "2026-12-21-city-council-work-session",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — December 21, 2026"
+ },
+ {
+  "id": 4,
+  "role": "attachment",
+  "title": "Raymore City Council Work Session attachment — December 21, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4654)",
+  "pages": 10,
+  "ocr": true,
+  "sha1": "696b1e131834cee906d1a4887ebd02492173bcd6",
+  "sha256": "76e43b6a81e50ab4b54cc63989a752e0f094b092ce172dba596913ef5d92fdd1",
+  "meetingSlug": "2026-12-21-city-council-work-session",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — December 21, 2026",
+  "itemNo": "2026-871"
+ },
+ {
+  "id": 5,
+  "role": "attachment",
+  "title": "Raymore Planning and Zoning Commission attachment — December 15, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2051,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "cb7530e6a7e75fca6b4999ec25fc0769d5837492",
+  "sha256": "ac1f190d067741844b97209394c5d06fbb4f065a7bfb87df61d08445df4e914f",
+  "meetingSlug": "2026-12-15-planning-and-zoning-commission",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 15, 2026"
+ },
+ {
+  "id": 6,
+  "role": "agenda",
+  "title": "Raymore City Council agenda — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2048,plainText=false)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "47ddd6ffe1097d8137478fb217cf980e27afe7bb",
+  "sha256": "705fbc18472e2d6a379572ad962fb27e631d3e7d29fd90d43c873c81dbc9638d",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026"
+ },
+ {
+  "id": 7,
+  "role": "agenda",
+  "title": "Raymore City Council agenda — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2049,plainText=false)",
+  "pages": 198,
+  "ocr": true,
+  "sha1": "4ab9f921c03cbca7b62ac9b8a45ab8ec0eb92637",
+  "sha256": "cef5245aad6919b25720df9bfbe0f912ee8d1651341d66cd48ae5af071e18f77",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026"
+ },
+ {
+  "id": 8,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4617)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "e924566bcbeba902b252964b9593fc2b20168f0a",
+  "sha256": "3d2ff0ad7fdee28c58e39671382a38b6232595c92ce365abecf7ef1b24c729dc",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-565"
+ },
+ {
+  "id": 9,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4605)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "4f5e1ad97f5752ceecc35593d40fc867d2f5a865",
+  "sha256": "1eb81f8eea24f4ba6bd34879a82b79b1ff55c36a1393bb1b084332d0b37ae935",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-566"
+ },
+ {
+  "id": 10,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4616)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "2c89978b9d9d0620089fd171b1e9527b35964ef2",
+  "sha256": "0497e1807b13fcaac3a677e58cc1c9e1625c59167e87a8a2abb16eb365284910",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-574"
+ },
+ {
+  "id": 11,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4598)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "0a0cf77d2b57f495a7e9fc4e1e61a1e6f13c8613",
+  "sha256": "23e88e4ddbfc7c6198b24cb915be803ef607cbcece3a8a5535b0fe85d5ec7d7a",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-811"
+ },
+ {
+  "id": 12,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4588)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "c82a69483cb4e1e47f1047f625d561ff4fa6ae95",
+  "sha256": "8446a855f937c6cd3f64869f2552434f72e486c1b4c2f2e9ad12c456764fedbb",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-805"
+ },
+ {
+  "id": 13,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4589)",
+  "pages": 7,
+  "ocr": true,
+  "sha1": "e3679ff7d35696dbfc449cab48b9885daa252eb7",
+  "sha256": "70212014e2e7dca1faa2522ae3c8a7b584444ab05e6f36670e55cb1424aa6437",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-805"
+ },
+ {
+  "id": 14,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4590)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "445bafccfff539448b0822b2c32c764c82c09d32",
+  "sha256": "dbd8bd4f7e39c3e762b7248a5afa23985313100d9b0cd19986cf7cf3cbc8c1e6",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-805"
+ },
+ {
+  "id": 15,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4624)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "6f9a740a2678d1467d980a075626bd4df72938f2",
+  "sha256": "2a47f75b6882467261b99056f984a6adb2be6732b74b88cb17944ba25cb9d5f7",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-806"
+ },
+ {
+  "id": 16,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4606)",
+  "pages": 22,
+  "ocr": true,
+  "sha1": "5909a9e56b6b288b464c159760d35cad7384e6f3",
+  "sha256": "274b34edc5861098a79355bd3bead5cc237fa2a9194331c640ae115adb280b8a",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-806"
+ },
+ {
+  "id": 17,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4591)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "d541f684fc3bb93880fc8784e8a3d981bc3410a2",
+  "sha256": "0cd74c7e7cae2f852f01453ac39b9ca3c5f787ff4f03aab5c2467a211c4b1080",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-807"
+ },
+ {
+  "id": 18,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4596)",
+  "pages": 22,
+  "ocr": true,
+  "sha1": "bdd29730c1950cad6807528746177cb819d4bcb1",
+  "sha256": "e64edbb24ffd18a338c06197033e394f7d78a2ccba1789140c33336be2768be7",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-807"
+ },
+ {
+  "id": 19,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4610)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "db6b4df71364ee65132fcefea80ea3b895eef964",
+  "sha256": "40d8a09430f1a5579b3248734bbcd9d611d651982023381547b28411b6c3ddf5",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-818"
+ },
+ {
+  "id": 20,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4612)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "95c8fbbd4382592565663ec42dd7dd02fd078a36",
+  "sha256": "1d678ea5465e57ac309f33f29b8ffe3257b506815b0f174182b0e482e2d379dd",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-820"
+ },
+ {
+  "id": 21,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4613)",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "e37bbacf4bef2c4b3f0407d76df8d9ac692f9607",
+  "sha256": "d946709fea871220fa6b7520efde9694da7fc9286dc6fa5e7150780ccbd0c371",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-820"
+ },
+ {
+  "id": 22,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4614)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "94ea5b27baa32dfd72352e65d0ac77e59b11f080",
+  "sha256": "896bf06ef1036e7e7fd3114072aac26bec7d4ef1e8fed57c756b696518d66942",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-821"
+ },
+ {
+  "id": 23,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4627)",
+  "pages": 61,
+  "ocr": true,
+  "sha1": "1b10b7db2d8521e70cebf9f719f131dc47957f16",
+  "sha256": "69f30f43f200e702e5c03817fb52c048d39456d2e147c10e17a7489cf94f7042",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-821"
+ },
+ {
+  "id": 24,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4618)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "eb9ca82f6ba5e6cf447a383b90e637bf2dae1f66",
+  "sha256": "55111da90ff202f27558dce1e1bff771f98a98b4f30241729b2a2cf441ba5212",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-822"
+ },
+ {
+  "id": 25,
+  "role": "staff_report",
+  "title": "Raymore City Council staff_report — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4625)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "e4178703551da6b67916ed93156f9dcdc46c9e42",
+  "sha256": "e08707efa56c9ec4efa56cf0250b2f4bae945f4354e5aecf47dc2cfbfc8146f9",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-822"
+ },
+ {
+  "id": 26,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4622)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "69db6483377ec730f631e6deda04747f7d0485cd",
+  "sha256": "ae39de43ba6e8505448572aa4a6f9262bbe4e79092ea4571e4454d62a7d1c320",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-822"
+ },
+ {
+  "id": 27,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4619)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "a7e09ce5c967d76716f124caa5ee37e2d5aeabac",
+  "sha256": "a432a20f65ee5b5cea54801b439c0c1876d41c66047b6385b17e1412d7185acc",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-822"
+ },
+ {
+  "id": 28,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4620)",
+  "pages": 10,
+  "ocr": true,
+  "sha1": "391d990df45c553d5f02c4bf0d2731fbc0649720",
+  "sha256": "7faadf916414e8b1803f490940599842bfabcdcdfa1921d6a8b219e2db35fcdb",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-822"
+ },
+ {
+  "id": 29,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4626)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "39623102a6c992c27479173658aef0e36ceea8f7",
+  "sha256": "3642aa579c4a18a2397917bfb851b9f06183086bc4ad7ad7b7da75fc7bdb2ccb",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-822"
+ },
+ {
+  "id": 30,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4602)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "f4b2dff9f93e61bbfcf30e8718f7d9eaa69561f3",
+  "sha256": "9f70be346a1553d6f7d90aebe04be75b8db21ebbb91d3ef9080cb9f856de3591",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-815"
+ },
+ {
+  "id": 31,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4604)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "479f38a9b2283ab731f1e4eebb8dd91c7514a2ff",
+  "sha256": "a89a68a514a955d334608e4c482c4199258299f639700e111ba8a5c9b081d4bc",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-816"
+ },
+ {
+  "id": 32,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — December 14, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4611)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "3ca265cff2703919f7f8ce62e9a061cd862fe51f",
+  "sha256": "cc420ea1f82b8928810f35839d0cb09d70d8255f292a1e170bb09dd730bc90a2",
+  "meetingSlug": "2026-12-14-city-council",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 14, 2026",
+  "itemNo": "2026-819"
+ },
+ {
+  "id": 33,
+  "role": "attachment",
+  "title": "Raymore Arts Commission attachment — December 8, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2042,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "ec27557b0fa7b4f626e60cff53dbfab58e644b70",
+  "sha256": "bc399807d954919a7a9592a06b02b06c168ec95d9b04a68fd7bff01ae6390ac0",
+  "meetingSlug": "2026-12-08-arts-commission",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Arts Commission",
+  "episodeTitle": "Arts Commission Meeting — December 8, 2026"
+ },
+ {
+  "id": 34,
+  "role": "agenda",
+  "title": "Raymore City Council Work Session agenda — December 7, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2041,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "c03bb8dfedbb5a9fd9f01778b52601cf69a08fba",
+  "sha256": "2763166455708c29ab5a0bdcd6540514f934a3d38d834e71e19636033d7acc92",
+  "meetingSlug": "2026-12-07-city-council-work-session",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — December 7, 2026"
+ },
+ {
+  "id": 35,
+  "role": "agenda",
+  "title": "Raymore General agenda — December 2, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2038,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "f1133565c99f8d02b2e31b92e08df3ff34d21e13",
+  "sha256": "bee914d9f462267d6fc6f97bc2c2fd890ef40ba0ab7ca1c52e24bf1462afd454",
+  "meetingSlug": "2026-12-02-general",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — December 2, 2026"
+ },
+ {
+  "id": 36,
+  "role": "agenda",
+  "title": "Raymore General agenda — December 2, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2039,plainText=false)",
+  "pages": 20,
+  "ocr": true,
+  "sha1": "f446abe4e673d574079570b0a2cf28dd46a8b14e",
+  "sha256": "71f8d91dffbb6dcd1d9599b95a468a1cf62a3a35ba8bf19c95083a6129a3c774",
+  "meetingSlug": "2026-12-02-general",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — December 2, 2026"
+ },
+ {
+  "id": 37,
+  "role": "attachment",
+  "title": "Raymore General attachment — December 2, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4587)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "ffeb85170841a2ac1db8fd62cada90687c0813ad",
+  "sha256": "430fa762b59191baf0602a6f51c4cfe532fff2a65e36e99c7b30042e0eb2d1ee",
+  "meetingSlug": "2026-12-02-general",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — December 2, 2026",
+  "itemNo": "2026-796"
+ },
+ {
+  "id": 38,
+  "role": "attachment",
+  "title": "Raymore General attachment — December 2, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4592)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "d72c17cd956838487f44ad89cc0c96372b04750a",
+  "sha256": "60ae51aa2da1d7b91bd052a31feb9f11160d863e15997c5438415d119cbaca0a",
+  "meetingSlug": "2026-12-02-general",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — December 2, 2026",
+  "itemNo": "2026-798"
+ },
+ {
+  "id": 39,
+  "role": "attachment",
+  "title": "Raymore General attachment — December 2, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4593)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "057d0bdd1c1754d39a13d386ae4a868d18c61ab9",
+  "sha256": "217cb830a5f60e3d7c33976cbaebd38f1649be5dad0b074fa2d5dd2f76615459",
+  "meetingSlug": "2026-12-02-general",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — December 2, 2026",
+  "itemNo": "2026-799"
+ },
+ {
+  "id": 40,
+  "role": "attachment",
+  "title": "Raymore General attachment — December 2, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4594)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "4458202573b428e5806c54aaaad4418871d6ba18",
+  "sha256": "b85fb62cd41a8f91289fe053d0806abfb0cb94e5bb835c62b950eaef0a91db00",
+  "meetingSlug": "2026-12-02-general",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — December 2, 2026",
+  "itemNo": "2026-800"
+ },
+ {
+  "id": 41,
+  "role": "attachment",
+  "title": "Raymore General attachment — December 2, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4595)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "c4e45fe754d9528bc66b558a291f4603d67c4137",
+  "sha256": "7fbbabaaf898603f39e594670b44a317b12b57ae7e8fe2d9b731587e6e69e7b5",
+  "meetingSlug": "2026-12-02-general",
+  "date": "2026-12-02",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — December 2, 2026",
+  "itemNo": "2026-810"
+ },
+ {
+  "id": 42,
+  "role": "attachment",
+  "title": "Raymore Planning and Zoning Commission attachment — December 1, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2036,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "b238fb20bd4ac1e81632ac31ea846deca22d88aa",
+  "sha256": "4d5c603fb2425c48f1147517867cb7b2172b0e66cb7a70d2360e2c67b1f8009b",
+  "meetingSlug": "2026-12-01-planning-and-zoning-commission",
+  "date": "2026-12-01",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — December 1, 2026"
+ },
+ {
+  "id": 43,
+  "role": "agenda",
+  "title": "Raymore City Council Work Session agenda — November 30, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2037,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "07a893ff95e1a5a0d06ed911acc81d488ea6d5b1",
+  "sha256": "31a904e48e3895227bb9876f83fccecce7a1a552428c2b3b8a22eb9875c04f14",
+  "meetingSlug": "2026-11-30-city-council-work-session",
+  "date": "2026-11-30",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 30, 2026"
+ },
+ {
+  "id": 44,
+  "role": "agenda",
+  "title": "Raymore City Council Work Session agenda — November 30, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2040,plainText=false)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "215246e8747800db3eec92c2f7ad2ebb170ae7c8",
+  "sha256": "793e823dddc47e2cb5a72f0482a6a2906a7a617aa002cb7d6e9cd042c6af402e",
+  "meetingSlug": "2026-11-30-city-council-work-session",
+  "date": "2026-11-30",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 30, 2026"
+ },
+ {
+  "id": 45,
+  "role": "attachment",
+  "title": "Raymore City Council Work Session attachment — November 30, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4597)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "6e2c757f77e8f0a0db5aaeb3463a3d8a57dafc1f",
+  "sha256": "622ac2f5100ab1f5e2d0fd9127cc197ab2881514625dc43f2759424fd472319d",
+  "meetingSlug": "2026-11-30-city-council-work-session",
+  "date": "2026-11-30",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 30, 2026",
+  "itemNo": "2026-808"
+ },
+ {
+  "id": 46,
+  "role": "agenda",
+  "title": "Raymore Park Board agenda — November 24, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2027,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "ed2b9abc3fc6018f4ef5b792edeb28fee5df9f0d",
+  "sha256": "8e03886a3d01897d4df05cec6d0038f647cba95a89b039dab5b7629031066fd4",
+  "meetingSlug": "2026-11-24-park-board",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "Park Board",
+  "episodeTitle": "Park Board Meeting — November 24, 2026"
+ },
+ {
+  "id": 47,
+  "role": "agenda",
+  "title": "Raymore City Council agenda — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2032,plainText=false)",
+  "pages": 70,
+  "ocr": true,
+  "sha1": "a2290f613b37bb872ef76dc2f6e5cd542a4fd800",
+  "sha256": "8566fd40a24da18642881724d014a4c03d75629efc92749a5d9b363e95a84274",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026"
+ },
+ {
+  "id": 48,
+  "role": "minutes",
+  "title": "Raymore City Council minutes — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2052,plainText=false)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "2e0eca8b5ecad3b35deef7b546f40d79b2cab1a1",
+  "sha256": "8b4f734dda980cff5c916c27c65b88175d5c8937155df3423cc18e1a94d4c95a",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026"
+ },
+ {
+  "id": 49,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4539)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "aba5fac03a8c5454fb99b984672b19f4547dcf3e",
+  "sha256": "de20907e2f38152c07fb0251353f5a95301107ed66d35323deca979c31d4074d",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-554"
+ },
+ {
+  "id": 50,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4586)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "787259907bfa38cee4149378ee5d16e53e1c817c",
+  "sha256": "5e3b9460a07475e5b52236eb3a16cf64f2b83cab38f2ed68864ccd845951d157",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-555"
+ },
+ {
+  "id": 51,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4583)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "80a5270ece8ddced75a2eb11facc009186fb1797",
+  "sha256": "0825f9c5ea69717d01f568cb2608427640050b151e5e84e03376e15628208a02",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-556"
+ },
+ {
+  "id": 52,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4580)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "d484d2f1b1ca81479657823f4be99f47322f84bf",
+  "sha256": "91c70a4fc1d46238bd7bd02b5fa539ac0c9b3da892522b760203977d895bbfbe",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-560"
+ },
+ {
+  "id": 53,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4560)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "d07756e442bd05f57a449988d175540f5be063ff",
+  "sha256": "98b1221f9b4afe032b621f6ddb570e8e0db748418779ea8ef0fc9b0e79b3c22e",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-786"
+ },
+ {
+  "id": 54,
+  "role": "staff_report",
+  "title": "Raymore City Council staff_report — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4561)",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "f5fd974aae553e2d7564707a04a7eb1f9fdf7e60",
+  "sha256": "372496da2fa9c9baf8707cbf0daf5b824041a780a1d731a3caf9c9625d05bd20",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-786"
+ },
+ {
+  "id": 55,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4562)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "b0785e5ba002df23149941a7f6bc77faec797306",
+  "sha256": "b558dac395a38fb2077257b136562b832949156809acb1806d23143ad916d963",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-786"
+ },
+ {
+  "id": 56,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4563)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "6249537fb3532755fa8dde5935a015ade030ad34",
+  "sha256": "b1d82ede63ae3add65b9e5bcbfa5eaa1db168397e4d47092386c29ac99afd7e7",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-786"
+ },
+ {
+  "id": 57,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4564)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "547f3016d4c0cbc4a20aa576d475709031e15f4e",
+  "sha256": "1d89b6054a5f2f80c468adba79239ebabc099806b1f97e37af4120d3ab4915c9",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-787"
+ },
+ {
+  "id": 58,
+  "role": "staff_report",
+  "title": "Raymore City Council staff_report — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4565)",
+  "pages": 7,
+  "ocr": true,
+  "sha1": "14f9803fdb5ebefd441699e0c52a4de3d46702e3",
+  "sha256": "c2dee1864f5eb4eeec7e0a87bdf934e3aad8e2dda67e82160b8d07f9c28b8c55",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-787"
+ },
+ {
+  "id": 59,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4566)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "1609e4b6fae0dbb62ae8d5d746013f11652913f1",
+  "sha256": "53327320191366692b4d69bc78cb26ab0e0c11f9cbc6335b17042e5aa3ca1851",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-787"
+ },
+ {
+  "id": 60,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4567)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "b2207dad3282b119b562c42d85ac5a1132d821be",
+  "sha256": "67f552305087b51731bb19c6e79548eff743dcf3f8817186ef077a28b246975d",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-787"
+ },
+ {
+  "id": 61,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4568)",
+  "pages": 6,
+  "ocr": false,
+  "sha1": "8421ec8845fcf256c6c0f72c21c6848f801fc456",
+  "sha256": "88a5cc7095693599b3078d40d8e12b79ad0e7a96d7e8eae313b90ed891036c78",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-787"
+ },
+ {
+  "id": 62,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 23, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4569)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "f22b648921236bef1b23822dc157220e95158797",
+  "sha256": "2fa14b6b598c80cdfde471f559546d32e7980943829fb59cf247478db4c800af",
+  "meetingSlug": "2026-11-23-city-council",
+  "date": "2026-11-23",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 23, 2026",
+  "itemNo": "2026-788"
+ },
+ {
+  "id": 63,
+  "role": "agenda",
+  "title": "Raymore Planning and Zoning Commission agenda — November 17, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2023,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "ccfc34df0ecf7898d4613346762a6e0f2c93a77b",
+  "sha256": "415cf5f4946be9baffa1096a511aa8b251eb68f594456808379d210b59da4559",
+  "meetingSlug": "2026-11-17-planning-and-zoning-commission",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — November 17, 2026"
+ },
+ {
+  "id": 64,
+  "role": "agenda",
+  "title": "Raymore Planning and Zoning Commission agenda — November 17, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2024,plainText=false)",
+  "pages": 39,
+  "ocr": true,
+  "sha1": "1a112c3ff1e432096bc4e52c8523475387c577be",
+  "sha256": "21dd3877701aa4f2e9df6bd3617b59e96f3fc18c9e769f1eee50247a46cfe733",
+  "meetingSlug": "2026-11-17-planning-and-zoning-commission",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — November 17, 2026"
+ },
+ {
+  "id": 65,
+  "role": "attachment",
+  "title": "Raymore Planning and Zoning Commission attachment — November 17, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4570)",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "4401895767dbe77d9bea971d9de15a39aaee260f",
+  "sha256": "51419c957d2c3ccc56976e3c54cb117c5d1fa63e55d9095c8dd72bd880614721",
+  "meetingSlug": "2026-11-17-planning-and-zoning-commission",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — November 17, 2026",
+  "itemNo": "2026-668"
+ },
+ {
+  "id": 66,
+  "role": "staff_report",
+  "title": "Raymore Planning and Zoning Commission staff_report — November 17, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4559)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "97b61a0cc38a81a6470d48481c664af7a9949c06",
+  "sha256": "59c4ed32e3dfbd677e8a9fdbc6062042780f7fbb29660082ab88dffa9d48a8c9",
+  "meetingSlug": "2026-11-17-planning-and-zoning-commission",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — November 17, 2026",
+  "itemNo": "2026-785"
+ },
+ {
+  "id": 67,
+  "role": "attachment",
+  "title": "Raymore Planning and Zoning Commission attachment — November 17, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4572)",
+  "pages": 10,
+  "ocr": true,
+  "sha1": "03aa771a66fe5a34be423906eb4ab709469f2501",
+  "sha256": "2b3dbe1e4ea550dddd73463a1d0b49cd04dfdcc62a0ce750eba756f83d6379fe",
+  "meetingSlug": "2026-11-17-planning-and-zoning-commission",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — November 17, 2026",
+  "itemNo": "2026-785"
+ },
+ {
+  "id": 68,
+  "role": "attachment",
+  "title": "Raymore Planning and Zoning Commission attachment — November 17, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4558)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "d28a51423590b09697730b3033a55f7e296638be",
+  "sha256": "dddc8adc0c6b39c0e16094c1e0d5fd966f86052cfe97b79c0c1df3d9e3141ddf",
+  "meetingSlug": "2026-11-17-planning-and-zoning-commission",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — November 17, 2026",
+  "itemNo": "2026-785"
+ },
+ {
+  "id": 69,
+  "role": "attachment",
+  "title": "Raymore Planning and Zoning Commission attachment — November 17, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4571)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "f47c0637eb23f1161dd601bae8f90275cfec97a1",
+  "sha256": "fb99ba753d15943443d93b6456550831bfea11333e491549ace56a5bbdae165a",
+  "meetingSlug": "2026-11-17-planning-and-zoning-commission",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — November 17, 2026",
+  "itemNo": "2026-789"
+ },
+ {
+  "id": 70,
+  "role": "agenda",
+  "title": "Raymore City Council Work Session agenda — November 16, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2022,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "ef7123b30a3f3a7d1fb0d0aa03a0fb5b17be504e",
+  "sha256": "4ac8e5cacfb648ebd5518e6207b88774e0cbf1dfa23b3de02e9be1d8f5a1c5cf",
+  "meetingSlug": "2026-11-16-city-council-work-session",
+  "date": "2026-11-16",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 16, 2026"
+ },
+ {
+  "id": 71,
+  "role": "agenda",
+  "title": "Raymore City Council Work Session agenda — November 16, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2026,plainText=false)",
+  "pages": 18,
+  "ocr": true,
+  "sha1": "f6d1c0f8b791783bafea4d285e5c94a10f0aa5eb",
+  "sha256": "32aa004ad76154a1ee25d2fd451cef4bddf11805a28eaef4339af9b653f7ca67",
+  "meetingSlug": "2026-11-16-city-council-work-session",
+  "date": "2026-11-16",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 16, 2026"
+ },
+ {
+  "id": 72,
+  "role": "attachment",
+  "title": "Raymore City Council Work Session attachment — November 16, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4581)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "f6456e075083a82c0b039fbbe88bcd10f5a6552e",
+  "sha256": "01bf51bc06c5ec5011a2469f004f417e6df884ff44ea1206e23d72e8d007677b",
+  "meetingSlug": "2026-11-16-city-council-work-session",
+  "date": "2026-11-16",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 16, 2026",
+  "itemNo": "2026-790"
+ },
+ {
+  "id": 73,
+  "role": "attachment",
+  "title": "Raymore City Council Work Session attachment — November 16, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4575)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "cf99e3bc7ffe3f05c1b905ac20ee2b5f4e2f6cde",
+  "sha256": "0860bfe0a6aac43601edce3a3d0df9e5bb7ccb51c63a77fa9d99f07a3ba17362",
+  "meetingSlug": "2026-11-16-city-council-work-session",
+  "date": "2026-11-16",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 16, 2026",
+  "itemNo": "2026-792"
+ },
+ {
+  "id": 74,
+  "role": "attachment",
+  "title": "Raymore City Council Work Session attachment — November 16, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4577)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "5d8d8f5375c1db117be508b50bd06844ddfe3bed",
+  "sha256": "510738ab290db188958b7adb2b446832643cb3cfac9ac0a90c0ceb8d72c9b353",
+  "meetingSlug": "2026-11-16-city-council-work-session",
+  "date": "2026-11-16",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 16, 2026",
+  "itemNo": "2026-793"
+ },
+ {
+  "id": 75,
+  "role": "attachment",
+  "title": "Raymore City Council Work Session attachment — November 16, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4576)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "57315e072714c9c00dc0ae880bf586d9352d0227",
+  "sha256": "cb51f12a64f2c86c6045f7f1e8d051104bc15052ac09468e93d589b359d863ea",
+  "meetingSlug": "2026-11-16-city-council-work-session",
+  "date": "2026-11-16",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 16, 2026",
+  "itemNo": "2026-793"
+ },
+ {
+  "id": 76,
+  "role": "attachment",
+  "title": "Raymore City Council Work Session attachment — November 16, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4578)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "247fd75a68f438f6ce1e48104cb33f92cf5c9cd1",
+  "sha256": "238683985cb2267623f4c4f6db6d4a5bf1db4ebf9db055d7ccca549418fe0f87",
+  "meetingSlug": "2026-11-16-city-council-work-session",
+  "date": "2026-11-16",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 16, 2026",
+  "itemNo": "2026-793"
+ },
+ {
+  "id": 77,
+  "role": "attachment",
+  "title": "Raymore City Council Work Session attachment — November 16, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4579)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "6d469da277a271b7b9180f626116845a256559c8",
+  "sha256": "9272a4cf635b9845075f45e7071533470ec7c07a1dd1abfbc4196d5fddfb71c4",
+  "meetingSlug": "2026-11-16-city-council-work-session",
+  "date": "2026-11-16",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 16, 2026",
+  "itemNo": "2026-793"
+ },
+ {
+  "id": 78,
+  "role": "attachment",
+  "title": "Raymore Arts Commission attachment — November 10, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2019,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "9d7e39fdc8a976e5c368db92c2755fcc210be867",
+  "sha256": "e43779bc2f0d5b8a8a8e91406788599b302412de7616392626115381e38a3482",
+  "meetingSlug": "2026-11-10-arts-commission",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "Arts Commission",
+  "episodeTitle": "Arts Commission Meeting — November 10, 2026"
+ },
+ {
+  "id": 79,
+  "role": "agenda",
+  "title": "Raymore Arts Commission agenda — November 10, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2018,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "11a62c2e09aa607efa9236916e0279de48e92ed2",
+  "sha256": "a333ca336e4ee2cf0115d7d161329c0405d0f586263546dbd03e117cd2e0b35c",
+  "meetingSlug": "2026-11-10-arts-commission",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "Arts Commission",
+  "episodeTitle": "Arts Commission Meeting — November 10, 2026"
+ },
+ {
+  "id": 80,
+  "role": "agenda",
+  "title": "Raymore City Council agenda — November 9, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2017,plainText=false)",
+  "pages": 67,
+  "ocr": true,
+  "sha1": "5d7f4db07f388bd433e0547920ad6a0d53e2b827",
+  "sha256": "bbd53fb25ba88d62d4650adc9ddb8df1c3ef8d4c1e6ff77a182b75f19da4c983",
+  "meetingSlug": "2026-11-09-city-council",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 9, 2026"
+ },
+ {
+  "id": 81,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 9, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4538)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "339763fe6c613c2c3dc747e415e53cff2f2658fd",
+  "sha256": "3f7fe70e63d0ade2a1c8f66916e09d02ee9c692aee51539d28baba1cc144cfe8",
+  "meetingSlug": "2026-11-09-city-council",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 9, 2026",
+  "itemNo": "2026-538"
+ },
+ {
+  "id": 82,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 9, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4554)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "9c39a88a57a0eba1aafbc58b322476548b253704",
+  "sha256": "0337ca3c52bca23978c709655e419924f812ca4873fd1e4f4f12c6d34f394c56",
+  "meetingSlug": "2026-11-09-city-council",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 9, 2026",
+  "itemNo": "2026-546"
+ },
+ {
+  "id": 83,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 9, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4535)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "88b59f161007594e0cd341fc1ba2bd84e88c73f7",
+  "sha256": "2bc131b94b7265f117280eddb2f36d5194fcfeef6e46c538990c3a2c46570e09",
+  "meetingSlug": "2026-11-09-city-council",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 9, 2026",
+  "itemNo": "2026-776"
+ },
+ {
+  "id": 84,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 9, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4536)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "cf604741c3834da9643fd9a116d484baf57b7aba",
+  "sha256": "faf580f86719e89bd63778099c64075d0038ba38ab9bd56da0b292f073ded71d",
+  "meetingSlug": "2026-11-09-city-council",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 9, 2026",
+  "itemNo": "2026-777"
+ },
+ {
+  "id": 85,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 9, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4540)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "c16df484229aa30f44ea7010a932f2aa60253e9e",
+  "sha256": "a4f3792d382577c39fef5f97f313f55f2f37d6fe810988065282082e2b5955c9",
+  "meetingSlug": "2026-11-09-city-council",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 9, 2026",
+  "itemNo": "2026-778"
+ },
+ {
+  "id": 86,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 9, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4555)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "ea1e2d4b4c7be85d21ab5e5ed08eb3e957af312d",
+  "sha256": "ba4c87c432b132b26e2ed82de5e7df6394fd23bb05a7f8e1d62016e8b8c65455",
+  "meetingSlug": "2026-11-09-city-council",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 9, 2026",
+  "itemNo": "2026-778"
+ },
+ {
+  "id": 87,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 9, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4530)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "e85105aa22af6f32084b82e59867ff3ac202011b",
+  "sha256": "fb33dd55d3d23eea32f520f8b1fe0df86aca851ec0dd58ecc6cd51b0dd481c90",
+  "meetingSlug": "2026-11-09-city-council",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 9, 2026",
+  "itemNo": "2026-769"
+ },
+ {
+  "id": 88,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 9, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4531)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "a0eec7626c2cb66799b9761be9a1d018834a750f",
+  "sha256": "19f758ded6faf350211e6fd51ae3f861aca8a73110d036ce61adc35eeb4c749d",
+  "meetingSlug": "2026-11-09-city-council",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 9, 2026",
+  "itemNo": "2026-769"
+ },
+ {
+  "id": 89,
+  "role": "attachment",
+  "title": "Raymore City Council attachment — November 9, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4532)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "02688ee25b0c2b1163a1ae6a656c11eae3680b3f",
+  "sha256": "19cf163c0ee543f202d1a298c2c42863109922418147b8eef43ba193995fa221",
+  "meetingSlug": "2026-11-09-city-council",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 9, 2026",
+  "itemNo": "2026-769"
+ },
+ {
+  "id": 90,
+  "role": "agenda",
+  "title": "Raymore General agenda — November 4, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2009,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "33fd14371f107b2bc4cadf1cdc914f0f2be186d2",
+  "sha256": "f91a706820cd980c5b5885db6c9cfb4247931e793c5b4f54e9319bf3174ad3a1",
+  "meetingSlug": "2026-11-04-general",
+  "date": "2026-11-04",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — November 4, 2026"
+ },
+ {
+  "id": 91,
+  "role": "agenda",
+  "title": "Raymore General agenda — November 4, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2010,plainText=false)",
+  "pages": 18,
+  "ocr": true,
+  "sha1": "05a6c872799324d068802c2d7c8e7c113b7c02aa",
+  "sha256": "f2ce837e8d71bb04a883b4687a2e529724c3e1d07afb17ebe7553a15f2213247",
+  "meetingSlug": "2026-11-04-general",
+  "date": "2026-11-04",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — November 4, 2026"
+ },
+ {
+  "id": 92,
+  "role": "minutes",
+  "title": "Raymore General minutes — November 4, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2043,plainText=false)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "46c3b1a2cfc5159db414e337f9a3a0eb1e7b55e7",
+  "sha256": "f9219c443025b442157ab0d431936424a7aed19309e159f6e4446ca46b1e3f54",
+  "meetingSlug": "2026-11-04-general",
+  "date": "2026-11-04",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — November 4, 2026"
+ },
+ {
+  "id": 93,
+  "role": "attachment",
+  "title": "Raymore General attachment — November 4, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4537)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "c306c628b75995783f4b20e7880c22a3de87bc54",
+  "sha256": "eccde2c6919de25a41a56127193ac571156a41a3c2ada0691d618a1f628f864c",
+  "meetingSlug": "2026-11-04-general",
+  "date": "2026-11-04",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — November 4, 2026",
+  "itemNo": "2026-772"
+ },
+ {
+  "id": 94,
+  "role": "attachment",
+  "title": "Raymore General attachment — November 4, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4512)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "db85105b82f19071fa6f6e3ad7e78f1ab65720e5",
+  "sha256": "2304be268eedae15d0ac5a22dc406cae178499c8466e07676ca3e584dc00b4f7",
+  "meetingSlug": "2026-11-04-general",
+  "date": "2026-11-04",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — November 4, 2026",
+  "itemNo": "2026-763"
+ },
+ {
+  "id": 95,
+  "role": "attachment",
+  "title": "Raymore General attachment — November 4, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4534)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "793223fe2f48745393901607245da0452cc3c35f",
+  "sha256": "39920e0f4c06c1acbafdd6011fc18f52208ac9eb0e46fb6b31e106305516366d",
+  "meetingSlug": "2026-11-04-general",
+  "date": "2026-11-04",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — November 4, 2026",
+  "itemNo": "2026-770"
+ },
+ {
+  "id": 96,
+  "role": "attachment",
+  "title": "Raymore General attachment — November 4, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4533)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "153a6ba5723e18cb16e0b0309fdeceaf434698a2",
+  "sha256": "50f00029cfce77c3113d340c0a23096890f3292592eb514c1fb020c423525b91",
+  "meetingSlug": "2026-11-04-general",
+  "date": "2026-11-04",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — November 4, 2026",
+  "itemNo": "2026-771"
+ },
+ {
+  "id": 97,
+  "role": "attachment",
+  "title": "Raymore Planning and Zoning Commission attachment — November 3, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2008,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "6997a6aa27e038803da2543a05c867545cb885e2",
+  "sha256": "1ddd53889140d25d3e3e60cd2ddcd9ed49f1467960db6668ff71add8459c53ad",
+  "meetingSlug": "2026-11-03-planning-and-zoning-commission",
+  "date": "2026-11-03",
+  "season": 2026,
+  "bodyName": "Planning and Zoning Commission",
+  "episodeTitle": "Planning and Zoning Commission Meeting — November 3, 2026"
+ },
+ {
+  "id": 98,
+  "role": "agenda",
+  "title": "Raymore City Council Work Session agenda — November 2, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2007,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "033ce2bf7d93e201dad6d7cddf0d8ff9be70a605",
+  "sha256": "074e27828e28fb8962ee6c5dfb60f2de52abb46cb7f5212253398f32475a0d9e",
+  "meetingSlug": "2026-11-02-city-council-work-session",
+  "date": "2026-11-02",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 2, 2026"
+ },
+ {
+  "id": 99,
+  "role": "agenda",
+  "title": "Raymore City Council Work Session agenda — November 2, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2012,plainText=false)",
+  "pages": 17,
+  "ocr": true,
+  "sha1": "b3182a3f4b42287646c79914dbb74651d27e7bac",
+  "sha256": "465bf9517944409a0200a8f53fd97835f79f3ab64c5e2b71c4ed5e4c5bee4db3",
+  "meetingSlug": "2026-11-02-city-council-work-session",
+  "date": "2026-11-02",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 2, 2026"
+ },
+ {
+  "id": 100,
+  "role": "attachment",
+  "title": "Raymore City Council Work Session attachment — November 2, 2026",
+  "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=4553)",
+  "pages": 15,
+  "ocr": true,
+  "sha1": "eebc16adf9264b14906677a67a39873b5c17bfba",
+  "sha256": "ffaca98d4d31db0f66e5966222079424fb809f6f6ef871fe3647bb9158ee01c4",
+  "meetingSlug": "2026-11-02-city-council-work-session",
+  "date": "2026-11-02",
+  "season": 2026,
+  "bodyName": "City Council Work Session",
+  "episodeTitle": "City Council Work Session Meeting — November 2, 2026",
+  "itemNo": "2026-773"
+ },
+ {
+  "id": 101,
+  "role": "agenda",
   "title": "2026-11-23 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2031,plainText=false)",
   "sha1": "d96174c353337869318066c0917ef62c112de5d6",
@@ -15,7 +1586,7 @@
   "pages": 3
  },
  {
-  "id": 2,
+  "id": 102,
   "role": "agenda",
   "title": "2026-10-26 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1984,plainText=false)",
@@ -30,7 +1601,7 @@
   "pages": 4
  },
  {
-  "id": 3,
+  "id": 103,
   "role": "minutes",
   "title": "October 26, 2026 City Council Regular Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2021,plainText=false)",
@@ -45,7 +1616,7 @@
   "pages": 6
  },
  {
-  "id": 4,
+  "id": 104,
   "role": "attachment",
   "title": "2026-11-09 City Council Public Hearing Notice",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1979,plainText=false)",
@@ -60,7 +1631,7 @@
   "pages": 1
  },
  {
-  "id": 5,
+  "id": 105,
   "role": "agenda",
   "title": "2026-11-09 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2016,plainText=false)",
@@ -75,7 +1646,7 @@
   "pages": 4
  },
  {
-  "id": 6,
+  "id": 106,
   "role": "minutes",
   "title": "November 9, 2026 City Council Regular Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2034,plainText=false)",
@@ -90,7 +1661,7 @@
   "pages": 6
  },
  {
-  "id": 7,
+  "id": 107,
   "role": "attachment",
   "title": "2026-10-12 Public Hearing Notice - 2026-27 Budget and CIP",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1941,plainText=false)",
@@ -105,7 +1676,7 @@
   "pages": 1
  },
  {
-  "id": 8,
+  "id": 108,
   "role": "agenda",
   "title": "2026-10-12 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1968,plainText=false)",
@@ -120,7 +1691,7 @@
   "pages": 5
  },
  {
-  "id": 9,
+  "id": 109,
   "role": "minutes",
   "title": "October 12, 2026 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1989,plainText=false)",
@@ -135,7 +1706,7 @@
   "pages": 7
  },
  {
-  "id": 10,
+  "id": 110,
   "role": "agenda",
   "title": "2026-09-14 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1929,plainText=false)",
@@ -150,7 +1721,7 @@
   "pages": 2
  },
  {
-  "id": 11,
+  "id": 111,
   "role": "minutes",
   "title": "2026-09-14 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1964,plainText=false)",
@@ -165,7 +1736,7 @@
   "pages": 3
  },
  {
-  "id": 12,
+  "id": 112,
   "role": "agenda",
   "title": "2026-09-23 City Council Special Meeting",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1938,plainText=false)",
@@ -180,7 +1751,7 @@
   "pages": 2
  },
  {
-  "id": 13,
+  "id": 113,
   "role": "minutes",
   "title": "2026-09-23 City Council Special Meeting minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1965,plainText=false)",
@@ -195,7 +1766,7 @@
   "pages": 4
  },
  {
-  "id": 14,
+  "id": 114,
   "role": "agenda",
   "title": "2026-09-28 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1949,plainText=false)",
@@ -210,7 +1781,7 @@
   "pages": 4
  },
  {
-  "id": 15,
+  "id": 115,
   "role": "minutes",
   "title": "2026-09-28 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1973,plainText=false)",
@@ -225,7 +1796,7 @@
   "pages": 7
  },
  {
-  "id": 16,
+  "id": 116,
   "role": "agenda",
   "title": "2026-07-27 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1893,plainText=false)",
@@ -240,7 +1811,7 @@
   "pages": 3
  },
  {
-  "id": 17,
+  "id": 117,
   "role": "minutes",
   "title": "2026-07-27 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1910,plainText=false)",
@@ -255,7 +1826,7 @@
   "pages": 3
  },
  {
-  "id": 18,
+  "id": 118,
   "role": "attachment",
   "title": "2026-08-10 City Council Public Hearing Notices",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1884,plainText=false)",
@@ -270,7 +1841,7 @@
   "pages": 3
  },
  {
-  "id": 19,
+  "id": 119,
   "role": "agenda",
   "title": "2026-08-10 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1906,plainText=false)",
@@ -285,7 +1856,7 @@
   "pages": 4
  },
  {
-  "id": 20,
+  "id": 120,
   "role": "minutes",
   "title": "August 10, 2026 City Council Regular Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1921,plainText=false)",
@@ -300,7 +1871,7 @@
   "pages": 9
  },
  {
-  "id": 21,
+  "id": 121,
   "role": "agenda",
   "title": "2026-08-24 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1917,plainText=false)",
@@ -315,7 +1886,7 @@
   "pages": 4
  },
  {
-  "id": 22,
+  "id": 122,
   "role": "minutes",
   "title": "August 24, 2026 City Council Regular Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1935,plainText=false)",
@@ -330,7 +1901,7 @@
   "pages": 5
  },
  {
-  "id": 23,
+  "id": 123,
   "role": "agenda",
   "title": "2026-07-13 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1871,plainText=false)",
@@ -345,7 +1916,7 @@
   "pages": 3
  },
  {
-  "id": 24,
+  "id": 124,
   "role": "minutes",
   "title": "July 13, 2026 City Council Regular Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1896,plainText=false)",
@@ -360,7 +1931,7 @@
   "pages": 5
  },
  {
-  "id": 25,
+  "id": 125,
   "role": "agenda",
   "title": "2026-05-11 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1818,plainText=false)",
@@ -375,7 +1946,7 @@
   "pages": 3
  },
  {
-  "id": 26,
+  "id": 126,
   "role": "minutes",
   "title": "May 11, 2026 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1842,plainText=false)",
@@ -390,7 +1961,7 @@
   "pages": 7
  },
  {
-  "id": 27,
+  "id": 127,
   "role": "agenda",
   "title": "2026-05-25 Council Meeting Cancellation Notice",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1827,plainText=false)",
@@ -405,7 +1976,7 @@
   "pages": 1
  },
  {
-  "id": 28,
+  "id": 128,
   "role": "agenda",
   "title": "2026-06-08 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1835,plainText=false)",
@@ -420,7 +1991,7 @@
   "pages": 5
  },
  {
-  "id": 29,
+  "id": 129,
   "role": "minutes",
   "title": "June 8, 2026 City Council Regular Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1862,plainText=false)",
@@ -435,7 +2006,7 @@
   "pages": 13
  },
  {
-  "id": 30,
+  "id": 130,
   "role": "agenda",
   "title": "2026-06-22 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1858,plainText=false)",
@@ -450,7 +2021,7 @@
   "pages": 6
  },
  {
-  "id": 31,
+  "id": 131,
   "role": "minutes",
   "title": "June 22, 2026 City Council Regular Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1878,plainText=false)",
@@ -465,7 +2036,7 @@
   "pages": 11
  },
  {
-  "id": 32,
+  "id": 132,
   "role": "agenda",
   "title": "2026-04-13 City Council Special Meeting Agenda w pg # V2",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1773,plainText=false)",
@@ -480,7 +2051,7 @@
   "pages": 5
  },
  {
-  "id": 33,
+  "id": 133,
   "role": "minutes",
   "title": "April 13, 2026 City Council Special Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1802,plainText=false)",
@@ -495,7 +2066,7 @@
   "pages": 10
  },
  {
-  "id": 34,
+  "id": 134,
   "role": "agenda",
   "title": "2026-04-27 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1790,plainText=false)",
@@ -510,7 +2081,7 @@
   "pages": 4
  },
  {
-  "id": 35,
+  "id": 135,
   "role": "minutes",
   "title": "April 27, 2026 City Council Regular Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1826,plainText=false)",
@@ -525,7 +2096,7 @@
   "pages": 6
  },
  {
-  "id": 36,
+  "id": 136,
   "role": "agenda",
   "title": "2026-05-04 Raymore Community Foundation Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1808,plainText=false)",
@@ -540,7 +2111,7 @@
   "pages": 1
  },
  {
-  "id": 37,
+  "id": 137,
   "role": "attachment",
   "title": "2026-03-23 City Council Public Hearing Notices",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1744,plainText=false)",
@@ -555,7 +2126,7 @@
   "pages": 2
  },
  {
-  "id": 38,
+  "id": 138,
   "role": "agenda",
   "title": "2026-03-23 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1752,plainText=false)",
@@ -570,7 +2141,7 @@
   "pages": 5
  },
  {
-  "id": 39,
+  "id": 139,
   "role": "minutes",
   "title": "March 23, 2026 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1776,plainText=false)",
@@ -585,7 +2156,7 @@
   "pages": 13
  },
  {
-  "id": 40,
+  "id": 140,
   "role": "agenda",
   "title": "2026-04-13 City Council Regular Meeting - Declaring Election Results",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1767,plainText=false)",
@@ -600,7 +2171,7 @@
   "pages": 2
  },
  {
-  "id": 41,
+  "id": 141,
   "role": "minutes",
   "title": "April 13, 2026 City Council Regular Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1801,plainText=false)",
@@ -615,7 +2186,7 @@
   "pages": 3
  },
  {
-  "id": 42,
+  "id": 142,
   "role": "agenda",
   "title": "2026-03-09 City Council Meeting Agenda w pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1739,plainText=false)",
@@ -630,7 +2201,7 @@
   "pages": 6
  },
  {
-  "id": 43,
+  "id": 143,
   "role": "minutes",
   "title": "March 9, 2026 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1756,plainText=false)",
@@ -645,7 +2216,7 @@
   "pages": 9
  },
  {
-  "id": 44,
+  "id": 144,
   "role": "agenda",
   "title": "2026-02-09 City Council Meeting Agenda w/pg # AMENDED",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1702,plainText=false)",
@@ -660,7 +2231,7 @@
   "pages": 5
  },
  {
-  "id": 45,
+  "id": 145,
   "role": "agenda",
   "title": "2026-02-23 City Council Meeting Agenda w/pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1715,plainText=false)",
@@ -675,7 +2246,7 @@
   "pages": 6
  },
  {
-  "id": 46,
+  "id": 146,
   "role": "minutes",
   "title": "February 23, 2026 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1748,plainText=false)",
@@ -690,7 +2261,7 @@
   "pages": 9
  },
  {
-  "id": 47,
+  "id": 147,
   "role": "agenda",
   "title": "2026-01-26 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1670,plainText=false)",
@@ -705,7 +2276,7 @@
   "pages": 4
  },
  {
-  "id": 48,
+  "id": 148,
   "role": "minutes",
   "title": "January 26, 2026 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1707,plainText=false)",
@@ -720,7 +2291,7 @@
   "pages": 4
  },
  {
-  "id": 49,
+  "id": 149,
   "role": "agenda",
   "title": "2026-01-12 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1656,plainText=false)",
@@ -735,7 +2306,7 @@
   "pages": 6
  },
  {
-  "id": 50,
+  "id": 150,
   "role": "minutes",
   "title": "January 12, 2026 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1677,plainText=false)",
@@ -750,7 +2321,7 @@
   "pages": 14
  },
  {
-  "id": 51,
+  "id": 151,
   "role": "agenda",
   "title": "2025-12-22 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1644,plainText=false)",
@@ -765,7 +2336,7 @@
   "pages": 6
  },
  {
-  "id": 52,
+  "id": 152,
   "role": "agenda",
   "title": "2025-11-24 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1624,plainText=false)",
@@ -780,7 +2351,7 @@
   "pages": 4
  },
  {
-  "id": 53,
+  "id": 153,
   "role": "minutes",
   "title": "November 24, 2025 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1640,plainText=false)",
@@ -795,7 +2366,7 @@
   "pages": 6
  },
  {
-  "id": 54,
+  "id": 154,
   "role": "agenda",
   "title": "2025-12-08 City Council Meeting Agenda w/pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1636,plainText=false)",
@@ -810,7 +2381,7 @@
   "pages": 4
  },
  {
-  "id": 55,
+  "id": 155,
   "role": "minutes",
   "title": "December 8, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1653,plainText=false)",
@@ -825,7 +2396,7 @@
   "pages": 6
  },
  {
-  "id": 56,
+  "id": 156,
   "role": "agenda",
   "title": "2025-11-10 City Council Meeting Agenda w/ pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1607,plainText=false)",
@@ -840,7 +2411,7 @@
   "pages": 5
  },
  {
-  "id": 57,
+  "id": 157,
   "role": "minutes",
   "title": "November 10, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1630,plainText=false)",
@@ -855,7 +2426,7 @@
   "pages": 8
  },
  {
-  "id": 58,
+  "id": 158,
   "role": "agenda",
   "title": "2025-10-27 City Council Meeting Agenda w/ pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1596,plainText=false)",
@@ -870,7 +2441,7 @@
   "pages": 4
  },
  {
-  "id": 59,
+  "id": 159,
   "role": "minutes",
   "title": "October 27, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1614,plainText=false)",
@@ -885,7 +2456,7 @@
   "pages": 5
  },
  {
-  "id": 60,
+  "id": 160,
   "role": "agenda",
   "title": "2025-10-13 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1574,plainText=false)",
@@ -900,7 +2471,7 @@
   "pages": 3
  },
  {
-  "id": 61,
+  "id": 161,
   "role": "minutes",
   "title": "October 13, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1598,plainText=false)",
@@ -915,7 +2486,7 @@
   "pages": 4
  },
  {
-  "id": 62,
+  "id": 162,
   "role": "agenda",
   "title": "2025-09-22 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1561,plainText=false)",
@@ -930,7 +2501,7 @@
   "pages": 4
  },
  {
-  "id": 63,
+  "id": 163,
   "role": "minutes",
   "title": "September 22, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1581,plainText=false)",
@@ -945,7 +2516,7 @@
   "pages": 5
  },
  {
-  "id": 64,
+  "id": 164,
   "role": "agenda",
   "title": "2025-09-08 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1546,plainText=false)",
@@ -960,7 +2531,7 @@
   "pages": 4
  },
  {
-  "id": 65,
+  "id": 165,
   "role": "minutes",
   "title": "September 8, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1567,plainText=false)",
@@ -975,7 +2546,7 @@
   "pages": 6
  },
  {
-  "id": 66,
+  "id": 166,
   "role": "agenda",
   "title": "2025-08-25 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1534,plainText=false)",
@@ -990,7 +2561,7 @@
   "pages": 4
  },
  {
-  "id": 67,
+  "id": 167,
   "role": "minutes",
   "title": "August 25, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1556,plainText=false)",
@@ -1005,7 +2576,7 @@
   "pages": 8
  },
  {
-  "id": 68,
+  "id": 168,
   "role": "agenda",
   "title": "2025-08-11 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1527,plainText=false)",
@@ -1020,7 +2591,7 @@
   "pages": 4
  },
  {
-  "id": 69,
+  "id": 169,
   "role": "minutes",
   "title": "August 11, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1540,plainText=false)",
@@ -1035,7 +2606,7 @@
   "pages": 12
  },
  {
-  "id": 70,
+  "id": 170,
   "role": "agenda",
   "title": "2025-07-14 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1500,plainText=false)",
@@ -1050,7 +2621,7 @@
   "pages": 4
  },
  {
-  "id": 71,
+  "id": 171,
   "role": "minutes",
   "title": "2025-07-14 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1518,plainText=false)",
@@ -1065,7 +2636,7 @@
   "pages": 8
  },
  {
-  "id": 72,
+  "id": 172,
   "role": "agenda",
   "title": "2025-07-28 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1514,plainText=false)",
@@ -1080,7 +2651,7 @@
   "pages": 3
  },
  {
-  "id": 73,
+  "id": 173,
   "role": "minutes",
   "title": "July 28, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1531,plainText=false)",
@@ -1095,7 +2666,7 @@
   "pages": 8
  },
  {
-  "id": 74,
+  "id": 174,
   "role": "agenda",
   "title": "2025-06-23 City Council Regular Meeting Agenda w/pg # V2",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1492,plainText=false)",
@@ -1110,7 +2681,7 @@
   "pages": 6
  },
  {
-  "id": 75,
+  "id": 175,
   "role": "minutes",
   "title": "June 23, 2025 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1506,plainText=false)",
@@ -1125,7 +2696,7 @@
   "pages": 9
  },
  {
-  "id": 76,
+  "id": 176,
   "role": "agenda",
   "title": "2025-06-09 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1475,plainText=false)",
@@ -1140,7 +2711,7 @@
   "pages": 8
  },
  {
-  "id": 77,
+  "id": 177,
   "role": "minutes",
   "title": "June 9, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1494,plainText=false)",
@@ -1155,7 +2726,7 @@
   "pages": 14
  },
  {
-  "id": 78,
+  "id": 178,
   "role": "agenda",
   "title": "2025-05-26 City Council Meeting Cancellation",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1464,plainText=false)",
@@ -1170,7 +2741,7 @@
   "pages": 1
  },
  {
-  "id": 79,
+  "id": 179,
   "role": "agenda",
   "title": "2025-05-12 City Council Meeting Agenda w/ pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1452,plainText=false)",
@@ -1185,7 +2756,7 @@
   "pages": 6
  },
  {
-  "id": 80,
+  "id": 180,
   "role": "minutes",
   "title": "May 12, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1481,plainText=false)",
@@ -1200,7 +2771,7 @@
   "pages": 11
  },
  {
-  "id": 81,
+  "id": 181,
   "role": "agenda",
   "title": "2025-04-28 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1435,plainText=false)",
@@ -1215,7 +2786,7 @@
   "pages": 6
  },
  {
-  "id": 82,
+  "id": 182,
   "role": "minutes",
   "title": "April 28, 2025 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1461,plainText=false)",
@@ -1230,7 +2801,7 @@
   "pages": 9
  },
  {
-  "id": 83,
+  "id": 183,
   "role": "agenda",
   "title": "2025-04-14 City Council Special Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1419,plainText=false)",
@@ -1245,7 +2816,7 @@
   "pages": 5
  },
  {
-  "id": 84,
+  "id": 184,
   "role": "minutes",
   "title": "April 14, 2025 City Council Special Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1443,plainText=false)",
@@ -1260,7 +2831,7 @@
   "pages": 7
  },
  {
-  "id": 85,
+  "id": 185,
   "role": "agenda",
   "title": "2025-04-14 City Council Regular Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1415,plainText=false)",
@@ -1275,7 +2846,7 @@
   "pages": 1
  },
  {
-  "id": 86,
+  "id": 186,
   "role": "minutes",
   "title": "April 14, 2025 City Council Regular Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1442,plainText=false)",
@@ -1290,7 +2861,7 @@
   "pages": 2
  },
  {
-  "id": 87,
+  "id": 187,
   "role": "agenda",
   "title": "2025-03-24 City Council Meeting Agenda - Amended",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1407,plainText=false)",
@@ -1305,7 +2876,7 @@
   "pages": 6
  },
  {
-  "id": 88,
+  "id": 188,
   "role": "minutes",
   "title": "March 24, 2025 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1441,plainText=false)",
@@ -1320,7 +2891,7 @@
   "pages": 8
  },
  {
-  "id": 89,
+  "id": 189,
   "role": "agenda",
   "title": "2025-02-24 Raymore City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1364,plainText=false)",
@@ -1335,7 +2906,7 @@
   "pages": 4
  },
  {
-  "id": 90,
+  "id": 190,
   "role": "minutes",
   "title": "February 24, 2025 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1386,plainText=false)",
@@ -1350,7 +2921,7 @@
   "pages": 5
  },
  {
-  "id": 91,
+  "id": 191,
   "role": "agenda",
   "title": "2025-03-10 City Council Meeting Agenda w/ pg #",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1379,plainText=false)",
@@ -1365,7 +2936,7 @@
   "pages": 5
  },
  {
-  "id": 92,
+  "id": 192,
   "role": "minutes",
   "title": "March 10, 2025 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1410,plainText=false)",
@@ -1380,7 +2951,7 @@
   "pages": 8
  },
  {
-  "id": 93,
+  "id": 193,
   "role": "agenda",
   "title": "2025-01-27 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1320,plainText=false)",
@@ -1395,7 +2966,7 @@
   "pages": 3
  },
  {
-  "id": 94,
+  "id": 194,
   "role": "agenda",
   "title": "2025-02-10 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1345,plainText=false)",
@@ -1410,7 +2981,7 @@
   "pages": 5
  },
  {
-  "id": 95,
+  "id": 195,
   "role": "agenda",
   "title": "2024-12-09 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=283,plainText=false)",
@@ -1425,7 +2996,7 @@
   "pages": 6
  },
  {
-  "id": 96,
+  "id": 196,
   "role": "minutes",
   "title": "December 9, 2024 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=304,plainText=false)",
@@ -1440,7 +3011,7 @@
   "pages": 8
  },
  {
-  "id": 97,
+  "id": 197,
   "role": "agenda",
   "title": "2025-01-13 City Council Meeting Agenda w/ page numbers - Amended",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1314,plainText=false)",
@@ -1455,7 +3026,7 @@
   "pages": 5
  },
  {
-  "id": 98,
+  "id": 198,
   "role": "agenda",
   "title": "2024-10-28 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=234,plainText=false)",
@@ -1470,7 +3041,7 @@
   "pages": 5
  },
  {
-  "id": 99,
+  "id": 199,
   "role": "agenda",
   "title": "2024-11-11 City Council Meeting Cancellation Notice",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=256,plainText=false)",
@@ -1485,7 +3056,7 @@
   "pages": 1
  },
  {
-  "id": 100,
+  "id": 200,
   "role": "agenda",
   "title": "2024-11-25 City Council Meeting Agenda v2",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=262,plainText=false)",
@@ -1500,7 +3071,7 @@
   "pages": 6
  },
  {
-  "id": 101,
+  "id": 201,
   "role": "minutes",
   "title": "November 25, 2024 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=291,plainText=false)",
@@ -1515,7 +3086,7 @@
   "pages": 13
  },
  {
-  "id": 102,
+  "id": 202,
   "role": "agenda",
   "title": "2024-10-14 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=225,plainText=false)",
@@ -1530,7 +3101,7 @@
   "pages": 6
  },
  {
-  "id": 103,
+  "id": 203,
   "role": "minutes",
   "title": "October 14, 2024 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=241,plainText=false)",
@@ -1545,7 +3116,7 @@
   "pages": 14
  },
  {
-  "id": 104,
+  "id": 204,
   "role": "minutes",
   "title": "December 23, 2024 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1316,plainText=false)",
@@ -1560,7 +3131,7 @@
   "pages": 9
  },
  {
-  "id": 105,
+  "id": 205,
   "role": "agenda",
   "title": "2024-12-23 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=301,plainText=false)",
@@ -1575,7 +3146,7 @@
   "pages": 5
  },
  {
-  "id": 106,
+  "id": 206,
   "role": "agenda",
   "title": "2024-09-09 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=198,plainText=false)",
@@ -1590,7 +3161,7 @@
   "pages": 3
  },
  {
-  "id": 107,
+  "id": 207,
   "role": "minutes",
   "title": "September 9, 2024 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=216,plainText=false)",
@@ -1605,7 +3176,7 @@
   "pages": 4
  },
  {
-  "id": 108,
+  "id": 208,
   "role": "agenda",
   "title": "2024-09-23 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=210,plainText=false)",
@@ -1620,7 +3191,7 @@
   "pages": 5
  },
  {
-  "id": 109,
+  "id": 209,
   "role": "agenda",
   "title": "2024-08-26 City Council Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=173,plainText=false)",
@@ -1635,7 +3206,7 @@
   "pages": 4
  },
  {
-  "id": 110,
+  "id": 210,
   "role": "minutes",
   "title": "August 26, 2024 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=204,plainText=false)",
@@ -1650,7 +3221,7 @@
   "pages": 7
  },
  {
-  "id": 111,
+  "id": 211,
   "role": "agenda",
   "title": "2024-07-22 City Council Meeting Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=145,plainText=false)",
@@ -1665,7 +3236,7 @@
   "pages": 3
  },
  {
-  "id": 112,
+  "id": 212,
   "role": "minutes",
   "title": "July 22, 2024 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=167,plainText=false)",
@@ -1680,7 +3251,7 @@
   "pages": 4
  },
  {
-  "id": 113,
+  "id": 213,
   "role": "agenda",
   "title": "2024-08-12 City Council Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=156,plainText=false)",
@@ -1695,7 +3266,7 @@
   "pages": 4
  },
  {
-  "id": 114,
+  "id": 214,
   "role": "minutes",
   "title": "August 12, 2024 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=184,plainText=false)",
@@ -1710,7 +3281,7 @@
   "pages": 7
  },
  {
-  "id": 115,
+  "id": 215,
   "role": "agenda",
   "title": "2024-07-08 City Council Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=121,plainText=false)",
@@ -1725,7 +3296,7 @@
   "pages": 3
  },
  {
-  "id": 116,
+  "id": 216,
   "role": "minutes",
   "title": "2024-06-10 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=113,plainText=false)",
@@ -1740,7 +3311,7 @@
   "pages": 16
  },
  {
-  "id": 117,
+  "id": 217,
   "role": "agenda",
   "title": "2024-06-10 City Council Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=85,plainText=false)",
@@ -1755,7 +3326,7 @@
   "pages": 5
  },
  {
-  "id": 118,
+  "id": 218,
   "role": "agenda",
   "title": "2024-06-24 City Council Agenda",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=107,plainText=false)",
@@ -1770,7 +3341,7 @@
   "pages": 5
  },
  {
-  "id": 119,
+  "id": 219,
   "role": "minutes",
   "title": "June 24, 2024 City Council Meeting Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=130,plainText=false)",
@@ -1785,7 +3356,7 @@
   "pages": 7
  },
  {
-  "id": 120,
+  "id": 220,
   "role": "agenda",
   "title": "2024-05-27 City Council Meeting Cancellation Notice",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=72,plainText=false)",
@@ -1800,7 +3371,7 @@
   "pages": 1
  },
  {
-  "id": 121,
+  "id": 221,
   "role": "agenda",
   "title": "2024-05-13 City Council Agenda - Amended",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=68,plainText=false)",
@@ -1815,7 +3386,7 @@
   "pages": 3
  },
  {
-  "id": 122,
+  "id": 222,
   "role": "minutes",
   "title": "2024-05-13 City Council Minutes",
   "url": "https://raymoremo.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=96,plainText=false)",

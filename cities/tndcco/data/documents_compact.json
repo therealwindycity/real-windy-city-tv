@@ -2,6 +2,351 @@
  {
   "id": 1,
   "role": "agenda",
+  "title": "Board of County Commissioners Business Meeting meeting agenda — December 22, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4211_A_Board_of_County_Commissioners_Business_Meeting_26-12-22_AGENDA.pdf",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "3a3b0adff539c7c4031fc4961654623346bde881",
+  "sha256": "a61e156b159a1f7864950aa08c4a5a5801965cd5ffab1a7b3796e1a9e82f71b8",
+  "meetingSlug": "2026-12-22-board-of-county-commissioners-business-meeting",
+  "date": "2026-12-22",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners Business Meeting",
+  "episodeTitle": "Board of County Commissioners Business Meeting — December 22, 2026"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Board of County Commissioners Land Use Meeting/Public Hearing meeting agenda — December 22, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4265_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-12-22_AGENDA.pdf",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "57bc770f0e19276ea6854d427f94f8b6980ff82c",
+  "sha256": "286bc8a49eaea9e90f71e9e3f8489e864c32c18263211986dd73fdda53ccd0c0",
+  "meetingSlug": "2026-12-22-board-of-county-commissioners-land-use-meeting-public-hearing",
+  "date": "2026-12-22",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners Land Use Meeting/Public Hearing",
+  "episodeTitle": "Board of County Commissioners Land Use Meeting/Public Hearing — December 22, 2026"
+ },
+ {
+  "id": 3,
+  "role": "agenda",
+  "title": "Planning Commission Regular Meeting meeting agenda — December 21, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4282_A_Planning_Commission_Regular_Meeting_26-12-21_AGENDA.pdf",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "447effcc6d012d2ecc59bf72ef926474126eef35",
+  "sha256": "e383e876dad34e70fd9eba2e9513ddc4d37f223abcecbb82d94d81f4103c32c7",
+  "meetingSlug": "2026-12-21-planning-commission-regular-meeting",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Planning Commission Regular Meeting",
+  "episodeTitle": "Planning Commission Regular Meeting — December 21, 2026"
+ },
+ {
+  "id": 4,
+  "role": "agenda",
+  "title": "Historic Preservation Board meeting agenda — December 16, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4145_A_Historic_Preservation_Board_26-12-16_AGENDA.pdf",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "9979fd92411a18c3db2b66e8737e5768a123f6a8",
+  "sha256": "42aa0ddfbd8b3a36de6dcca73af89ba34bba02f24f59f135035f9503e5cf6e03",
+  "meetingSlug": "2026-12-16-historic-preservation-board",
+  "date": "2026-12-16",
+  "season": 2026,
+  "bodyName": "Historic Preservation Board",
+  "episodeTitle": "Historic Preservation Board — December 16, 2026"
+ },
+ {
+  "id": 5,
+  "role": "agenda",
+  "title": "Board of County Commissioners Business Meeting meeting agenda — December 15, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4057_A_Board_of_County_Commissioners_Business_Meeting_26-12-15_AGENDA.pdf",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "de3d86c115d11e88371c6d777e0a6703a6b42ea2",
+  "sha256": "4961d26755bb70572a91dff40edafb12053867ff5c7884e134820aa5e2423a9d",
+  "meetingSlug": "2026-12-15-board-of-county-commissioners-business-meeting",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners Business Meeting",
+  "episodeTitle": "Board of County Commissioners Business Meeting — December 15, 2026"
+ },
+ {
+  "id": 6,
+  "role": "agenda",
+  "title": "Board of County Commissioners Land Use Meeting/Public Hearing meeting agenda — December 15, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4058_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-12-15_AGENDA.pdf",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "f9831cda694c298833901c177e3cfe46e3e45f3f",
+  "sha256": "4662ef0eaf3a13217ed25a19dee5825893fa1b01b8d51bbfb779b5c50e74de6e",
+  "meetingSlug": "2026-12-15-board-of-county-commissioners-land-use-meeting-public-hearing",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners Land Use Meeting/Public Hearing",
+  "episodeTitle": "Board of County Commissioners Land Use Meeting/Public Hearing — December 15, 2026"
+ },
+ {
+  "id": 7,
+  "role": "agenda",
+  "title": "Lincoln Station Local Improvement District No. 07-01 meeting agenda — December 15, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4279_A_Lincoln_Station_Local_Improvement_District_No._07-01_26-12-15_AGENDA.pdf",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "738d3ab1b20df8e02bbc159b6b288be28699deee",
+  "sha256": "1b59c0559dfe365c4810d2a6c76c8a3897ec67f038b9e8508e0b1b7e3af9e77e",
+  "meetingSlug": "2026-12-15-lincoln-station-local-improvement-district-no-07-01",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Lincoln Station Local Improvement District No. 07-01",
+  "episodeTitle": "Lincoln Station Local Improvement District No. 07-01 — December 15, 2026"
+ },
+ {
+  "id": 8,
+  "role": "agenda",
+  "title": "Woodmoor Mountain General Improvement District meeting agenda — December 15, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4280_A_Woodmoor_Mountain_General_Improvement_District_26-12-15_AGENDA.pdf",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "d6d1096652f287b225a2ef0ae53443a2ffa1b4ec",
+  "sha256": "cb91198d2dd780455e4a6f16bef9a6df11ad8e72c48f50a62dbb92d3dbfb23c6",
+  "meetingSlug": "2026-12-15-woodmoor-mountain-general-improvement-district",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Woodmoor Mountain General Improvement District",
+  "episodeTitle": "Woodmoor Mountain General Improvement District — December 15, 2026"
+ },
+ {
+  "id": 9,
+  "role": "agenda",
+  "title": "Liquor Authority meeting agenda — December 14, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4256_A_Liquor_Authority_26-12-14_AGENDA.pdf",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "ad481f61316d0c7938ee591901327f2052787010",
+  "sha256": "a2a3c4e343e70b6beb07056f8fa4c9753552dda649a0a0689c91fe681262be05",
+  "meetingSlug": "2026-12-14-liquor-authority",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Liquor Authority",
+  "episodeTitle": "Liquor Authority — December 14, 2026"
+ },
+ {
+  "id": 10,
+  "role": "agenda",
+  "title": "Board of Adjustment meeting agenda — December 14, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4257_A_Board_of_Adjustment_26-12-14_AGENDA.pdf",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "d8844c7f570e82de2f96c7e185e121116266de02",
+  "sha256": "9ddaf13b87d5ca513c4a4f4b3b396bc97640d2022acba9b5111094a99191128a",
+  "meetingSlug": "2026-12-14-board-of-adjustment",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Board of Adjustment",
+  "episodeTitle": "Board of Adjustment — December 14, 2026"
+ },
+ {
+  "id": 11,
+  "role": "agenda",
+  "title": "Douglas County Board of Health meeting agenda — December 10, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4297_A_Douglas_County_Board_of_Health_26-12-10_AGENDA.pdf",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "c1a5f26af8e35d3cc4a47a9d06446ade08b81b32",
+  "sha256": "67fecb93d97d8238f91ea2de44e3c25b6583a0d9b2d7df646fd6d2f73ceba23c",
+  "meetingSlug": "2026-12-10-douglas-county-board-of-health",
+  "date": "2026-12-10",
+  "season": 2026,
+  "bodyName": "Douglas County Board of Health",
+  "episodeTitle": "Douglas County Board of Health — December 10, 2026"
+ },
+ {
+  "id": 12,
+  "role": "agenda",
+  "title": "Board of County Commissioners Business Meeting meeting agenda — December 8, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4055_A_Board_of_County_Commissioners_Business_Meeting_26-12-08_AGENDA.pdf",
+  "pages": 7,
+  "ocr": true,
+  "sha1": "4943b625733b988510edf13effc3cf67152b34ba",
+  "sha256": "90f2c4c22e84d5617e622b46e16218cfab7450a53e336dc96c971aa0791a3bb3",
+  "meetingSlug": "2026-12-08-board-of-county-commissioners-business-meeting",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners Business Meeting",
+  "episodeTitle": "Board of County Commissioners Business Meeting — December 8, 2026"
+ },
+ {
+  "id": 13,
+  "role": "agenda",
+  "title": "Board of County Commissioners Land Use Meeting/Public Hearing meeting agenda — December 8, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4056_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-12-08_AGENDA.pdf",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "a1eccad40a9ffa77085df4d57fcadabee7524009",
+  "sha256": "18733bd4f87dac4687923c4f6c2999f8aa840674f3e490a47ffeab830db88158",
+  "meetingSlug": "2026-12-08-board-of-county-commissioners-land-use-meeting-public-hearing",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners Land Use Meeting/Public Hearing",
+  "episodeTitle": "Board of County Commissioners Land Use Meeting/Public Hearing — December 8, 2026"
+ },
+ {
+  "id": 14,
+  "role": "agenda",
+  "title": "Planning Commission Regular Meeting meeting agenda — December 7, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4130_A_Planning_Commission_Regular_Meeting_26-12-07_AGENDA.pdf",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "96fed96705aca8a98d6a1014b42d9c81497a8671",
+  "sha256": "2eacc725f51ac6ceb0916f76302d9b6aa3a47a7ad5ed09ea692deff0013f3a12",
+  "meetingSlug": "2026-12-07-planning-commission-regular-meeting",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "Planning Commission Regular Meeting",
+  "episodeTitle": "Planning Commission Regular Meeting — December 7, 2026"
+ },
+ {
+  "id": 15,
+  "role": "agenda",
+  "title": "Planning Commission Pre-Meeting & Administration Training Session meeting agenda — December 7, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/12/4131_A_Planning_Commission_Pre-Meeting___Administration_Training_Session_26-12-07_AGENDA.pdf",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "e7f83d7e0280a2f661947705d8f109ae9b8dbe21",
+  "sha256": "0a2edb8405ad10128e064291d902e8cc858eb4508cd9f7651baac327d69390ca",
+  "meetingSlug": "2026-12-07-planning-commission-pre-meeting-administration-training-session",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "Planning Commission Pre-Meeting & Administration Training Session",
+  "episodeTitle": "Planning Commission Pre-Meeting & Administration Training Session — December 7, 2026"
+ },
+ {
+  "id": 16,
+  "role": "minutes",
+  "title": "Board of County Commissioners Land Use Meeting/Public Hearing meeting minutes — November 24, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4053_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-11-24_MINUTES.pdf",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "f072daaed2eecdd059252ec80b9de900e43dd3d6",
+  "sha256": "7fc69140cb883eefc494cf6c80d976f3011e394498ed1ccf3b2c8b2c8f31e196",
+  "meetingSlug": "2026-11-24-board-of-county-commissioners-land-use-meeting-public-hearing",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners Land Use Meeting/Public Hearing",
+  "episodeTitle": "Board of County Commissioners Land Use Meeting/Public Hearing — November 24, 2026"
+ },
+ {
+  "id": 17,
+  "role": "minutes",
+  "title": "Board of County Commissioners Business Meeting meeting minutes — November 24, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4224_M_Board_of_County_Commissioners_Business_Meeting_26-11-24_MINUTES.pdf",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "0899fee68cbd49a2af00f0ef3e891ceafd0563be",
+  "sha256": "85d1a73c2e85e1f20599d003a342e705c1a7d5bb9b3f7a565cfd7856188a5c97",
+  "meetingSlug": "2026-11-24-board-of-county-commissioners-business-meeting",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "Board of County Commissioners Business Meeting",
+  "episodeTitle": "Board of County Commissioners Business Meeting — November 24, 2026"
+ },
+ {
+  "id": 18,
+  "role": "agenda",
+  "title": "Historic Preservation Board meeting agenda — November 18, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4144_A_Historic_Preservation_Board_26-11-18_AGENDA.pdf",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "a096daa745ecdb79293d95474dc284ecf8df3b30",
+  "sha256": "6388a47c2ceb338d436ae4db7072703ee4fda4e455431f8256ec0ef0eb01813c",
+  "meetingSlug": "2026-11-18-historic-preservation-board",
+  "date": "2026-11-18",
+  "season": 2026,
+  "bodyName": "Historic Preservation Board",
+  "episodeTitle": "Historic Preservation Board — November 18, 2026"
+ },
+ {
+  "id": 19,
+  "role": "agenda",
+  "title": "Planning Commission Regular Meeting meeting agenda — November 16, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4128_A_Planning_Commission_Regular_Meeting_26-11-16_AGENDA.pdf",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "5339151c94a9bad703b6c11e780230c6a327ed0c",
+  "sha256": "f412fb40be0d5bb303e47c21f3443f04dbd83ec26b63b9c0c257bfcd4ada6123",
+  "meetingSlug": "2026-11-16-planning-commission-regular-meeting",
+  "date": "2026-11-16",
+  "season": 2026,
+  "bodyName": "Planning Commission Regular Meeting",
+  "episodeTitle": "Planning Commission Regular Meeting — November 16, 2026"
+ },
+ {
+  "id": 20,
+  "role": "agenda",
+  "title": "Planning Commission Pre-Meeting & Administration Training Session meeting agenda — November 16, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4129_A_Planning_Commission_Pre-Meeting___Administration_Training_Session_26-11-16_AGENDA.pdf",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "0b6c058808a64cf7135bf5508b8257082bf2771f",
+  "sha256": "2f179278bc84e5b9f8a64a2096a07216bcfbd9f0f17a2d50a86500718dfbe98d",
+  "meetingSlug": "2026-11-16-planning-commission-pre-meeting-administration-training-session",
+  "date": "2026-11-16",
+  "season": 2026,
+  "bodyName": "Planning Commission Pre-Meeting & Administration Training Session",
+  "episodeTitle": "Planning Commission Pre-Meeting & Administration Training Session — November 16, 2026"
+ },
+ {
+  "id": 21,
+  "role": "agenda",
+  "title": "Rueter-Hess Advisory Board meeting agenda — November 13, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/3951_A_Rueter-Hess_Advisory_Board_26-11-13_AGENDA.pdf",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "456e60b95bae82075476184677a894af1c0da82a",
+  "sha256": "ec17e53f6641f4420c6c3df1301ae1667839ab6a08ccb314c612ba153a8d3a5b",
+  "meetingSlug": "2026-11-13-rueter-hess-advisory-board",
+  "date": "2026-11-13",
+  "season": 2026,
+  "bodyName": "Rueter-Hess Advisory Board",
+  "episodeTitle": "Rueter-Hess Advisory Board — November 13, 2026"
+ },
+ {
+  "id": 22,
+  "role": "agenda",
+  "title": "Liquor Authority meeting agenda — November 9, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4223_A_Liquor_Authority_26-11-09_AGENDA.pdf",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "f74b8c13bed06aa9ea24fc6fbb354c33ebbbacec",
+  "sha256": "28b7a6d0e22d0b746a0488504ce7b76d5c5f3e13a764445c5d6e4599c2d5894e",
+  "meetingSlug": "2026-11-09-liquor-authority",
+  "date": "2026-11-09",
+  "season": 2026,
+  "bodyName": "Liquor Authority",
+  "episodeTitle": "Liquor Authority — November 9, 2026"
+ },
+ {
+  "id": 23,
+  "role": "agenda",
+  "title": "Board of Equalization meeting agenda — November 3, 2026",
+  "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4213_A_Board_of_Equalization_26-11-03_AGENDA.pdf",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "fb1bbd9b88ead7a1ce9b3a69ebe460310a39af3a",
+  "sha256": "78814e8eccc2bfa16a5ced7bab35e050a6a0a935b5cc551a56b348af4b2447f2",
+  "meetingSlug": "2026-11-03-board-of-equalization",
+  "date": "2026-11-03",
+  "season": 2026,
+  "bodyName": "Board of Equalization",
+  "episodeTitle": "Board of Equalization — November 3, 2026"
+ },
+ {
+  "id": 24,
+  "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — November 24, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4053_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-11-24_AGENDA.pdf",
   "ocr": false,
@@ -15,7 +360,7 @@
   "pages": 1
  },
  {
-  "id": 2,
+  "id": 25,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — November 24, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4224_A_Board_of_County_Commissioners_Business_Meeting_26-11-24_AGENDA.pdf",
@@ -30,7 +375,7 @@
   "pages": 8
  },
  {
-  "id": 3,
+  "id": 26,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — November 10, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4051_A_Board_of_County_Commissioners_Business_Meeting_26-11-10_AGENDA.pdf",
@@ -45,7 +390,7 @@
   "pages": 6
  },
  {
-  "id": 4,
+  "id": 27,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — November 10, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4051_M_Board_of_County_Commissioners_Business_Meeting_26-11-10_MINUTES.pdf",
@@ -60,7 +405,7 @@
   "pages": 6
  },
  {
-  "id": 5,
+  "id": 28,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — November 10, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4052_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-11-10_AGENDA.pdf",
@@ -75,7 +420,7 @@
   "pages": 2
  },
  {
-  "id": 6,
+  "id": 29,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — November 10, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4052_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-11-10_MINUTES.pdf",
@@ -90,7 +435,7 @@
   "pages": 3
  },
  {
-  "id": 7,
+  "id": 30,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — November 3, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4054_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-11-03_AGENDA.pdf",
@@ -105,7 +450,7 @@
   "pages": 2
  },
  {
-  "id": 8,
+  "id": 31,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — November 3, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4054_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-11-03_MINUTES.pdf",
@@ -120,7 +465,7 @@
   "pages": 4
  },
  {
-  "id": 9,
+  "id": 32,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — November 3, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4235_A_Board_of_County_Commissioners_Business_Meeting_26-11-03_AGENDA.pdf",
@@ -135,7 +480,7 @@
   "pages": 6
  },
  {
-  "id": 10,
+  "id": 33,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — November 3, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/11/4235_M_Board_of_County_Commissioners_Business_Meeting_26-11-03_MINUTES.pdf",
@@ -150,7 +495,7 @@
   "pages": 6
  },
  {
-  "id": 11,
+  "id": 34,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — October 27, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/10/4049_A_Board_of_County_Commissioners_Business_Meeting_26-10-27_AGENDA.pdf",
@@ -165,7 +510,7 @@
   "pages": 1
  },
  {
-  "id": 12,
+  "id": 35,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — October 27, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/10/4237_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-10-27_AGENDA.pdf",
@@ -180,7 +525,7 @@
   "pages": 1
  },
  {
-  "id": 13,
+  "id": 36,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — October 20, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/10/4047_A_Board_of_County_Commissioners_Business_Meeting_26-10-20_AGENDA.pdf",
@@ -195,7 +540,7 @@
   "pages": 8
  },
  {
-  "id": 14,
+  "id": 37,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — October 20, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/10/4047_M_Board_of_County_Commissioners_Business_Meeting_26-10-20_MINUTES.pdf",
@@ -210,7 +555,7 @@
   "pages": 5
  },
  {
-  "id": 15,
+  "id": 38,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — October 20, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/10/4209_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-10-20_AGENDA.pdf",
@@ -225,7 +570,7 @@
   "pages": 2
  },
  {
-  "id": 16,
+  "id": 39,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — October 20, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/10/4209_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-10-20_MINUTES.pdf",
@@ -240,7 +585,7 @@
   "pages": 2
  },
  {
-  "id": 17,
+  "id": 40,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — September 22, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/9/4045_A_Board_of_County_Commissioners_Business_Meeting_26-09-22_AGENDA.pdf",
@@ -255,7 +600,7 @@
   "pages": 7
  },
  {
-  "id": 18,
+  "id": 41,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — September 22, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/9/4045_M_Board_of_County_Commissioners_Business_Meeting_26-09-22_MINUTES.pdf",
@@ -270,7 +615,7 @@
   "pages": 5
  },
  {
-  "id": 19,
+  "id": 42,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — September 22, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/9/4046_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-09-22_AGENDA.pdf",
@@ -285,7 +630,7 @@
   "pages": 1
  },
  {
-  "id": 20,
+  "id": 43,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — September 22, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/9/4046_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-09-22_MINUTES.pdf",
@@ -300,7 +645,7 @@
   "pages": 2
  },
  {
-  "id": 21,
+  "id": 44,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — September 8, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/9/4043_A_Board_of_County_Commissioners_Business_Meeting_26-09-08_AGENDA.pdf",
@@ -315,7 +660,7 @@
   "pages": 5
  },
  {
-  "id": 22,
+  "id": 45,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — September 8, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/9/4043_M_Board_of_County_Commissioners_Business_Meeting_26-09-08_MINUTES.pdf",
@@ -330,7 +675,7 @@
   "pages": 6
  },
  {
-  "id": 23,
+  "id": 46,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — September 8, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/9/4044_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-09-08_AGENDA.pdf",
@@ -345,7 +690,7 @@
   "pages": 2
  },
  {
-  "id": 24,
+  "id": 47,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — September 8, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/9/4044_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-09-08_MINUTES.pdf",
@@ -360,7 +705,7 @@
   "pages": 4
  },
  {
-  "id": 25,
+  "id": 48,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — September 4, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/9/4200_A_Board_of_County_Commissioners_Business_Meeting_26-09-04_AGENDA.pdf",
@@ -375,7 +720,7 @@
   "pages": 1
  },
  {
-  "id": 26,
+  "id": 49,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — September 3, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/9/4196_A_Board_of_County_Commissioners_Business_Meeting_26-09-03_AGENDA.pdf",
@@ -390,7 +735,7 @@
   "pages": 2
  },
  {
-  "id": 27,
+  "id": 50,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — August 31, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4194_A_Board_of_County_Commissioners_Business_Meeting_26-08-31_AGENDA.pdf",
@@ -405,7 +750,7 @@
   "pages": 1
  },
  {
-  "id": 28,
+  "id": 51,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — August 31, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4194_M_Board_of_County_Commissioners_Business_Meeting_26-08-31_MINUTES.pdf",
@@ -420,7 +765,7 @@
   "pages": 3
  },
  {
-  "id": 29,
+  "id": 52,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — August 28, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4192_A_Board_of_County_Commissioners_Business_Meeting_26-08-28_AGENDA.pdf",
@@ -435,7 +780,7 @@
   "pages": 1
  },
  {
-  "id": 30,
+  "id": 53,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — August 28, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4192_M_Board_of_County_Commissioners_Business_Meeting_26-08-28_MINUTES.pdf",
@@ -450,7 +795,7 @@
   "pages": 6
  },
  {
-  "id": 31,
+  "id": 54,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — August 25, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4041_A_Board_of_County_Commissioners_Business_Meeting_26-08-25_AGENDA.pdf",
@@ -465,7 +810,7 @@
   "pages": 7
  },
  {
-  "id": 32,
+  "id": 55,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — August 25, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4041_M_Board_of_County_Commissioners_Business_Meeting_26-08-25_MINUTES.pdf",
@@ -480,7 +825,7 @@
   "pages": 6
  },
  {
-  "id": 33,
+  "id": 56,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — August 25, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4042_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-08-25_AGENDA.pdf",
@@ -495,7 +840,7 @@
   "pages": 1
  },
  {
-  "id": 34,
+  "id": 57,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — August 25, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4042_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-08-25_MINUTES.pdf",
@@ -510,7 +855,7 @@
   "pages": 2
  },
  {
-  "id": 35,
+  "id": 58,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — August 11, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4039_A_Board_of_County_Commissioners_Business_Meeting_26-08-11_AGENDA.pdf",
@@ -525,7 +870,7 @@
   "pages": 5
  },
  {
-  "id": 36,
+  "id": 59,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — August 11, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4039_M_Board_of_County_Commissioners_Business_Meeting_26-08-11_MINUTES.pdf",
@@ -540,7 +885,7 @@
   "pages": 6
  },
  {
-  "id": 37,
+  "id": 60,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — August 11, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4040_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-08-11_AGENDA.pdf",
@@ -555,7 +900,7 @@
   "pages": 2
  },
  {
-  "id": 38,
+  "id": 61,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — August 11, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4040_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-08-11_MINUTES.pdf",
@@ -570,7 +915,7 @@
   "pages": 3
  },
  {
-  "id": 39,
+  "id": 62,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — August 4, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4185_A_Board_of_County_Commissioners_Business_Meeting_26-08-04_AGENDA.pdf",
@@ -585,7 +930,7 @@
   "pages": 5
  },
  {
-  "id": 40,
+  "id": 63,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — August 4, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4185_M_Board_of_County_Commissioners_Business_Meeting_26-08-04_MINUTES.pdf",
@@ -600,7 +945,7 @@
   "pages": 5
  },
  {
-  "id": 41,
+  "id": 64,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — August 4, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4186_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-08-04_AGENDA.pdf",
@@ -615,7 +960,7 @@
   "pages": 2
  },
  {
-  "id": 42,
+  "id": 65,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — August 4, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/8/4186_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-08-04_MINUTES.pdf",
@@ -630,7 +975,7 @@
   "pages": 3
  },
  {
-  "id": 43,
+  "id": 66,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — July 28, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/7/4037_A_Board_of_County_Commissioners_Business_Meeting_26-07-28_AGENDA.pdf",
@@ -645,7 +990,7 @@
   "pages": 5
  },
  {
-  "id": 44,
+  "id": 67,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — July 28, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/7/4038_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-07-28_AGENDA.pdf",
@@ -660,7 +1005,7 @@
   "pages": 2
  },
  {
-  "id": 45,
+  "id": 68,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — July 14, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/7/4035_A_Board_of_County_Commissioners_Business_Meeting_26-07-14_AGENDA.pdf",
@@ -675,7 +1020,7 @@
   "pages": 8
  },
  {
-  "id": 46,
+  "id": 69,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — July 14, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/7/4035_M_Board_of_County_Commissioners_Business_Meeting_26-07-14_MINUTES.pdf",
@@ -690,7 +1035,7 @@
   "pages": 6
  },
  {
-  "id": 47,
+  "id": 70,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — July 14, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/7/4036_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-07-14_AGENDA.pdf",
@@ -705,7 +1050,7 @@
   "pages": 2
  },
  {
-  "id": 48,
+  "id": 71,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — July 14, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/7/4036_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-07-14_MINUTES.pdf",
@@ -720,7 +1065,7 @@
   "pages": 4
  },
  {
-  "id": 49,
+  "id": 72,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — June 23, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/6/4033_A_Board_of_County_Commissioners_Business_Meeting_26-06-23_AGENDA.pdf",
@@ -735,7 +1080,7 @@
   "pages": 7
  },
  {
-  "id": 50,
+  "id": 73,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — June 23, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/6/4033_M_Board_of_County_Commissioners_Business_Meeting_26-06-23_MINUTES.pdf",
@@ -750,7 +1095,7 @@
   "pages": 7
  },
  {
-  "id": 51,
+  "id": 74,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — June 23, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/6/4034_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-06-23_AGENDA.pdf",
@@ -765,7 +1110,7 @@
   "pages": 2
  },
  {
-  "id": 52,
+  "id": 75,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — June 23, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/6/4034_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-06-23_MINUTES.pdf",
@@ -780,7 +1125,7 @@
   "pages": 4
  },
  {
-  "id": 53,
+  "id": 76,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — June 9, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/6/4031_A_Board_of_County_Commissioners_Business_Meeting_26-06-09_AGENDA.pdf",
@@ -795,7 +1140,7 @@
   "pages": 4
  },
  {
-  "id": 54,
+  "id": 77,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — June 9, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/6/4031_M_Board_of_County_Commissioners_Business_Meeting_26-06-09_MINUTES.pdf",
@@ -810,7 +1155,7 @@
   "pages": 5
  },
  {
-  "id": 55,
+  "id": 78,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — June 9, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/6/4032_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-06-09_AGENDA.pdf",
@@ -825,7 +1170,7 @@
   "pages": 1
  },
  {
-  "id": 56,
+  "id": 79,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — June 9, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/6/4032_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-06-09_MINUTES.pdf",
@@ -840,7 +1185,7 @@
   "pages": 2
  },
  {
-  "id": 57,
+  "id": 80,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — May 26, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/5/4029_A_Board_of_County_Commissioners_Business_Meeting_26-05-26_AGENDA.pdf",
@@ -855,7 +1200,7 @@
   "pages": 8
  },
  {
-  "id": 58,
+  "id": 81,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — May 26, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/5/4029_M_Board_of_County_Commissioners_Business_Meeting_26-05-26_MINUTES.pdf",
@@ -870,7 +1215,7 @@
   "pages": 7
  },
  {
-  "id": 59,
+  "id": 82,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — May 26, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/5/4030_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-05-26_AGENDA.pdf",
@@ -885,7 +1230,7 @@
   "pages": 1
  },
  {
-  "id": 60,
+  "id": 83,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — May 26, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/5/4030_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-05-26_MINUTES.pdf",
@@ -900,7 +1245,7 @@
   "pages": 2
  },
  {
-  "id": 61,
+  "id": 84,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — May 12, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/5/4027_A_Board_of_County_Commissioners_Business_Meeting_26-05-12_AGENDA.pdf",
@@ -915,7 +1260,7 @@
   "pages": 7
  },
  {
-  "id": 62,
+  "id": 85,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — May 12, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/5/4027_M_Board_of_County_Commissioners_Business_Meeting_26-05-12_MINUTES.pdf",
@@ -930,7 +1275,7 @@
   "pages": 6
  },
  {
-  "id": 63,
+  "id": 86,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing agenda — May 12, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/5/4028_A_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-05-12_AGENDA.pdf",
@@ -945,7 +1290,7 @@
   "pages": 2
  },
  {
-  "id": 64,
+  "id": 87,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Land Use Meeting/Public Hearing minutes — May 12, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/5/4028_M_Board_of_County_Commissioners_Land_Use_Meeting_Public_Hearing_26-05-12_MINUTES.pdf",
@@ -960,7 +1305,7 @@
   "pages": 4
  },
  {
-  "id": 65,
+  "id": 88,
   "role": "agenda",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting agenda — April 28, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/4/4025_A_Board_of_County_Commissioners_Business_Meeting_26-04-28_AGENDA.pdf",
@@ -975,7 +1320,7 @@
   "pages": 7
  },
  {
-  "id": 66,
+  "id": 89,
   "role": "minutes",
   "title": "Douglas County, CO (The Network) Board of County Commissioners Business Meeting minutes — April 28, 2026",
   "url": "https://douglascounty.legistar1.com/douglascounty/meetings/2026/4/4025_M_Board_of_County_Commissioners_Business_Meeting_26-04-28_MINUTES.pdf",

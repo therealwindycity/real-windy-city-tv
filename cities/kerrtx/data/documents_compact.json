@@ -2,6 +2,511 @@
  {
   "id": 1,
   "role": "agenda",
+  "title": "kerrtx Economic Improvement Corporation agenda — December 21, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4098,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "7e55a524dac4fbd574cac78fec23f854736f03c4",
+  "sha256": "b48623a180ee1e225cb0805cf892a332285a9b74826bb52f67bfd3721258770b",
+  "meetingSlug": "2026-12-21-economic-improvement-corporation",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Economic Improvement Corporation",
+  "episodeTitle": "Economic Improvement Corporation Meeting — December 21, 2026"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "kerrtx Economic Improvement Corporation agenda — December 21, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4099,plainText=false)",
+  "pages": 54,
+  "ocr": true,
+  "sha1": "b4e1dbc67a5c5a9c1c8dfb42c2818b41ffbe3c17",
+  "sha256": "9d56d9fa55069a5caf77005e19d00b58ccb53381b5fec9de3031beac472d49c7",
+  "meetingSlug": "2026-12-21-economic-improvement-corporation",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Economic Improvement Corporation",
+  "episodeTitle": "Economic Improvement Corporation Meeting — December 21, 2026"
+ },
+ {
+  "id": 3,
+  "role": "attachment",
+  "title": "kerrtx Economic Improvement Corporation attachment — December 21, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2615)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "00f9382721fec4d932d43eb1017053662413b65a",
+  "sha256": "ad495e76f87de065dc2015d2ffeb5d3957a39750c6bdea964b8354ac0548468c",
+  "meetingSlug": "2026-12-21-economic-improvement-corporation",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Economic Improvement Corporation",
+  "episodeTitle": "Economic Improvement Corporation Meeting — December 21, 2026",
+  "itemNo": "2026-643"
+ },
+ {
+  "id": 4,
+  "role": "attachment",
+  "title": "kerrtx Economic Improvement Corporation attachment — December 21, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2617)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "dba113018313cf76af231315dd8dc321c3e9da0f",
+  "sha256": "285049e54de3d4add22901244ea8976aadb2dffb7dc6b15897eed361d9074a11",
+  "meetingSlug": "2026-12-21-economic-improvement-corporation",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Economic Improvement Corporation",
+  "episodeTitle": "Economic Improvement Corporation Meeting — December 21, 2026",
+  "itemNo": "2026-645"
+ },
+ {
+  "id": 5,
+  "role": "attachment",
+  "title": "kerrtx Economic Improvement Corporation attachment — December 21, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2621)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "4654d86ca825e2de404af0702761d667448eb8c6",
+  "sha256": "d108b5948f68a6047e8ef9b31eafb47e4c6872a7982560419f77025c2a9eb756",
+  "meetingSlug": "2026-12-21-economic-improvement-corporation",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Economic Improvement Corporation",
+  "episodeTitle": "Economic Improvement Corporation Meeting — December 21, 2026",
+  "itemNo": "2026-646"
+ },
+ {
+  "id": 6,
+  "role": "attachment",
+  "title": "kerrtx Economic Improvement Corporation attachment — December 21, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2622)",
+  "pages": 15,
+  "ocr": true,
+  "sha1": "573d7558bd93789766ac13202dba3731aa095fb2",
+  "sha256": "c1653849c72bac67a513dd026144f8a8030600db75e8b7ee4be33188c71c2ee6",
+  "meetingSlug": "2026-12-21-economic-improvement-corporation",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Economic Improvement Corporation",
+  "episodeTitle": "Economic Improvement Corporation Meeting — December 21, 2026",
+  "itemNo": "2026-651"
+ },
+ {
+  "id": 7,
+  "role": "attachment",
+  "title": "kerrtx Economic Improvement Corporation attachment — December 21, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2626)",
+  "pages": 8,
+  "ocr": false,
+  "sha1": "f986648a0222fc4b4c4c9dba9d82b7318662e5c4",
+  "sha256": "94c950cac719c981d398f87285e22915178604e872a7d35d05518657ef3174e1",
+  "meetingSlug": "2026-12-21-economic-improvement-corporation",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Economic Improvement Corporation",
+  "episodeTitle": "Economic Improvement Corporation Meeting — December 21, 2026",
+  "itemNo": "2026-653"
+ },
+ {
+  "id": 8,
+  "role": "attachment",
+  "title": "kerrtx Economic Improvement Corporation attachment — December 21, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2624)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "ad17099fdaca633f2e42848167ffa27190746456",
+  "sha256": "d599a40554d2cde5caf1b66e1c9a49e49ef5e26e873e8239c7b9b33b2c7269a5",
+  "meetingSlug": "2026-12-21-economic-improvement-corporation",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Economic Improvement Corporation",
+  "episodeTitle": "Economic Improvement Corporation Meeting — December 21, 2026",
+  "itemNo": "2026-653"
+ },
+ {
+  "id": 9,
+  "role": "attachment",
+  "title": "kerrtx Economic Improvement Corporation attachment — December 21, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2623)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "16b654b749ed581ce1828ce07f1c0bcfca6de24b",
+  "sha256": "e34ba56e1dfb011cc9a2914d8b1da1a66539a7faee8509bff8c2d0e6ddb1ac98",
+  "meetingSlug": "2026-12-21-economic-improvement-corporation",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Economic Improvement Corporation",
+  "episodeTitle": "Economic Improvement Corporation Meeting — December 21, 2026",
+  "itemNo": "2026-653"
+ },
+ {
+  "id": 10,
+  "role": "attachment",
+  "title": "kerrtx Economic Improvement Corporation attachment — December 21, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2627)",
+  "pages": 5,
+  "ocr": false,
+  "sha1": "7106bee320ab600fdaab8d7cd644af27ceb5cc26",
+  "sha256": "11bebaaf3b754a306893af208339142d81e04b060b917ff38a66def4b350b368",
+  "meetingSlug": "2026-12-21-economic-improvement-corporation",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "Economic Improvement Corporation",
+  "episodeTitle": "Economic Improvement Corporation Meeting — December 21, 2026",
+  "itemNo": "2026-661"
+ },
+ {
+  "id": 11,
+  "role": "agenda",
+  "title": "kerrtx General agenda — December 16, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4092,plainText=false)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "33748ba54d8339f4d67110154bbd8315cd5bfa8d",
+  "sha256": "a9eabccf64976e6fa7bf66c9ac11e3a688a62ec01bccb444d50226ba01cf1bf8",
+  "meetingSlug": "2026-12-16-general",
+  "date": "2026-12-16",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — December 16, 2026"
+ },
+ {
+  "id": 12,
+  "role": "agenda",
+  "title": "kerrtx General agenda — December 10, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4083,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "4f0524628cdc935826bc3931ce024a9893ad74c0",
+  "sha256": "cd47867970b095e0dd67b902fcd670fdb6532faaf75db2bc2a4335c606438939",
+  "meetingSlug": "2026-12-10-general",
+  "date": "2026-12-10",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — December 10, 2026"
+ },
+ {
+  "id": 13,
+  "role": "agenda",
+  "title": "kerrtx General agenda — December 9, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4082,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "66a337366f59474cebbc82bb51172b02dfb51425",
+  "sha256": "174d91e3f0cd8e66244404a5eeb98dc91b4a6bd11bf469001dc3ea6cdbce3e95",
+  "meetingSlug": "2026-12-09-general",
+  "date": "2026-12-09",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — December 9, 2026"
+ },
+ {
+  "id": 14,
+  "role": "agenda",
+  "title": "kerrtx City Council agenda — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4080,plainText=false)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "0fb751c744ffc68aea2172acaf2826e73cbf2da5",
+  "sha256": "34c75243be2d19b6de6ab634c6db425e81eec321518f1252530f12441f65477a",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 15,
+  "role": "agenda",
+  "title": "kerrtx City Council agenda — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4081,plainText=false)",
+  "pages": 287,
+  "ocr": true,
+  "sha1": "0c4dcc6eec352a32e0612f3c5912aa8b426af7f7",
+  "sha256": "a5a2a612c9d82d24afd3b4e7eb8747b436d9854a1f3c7db3eaa91b72838d5638",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 16,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2601)",
+  "pages": 15,
+  "ocr": false,
+  "sha1": "b5782fee32f694b65b6dccf9d01abea24d7be591",
+  "sha256": "4e155ed6227c8e5e423de5fe55981f4801450866c45fd5ed082673a4fd7ba712",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-620"
+ },
+ {
+  "id": 17,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2600)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "f4a403f243897e167e03c29580d199790d4e123a",
+  "sha256": "d321fe37f73fa37272da4e2fb44b5353f498f99481a9a234f98e48eaa3ffa54c",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-620"
+ },
+ {
+  "id": 18,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2613)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "c48f7b0f55a637dcde132d9b4bd7bd9710dbe400",
+  "sha256": "74e51a9568bb1317d476b51743fad58bb5a73f16ded5f50893f14a2c29952c2d",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-621"
+ },
+ {
+  "id": 19,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2593)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "3d7c7decf874d00f36354e92eebf24afc61c7d22",
+  "sha256": "14c7887d0811447274d4e39c3d99aafad817443834b82bd1dd0b7f51d8defa3d",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-621"
+ },
+ {
+  "id": 20,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2608)",
+  "pages": 12,
+  "ocr": false,
+  "sha1": "4f3c13858b10317429f1b43c622e6f9f5a688a89",
+  "sha256": "43e905fdba89b8e2c33a041cf093e715e5a22b63c7114742659dfdb2ef90a2ba",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-604"
+ },
+ {
+  "id": 21,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2596)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "31e6e6a8e7cce80e3452a1172e3e83e492ebbd61",
+  "sha256": "c543e914ee7036bc1b7a5e5c0fefd6f95bed2da9affd484e9596a40e943b36ab",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-625"
+ },
+ {
+  "id": 22,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2607)",
+  "pages": 7,
+  "ocr": true,
+  "sha1": "ccef1f02e9201bcdd0a22b6c777c0c78bcc20285",
+  "sha256": "f84cfb7e2628a399f16d3e8d914cb0f6c1a38df99b8524b0d57bce2bd5836374",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-622"
+ },
+ {
+  "id": 23,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2606)",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "c0bc7a2370a8112895aec3b217cc79192a633aeb",
+  "sha256": "f2bb1aef57700fd2c9a1499aead2203098dfda8e604eed8acaf9c5c64441ec34",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-623"
+ },
+ {
+  "id": 24,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2609)",
+  "pages": 36,
+  "ocr": false,
+  "sha1": "5e8cbf835b0056c34536406f951bcb56078b46dd",
+  "sha256": "6dfae1585d9fd9c9a54ee67fdb2efdc4c283bab6ce35f7520bda5b9a70077034",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-628"
+ },
+ {
+  "id": 25,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2610)",
+  "pages": 12,
+  "ocr": false,
+  "sha1": "4271d269d529c89f614fedf8c6688c00c580fc34",
+  "sha256": "d6b274c86262d83b442560e8f48ea2b0d672ffd644f6b8dfa616b71d448d5b06",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-615"
+ },
+ {
+  "id": 26,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2590)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "2d027637b72d46c646dec142eb28c9df02298209",
+  "sha256": "b3a007986cbfdb416ac8f1238e30bdfa7f9cc41a9a4da6fabfdebb0704f14b05",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-573"
+ },
+ {
+  "id": 27,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2591)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "ead20b8a74c33f7a93eced026aaf5ac4eaf85e50",
+  "sha256": "8cf00fe2d823b9ac6e777ee9bfb0326f9aa2bb6db2a2b4726b725b017f633f11",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-574"
+ },
+ {
+  "id": 28,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2595)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "d2451e397a42ba3f39ff46249df2975c4e4c88c8",
+  "sha256": "47d3454b566b734c6334d35021c1a67173fe20f9cca11ecafec9aea93f9c14bc",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-624"
+ },
+ {
+  "id": 29,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2597)",
+  "pages": 83,
+  "ocr": true,
+  "sha1": "91411e322812db7035d328c4138eac75133d71cb",
+  "sha256": "133e94a454caecf1f4d1b8a19ce0773868a020ba725bf94897f988ac92b03360",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-607"
+ },
+ {
+  "id": 30,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2611)",
+  "pages": 5,
+  "ocr": false,
+  "sha1": "5de2f71aa509a85709b716bd6e3a496da05e6bd2",
+  "sha256": "abe40b724530b14bc268eeb432401d3124632c471360062f60b951988542f0e5",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-605"
+ },
+ {
+  "id": 31,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2612)",
+  "pages": 25,
+  "ocr": true,
+  "sha1": "6424eaa1bde08ec0f0a7e7c9cf4887d15d55e9b2",
+  "sha256": "db74ba60f828386e656e3b2cc4d8b0cd32dd2e4c9a892fc1adfdcb68749ffb10",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-614"
+ },
+ {
+  "id": 32,
+  "role": "attachment",
+  "title": "kerrtx City Council attachment — December 8, 2026",
+  "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2614)",
+  "pages": 41,
+  "ocr": false,
+  "sha1": "dc55ef7e356903e992066ed5b633e866cda349b5",
+  "sha256": "d12514b4554e329701bebf4575136272f87fd4a6e06274d62fd9adce213e462d",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-626"
+ },
+ {
+  "id": 33,
+  "role": "agenda",
   "title": "12/09/25 CC Meeting agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1284,plainText=false)",
   "pages": 3,
@@ -12,10 +517,10 @@
   "date": "2025-12-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 9, 2025"
+  "episodeTitle": "City Council — December 9, 2025"
  },
  {
-  "id": 2,
+  "id": 34,
   "role": "agenda",
   "title": "12/11/25 Council attendance at Volunteers of America Gratitude Gathering",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1287,plainText=false)",
@@ -27,10 +532,10 @@
   "date": "2025-12-11",
   "season": 2025,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 December 11, 2025"
+  "episodeTitle": "General — December 11, 2025"
  },
  {
-  "id": 3,
+  "id": 35,
   "role": "agenda",
   "title": "City Council's possible attendance at the Coming King Foundation's Unveiling & Dedication of the 4th of July Flood Memorial Wall",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1288,plainText=false)",
@@ -42,10 +547,10 @@
   "date": "2025-12-13",
   "season": 2025,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 December 13, 2025"
+  "episodeTitle": "General — December 13, 2025"
  },
  {
-  "id": 4,
+  "id": 36,
   "role": "agenda",
   "title": "Economic Improvement Corporation Agenda 12/15/2025",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1289,plainText=false)",
@@ -57,10 +562,10 @@
   "date": "2025-12-15",
   "season": 2025,
   "bodyName": "Economic Improvement Corporation",
-  "episodeTitle": "Economic Improvement Corporation \u2014 December 15, 2025"
+  "episodeTitle": "Economic Improvement Corporation — December 15, 2025"
  },
  {
-  "id": 5,
+  "id": 37,
   "role": "minutes",
   "title": "EIC Signed Minutes 12/15/2025",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2432,plainText=false)",
@@ -72,10 +577,10 @@
   "date": "2025-12-15",
   "season": 2025,
   "bodyName": "Economic Improvement Corporation",
-  "episodeTitle": "Economic Improvement Corporation \u2014 December 15, 2025"
+  "episodeTitle": "Economic Improvement Corporation — December 15, 2025"
  },
  {
-  "id": 6,
+  "id": 38,
   "role": "agenda",
   "title": "Main Street Advisory Board Meeting Agenda 12/17/2025",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1291,plainText=false)",
@@ -87,10 +592,10 @@
   "date": "2025-12-17",
   "season": 2025,
   "bodyName": "Main Street Advisory Board",
-  "episodeTitle": "Main Street Advisory Board \u2014 December 17, 2025"
+  "episodeTitle": "Main Street Advisory Board — December 17, 2025"
  },
  {
-  "id": 7,
+  "id": 39,
   "role": "agenda",
   "title": "Kerrville-Kerr County Joint Airport Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1293,plainText=false)",
@@ -102,10 +607,10 @@
   "date": "2025-12-17",
   "season": 2025,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 December 17, 2025"
+  "episodeTitle": "General — December 17, 2025"
  },
  {
-  "id": 8,
+  "id": 40,
   "role": "agenda",
   "title": "Kerrville Public Utility Board meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1294,plainText=false)",
@@ -117,10 +622,10 @@
   "date": "2025-12-17",
   "season": 2025,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 December 17, 2025"
+  "episodeTitle": "General — December 17, 2025"
  },
  {
-  "id": 9,
+  "id": 41,
   "role": "agenda",
   "title": "City Council and PRAB's possible attendance at the Bird Blind Ribbon Cutting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1303,plainText=false)",
@@ -132,10 +637,10 @@
   "date": "2026-01-05",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 January 5, 2026"
+  "episodeTitle": "General — January 5, 2026"
  },
  {
-  "id": 10,
+  "id": 42,
   "role": "agenda",
   "title": "Cultural Arts District Advisory Board Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1304,plainText=false)",
@@ -147,10 +652,10 @@
   "date": "2026-01-06",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 January 6, 2026"
+  "episodeTitle": "General — January 6, 2026"
  },
  {
-  "id": 11,
+  "id": 43,
   "role": "minutes",
   "title": "Cultural Arts District Advisory Board Meeting Minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1380,plainText=false)",
@@ -162,10 +667,10 @@
   "date": "2026-01-06",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 January 6, 2026"
+  "episodeTitle": "General — January 6, 2026"
  },
  {
-  "id": 12,
+  "id": 44,
   "role": "agenda",
   "title": "20260108_PZ Agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1299,plainText=false)",
@@ -177,10 +682,10 @@
   "date": "2026-01-08",
   "season": 2026,
   "bodyName": "Planning and Zoning Commission",
-  "episodeTitle": "Planning and Zoning Commission \u2014 January 8, 2026"
+  "episodeTitle": "Planning and Zoning Commission — January 8, 2026"
  },
  {
-  "id": 13,
+  "id": 45,
   "role": "agenda",
   "title": "Parks and Recreation Advisory Board Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1298,plainText=false)",
@@ -192,10 +697,10 @@
   "date": "2026-01-08",
   "season": 2026,
   "bodyName": "Parks and Recreation Advisory Board",
-  "episodeTitle": "Parks and Recreation Advisory Board \u2014 January 8, 2026"
+  "episodeTitle": "Parks and Recreation Advisory Board — January 8, 2026"
  },
  {
-  "id": 14,
+  "id": 46,
   "role": "agenda",
   "title": "011326 CC meeting agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1316,plainText=false)",
@@ -207,10 +712,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 15,
+  "id": 47,
   "role": "minutes",
   "title": "1/13/2026 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1371,plainText=false)",
@@ -222,10 +727,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 16,
+  "id": 48,
   "role": "agenda",
   "title": "011326 CC workshop final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1315,plainText=false)",
@@ -237,10 +742,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 17,
+  "id": 49,
   "role": "minutes",
   "title": "1/13/2026 CC workshop minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1370,plainText=false)",
@@ -252,10 +757,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 18,
+  "id": 50,
   "role": "agenda",
   "title": "Library Advisory Board Meeting 1/20/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1323,plainText=false)",
@@ -267,10 +772,10 @@
   "date": "2026-01-20",
   "season": 2026,
   "bodyName": "Library Advisory Board",
-  "episodeTitle": "Library Advisory Board \u2014 January 20, 2026"
+  "episodeTitle": "Library Advisory Board — January 20, 2026"
  },
  {
-  "id": 19,
+  "id": 51,
   "role": "agenda",
   "title": "TIRZ Agenda 1/21/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1328,plainText=false)",
@@ -282,10 +787,10 @@
   "date": "2026-01-21",
   "season": 2026,
   "bodyName": "Tax Increment Reinvestment Zone #1",
-  "episodeTitle": "Tax Increment Reinvestment Zone #1 \u2014 January 21, 2026"
+  "episodeTitle": "Tax Increment Reinvestment Zone #1 — January 21, 2026"
  },
  {
-  "id": 20,
+  "id": 52,
   "role": "agenda",
   "title": "CADA possible attendance TIRZ meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1332,plainText=false)",
@@ -297,10 +802,10 @@
   "date": "2026-01-21",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 January 21, 2026"
+  "episodeTitle": "General — January 21, 2026"
  },
  {
-  "id": 21,
+  "id": 53,
   "role": "agenda",
   "title": "Kerrville-Kerr County Joint Airport Board Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1325,plainText=false)",
@@ -312,10 +817,10 @@
   "date": "2026-01-21",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 January 21, 2026"
+  "episodeTitle": "General — January 21, 2026"
  },
  {
-  "id": 22,
+  "id": 54,
   "role": "agenda",
   "title": "Kerrville Public Utility Board  Annual System Users Meeting and Regular Monthly Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1335,plainText=false)",
@@ -327,10 +832,10 @@
   "date": "2026-01-21",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 January 21, 2026"
+  "episodeTitle": "General — January 21, 2026"
  },
  {
-  "id": 23,
+  "id": 55,
   "role": "agenda",
   "title": "Canceled: Recovery Community Coalition Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1362,plainText=false)",
@@ -342,10 +847,10 @@
   "date": "2026-01-26",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 January 26, 2026"
+  "episodeTitle": "Recovery Community Coalition — January 26, 2026"
  },
  {
-  "id": 24,
+  "id": 56,
   "role": "agenda",
   "title": "1/27/26 meeting final2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1357,plainText=false)",
@@ -357,10 +862,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 25,
+  "id": 57,
   "role": "minutes",
   "title": "1/27/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1406,plainText=false)",
@@ -372,10 +877,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 26,
+  "id": 58,
   "role": "agenda",
   "title": "City Council's possible attendance at the Farewell Reception for City Attorney",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1351,plainText=false)",
@@ -387,10 +892,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 27,
+  "id": 59,
   "role": "agenda",
   "title": "1/27/26 CC workshop final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1354,plainText=false)",
@@ -402,10 +907,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 28,
+  "id": 60,
   "role": "minutes",
   "title": "1/27/26 CC workshop minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1405,plainText=false)",
@@ -417,10 +922,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 29,
+  "id": 61,
   "role": "agenda",
   "title": "PRAB's possible attendance at the Whirlix Presentation & Luncheon",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1359,plainText=false)",
@@ -432,10 +937,10 @@
   "date": "2026-01-29",
   "season": 2026,
   "bodyName": "Parks and Recreation Advisory Board",
-  "episodeTitle": "Parks and Recreation Advisory Board \u2014 January 29, 2026"
+  "episodeTitle": "Parks and Recreation Advisory Board — January 29, 2026"
  },
  {
-  "id": 30,
+  "id": 62,
   "role": "agenda",
   "title": "Recovery Community Coalition Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1363,plainText=false)",
@@ -447,10 +952,10 @@
   "date": "2026-02-02",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 February 2, 2026"
+  "episodeTitle": "Recovery Community Coalition — February 2, 2026"
  },
  {
-  "id": 31,
+  "id": 63,
   "role": "minutes",
   "title": "RCC Signed Minutes 2/2/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2468,plainText=false)",
@@ -462,10 +967,10 @@
   "date": "2026-02-02",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 February 2, 2026"
+  "episodeTitle": "Recovery Community Coalition — February 2, 2026"
  },
  {
-  "id": 32,
+  "id": 64,
   "role": "agenda",
   "title": "Cultural Arts District Advisory Board Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1367,plainText=false)",
@@ -477,10 +982,10 @@
   "date": "2026-02-03",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 February 3, 2026"
+  "episodeTitle": "General — February 3, 2026"
  },
  {
-  "id": 33,
+  "id": 65,
   "role": "minutes",
   "title": "2/3/26 CADAB meeting minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2548,plainText=false)",
@@ -492,10 +997,10 @@
   "date": "2026-02-03",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 February 3, 2026"
+  "episodeTitle": "General — February 3, 2026"
  },
  {
-  "id": 34,
+  "id": 66,
   "role": "agenda",
   "title": "Parks and Recreation Advisory Board Special Called Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1334,plainText=false)",
@@ -507,10 +1012,10 @@
   "date": "2026-02-05",
   "season": 2026,
   "bodyName": "Parks and Recreation Advisory Board",
-  "episodeTitle": "Parks and Recreation Advisory Board \u2014 February 5, 2026"
+  "episodeTitle": "Parks and Recreation Advisory Board — February 5, 2026"
  },
  {
-  "id": 35,
+  "id": 67,
   "role": "agenda",
   "title": "City Council's possible attendance at the Bluewood Apartments Reception",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1372,plainText=false)",
@@ -522,10 +1027,10 @@
   "date": "2026-02-06",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 February 6, 2026"
+  "episodeTitle": "General — February 6, 2026"
  },
  {
-  "id": 36,
+  "id": 68,
   "role": "agenda",
   "title": "2/7/26 CC and EIC attendance agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1375,plainText=false)",
@@ -537,10 +1042,10 @@
   "date": "2026-02-07",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 February 7, 2026"
+  "episodeTitle": "General — February 7, 2026"
  },
  {
-  "id": 37,
+  "id": 69,
   "role": "agenda",
   "title": "2/10/26 CC meeting agenda final3",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1389,plainText=false)",
@@ -552,10 +1057,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 38,
+  "id": 70,
   "role": "minutes",
   "title": "2/10/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2440,plainText=false)",
@@ -567,10 +1072,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 39,
+  "id": 71,
   "role": "agenda",
   "title": "2/10/26 CC workshop final2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1388,plainText=false)",
@@ -582,10 +1087,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 40,
+  "id": 72,
   "role": "minutes",
   "title": "2/10/26 CC workshop minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2439,plainText=false)",
@@ -597,10 +1102,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 41,
+  "id": 73,
   "role": "agenda",
   "title": "2/11/26 KPUB meeting agenda amended2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1397,plainText=false)",
@@ -612,10 +1117,10 @@
   "date": "2026-02-11",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 February 11, 2026"
+  "episodeTitle": "General — February 11, 2026"
  },
  {
-  "id": 42,
+  "id": 74,
   "role": "agenda",
   "title": "City Council's possible attendance at the UGRA Roots in the Guadalupe Reseeding and Replanting Event",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1399,plainText=false)",
@@ -627,10 +1132,10 @@
   "date": "2026-02-14",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 February 14, 2026"
+  "episodeTitle": "General — February 14, 2026"
  },
  {
-  "id": 43,
+  "id": 75,
   "role": "agenda",
   "title": "Kerrville-Kerr County Joint Airport Board Meeting 2/18/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1404,plainText=false)",
@@ -642,10 +1147,10 @@
   "date": "2026-02-18",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 February 18, 2026"
+  "episodeTitle": "General — February 18, 2026"
  },
  {
-  "id": 44,
+  "id": 76,
   "role": "agenda",
   "title": "2/19/26 ZBA meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1398,plainText=false)",
@@ -657,10 +1162,10 @@
   "date": "2026-02-19",
   "season": 2026,
   "bodyName": "Zoning Board of Adjustments",
-  "episodeTitle": "Zoning Board of Adjustments \u2014 February 19, 2026"
+  "episodeTitle": "Zoning Board of Adjustments — February 19, 2026"
  },
  {
-  "id": 45,
+  "id": 77,
   "role": "agenda",
   "title": "2/18/26 Cancelled",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1422,plainText=false)",
@@ -672,10 +1177,10 @@
   "date": "2026-02-20",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 February 20, 2026"
+  "episodeTitle": "General — February 20, 2026"
  },
  {
-  "id": 46,
+  "id": 78,
   "role": "agenda",
   "title": "City Council's possible attendance at the UGRA Roots in the Guadalupe Reseeding and Replanting Event",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1401,plainText=false)",
@@ -687,10 +1192,10 @@
   "date": "2026-02-21",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 February 21, 2026"
+  "episodeTitle": "General — February 21, 2026"
  },
  {
-  "id": 47,
+  "id": 79,
   "role": "agenda",
   "title": "2/23/26 RCC agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1407,plainText=false)",
@@ -702,10 +1207,10 @@
   "date": "2026-02-23",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 February 23, 2026"
+  "episodeTitle": "Recovery Community Coalition — February 23, 2026"
  },
  {
-  "id": 48,
+  "id": 80,
   "role": "minutes",
   "title": "RCC Signed Minutes 2/23/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2521,plainText=false)",
@@ -717,10 +1222,10 @@
   "date": "2026-02-23",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 February 23, 2026"
+  "episodeTitle": "Recovery Community Coalition — February 23, 2026"
  },
  {
-  "id": 49,
+  "id": 81,
   "role": "agenda",
   "title": "Economic Improvement Corporation Meeting Agenda 2/23/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1418,plainText=false)",
@@ -732,10 +1237,10 @@
   "date": "2026-02-23",
   "season": 2026,
   "bodyName": "Economic Improvement Corporation",
-  "episodeTitle": "Economic Improvement Corporation \u2014 February 23, 2026"
+  "episodeTitle": "Economic Improvement Corporation — February 23, 2026"
  },
  {
-  "id": 50,
+  "id": 82,
   "role": "minutes",
   "title": "EIC Signed Minutes 2/23/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2494,plainText=false)",
@@ -747,10 +1252,10 @@
   "date": "2026-02-23",
   "season": 2026,
   "bodyName": "Economic Improvement Corporation",
-  "episodeTitle": "Economic Improvement Corporation \u2014 February 23, 2026"
+  "episodeTitle": "Economic Improvement Corporation — February 23, 2026"
  },
  {
-  "id": 51,
+  "id": 83,
   "role": "agenda",
   "title": "2/18/26 CC meeting final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1424,plainText=false)",
@@ -765,7 +1270,7 @@
   "episodeTitle": "Economic Improvement Corporation Meeting - February 23, 2026"
  },
  {
-  "id": 52,
+  "id": 84,
   "role": "minutes",
   "title": "2/24/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2482,plainText=false)",
@@ -780,7 +1285,7 @@
   "episodeTitle": "Economic Improvement Corporation Meeting - February 23, 2026"
  },
  {
-  "id": 53,
+  "id": 85,
   "role": "agenda",
   "title": "2/24/26 CC workshop final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1423,plainText=false)",
@@ -795,7 +1300,7 @@
   "episodeTitle": "Economic Improvement Corporation Meeting - February 23, 2026"
  },
  {
-  "id": 54,
+  "id": 86,
   "role": "minutes",
   "title": "2/24/26 CC workshop minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2481,plainText=false)",
@@ -810,7 +1315,7 @@
   "episodeTitle": "Economic Improvement Corporation Meeting - February 23, 2026"
  },
  {
-  "id": 55,
+  "id": 87,
   "role": "agenda",
   "title": "City Council's possible attendance at the Schreiner University Pot O Hot Fest",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2438,plainText=false)",
@@ -822,10 +1327,10 @@
   "date": "2026-02-28",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 February 28, 2026"
+  "episodeTitle": "General — February 28, 2026"
  },
  {
-  "id": 56,
+  "id": 88,
   "role": "agenda",
   "title": "3/05/26 PZ meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=1430,plainText=false)",
@@ -837,10 +1342,10 @@
   "date": "2026-03-05",
   "season": 2026,
   "bodyName": "Planning and Zoning Commission",
-  "episodeTitle": "Planning and Zoning Commission \u2014 March 5, 2026"
+  "episodeTitle": "Planning and Zoning Commission — March 5, 2026"
  },
  {
-  "id": 57,
+  "id": 89,
   "role": "agenda",
   "title": "City Council's possible attendance at the Big Texas Recovery Rally",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2435,plainText=false)",
@@ -852,10 +1357,10 @@
   "date": "2026-03-07",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 7, 2026"
+  "episodeTitle": "General — March 7, 2026"
  },
  {
-  "id": 58,
+  "id": 90,
   "role": "agenda",
   "title": "3/10/26 CC meeting agenda finalv2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2460,plainText=false)",
@@ -867,10 +1372,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 59,
+  "id": 91,
   "role": "minutes",
   "title": "3/10/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2520,plainText=false)",
@@ -882,10 +1387,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 60,
+  "id": 92,
   "role": "agenda",
   "title": "3/10/26 KCVB agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2455,plainText=false)",
@@ -897,10 +1402,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 10, 2026"
+  "episodeTitle": "General — March 10, 2026"
  },
  {
-  "id": 61,
+  "id": 93,
   "role": "agenda",
   "title": "3/10/26 CC Attendance at KCVB Tourism Friendly designation celebration",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2456,plainText=false)",
@@ -912,10 +1417,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 10, 2026"
+  "episodeTitle": "General — March 10, 2026"
  },
  {
-  "id": 62,
+  "id": 94,
   "role": "agenda",
   "title": "3/10/2026 CC workshop final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2454,plainText=false)",
@@ -927,10 +1432,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 63,
+  "id": 95,
   "role": "minutes",
   "title": "3/10/26 CC workshop minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2519,plainText=false)",
@@ -942,10 +1447,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 64,
+  "id": 96,
   "role": "agenda",
   "title": "TIRZ Agenda 3/11/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2465,plainText=false)",
@@ -960,7 +1465,7 @@
   "episodeTitle": "City Council Meeting - March 10, 2026"
  },
  {
-  "id": 65,
+  "id": 97,
   "role": "agenda",
   "title": "City Council's possible attendance at the Schreiner University & UGRA Texas Institute for Hazard Risk & Readiness",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2464,plainText=false)",
@@ -972,10 +1477,10 @@
   "date": "2026-03-13",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 13, 2026"
+  "episodeTitle": "General — March 13, 2026"
  },
  {
-  "id": 66,
+  "id": 98,
   "role": "agenda",
   "title": "EIC Agenda 3/16/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2472,plainText=false)",
@@ -987,10 +1492,10 @@
   "date": "2026-03-16",
   "season": 2026,
   "bodyName": "Economic Improvement Corporation",
-  "episodeTitle": "Economic Improvement Corporation \u2014 March 16, 2026"
+  "episodeTitle": "Economic Improvement Corporation — March 16, 2026"
  },
  {
-  "id": 67,
+  "id": 99,
   "role": "minutes",
   "title": "Signed EIC Minutes 3/16/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2569,plainText=false)",
@@ -1002,10 +1507,10 @@
   "date": "2026-03-16",
   "season": 2026,
   "bodyName": "Economic Improvement Corporation",
-  "episodeTitle": "Economic Improvement Corporation \u2014 March 16, 2026"
+  "episodeTitle": "Economic Improvement Corporation — March 16, 2026"
  },
  {
-  "id": 68,
+  "id": 100,
   "role": "agenda",
   "title": "City Council's possible attendance at the New Kerrville Playground Dedication & Ribbon Cutting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2469,plainText=false)",
@@ -1017,10 +1522,10 @@
   "date": "2026-03-16",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 16, 2026"
+  "episodeTitle": "General — March 16, 2026"
  },
  {
-  "id": 69,
+  "id": 101,
   "role": "agenda",
   "title": "CANCELED: Kerrville-Kerr County Joint Airport Board Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2493,plainText=false)",
@@ -1032,10 +1537,10 @@
   "date": "2026-03-18",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 18, 2026"
+  "episodeTitle": "General — March 18, 2026"
  },
  {
-  "id": 70,
+  "id": 102,
   "role": "agenda",
   "title": "320/26 CC special-called meeting agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2486,plainText=false)",
@@ -1050,7 +1555,7 @@
   "episodeTitle": "Special Called City Council Meeting - March 20, 2026"
  },
  {
-  "id": 71,
+  "id": 103,
   "role": "minutes",
   "title": "3/20/26 CC special-called meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2577,plainText=false)",
@@ -1065,7 +1570,7 @@
   "episodeTitle": "Special Called City Council Meeting - March 20, 2026"
  },
  {
-  "id": 72,
+  "id": 104,
   "role": "agenda",
   "title": "City Council's possible attendance at the Cowboy Breakfast",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2484,plainText=false)",
@@ -1077,10 +1582,10 @@
   "date": "2026-03-21",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 21, 2026"
+  "episodeTitle": "General — March 21, 2026"
  },
  {
-  "id": 73,
+  "id": 105,
   "role": "agenda",
   "title": "Recovery Community Coalition",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2476,plainText=false)",
@@ -1092,10 +1597,10 @@
   "date": "2026-03-23",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 March 23, 2026"
+  "episodeTitle": "Recovery Community Coalition — March 23, 2026"
  },
  {
-  "id": 74,
+  "id": 106,
   "role": "minutes",
   "title": "RCC Signed Minutes 3/23/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2613,plainText=false)",
@@ -1107,10 +1612,10 @@
   "date": "2026-03-23",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 March 23, 2026"
+  "episodeTitle": "Recovery Community Coalition — March 23, 2026"
  },
  {
-  "id": 75,
+  "id": 107,
   "role": "agenda",
   "title": "City Council's possible attendance at the Dietert Center's March for Meals",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2483,plainText=false)",
@@ -1122,10 +1627,10 @@
   "date": "2026-03-23",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 23, 2026"
+  "episodeTitle": "General — March 23, 2026"
  },
  {
-  "id": 76,
+  "id": 108,
   "role": "agenda",
   "title": "3/24/26 CC meeting agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2497,plainText=false)",
@@ -1137,10 +1642,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 77,
+  "id": 109,
   "role": "minutes",
   "title": "3/24/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2579,plainText=false)",
@@ -1152,10 +1657,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 78,
+  "id": 110,
   "role": "agenda",
   "title": "3/24/26 CC workshop agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2495,plainText=false)",
@@ -1167,10 +1672,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 79,
+  "id": 111,
   "role": "minutes",
   "title": "3/24/26 CC workshop minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2578,plainText=false)",
@@ -1182,10 +1687,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 80,
+  "id": 112,
   "role": "agenda",
   "title": "3/25/26 KPUB meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2500,plainText=false)",
@@ -1200,7 +1705,7 @@
   "episodeTitle": "City Council Meeting - March 24, 2026"
  },
  {
-  "id": 81,
+  "id": 113,
   "role": "agenda",
   "title": "3/26/26 BBAA Meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2501,plainText=false)",
@@ -1212,10 +1717,10 @@
   "date": "2026-03-26",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 26, 2026"
+  "episodeTitle": "General — March 26, 2026"
  },
  {
-  "id": 82,
+  "id": 114,
   "role": "agenda",
   "title": "City Council's possible attendance at the Hobo Gala Block Party",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2514,plainText=false)",
@@ -1227,10 +1732,10 @@
   "date": "2026-03-28",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 28, 2026"
+  "episodeTitle": "General — March 28, 2026"
  },
  {
-  "id": 83,
+  "id": 115,
   "role": "agenda",
   "title": "City Council's possible attendance at the Jane Ragsdale Memorial Polo Celebration",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2513,plainText=false)",
@@ -1242,10 +1747,10 @@
   "date": "2026-03-28",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 28, 2026"
+  "episodeTitle": "General — March 28, 2026"
  },
  {
-  "id": 84,
+  "id": 116,
   "role": "agenda",
   "title": "City Council's possible attendance at the Kerrville Community Eggstravaganza",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2512,plainText=false)",
@@ -1257,10 +1762,10 @@
   "date": "2026-03-28",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 March 28, 2026"
+  "episodeTitle": "General — March 28, 2026"
  },
  {
-  "id": 85,
+  "id": 117,
   "role": "agenda",
   "title": "4/01/26 CC Special-Called meeting agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2518,plainText=false)",
@@ -1275,7 +1780,7 @@
   "episodeTitle": "Special Called City Council Meeting - April 1, 2026"
  },
  {
-  "id": 86,
+  "id": 118,
   "role": "minutes",
   "title": "4/1/26 CC special-called meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2580,plainText=false)",
@@ -1290,7 +1795,7 @@
   "episodeTitle": "Special Called City Council Meeting - April 1, 2026"
  },
  {
-  "id": 87,
+  "id": 119,
   "role": "agenda",
   "title": "20260402 PZ meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2508,plainText=false)",
@@ -1305,7 +1810,7 @@
   "episodeTitle": "Planning and Zoning - April 2, 2026"
  },
  {
-  "id": 88,
+  "id": 120,
   "role": "agenda",
   "title": "City Council's possible attendance at the Kerrville Public Safety Facility Ribbon Cutting Ceremony and Tour",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2511,plainText=false)",
@@ -1320,7 +1825,7 @@
   "episodeTitle": "Planning and Zoning - April 2, 2026"
  },
  {
-  "id": 89,
+  "id": 121,
   "role": "agenda",
   "title": "Cultural Arts District Advisory Board Meeting Agenda 4/7/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2527,plainText=false)",
@@ -1332,10 +1837,10 @@
   "date": "2026-04-07",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 April 7, 2026"
+  "episodeTitle": "General — April 7, 2026"
  },
  {
-  "id": 90,
+  "id": 122,
   "role": "agenda",
   "title": "Parks and Recreation Advisory Board Meeting 4/9/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2529,plainText=false)",
@@ -1347,10 +1852,10 @@
   "date": "2026-04-09",
   "season": 2026,
   "bodyName": "Parks and Recreation Advisory Board",
-  "episodeTitle": "Parks and Recreation Advisory Board \u2014 April 9, 2026"
+  "episodeTitle": "Parks and Recreation Advisory Board — April 9, 2026"
  },
  {
-  "id": 91,
+  "id": 123,
   "role": "agenda",
   "title": "City Council's possible attendance at the Rotary 1st Responders Golf Tournament",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2531,plainText=false)",
@@ -1362,10 +1867,10 @@
   "date": "2026-04-13",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 April 13, 2026"
+  "episodeTitle": "General — April 13, 2026"
  },
  {
-  "id": 92,
+  "id": 124,
   "role": "agenda",
   "title": "4/14/26 CC meeting agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2541,plainText=false)",
@@ -1377,10 +1882,10 @@
   "date": "2026-04-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 14, 2026"
+  "episodeTitle": "City Council — April 14, 2026"
  },
  {
-  "id": 93,
+  "id": 125,
   "role": "minutes",
   "title": "4/14/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2591,plainText=false)",
@@ -1392,10 +1897,10 @@
   "date": "2026-04-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 14, 2026"
+  "episodeTitle": "City Council — April 14, 2026"
  },
  {
-  "id": 94,
+  "id": 126,
   "role": "agenda",
   "title": "4/15/2026 KPUB meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2544,plainText=false)",
@@ -1407,10 +1912,10 @@
   "date": "2026-04-15",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 April 15, 2026"
+  "episodeTitle": "General — April 15, 2026"
  },
  {
-  "id": 95,
+  "id": 127,
   "role": "agenda",
   "title": "4/15/26 Airport Board meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2547,plainText=false)",
@@ -1422,10 +1927,10 @@
   "date": "2026-04-15",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 April 15, 2026"
+  "episodeTitle": "General — April 15, 2026"
  },
  {
-  "id": 96,
+  "id": 128,
   "role": "agenda",
   "title": "City Council's possible attendance at the Daughters of the American Revolution Celebration",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2539,plainText=false)",
@@ -1440,7 +1945,7 @@
   "episodeTitle": "City Council Meeting - April 14, 2026"
  },
  {
-  "id": 97,
+  "id": 129,
   "role": "agenda",
   "title": "City Council's possible attendance at The Bank & Trust Grand Opening Celebration",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2535,plainText=false)",
@@ -1455,7 +1960,7 @@
   "episodeTitle": "City Council Meeting - April 14, 2026"
  },
  {
-  "id": 98,
+  "id": 130,
   "role": "agenda",
   "title": "4/17/26 CC KPUB attendance KPUB Generation Plant",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2545,plainText=false)",
@@ -1467,10 +1972,10 @@
   "date": "2026-04-17",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 April 17, 2026"
+  "episodeTitle": "General — April 17, 2026"
  },
  {
-  "id": 99,
+  "id": 131,
   "role": "agenda",
   "title": "EIC Meeting Agenda 4/20/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2555,plainText=false)",
@@ -1482,10 +1987,10 @@
   "date": "2026-04-20",
   "season": 2026,
   "bodyName": "Economic Improvement Corporation",
-  "episodeTitle": "Economic Improvement Corporation \u2014 April 20, 2026"
+  "episodeTitle": "Economic Improvement Corporation — April 20, 2026"
  },
  {
-  "id": 100,
+  "id": 132,
   "role": "minutes",
   "title": "Signed EIC Minutes 4/20/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2635,plainText=false)",
@@ -1497,10 +2002,10 @@
   "date": "2026-04-20",
   "season": 2026,
   "bodyName": "Economic Improvement Corporation",
-  "episodeTitle": "Economic Improvement Corporation \u2014 April 20, 2026"
+  "episodeTitle": "Economic Improvement Corporation — April 20, 2026"
  },
  {
-  "id": 101,
+  "id": 133,
   "role": "agenda",
   "title": "4/21/26 LAB meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2557,plainText=false)",
@@ -1512,10 +2017,10 @@
   "date": "2026-04-21",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 April 21, 2026"
+  "episodeTitle": "General — April 21, 2026"
  },
  {
-  "id": 102,
+  "id": 134,
   "role": "agenda",
   "title": "City Council's possible attendance at the Hill Country Crisis Council Casino Night",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2564,plainText=false)",
@@ -1527,10 +2032,10 @@
   "date": "2026-04-25",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 April 25, 2026"
+  "episodeTitle": "General — April 25, 2026"
  },
  {
-  "id": 103,
+  "id": 135,
   "role": "agenda",
   "title": "City Council's possible attendance at the 20th Anniversary Celebration of the Kerrville Citizen Police Academy Alumni Association",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2563,plainText=false)",
@@ -1542,10 +2047,10 @@
   "date": "2026-04-25",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 April 25, 2026"
+  "episodeTitle": "General — April 25, 2026"
  },
  {
-  "id": 104,
+  "id": 136,
   "role": "agenda",
   "title": "4/27/26 RCC meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2561,plainText=false)",
@@ -1557,10 +2062,10 @@
   "date": "2026-04-27",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 April 27, 2026"
+  "episodeTitle": "Recovery Community Coalition — April 27, 2026"
  },
  {
-  "id": 105,
+  "id": 137,
   "role": "minutes",
   "title": "Signed RCC Minutes 4/27/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2675,plainText=false)",
@@ -1572,10 +2077,10 @@
   "date": "2026-04-27",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 April 27, 2026"
+  "episodeTitle": "Recovery Community Coalition — April 27, 2026"
  },
  {
-  "id": 106,
+  "id": 138,
   "role": "agenda",
   "title": "4/28/26 CC meeting agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2574,plainText=false)",
@@ -1587,10 +2092,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 107,
+  "id": 139,
   "role": "minutes",
   "title": "4/28/26 CC meeting minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2655,plainText=false)",
@@ -1602,10 +2107,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 108,
+  "id": 140,
   "role": "agenda",
   "title": "4/28/26 CC workshop agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2573,plainText=false)",
@@ -1617,10 +2122,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 109,
+  "id": 141,
   "role": "minutes",
   "title": "4/28/26 CC workshop minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2654,plainText=false)",
@@ -1632,10 +2137,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 110,
+  "id": 142,
   "role": "agenda",
   "title": "City Council's possible attendance at the Kerrville Police Department's Recognition Ceremony",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2562,plainText=false)",
@@ -1647,10 +2152,10 @@
   "date": "2026-04-30",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 April 30, 2026"
+  "episodeTitle": "General — April 30, 2026"
  },
  {
-  "id": 111,
+  "id": 143,
   "role": "agenda",
   "title": "City Council's possible attendance at the KCVB National Travel & Tourism Week Celebration Luncheon",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2565,plainText=false)",
@@ -1662,10 +2167,10 @@
   "date": "2026-05-01",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 1, 2026"
+  "episodeTitle": "General — May 1, 2026"
  },
  {
-  "id": 112,
+  "id": 144,
   "role": "agenda",
   "title": "Kerrville Public Utility Board Informal Social Event",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2583,plainText=false)",
@@ -1677,10 +2182,10 @@
   "date": "2026-05-02",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 2, 2026"
+  "episodeTitle": "General — May 2, 2026"
  },
  {
-  "id": 113,
+  "id": 145,
   "role": "agenda",
   "title": "Cultural Arts District Advisory Board Meeting Agenda 5/5/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2588,plainText=false)",
@@ -1692,10 +2197,10 @@
   "date": "2026-05-05",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 5, 2026"
+  "episodeTitle": "General — May 5, 2026"
  },
  {
-  "id": 114,
+  "id": 146,
   "role": "agenda",
   "title": "5/7/26 P&Z meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2581,plainText=false)",
@@ -1707,10 +2212,10 @@
   "date": "2026-05-07",
   "season": 2026,
   "bodyName": "Planning and Zoning Commission",
-  "episodeTitle": "Planning and Zoning Commission \u2014 May 7, 2026"
+  "episodeTitle": "Planning and Zoning Commission — May 7, 2026"
  },
  {
-  "id": 115,
+  "id": 147,
   "role": "agenda",
   "title": "City Council's possible attendance at the Heart of the Hills Heritage Center Grand Opening Party",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2582,plainText=false)",
@@ -1722,10 +2227,10 @@
   "date": "2026-05-08",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 8, 2026"
+  "episodeTitle": "General — May 8, 2026"
  },
  {
-  "id": 116,
+  "id": 148,
   "role": "agenda",
   "title": "City Council's possible attendance at the Heart of the Hills Heritage Center Grand Opening",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2595,plainText=false)",
@@ -1737,10 +2242,10 @@
   "date": "2026-05-09",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 9, 2026"
+  "episodeTitle": "General — May 9, 2026"
  },
  {
-  "id": 117,
+  "id": 149,
   "role": "agenda",
   "title": "City Council's possible attendance at the KISDisHOMEtoME Performance",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2596,plainText=false)",
@@ -1752,10 +2257,10 @@
   "date": "2026-05-11",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 11, 2026"
+  "episodeTitle": "General — May 11, 2026"
  },
  {
-  "id": 118,
+  "id": 150,
   "role": "agenda",
   "title": "051226 CC meeting agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2604,plainText=false)",
@@ -1767,10 +2272,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 119,
+  "id": 151,
   "role": "minutes",
   "title": "5/12/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2669,plainText=false)",
@@ -1782,10 +2287,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 120,
+  "id": 152,
   "role": "agenda",
   "title": "051226 CC special-called meeting final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2602,plainText=false)",
@@ -1797,10 +2302,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 121,
+  "id": 153,
   "role": "minutes",
   "title": "5/12/26 CC Special-Called minutes CANVASS",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2668,plainText=false)",
@@ -1812,10 +2317,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 122,
+  "id": 154,
   "role": "agenda",
   "title": "City Council's possible attendance at the Kerrville Police Department Memorial Service",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2600,plainText=false)",
@@ -1827,10 +2332,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 12, 2026"
+  "episodeTitle": "General — May 12, 2026"
  },
  {
-  "id": 123,
+  "id": 155,
   "role": "agenda",
   "title": "TIRZ #1 Agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2611,plainText=false)",
@@ -1845,7 +2350,7 @@
   "episodeTitle": "City Council Meeting - May 12, 2026"
  },
  {
-  "id": 124,
+  "id": 156,
   "role": "minutes",
   "title": "Signed TIRZ #1 Minutes 5/13/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3901,plainText=false)",
@@ -1860,7 +2365,7 @@
   "episodeTitle": "City Council Meeting - May 12, 2026"
  },
  {
-  "id": 125,
+  "id": 157,
   "role": "agenda",
   "title": "City Council's possible attendance at the LiftFund - The Business of Rebuilding",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2598,plainText=false)",
@@ -1875,7 +2380,7 @@
   "episodeTitle": "City Council Meeting - May 12, 2026"
  },
  {
-  "id": 126,
+  "id": 158,
   "role": "agenda",
   "title": "City Council's possible attendance at the Rotary Flag Pole Dedication Ceremony",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2597,plainText=false)",
@@ -1890,7 +2395,7 @@
   "episodeTitle": "City Council Meeting - May 12, 2026"
  },
  {
-  "id": 127,
+  "id": 159,
   "role": "agenda",
   "title": "City Council's possible attendance at the Hope for the Guadalupe Film Event",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2599,plainText=false)",
@@ -1902,10 +2407,10 @@
   "date": "2026-05-14",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 14, 2026"
+  "episodeTitle": "General — May 14, 2026"
  },
  {
-  "id": 128,
+  "id": 160,
   "role": "agenda",
   "title": "City Council's possible attendance at the \"Let's Go to the Lake\" Event",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2626,plainText=false)",
@@ -1917,10 +2422,10 @@
   "date": "2026-05-17",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 17, 2026"
+  "episodeTitle": "General — May 17, 2026"
  },
  {
-  "id": 129,
+  "id": 161,
   "role": "agenda",
   "title": "Recovery Community Coalition Meeting 5/18/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2607,plainText=false)",
@@ -1935,7 +2440,7 @@
   "episodeTitle": "Special-Called City Council Meeting - May 12, 2026"
  },
  {
-  "id": 130,
+  "id": 162,
   "role": "minutes",
   "title": "RCC Signed Minutes 5/18/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3840,plainText=false)",
@@ -1950,7 +2455,7 @@
   "episodeTitle": "Special-Called City Council Meeting - May 12, 2026"
  },
  {
-  "id": 131,
+  "id": 163,
   "role": "agenda",
   "title": "Economic Improvement Corporation Meeting Agenda 5/18/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2625,plainText=false)",
@@ -1965,7 +2470,7 @@
   "episodeTitle": "Special-Called City Council Meeting - May 12, 2026"
  },
  {
-  "id": 132,
+  "id": 164,
   "role": "agenda",
   "title": "051826 CC Special-Called meeting agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2628,plainText=false)",
@@ -1980,7 +2485,7 @@
   "episodeTitle": "Special-Called City Council Meeting - May 12, 2026"
  },
  {
-  "id": 133,
+  "id": 165,
   "role": "minutes",
   "title": "5/18/26 CC special-called meeting minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2719,plainText=false)",
@@ -1995,7 +2500,7 @@
   "episodeTitle": "Special-Called City Council Meeting - May 12, 2026"
  },
  {
-  "id": 134,
+  "id": 166,
   "role": "agenda",
   "title": "Kerrville-Kerr County Joint Airport Board Meeting 5/20/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2629,plainText=false)",
@@ -2007,10 +2512,10 @@
   "date": "2026-05-20",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 20, 2026"
+  "episodeTitle": "General — May 20, 2026"
  },
  {
-  "id": 135,
+  "id": 167,
   "role": "agenda",
   "title": "City Council's possible attendance at the City Council Retreat",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2627,plainText=false)",
@@ -2022,10 +2527,10 @@
   "date": "2026-05-22",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 22, 2026"
+  "episodeTitle": "General — May 22, 2026"
  },
  {
-  "id": 136,
+  "id": 168,
   "role": "agenda",
   "title": "05232026 CC attendance - Texas Historic Cemetery designation Brown-Goss",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2638,plainText=false)",
@@ -2037,10 +2542,10 @@
   "date": "2026-05-23",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 23, 2026"
+  "episodeTitle": "General — May 23, 2026"
  },
  {
-  "id": 137,
+  "id": 169,
   "role": "agenda",
   "title": "052626 CC meeting final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2639,plainText=false)",
@@ -2052,10 +2557,10 @@
   "date": "2026-05-26",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 26, 2026"
+  "episodeTitle": "City Council — May 26, 2026"
  },
  {
-  "id": 138,
+  "id": 170,
   "role": "minutes",
   "title": "5/26/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2705,plainText=false)",
@@ -2067,10 +2572,10 @@
   "date": "2026-05-26",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 26, 2026"
+  "episodeTitle": "City Council — May 26, 2026"
  },
  {
-  "id": 139,
+  "id": 171,
   "role": "agenda",
   "title": "5/27/2026 KPUB Appreciation Dinner",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2647,plainText=false)",
@@ -2085,7 +2590,7 @@
   "episodeTitle": "City Council Meeting - May 26, 2026"
  },
  {
-  "id": 140,
+  "id": 172,
   "role": "agenda",
   "title": "5/27/2026 KPUB meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2646,plainText=false)",
@@ -2100,7 +2605,7 @@
   "episodeTitle": "City Council Meeting - May 26, 2026"
  },
  {
-  "id": 141,
+  "id": 173,
   "role": "agenda",
   "title": "5/30/2026 CC attendance Playhouse 2000 - A Night to Unite",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2645,plainText=false)",
@@ -2112,10 +2617,10 @@
   "date": "2026-05-30",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 May 30, 2026"
+  "episodeTitle": "General — May 30, 2026"
  },
  {
-  "id": 142,
+  "id": 174,
   "role": "agenda",
   "title": "6/4/26 PZ Agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2666,plainText=false)",
@@ -2127,10 +2632,10 @@
   "date": "2026-06-04",
   "season": 2026,
   "bodyName": "Planning and Zoning Commission",
-  "episodeTitle": "Planning and Zoning Commission \u2014 June 4, 2026"
+  "episodeTitle": "Planning and Zoning Commission — June 4, 2026"
  },
  {
-  "id": 143,
+  "id": 175,
   "role": "agenda",
   "title": "BBAA meeting agenda 6-04-26",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2652,plainText=false)",
@@ -2142,10 +2647,10 @@
   "date": "2026-06-04",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 4, 2026"
+  "episodeTitle": "General — June 4, 2026"
  },
  {
-  "id": 144,
+  "id": 176,
   "role": "agenda",
   "title": "6/4/26 CC attendance TMCA",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2657,plainText=false)",
@@ -2157,10 +2662,10 @@
   "date": "2026-06-04",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 4, 2026"
+  "episodeTitle": "General — June 4, 2026"
  },
  {
-  "id": 145,
+  "id": 177,
   "role": "agenda",
   "title": "6/5/26 CC attendance TCMA CC Year award luncheon",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2658,plainText=false)",
@@ -2172,10 +2677,10 @@
   "date": "2026-06-05",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 5, 2026"
+  "episodeTitle": "General — June 5, 2026"
  },
  {
-  "id": 146,
+  "id": 178,
   "role": "agenda",
   "title": "6/6/26 POSTPONED KSP Community Day",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2684,plainText=false)",
@@ -2187,10 +2692,10 @@
   "date": "2026-06-06",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 6, 2026"
+  "episodeTitle": "General — June 6, 2026"
  },
  {
-  "id": 147,
+  "id": 179,
   "role": "agenda",
   "title": "6/9/26 CC meeting final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2681,plainText=false)",
@@ -2202,10 +2707,10 @@
   "date": "2026-06-09",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 9, 2026"
+  "episodeTitle": "City Council — June 9, 2026"
  },
  {
-  "id": 148,
+  "id": 180,
   "role": "minutes",
   "title": "6/09/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2730,plainText=false)",
@@ -2217,10 +2722,10 @@
   "date": "2026-06-09",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 9, 2026"
+  "episodeTitle": "City Council — June 9, 2026"
  },
  {
-  "id": 149,
+  "id": 181,
   "role": "agenda",
   "title": "6/9/26 CC Workshop final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2680,plainText=false)",
@@ -2232,10 +2737,10 @@
   "date": "2026-06-09",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 9, 2026"
+  "episodeTitle": "City Council — June 9, 2026"
  },
  {
-  "id": 150,
+  "id": 182,
   "role": "minutes",
   "title": "6/9/26 CC workshop minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2729,plainText=false)",
@@ -2247,10 +2752,10 @@
   "date": "2026-06-09",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 9, 2026"
+  "episodeTitle": "City Council — June 9, 2026"
  },
  {
-  "id": 151,
+  "id": 183,
   "role": "agenda",
   "title": "6/9/26 PFC agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2679,plainText=false)",
@@ -2262,10 +2767,10 @@
   "date": "2026-06-09",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 9, 2026"
+  "episodeTitle": "General — June 9, 2026"
  },
  {
-  "id": 152,
+  "id": 184,
   "role": "minutes",
   "title": "6/9/26 PFC minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2728,plainText=false)",
@@ -2277,10 +2782,10 @@
   "date": "2026-06-09",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 9, 2026"
+  "episodeTitle": "General — June 9, 2026"
  },
  {
-  "id": 153,
+  "id": 185,
   "role": "agenda",
   "title": "City Council's possible attendance at the Kerrville Elks Lodge Flag Day Ceremony",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2685,plainText=false)",
@@ -2292,10 +2797,10 @@
   "date": "2026-06-14",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 14, 2026"
+  "episodeTitle": "General — June 14, 2026"
  },
  {
-  "id": 154,
+  "id": 186,
   "role": "agenda",
   "title": "City Council's possible attendance at A Night Out with Kerrville Fire Department",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2692,plainText=false)",
@@ -2307,10 +2812,10 @@
   "date": "2026-06-15",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 15, 2026"
+  "episodeTitle": "General — June 15, 2026"
  },
  {
-  "id": 155,
+  "id": 187,
   "role": "agenda",
   "title": "Economic Improvement Corporation Meeting Agenda 6/15/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2693,plainText=false)",
@@ -2322,10 +2827,10 @@
   "date": "2026-06-15",
   "season": 2026,
   "bodyName": "Economic Improvement Corporation",
-  "episodeTitle": "Economic Improvement Corporation \u2014 June 15, 2026"
+  "episodeTitle": "Economic Improvement Corporation — June 15, 2026"
  },
  {
-  "id": 156,
+  "id": 188,
   "role": "agenda",
   "title": "6/16/26 CC Budget workshop d2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2700,plainText=false)",
@@ -2340,7 +2845,7 @@
   "episodeTitle": "City Council Workshop - June 16, 2026"
  },
  {
-  "id": 157,
+  "id": 189,
   "role": "minutes",
   "title": "6/16/26 CC budget workshop minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2731,plainText=false)",
@@ -2355,7 +2860,7 @@
   "episodeTitle": "City Council Workshop - June 16, 2026"
  },
  {
-  "id": 158,
+  "id": 190,
   "role": "agenda",
   "title": "City Council's possible attendance at Consor's Elm Creek Pipeline Open House",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2696,plainText=false)",
@@ -2367,10 +2872,10 @@
   "date": "2026-06-17",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 17, 2026"
+  "episodeTitle": "General — June 17, 2026"
  },
  {
-  "id": 159,
+  "id": 191,
   "role": "agenda",
   "title": "Kerrville-Kerr County Joint Airport Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2703,plainText=false)",
@@ -2382,10 +2887,10 @@
   "date": "2026-06-17",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 17, 2026"
+  "episodeTitle": "General — June 17, 2026"
  },
  {
-  "id": 160,
+  "id": 192,
   "role": "agenda",
   "title": "Kerrville Public Utility Board meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2704,plainText=false)",
@@ -2397,10 +2902,10 @@
   "date": "2026-06-17",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 17, 2026"
+  "episodeTitle": "General — June 17, 2026"
  },
  {
-  "id": 161,
+  "id": 193,
   "role": "agenda",
   "title": "City Council's possible attendance at Chief McCall's Farewell Lunch",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2702,plainText=false)",
@@ -2412,10 +2917,10 @@
   "date": "2026-06-18",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 18, 2026"
+  "episodeTitle": "General — June 18, 2026"
  },
  {
-  "id": 162,
+  "id": 194,
   "role": "agenda",
   "title": "City Council's possible attendance at the Kerr County Women of Distinction Ceremony",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2686,plainText=false)",
@@ -2427,10 +2932,10 @@
   "date": "2026-06-19",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 19, 2026"
+  "episodeTitle": "General — June 19, 2026"
  },
  {
-  "id": 163,
+  "id": 195,
   "role": "agenda",
   "title": "Recovery Community Coalition 6/22/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2709,plainText=false)",
@@ -2445,7 +2950,7 @@
   "episodeTitle": "Elm Creek Pipeline Townhall Meeting - June 17, 2026"
  },
  {
-  "id": 164,
+  "id": 196,
   "role": "agenda",
   "title": "6/23/26 CC meeting final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2716,plainText=false)",
@@ -2457,10 +2962,10 @@
   "date": "2026-06-23",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 23, 2026"
+  "episodeTitle": "City Council — June 23, 2026"
  },
  {
-  "id": 165,
+  "id": 197,
   "role": "minutes",
   "title": "6/23/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3808,plainText=false)",
@@ -2472,10 +2977,10 @@
   "date": "2026-06-23",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 23, 2026"
+  "episodeTitle": "City Council — June 23, 2026"
  },
  {
-  "id": 166,
+  "id": 198,
   "role": "agenda",
   "title": "6/23/26 CC workshop final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2715,plainText=false)",
@@ -2487,10 +2992,10 @@
   "date": "2026-06-23",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 23, 2026"
+  "episodeTitle": "General — June 23, 2026"
  },
  {
-  "id": 167,
+  "id": 199,
   "role": "minutes",
   "title": "6/23/26 CC Workshop minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3800,plainText=false)",
@@ -2502,10 +3007,10 @@
   "date": "2026-06-23",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 June 23, 2026"
+  "episodeTitle": "General — June 23, 2026"
  },
  {
-  "id": 168,
+  "id": 200,
   "role": "agenda",
   "title": "7/2/26 PZ meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2721,plainText=false)",
@@ -2517,10 +3022,10 @@
   "date": "2026-07-02",
   "season": 2026,
   "bodyName": "Planning and Zoning Commission",
-  "episodeTitle": "Planning and Zoning Commission \u2014 July 2, 2026"
+  "episodeTitle": "Planning and Zoning Commission — July 2, 2026"
  },
  {
-  "id": 169,
+  "id": 201,
   "role": "agenda",
   "title": "City Council and PARD's possible attendance at the Faith & Fellowship Community Event",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2722,plainText=false)",
@@ -2532,10 +3037,10 @@
   "date": "2026-07-03",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 3, 2026"
+  "episodeTitle": "General — July 3, 2026"
  },
  {
-  "id": 170,
+  "id": 202,
   "role": "agenda",
   "title": "City Council's possible attendance at the Hill Country Flood Memorial Dedication",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2725,plainText=false)",
@@ -2547,10 +3052,10 @@
   "date": "2026-07-03",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 3, 2026"
+  "episodeTitle": "General — July 3, 2026"
  },
  {
-  "id": 171,
+  "id": 203,
   "role": "agenda",
   "title": "City Council and PRAB's possible attendance at Kerrville's Fourth on the River, 4th of July Celebration",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2723,plainText=false)",
@@ -2562,10 +3067,10 @@
   "date": "2026-07-04",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 4, 2026"
+  "episodeTitle": "General — July 4, 2026"
  },
  {
-  "id": 172,
+  "id": 204,
   "role": "agenda",
   "title": "City Council's possible attendance at the Independence Day & USA's Birthday Parade",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2724,plainText=false)",
@@ -2577,10 +3082,10 @@
   "date": "2026-07-04",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 4, 2026"
+  "episodeTitle": "General — July 4, 2026"
  },
  {
-  "id": 173,
+  "id": 205,
   "role": "agenda",
   "title": "Cultural Arts District Advisory Board Meeting Agenda 7/7/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2740,plainText=false)",
@@ -2592,10 +3097,10 @@
   "date": "2026-07-07",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 7, 2026"
+  "episodeTitle": "General — July 7, 2026"
  },
  {
-  "id": 174,
+  "id": 206,
   "role": "agenda",
   "title": "City Council and PRAB's possible attendance at the Kerrville-Schreiner Park Community Day",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2748,plainText=false)",
@@ -2607,10 +3112,10 @@
   "date": "2026-07-11",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 11, 2026"
+  "episodeTitle": "General — July 11, 2026"
  },
  {
-  "id": 175,
+  "id": 207,
   "role": "agenda",
   "title": "City Council Meeting Agenda 7/14/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2764,plainText=false)",
@@ -2622,10 +3127,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 176,
+  "id": 208,
   "role": "minutes",
   "title": "7/14/26 CC Meeting minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3832,plainText=false)",
@@ -2637,10 +3142,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 177,
+  "id": 209,
   "role": "agenda",
   "title": "City Council Employee Benefit Trust Workshop 7/14/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2760,plainText=false)",
@@ -2652,10 +3157,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 14, 2026"
+  "episodeTitle": "General — July 14, 2026"
  },
  {
-  "id": 178,
+  "id": 210,
   "role": "minutes",
   "title": "7-14-26 CC-EBT workshop minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3831,plainText=false)",
@@ -2667,10 +3172,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 14, 2026"
+  "episodeTitle": "General — July 14, 2026"
  },
  {
-  "id": 179,
+  "id": 211,
   "role": "agenda",
   "title": "Kerrville Public Utility Board meeting 7/15/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2768,plainText=false)",
@@ -2685,7 +3190,7 @@
   "episodeTitle": "City Council Meeting - July 14, 2026"
  },
  {
-  "id": 180,
+  "id": 212,
   "role": "agenda",
   "title": "Canceled - Parks and Recreation Advisory Board Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2784,plainText=false)",
@@ -2697,10 +3202,10 @@
   "date": "2026-07-16",
   "season": 2026,
   "bodyName": "Parks and Recreation Advisory Board",
-  "episodeTitle": "Parks and Recreation Advisory Board \u2014 July 16, 2026"
+  "episodeTitle": "Parks and Recreation Advisory Board — July 16, 2026"
  },
  {
-  "id": 181,
+  "id": 213,
   "role": "agenda",
   "title": "CANCELED - City Council Budget Workshop",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2783,plainText=false)",
@@ -2712,10 +3217,10 @@
   "date": "2026-07-16",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 16, 2026"
+  "episodeTitle": "City Council — July 16, 2026"
  },
  {
-  "id": 182,
+  "id": 214,
   "role": "agenda",
   "title": "CANCELED - City Council's possible attendance at the Guadalupe Park Ribbon Cutting Ceremony",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2782,plainText=false)",
@@ -2727,10 +3232,10 @@
   "date": "2026-07-17",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 17, 2026"
+  "episodeTitle": "General — July 17, 2026"
  },
  {
-  "id": 183,
+  "id": 215,
   "role": "agenda",
   "title": "Economic Improvement Corporation Meeting Agenda 7/20/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2775,plainText=false)",
@@ -2742,10 +3247,10 @@
   "date": "2026-07-20",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 20, 2026"
+  "episodeTitle": "City Council — July 20, 2026"
  },
  {
-  "id": 184,
+  "id": 216,
   "role": "minutes",
   "title": "Signed EIC Minutes 7/20/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3881,plainText=false)",
@@ -2757,10 +3262,10 @@
   "date": "2026-07-20",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 20, 2026"
+  "episodeTitle": "City Council — July 20, 2026"
  },
  {
-  "id": 185,
+  "id": 217,
   "role": "agenda",
   "title": "Library Advisory Board Meeting 7/21/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2780,plainText=false)",
@@ -2775,7 +3280,7 @@
   "episodeTitle": "Economic Improvement Corporation Meeting - July 20, 2026"
  },
  {
-  "id": 186,
+  "id": 218,
   "role": "agenda",
   "title": "7/22/26 CC Emergency-called mtg agenda2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3789,plainText=false)",
@@ -2790,7 +3295,7 @@
   "episodeTitle": "City Council Emergency-Called Meeting - July 22, 2026"
  },
  {
-  "id": 187,
+  "id": 219,
   "role": "minutes",
   "title": "7/22/26 CC Emergency-called meeting minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3873,plainText=false)",
@@ -2805,7 +3310,7 @@
   "episodeTitle": "City Council Emergency-Called Meeting - July 22, 2026"
  },
  {
-  "id": 188,
+  "id": 220,
   "role": "agenda",
   "title": "CANCELED - City Council's possible attendance at the Kerrville Convention & Visitors Bureau's Annual Budget Luncheon",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3786,plainText=false)",
@@ -2817,10 +3322,10 @@
   "date": "2026-07-23",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 23, 2026"
+  "episodeTitle": "General — July 23, 2026"
  },
  {
-  "id": 189,
+  "id": 221,
   "role": "agenda",
   "title": "7/24/26 CC budget workshop agenda2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3792,plainText=false)",
@@ -2835,7 +3340,7 @@
   "episodeTitle": "City Council Workshop - July 24, 2026"
  },
  {
-  "id": 190,
+  "id": 222,
   "role": "minutes",
   "title": "7/24/26 CC Budget Workshop minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3874,plainText=false)",
@@ -2850,7 +3355,7 @@
   "episodeTitle": "City Council Workshop - July 24, 2026"
  },
  {
-  "id": 191,
+  "id": 223,
   "role": "agenda",
   "title": "Recovery Community Coalition Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3796,plainText=false)",
@@ -2862,10 +3367,10 @@
   "date": "2026-07-27",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 July 27, 2026"
+  "episodeTitle": "Recovery Community Coalition — July 27, 2026"
  },
  {
-  "id": 192,
+  "id": 224,
   "role": "minutes",
   "title": "Signed RCC Minutes 7/27/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3978,plainText=false)",
@@ -2877,10 +3382,10 @@
   "date": "2026-07-27",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 July 27, 2026"
+  "episodeTitle": "Recovery Community Coalition — July 27, 2026"
  },
  {
-  "id": 193,
+  "id": 225,
   "role": "agenda",
   "title": "7/28/26 CC meeting agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3804,plainText=false)",
@@ -2892,10 +3397,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 194,
+  "id": 226,
   "role": "minutes",
   "title": "7/28/26 CC meeting minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3876,plainText=false)",
@@ -2907,10 +3412,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 195,
+  "id": 227,
   "role": "agenda",
   "title": "7/28/26 CC workshopF2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3805,plainText=false)",
@@ -2922,10 +3427,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 28, 2026"
+  "episodeTitle": "General — July 28, 2026"
  },
  {
-  "id": 196,
+  "id": 228,
   "role": "minutes",
   "title": "7/28/26 CC workshop minutes",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3875,plainText=false)",
@@ -2937,10 +3442,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 July 28, 2026"
+  "episodeTitle": "General — July 28, 2026"
  },
  {
-  "id": 197,
+  "id": 229,
   "role": "agenda",
   "title": "Cultural Arts District Advisory Board Meeting Agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3817,plainText=false)",
@@ -2952,10 +3457,10 @@
   "date": "2026-08-04",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 August 4, 2026"
+  "episodeTitle": "General — August 4, 2026"
  },
  {
-  "id": 198,
+  "id": 230,
   "role": "agenda",
   "title": "8/6/26 PZ Agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3811,plainText=false)",
@@ -2970,7 +3475,7 @@
   "episodeTitle": "City Council Budget Workshop - August 6, 2026"
  },
  {
-  "id": 199,
+  "id": 231,
   "role": "agenda",
   "title": "8/6/26 CC Budget workshop agenda final",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3827,plainText=false)",
@@ -2985,7 +3490,7 @@
   "episodeTitle": "City Council Budget Workshop - August 6, 2026"
  },
  {
-  "id": 200,
+  "id": 232,
   "role": "minutes",
   "title": "8/6/26 CC budget workshop minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3909,plainText=false)",
@@ -3000,7 +3505,7 @@
   "episodeTitle": "City Council Budget Workshop - August 6, 2026"
  },
  {
-  "id": 201,
+  "id": 233,
   "role": "agenda",
   "title": "8/6/26 EBT workhshop agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3845,plainText=false)",
@@ -3015,7 +3520,7 @@
   "episodeTitle": "City Council Budget Workshop - August 6, 2026"
  },
  {
-  "id": 202,
+  "id": 234,
   "role": "minutes",
   "title": "8/6/26 EBT workshop minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3908,plainText=false)",
@@ -3030,7 +3535,7 @@
   "episodeTitle": "City Council Budget Workshop - August 6, 2026"
  },
  {
-  "id": 203,
+  "id": 235,
   "role": "agenda",
   "title": "City Council's possible attendance at Gary Stephens Retirement Party",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3819,plainText=false)",
@@ -3045,7 +3550,7 @@
   "episodeTitle": "Planning and Zoning Committee - August 6, 2026"
  },
  {
-  "id": 204,
+  "id": 236,
   "role": "agenda",
   "title": "Economic Improvement Corporation Special-Called Meeting Agenda 8/10/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3837,plainText=false)",
@@ -3057,10 +3562,10 @@
   "date": "2026-08-10",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 August 10, 2026"
+  "episodeTitle": "General — August 10, 2026"
  },
  {
-  "id": 205,
+  "id": 237,
   "role": "minutes",
   "title": "EIC Signed Minutes 9/22/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3963,plainText=false)",
@@ -3072,10 +3577,10 @@
   "date": "2026-08-10",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 August 10, 2026"
+  "episodeTitle": "General — August 10, 2026"
  },
  {
-  "id": 206,
+  "id": 238,
   "role": "agenda",
   "title": "8/11/26 CC meeting agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3847,plainText=false)",
@@ -3090,7 +3595,7 @@
   "episodeTitle": "Special-Called Economic Improvement Corporation Meeting - August 10, 2026"
  },
  {
-  "id": 207,
+  "id": 239,
   "role": "minutes",
   "title": "8/11/26 CC meeting minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3911,plainText=false)",
@@ -3105,7 +3610,7 @@
   "episodeTitle": "Special-Called Economic Improvement Corporation Meeting - August 10, 2026"
  },
  {
-  "id": 208,
+  "id": 240,
   "role": "agenda",
   "title": "8/11/26 CC-EBT workshop agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3846,plainText=false)",
@@ -3120,7 +3625,7 @@
   "episodeTitle": "Special-Called Economic Improvement Corporation Meeting - August 10, 2026"
  },
  {
-  "id": 209,
+  "id": 241,
   "role": "minutes",
   "title": "8/11/26 EBT workshop minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3910,plainText=false)",
@@ -3135,7 +3640,7 @@
   "episodeTitle": "Special-Called Economic Improvement Corporation Meeting - August 10, 2026"
  },
  {
-  "id": 210,
+  "id": 242,
   "role": "agenda",
   "title": "Tax Increment Reinvestment Zone #1 Meeting Agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3856,plainText=false)",
@@ -3150,7 +3655,7 @@
   "episodeTitle": "City Council Meeting - August 11, 2026"
  },
  {
-  "id": 211,
+  "id": 243,
   "role": "minutes",
   "title": "8/12/26 TIRZ meeting minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3937,plainText=false)",
@@ -3165,7 +3670,7 @@
   "episodeTitle": "City Council Meeting - August 11, 2026"
  },
  {
-  "id": 212,
+  "id": 244,
   "role": "agenda",
   "title": "Kerrville Public Utility Board Special-Called Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3850,plainText=false)",
@@ -3180,7 +3685,7 @@
   "episodeTitle": "City Council Meeting - August 11, 2026"
  },
  {
-  "id": 213,
+  "id": 245,
   "role": "agenda",
   "title": "City Council's possible attendance at the Society of St. Vincent De Paul Open House Celebration",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3844,plainText=false)",
@@ -3195,7 +3700,7 @@
   "episodeTitle": "Tax Increment Reinvestment Zone #1 (TIRZ) Meeting - August 12, 2026"
  },
  {
-  "id": 214,
+  "id": 246,
   "role": "agenda",
   "title": "8/17/26 EIC agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3864,plainText=false)",
@@ -3207,10 +3712,10 @@
   "date": "2026-08-17",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 17, 2026"
+  "episodeTitle": "City Council — August 17, 2026"
  },
  {
-  "id": 215,
+  "id": 247,
   "role": "agenda",
   "title": "8/19/26 Airport Board meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3867,plainText=false)",
@@ -3222,10 +3727,10 @@
   "date": "2026-08-19",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 August 19, 2026"
+  "episodeTitle": "General — August 19, 2026"
  },
  {
-  "id": 216,
+  "id": 248,
   "role": "agenda",
   "title": "8/20/26 ZBA meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3860,plainText=false)",
@@ -3240,7 +3745,7 @@
   "episodeTitle": "Zoning Board of Adjustments Meeting - August 20, 2026"
  },
  {
-  "id": 217,
+  "id": 249,
   "role": "agenda",
   "title": "Recovery Community Coalition Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3878,plainText=false)",
@@ -3252,10 +3757,10 @@
   "date": "2026-08-24",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 August 24, 2026"
+  "episodeTitle": "Recovery Community Coalition — August 24, 2026"
  },
  {
-  "id": 218,
+  "id": 250,
   "role": "agenda",
   "title": "8/25/26 CC meeting agendaF2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3892,plainText=false)",
@@ -3267,10 +3772,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 25, 2026"
+  "episodeTitle": "City Council — August 25, 2026"
  },
  {
-  "id": 219,
+  "id": 251,
   "role": "minutes",
   "title": "8/25/26 CC meeting minutes-revised",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4011,plainText=false)",
@@ -3282,10 +3787,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 25, 2026"
+  "episodeTitle": "City Council — August 25, 2026"
  },
  {
-  "id": 220,
+  "id": 252,
   "role": "agenda",
   "title": "8/25/26 CC workshop agendaF2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3893,plainText=false)",
@@ -3297,10 +3802,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 August 25, 2026"
+  "episodeTitle": "General — August 25, 2026"
  },
  {
-  "id": 221,
+  "id": 253,
   "role": "minutes",
   "title": "8/25/26 CC workshop minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3934,plainText=false)",
@@ -3312,10 +3817,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 August 25, 2026"
+  "episodeTitle": "General — August 25, 2026"
  },
  {
-  "id": 222,
+  "id": 254,
   "role": "agenda",
   "title": "KPUB Special-Called Budget Workshop",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3897,plainText=false)",
@@ -3330,7 +3835,7 @@
   "episodeTitle": "City Council Meeting - August 25, 2026"
  },
  {
-  "id": 223,
+  "id": 255,
   "role": "agenda",
   "title": "Kerrville Public Utility Board Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3898,plainText=false)",
@@ -3345,7 +3850,7 @@
   "episodeTitle": "City Council Meeting - August 25, 2026"
  },
  {
-  "id": 224,
+  "id": 256,
   "role": "agenda",
   "title": "City Council's possible attendance at Sharon Constantinides Retirement Celebration",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3884,plainText=false)",
@@ -3357,10 +3862,10 @@
   "date": "2026-08-27",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 August 27, 2026"
+  "episodeTitle": "General — August 27, 2026"
  },
  {
-  "id": 225,
+  "id": 257,
   "role": "agenda",
   "title": "City Council's possible attendance at the Salsa Fest Benefitting the Doyle Community Center",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3900,plainText=false)",
@@ -3372,10 +3877,10 @@
   "date": "2026-08-29",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 August 29, 2026"
+  "episodeTitle": "General — August 29, 2026"
  },
  {
-  "id": 226,
+  "id": 258,
   "role": "agenda",
   "title": "9/3/26 PZ meeting agenda2",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3906,plainText=false)",
@@ -3390,7 +3895,7 @@
   "episodeTitle": "Planning and Zoning Meeting - September 3, 2026"
  },
  {
-  "id": 227,
+  "id": 259,
   "role": "agenda",
   "title": "9/8/26 CC meeting agendaFinal",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3921,plainText=false)",
@@ -3402,10 +3907,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 228,
+  "id": 260,
   "role": "minutes",
   "title": "9/8/26 CC meeting minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3976,plainText=false)",
@@ -3417,10 +3922,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 229,
+  "id": 261,
   "role": "agenda",
   "title": "9/8/26 CC workshop agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3920,plainText=false)",
@@ -3432,10 +3937,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 September 8, 2026"
+  "episodeTitle": "General — September 8, 2026"
  },
  {
-  "id": 230,
+  "id": 262,
   "role": "minutes",
   "title": "9/8/26 CC meeting minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3975,plainText=false)",
@@ -3447,10 +3952,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 September 8, 2026"
+  "episodeTitle": "General — September 8, 2026"
  },
  {
-  "id": 231,
+  "id": 263,
   "role": "agenda",
   "title": "9/09/26 TIRZ1 meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3924,plainText=false)",
@@ -3465,7 +3970,7 @@
   "episodeTitle": "City Council Meeting - September 8, 2026"
  },
  {
-  "id": 232,
+  "id": 264,
   "role": "agenda",
   "title": "9/11/26  CC attendance Krvl Flags of Honor",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3926,plainText=false)",
@@ -3477,10 +3982,10 @@
   "date": "2026-09-11",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 September 11, 2026"
+  "episodeTitle": "General — September 11, 2026"
  },
  {
-  "id": 233,
+  "id": 265,
   "role": "agenda",
   "title": "9/15/26 CC attendance Panda Express",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3929,plainText=false)",
@@ -3492,10 +3997,10 @@
   "date": "2026-09-15",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 15, 2026"
+  "episodeTitle": "City Council — September 15, 2026"
  },
  {
-  "id": 234,
+  "id": 266,
   "role": "agenda",
   "title": "Kerrville-Kerr County Joint Airport Board Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3931,plainText=false)",
@@ -3507,10 +4012,10 @@
   "date": "2026-09-16",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 September 16, 2026"
+  "episodeTitle": "General — September 16, 2026"
  },
  {
-  "id": 235,
+  "id": 267,
   "role": "agenda",
   "title": "Economic Improvement Corporation Meeting Agenda 9/21/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3954,plainText=false)",
@@ -3522,10 +4027,10 @@
   "date": "2026-09-21",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 21, 2026"
+  "episodeTitle": "City Council — September 21, 2026"
  },
  {
-  "id": 236,
+  "id": 268,
   "role": "minutes",
   "title": "Economic Improvement Corporation Meeting Agenda 9/21/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4021,plainText=false)",
@@ -3537,10 +4042,10 @@
   "date": "2026-09-21",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 21, 2026"
+  "episodeTitle": "City Council — September 21, 2026"
  },
  {
-  "id": 237,
+  "id": 269,
   "role": "agenda",
   "title": "9/22/26 CC meeting agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3960,plainText=false)",
@@ -3555,7 +4060,7 @@
   "episodeTitle": "Economic Improvement Corporation Meeting - September 21, 2026"
  },
  {
-  "id": 238,
+  "id": 270,
   "role": "minutes",
   "title": "9/22/26 CC meeting minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4010,plainText=false)",
@@ -3570,7 +4075,7 @@
   "episodeTitle": "Economic Improvement Corporation Meeting - September 21, 2026"
  },
  {
-  "id": 239,
+  "id": 271,
   "role": "agenda",
   "title": "9/22/26 CC workshopF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3958,plainText=false)",
@@ -3585,7 +4090,7 @@
   "episodeTitle": "Economic Improvement Corporation Meeting - September 21, 2026"
  },
  {
-  "id": 240,
+  "id": 272,
   "role": "minutes",
   "title": "9/22/26 CC workshop minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4009,plainText=false)",
@@ -3600,7 +4105,7 @@
   "episodeTitle": "Economic Improvement Corporation Meeting - September 21, 2026"
  },
  {
-  "id": 241,
+  "id": 273,
   "role": "agenda",
   "title": "Kerrville Public Utility Board meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3962,plainText=false)",
@@ -3615,7 +4120,7 @@
   "episodeTitle": "City Council Meeting - September 22, 2026"
  },
  {
-  "id": 242,
+  "id": 274,
   "role": "agenda",
   "title": "Recovery Community Coalition meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3967,plainText=false)",
@@ -3627,10 +4132,10 @@
   "date": "2026-09-28",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 September 28, 2026"
+  "episodeTitle": "Recovery Community Coalition — September 28, 2026"
  },
  {
-  "id": 243,
+  "id": 275,
   "role": "minutes",
   "title": "RCC Signed Minutes 9/28/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4031,plainText=false)",
@@ -3642,10 +4147,10 @@
   "date": "2026-09-28",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 September 28, 2026"
+  "episodeTitle": "Recovery Community Coalition — September 28, 2026"
  },
  {
-  "id": 244,
+  "id": 276,
   "role": "agenda",
   "title": "City Council, TIRZ #1 possible attendance at the District Grant Programs Events",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3964,plainText=false)",
@@ -3657,10 +4162,10 @@
   "date": "2026-09-30",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 September 30, 2026"
+  "episodeTitle": "General — September 30, 2026"
  },
  {
-  "id": 245,
+  "id": 277,
   "role": "agenda",
   "title": "10/01/26 PZ Meeting Agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3973,plainText=false)",
@@ -3675,7 +4180,7 @@
   "episodeTitle": "Planning and Zoning Meeting - October 1, 2026"
  },
  {
-  "id": 246,
+  "id": 278,
   "role": "agenda",
   "title": "West Texas Health Care Provider Participation District Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3979,plainText=false)",
@@ -3687,10 +4192,10 @@
   "date": "2026-10-07",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 7, 2026"
+  "episodeTitle": "General — October 7, 2026"
  },
  {
-  "id": 247,
+  "id": 279,
   "role": "agenda",
   "title": "Kerrville Public Utility Board Special-Called Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3977,plainText=false)",
@@ -3702,10 +4207,10 @@
   "date": "2026-10-07",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 7, 2026"
+  "episodeTitle": "General — October 7, 2026"
  },
  {
-  "id": 248,
+  "id": 280,
   "role": "agenda",
   "title": "City Council, TIRZ #1 possible attendance at the District Grant Programs Events",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3965,plainText=false)",
@@ -3717,10 +4222,10 @@
   "date": "2026-10-08",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 8, 2026"
+  "episodeTitle": "General — October 8, 2026"
  },
  {
-  "id": 249,
+  "id": 281,
   "role": "agenda",
   "title": "City Council's possible attendance at the Concerts by the River",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3983,plainText=false)",
@@ -3732,10 +4237,10 @@
   "date": "2026-10-10",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 10, 2026"
+  "episodeTitle": "General — October 10, 2026"
  },
  {
-  "id": 250,
+  "id": 282,
   "role": "agenda",
   "title": "10/13/26 CC meeting agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3988,plainText=false)",
@@ -3747,10 +4252,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 251,
+  "id": 283,
   "role": "minutes",
   "title": "10/13/26 CC meeting minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4042,plainText=false)",
@@ -3762,10 +4267,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 252,
+  "id": 284,
   "role": "agenda",
   "title": "10/13/26 CC workshop agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3986,plainText=false)",
@@ -3777,10 +4282,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 13, 2026"
+  "episodeTitle": "General — October 13, 2026"
  },
  {
-  "id": 253,
+  "id": 285,
   "role": "minutes",
   "title": "10/13/26 CC workshop minutesF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4041,plainText=false)",
@@ -3792,10 +4297,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 13, 2026"
+  "episodeTitle": "General — October 13, 2026"
  },
  {
-  "id": 254,
+  "id": 286,
   "role": "agenda",
   "title": "City Council's possible attendance at the Art in the Park Event",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3998,plainText=false)",
@@ -3807,10 +4312,10 @@
   "date": "2026-10-17",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 17, 2026"
+  "episodeTitle": "General — October 17, 2026"
  },
  {
-  "id": 255,
+  "id": 287,
   "role": "agenda",
   "title": "Economic Improvement Corporation Meeting Agenda 10/19/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3995,plainText=false)",
@@ -3822,10 +4327,10 @@
   "date": "2026-10-19",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 19, 2026"
+  "episodeTitle": "City Council — October 19, 2026"
  },
  {
-  "id": 256,
+  "id": 288,
   "role": "minutes",
   "title": "EIC Minutes 10/19/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4071,plainText=false)",
@@ -3837,10 +4342,10 @@
   "date": "2026-10-19",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 19, 2026"
+  "episodeTitle": "City Council — October 19, 2026"
  },
  {
-  "id": 257,
+  "id": 289,
   "role": "agenda",
   "title": "Library Advisory Board Meeting Agenda 10/20/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4002,plainText=false)",
@@ -3855,7 +4360,7 @@
   "episodeTitle": "Economic Improvement Corporation Meeting - October 19, 2026"
  },
  {
-  "id": 258,
+  "id": 290,
   "role": "agenda",
   "title": "10/21/26 PRAB meeting agenda",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3990,plainText=false)",
@@ -3867,10 +4372,10 @@
   "date": "2026-10-21",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 21, 2026"
+  "episodeTitle": "General — October 21, 2026"
  },
  {
-  "id": 259,
+  "id": 291,
   "role": "agenda",
   "title": "Kerrville Public Utility Board Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4008,plainText=false)",
@@ -3882,10 +4387,10 @@
   "date": "2026-10-21",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 21, 2026"
+  "episodeTitle": "General — October 21, 2026"
  },
  {
-  "id": 260,
+  "id": 292,
   "role": "agenda",
   "title": "10/23/26 TOWN HALL - Stormwater Utility Fee",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4012,plainText=false)",
@@ -3897,10 +4402,10 @@
   "date": "2026-10-23",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 23, 2026"
+  "episodeTitle": "General — October 23, 2026"
  },
  {
-  "id": 261,
+  "id": 293,
   "role": "agenda",
   "title": "10/23/26 CC attendance Town Hall meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4014,plainText=false)",
@@ -3912,10 +4417,10 @@
   "date": "2026-10-23",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 23, 2026"
+  "episodeTitle": "General — October 23, 2026"
  },
  {
-  "id": 262,
+  "id": 294,
   "role": "agenda",
   "title": "City Council and TIRZ #1 possible attendance at the Water Street Festival",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4004,plainText=false)",
@@ -3927,10 +4432,10 @@
   "date": "2026-10-24",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 24, 2026"
+  "episodeTitle": "General — October 24, 2026"
  },
  {
-  "id": 263,
+  "id": 295,
   "role": "agenda",
   "title": "City Council and PRAB's possible attendance at the Mountain Bike Festival",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4005,plainText=false)",
@@ -3942,10 +4447,10 @@
   "date": "2026-10-24",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 24, 2026"
+  "episodeTitle": "General — October 24, 2026"
  },
  {
-  "id": 264,
+  "id": 296,
   "role": "agenda",
   "title": "City Council's possible attendance at Zion Lutheran Church 125th Celebration",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4018,plainText=false)",
@@ -3957,10 +4462,10 @@
   "date": "2026-10-25",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 25, 2026"
+  "episodeTitle": "General — October 25, 2026"
  },
  {
-  "id": 265,
+  "id": 297,
   "role": "agenda",
   "title": "Recovery Community Coalition",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4020,plainText=false)",
@@ -3972,10 +4477,10 @@
   "date": "2026-10-26",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 October 26, 2026"
+  "episodeTitle": "Recovery Community Coalition — October 26, 2026"
  },
  {
-  "id": 266,
+  "id": 298,
   "role": "agenda",
   "title": "10/27/26 CC meeting agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4025,plainText=false)",
@@ -3987,10 +4492,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 27, 2026"
+  "episodeTitle": "City Council — October 27, 2026"
  },
  {
-  "id": 267,
+  "id": 299,
   "role": "minutes",
   "title": "10/27/26 CC meeting minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4067,plainText=false)",
@@ -4002,10 +4507,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 27, 2026"
+  "episodeTitle": "City Council — October 27, 2026"
  },
  {
-  "id": 268,
+  "id": 300,
   "role": "agenda",
   "title": "10/27/26 CC workshop agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4024,plainText=false)",
@@ -4017,10 +4522,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 27, 2026"
+  "episodeTitle": "General — October 27, 2026"
  },
  {
-  "id": 269,
+  "id": 301,
   "role": "minutes",
   "title": "10/27/26 CC workshop minutes signed",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4066,plainText=false)",
@@ -4032,10 +4537,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 27, 2026"
+  "episodeTitle": "General — October 27, 2026"
  },
  {
-  "id": 270,
+  "id": 302,
   "role": "agenda",
   "title": "City Council's possible attendance at the Walmart Grand Re-Opening",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4019,plainText=false)",
@@ -4047,10 +4552,10 @@
   "date": "2026-10-30",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 30, 2026"
+  "episodeTitle": "General — October 30, 2026"
  },
  {
-  "id": 271,
+  "id": 303,
   "role": "agenda",
   "title": "City Council and PRAB's possible attendance at the Kerrville Family Fright Night Event",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4030,plainText=false)",
@@ -4062,10 +4567,10 @@
   "date": "2026-10-31",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 October 31, 2026"
+  "episodeTitle": "General — October 31, 2026"
  },
  {
-  "id": 272,
+  "id": 304,
   "role": "agenda",
   "title": "City Council's possible attendance at the TML Annual Conference",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4045,plainText=false)",
@@ -4077,10 +4582,10 @@
   "date": "2026-11-03",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 3, 2026"
+  "episodeTitle": "General — November 3, 2026"
  },
  {
-  "id": 273,
+  "id": 305,
   "role": "agenda",
   "title": "TIRZ Agenda 11/4/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4036,plainText=false)",
@@ -4092,10 +4597,10 @@
   "date": "2026-11-04",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 4, 2026"
+  "episodeTitle": "General — November 4, 2026"
  },
  {
-  "id": 274,
+  "id": 306,
   "role": "agenda",
   "title": "20261105 Planning & Zoning Commission agendaF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4029,plainText=false)",
@@ -4107,10 +4612,10 @@
   "date": "2026-11-05",
   "season": 2026,
   "bodyName": "Planning and Zoning Commission",
-  "episodeTitle": "Planning and Zoning Commission \u2014 November 5, 2026"
+  "episodeTitle": "Planning and Zoning Commission — November 5, 2026"
  },
  {
-  "id": 275,
+  "id": 307,
   "role": "agenda",
   "title": "City Council and PRAB's possible attendance at the Kerrville Cruise-In Car Show",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4044,plainText=false)",
@@ -4122,10 +4627,10 @@
   "date": "2026-11-07",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 7, 2026"
+  "episodeTitle": "General — November 7, 2026"
  },
  {
-  "id": 276,
+  "id": 308,
   "role": "agenda",
   "title": "20261110 CC meeting agendad3",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4049,plainText=false)",
@@ -4137,10 +4642,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 10, 2026"
+  "episodeTitle": "City Council — November 10, 2026"
  },
  {
-  "id": 277,
+  "id": 309,
   "role": "agenda",
   "title": "20261110 CC workshop agendad3",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4048,plainText=false)",
@@ -4152,10 +4657,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 10, 2026"
+  "episodeTitle": "General — November 10, 2026"
  },
  {
-  "id": 278,
+  "id": 310,
   "role": "agenda",
   "title": "KPUB Special-Called Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4051,plainText=false)",
@@ -4167,10 +4672,10 @@
   "date": "2026-11-11",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 11, 2026"
+  "episodeTitle": "General — November 11, 2026"
  },
  {
-  "id": 279,
+  "id": 311,
   "role": "agenda",
   "title": "City Council and EIC's possible attendance at the Schreiner University Football Game",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4053,plainText=false)",
@@ -4182,10 +4687,10 @@
   "date": "2026-11-14",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 14, 2026"
+  "episodeTitle": "General — November 14, 2026"
  },
  {
-  "id": 280,
+  "id": 312,
   "role": "agenda",
   "title": "Economic Improvement Corporation Meeting Agenda 11/16/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4059,plainText=false)",
@@ -4197,10 +4702,10 @@
   "date": "2026-11-16",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 16, 2026"
+  "episodeTitle": "City Council — November 16, 2026"
  },
  {
-  "id": 281,
+  "id": 313,
   "role": "agenda",
   "title": "City Council's possible attendance at the Creating Integrated Weather Intelligence System for Texas Event",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4055,plainText=false)",
@@ -4212,10 +4717,10 @@
   "date": "2026-11-17",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 17, 2026"
+  "episodeTitle": "General — November 17, 2026"
  },
  {
-  "id": 282,
+  "id": 314,
   "role": "agenda",
   "title": "Kerrville-Kerr County Joint Airport Board Meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4062,plainText=false)",
@@ -4227,10 +4732,10 @@
   "date": "2026-11-18",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 18, 2026"
+  "episodeTitle": "General — November 18, 2026"
  },
  {
-  "id": 283,
+  "id": 315,
   "role": "agenda",
   "title": "Kerrville Public Utility Board meeting",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4064,plainText=false)",
@@ -4242,10 +4747,10 @@
   "date": "2026-11-18",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 18, 2026"
+  "episodeTitle": "General — November 18, 2026"
  },
  {
-  "id": 284,
+  "id": 316,
   "role": "agenda",
   "title": "City Council and PRAB's possible attendance at the Holiday Lighted Parade",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4065,plainText=false)",
@@ -4257,10 +4762,10 @@
   "date": "2026-11-21",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 21, 2026"
+  "episodeTitle": "General — November 21, 2026"
  },
  {
-  "id": 285,
+  "id": 317,
   "role": "agenda",
   "title": "Recovery Community Coalition",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4068,plainText=false)",
@@ -4272,10 +4777,10 @@
   "date": "2026-11-23",
   "season": 2026,
   "bodyName": "Recovery Community Coalition",
-  "episodeTitle": "Recovery Community Coalition \u2014 November 23, 2026"
+  "episodeTitle": "Recovery Community Coalition — November 23, 2026"
  },
  {
-  "id": 286,
+  "id": 318,
   "role": "agenda",
   "title": "11/23/26 CC Special-Called meetingF",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4073,plainText=false)",
@@ -4287,10 +4792,10 @@
   "date": "2026-11-23",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 23, 2026"
+  "episodeTitle": "General — November 23, 2026"
  },
  {
-  "id": 287,
+  "id": 319,
   "role": "agenda",
   "title": "City Council's possible attendance at the Annual Schreiner University Christmas Tea and Play",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4069,plainText=false)",
@@ -4302,10 +4807,10 @@
   "date": "2026-11-30",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 November 30, 2026"
+  "episodeTitle": "General — November 30, 2026"
  },
  {
-  "id": 288,
+  "id": 320,
   "role": "agenda",
   "title": "Kerrville-Kerr County Joint Airport Board Possible Quorum",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4070,plainText=false)",
@@ -4317,10 +4822,10 @@
   "date": "2026-12-02",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 December 2, 2026"
+  "episodeTitle": "General — December 2, 2026"
  },
  {
-  "id": 289,
+  "id": 321,
   "role": "attachment",
   "title": "EIC Grant Agreement_KEDC_100826",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2564)",
@@ -4330,13 +4835,13 @@
   "date": "2026-11-16",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 16, 2026",
+  "episodeTitle": "City Council — November 16, 2026",
   "ocr": false,
   "pages": 12,
   "itemNo": "2026-547"
  },
  {
-  "id": 290,
+  "id": 322,
   "role": "attachment",
   "title": "EIC Minutes 10-19-2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2577)",
@@ -4346,13 +4851,13 @@
   "date": "2026-11-16",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 16, 2026",
+  "episodeTitle": "City Council — November 16, 2026",
   "ocr": false,
   "pages": 2,
   "itemNo": "2025-722"
  },
  {
-  "id": 291,
+  "id": 323,
   "role": "attachment",
   "title": "11-10-2026 EIC Project Update",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2581)",
@@ -4362,13 +4867,13 @@
   "date": "2026-11-16",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 16, 2026",
+  "episodeTitle": "City Council — November 16, 2026",
   "ocr": false,
   "pages": 1,
   "itemNo": "2025-724"
  },
  {
-  "id": 292,
+  "id": 324,
   "role": "attachment",
   "title": "October 2026 financial presentation",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2582)",
@@ -4378,13 +4883,13 @@
   "date": "2026-11-16",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 16, 2026",
+  "episodeTitle": "City Council — November 16, 2026",
   "ocr": false,
   "pages": 6,
   "itemNo": "2026-601"
  },
  {
-  "id": 293,
+  "id": 325,
   "role": "attachment",
   "title": "Economic Improvement Corporation Meeting Packet 11/16/2026",
   "url": "https://kerrvilletx.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4060,plainText=false)",
@@ -4394,7 +4899,7 @@
   "date": "2026-11-16",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 16, 2026",
+  "episodeTitle": "City Council — November 16, 2026",
   "ocr": false,
   "pages": 32
  }
