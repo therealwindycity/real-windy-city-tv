@@ -1,5 +1,5 @@
 {
- "documents": 75661,
+ "documents": 76475,
  "citiesWithDocuments": 495,
  "registryCities": 591,
  "dateRange": {
@@ -50,7 +50,7 @@
   "aruntvmd": {
    "name": "Anne Arundel County",
    "region": "Maryland",
-   "documents": 85
+   "documents": 94
   },
   "aubca": {
    "name": "Auburn",
@@ -265,7 +265,7 @@
   "cg_0142": {
    "name": "cg_0142",
    "region": "",
-   "documents": 96
+   "documents": 406
   },
   "cg_0146": {
    "name": "Baltimore County",
@@ -525,7 +525,7 @@
   "cobermi": {
    "name": "Berkley",
    "region": "Michigan",
-   "documents": 451
+   "documents": 507
   },
   "cobgoh": {
    "name": "Bowling Green",
@@ -655,7 +655,7 @@
   "codhmi": {
    "name": "Dearborn Heights",
    "region": "Michigan",
-   "documents": 291
+   "documents": 403
   },
   "codky": {
    "name": "Danville",
@@ -835,7 +835,7 @@
   "colbca": {
    "name": "colbca",
    "region": "",
-   "documents": 30
+   "documents": 126
   },
   "colcav": {
    "name": "colcav",
@@ -2780,7 +2780,7 @@
   "turlca": {
    "name": "Turlock",
    "region": "California",
-   "documents": 6
+   "documents": 114
   },
   "uctvma": {
    "name": "Upton",
@@ -2890,7 +2890,7 @@
   "wcwrmi": {
    "name": "Washtenaw County",
    "region": "Michigan",
-   "documents": 86
+   "documents": 209
   },
   "weedca": {
    "name": "weedca",
