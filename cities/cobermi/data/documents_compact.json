@@ -1,6 +1,887 @@
 [
  {
   "id": 1,
+  "role": "agenda",
+  "title": "Berkley City Council agenda — December 21, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7517,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "61f308a76100274d6df9a3b47ec011ecfee67983",
+  "sha256": "28ef11d132e8f2c18fbeb9c4376e118de4d8658b2621959d87754a923cb9af6c",
+  "meetingSlug": "2026-12-21-city-council",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 21, 2026"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Berkley City Council agenda — December 21, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7519,plainText=false)",
+  "pages": 48,
+  "ocr": true,
+  "sha1": "5de8f6fe0dda87dd1d65dd91bd562cc62825cf85",
+  "sha256": "59a908474a4832d56b677f7a561b32a116a3403fb922551369cad4845f795ea0",
+  "meetingSlug": "2026-12-21-city-council",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 21, 2026"
+ },
+ {
+  "id": 3,
+  "role": "minutes",
+  "title": "Berkley City Council minutes — December 21, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7524,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "50f99b42d288a9b7a8606173f59947cc2646541d",
+  "sha256": "5955ac7fdc64487d87b1ce23a43aa2c8284cec08b4e6b3b160ea53dad857c404",
+  "meetingSlug": "2026-12-21-city-council",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 21, 2026"
+ },
+ {
+  "id": 4,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 21, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6780)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "6e172eef56c50b6a3989c8b45a31e35cdffa7c18",
+  "sha256": "95cc310de71d8ffc2fe1943db7f7466abaf8ae1c94a16aebf13c0d76ccbef58e",
+  "meetingSlug": "2026-12-21-city-council",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 21, 2026",
+  "itemNo": "2026-655"
+ },
+ {
+  "id": 5,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 21, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6777)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "b05588ea1c3e77bb750dfa7b8fa0dbbdbad531d0",
+  "sha256": "7de1239614f7a37aca3f59ee1e669330630e0ead641f568f852004fa831b66dd",
+  "meetingSlug": "2026-12-21-city-council",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 21, 2026",
+  "itemNo": "2026-655"
+ },
+ {
+  "id": 6,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 21, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6781)",
+  "pages": 7,
+  "ocr": true,
+  "sha1": "698b23c0703db5134d674e29fbb314d4527a70e7",
+  "sha256": "0b09978d8b6e8ac676136d89d85f732d54e770fed2f2b61c0be2f070262254c9",
+  "meetingSlug": "2026-12-21-city-council",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 21, 2026",
+  "itemNo": "2026-655"
+ },
+ {
+  "id": 7,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 21, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6779)",
+  "pages": 20,
+  "ocr": true,
+  "sha1": "c70d1ad196860bcf8bef6177d973f25532ecf549",
+  "sha256": "9ccb2fd4b2dd8e7d78bfb99bdb47701abe041eb8d0bd8784aa1945aea511f169",
+  "meetingSlug": "2026-12-21-city-council",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 21, 2026",
+  "itemNo": "2026-125"
+ },
+ {
+  "id": 8,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 21, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6769)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "16263ea075d345ea342b816eda5b1209ab55bd3a",
+  "sha256": "52a61cebd3942ac04386afaed10e467839e72c04ae4a619c85cdcfa0672a2a92",
+  "meetingSlug": "2026-12-21-city-council",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 21, 2026",
+  "itemNo": "O-19-26"
+ },
+ {
+  "id": 9,
+  "role": "agenda",
+  "title": "Berkley City Council agenda — December 21, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7516,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "ae6d8016cf39190af7f395d0b2eb45cddd0b0a87",
+  "sha256": "42351827f4f15243f0c3ed9292bc19114036b9471de10c232cd36f0059f38834",
+  "meetingSlug": "2026-12-21-city-council",
+  "date": "2026-12-21",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 21, 2026"
+ },
+ {
+  "id": 10,
+  "role": "agenda",
+  "title": "Berkley Boards & Commissions agenda — December 15, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7512,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "10c2de0d217f5ffcb50528ef615f23a7bc11444c",
+  "sha256": "c702bd8235659e749417a40ca1f7ab20813a79813b43204a049eaed94fd80b52",
+  "meetingSlug": "2026-12-15-boards-commissions",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 15, 2026"
+ },
+ {
+  "id": 11,
+  "role": "agenda",
+  "title": "Berkley Boards & Commissions agenda — December 15, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7513,plainText=false)",
+  "pages": 17,
+  "ocr": true,
+  "sha1": "069e8d5f3ccc8da9c28fd3ebef2c228ecbe1944e",
+  "sha256": "fd07f2f5d6905f4e4efb045eeb270cb45481521f7e3b3b22798b0ff8a1bcab5e",
+  "meetingSlug": "2026-12-15-boards-commissions",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 15, 2026"
+ },
+ {
+  "id": 12,
+  "role": "minutes",
+  "title": "Berkley Boards & Commissions minutes — December 15, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7515,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "5a06c124a39a8cafe091885539ca227ad429ce1a",
+  "sha256": "1c473ac133cd3704057853bc431e1e5be14ca6d6d3e0f771f068508f2a7e0450",
+  "meetingSlug": "2026-12-15-boards-commissions",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 15, 2026"
+ },
+ {
+  "id": 13,
+  "role": "attachment",
+  "title": "Berkley Boards & Commissions attachment — December 15, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6776)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "d0a81d13510f9414f513a49e63f9cb42beefe393",
+  "sha256": "1f91cb9d68bac6de17a4f1ea7d685265304203d9fd3726f34ae27604c6548030",
+  "meetingSlug": "2026-12-15-boards-commissions",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 15, 2026",
+  "itemNo": "2026-665"
+ },
+ {
+  "id": 14,
+  "role": "attachment",
+  "title": "Berkley Boards & Commissions attachment — December 15, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6772)",
+  "pages": 4,
+  "ocr": false,
+  "sha1": "134b83406268e8bcba9a396c81f7893d6f0927dc",
+  "sha256": "b19234a55533fd4154018eca05f282015622d993a7ab30b7c8bd1467bd4299a8",
+  "meetingSlug": "2026-12-15-boards-commissions",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 15, 2026",
+  "itemNo": "2026-665"
+ },
+ {
+  "id": 15,
+  "role": "attachment",
+  "title": "Berkley Boards & Commissions attachment — December 15, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6773)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "62159de1ae7c322993596e45968e8f3beb1f16e1",
+  "sha256": "6868ed3ee030d09ed4c08700db2782df6b18cb0bec89ae2ef60b16ae0bc3181b",
+  "meetingSlug": "2026-12-15-boards-commissions",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 15, 2026",
+  "itemNo": "2026-665"
+ },
+ {
+  "id": 16,
+  "role": "attachment",
+  "title": "Berkley Boards & Commissions attachment — December 15, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6775)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "3b4397741dadf33e56e34dbcb9bf410eabfcbc09",
+  "sha256": "9e89536b5f619d1a75ca751cf88f41762dfe848fcec9f8cf977cc844394b3e14",
+  "meetingSlug": "2026-12-15-boards-commissions",
+  "date": "2026-12-15",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 15, 2026",
+  "itemNo": "2026-665"
+ },
+ {
+  "id": 17,
+  "role": "agenda",
+  "title": "Berkley Boards & Commissions agenda — December 14, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7511,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "7416ad1786cb600fd58f41de912e679ec2ff2a78",
+  "sha256": "132ff5749254a4c0219a1cccf8632c53c6466c2790059886a37d2ad9844f65e0",
+  "meetingSlug": "2026-12-14-boards-commissions",
+  "date": "2026-12-14",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 14, 2026"
+ },
+ {
+  "id": 18,
+  "role": "agenda",
+  "title": "Berkley Boards & Commissions agenda — December 10, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7506,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "8496953d85a8d21ce0d1c7ee6d8b21d2aa8a8096",
+  "sha256": "cff13b1a9e1b31d74e07628d3b38b4bb1713cb6accdecc1553b24acd8a8b3ec0",
+  "meetingSlug": "2026-12-10-boards-commissions",
+  "date": "2026-12-10",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 10, 2026"
+ },
+ {
+  "id": 19,
+  "role": "agenda",
+  "title": "Berkley Boards & Commissions agenda — December 9, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7509,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "daa3c19437ae4be9dd996db543d908276d5651b8",
+  "sha256": "45fa60c79cff555715522b1a15f6319c25d706de3bc11a5c7a497803665b8337",
+  "meetingSlug": "2026-12-09-boards-commissions",
+  "date": "2026-12-09",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 9, 2026"
+ },
+ {
+  "id": 20,
+  "role": "agenda",
+  "title": "Berkley Boards & Commissions agenda — December 9, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7504,plainText=false)",
+  "pages": 9,
+  "ocr": true,
+  "sha1": "f9b6675182a8875da5e145a23e68ed5b749cca1e",
+  "sha256": "76aa0cf14a91bb944ba56fbba502f0f8f302842eb5707daaf59529809783ff69",
+  "meetingSlug": "2026-12-09-boards-commissions",
+  "date": "2026-12-09",
+  "season": 2026,
+  "bodyName": "Boards & Commissions",
+  "episodeTitle": "Boards & Commissions Meeting — December 9, 2026"
+ },
+ {
+  "id": 21,
+  "role": "agenda",
+  "title": "Berkley City Council agenda — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7497,plainText=false)",
+  "pages": 359,
+  "ocr": true,
+  "sha1": "5075c16402a54ca9f27a3c34968c63911d50d801",
+  "sha256": "48bfa56ea0163468edf888b06d503af3d3bcfe5caf610d1b562e930dbb91637f",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026"
+ },
+ {
+  "id": 22,
+  "role": "minutes",
+  "title": "Berkley City Council minutes — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7522,plainText=false)",
+  "pages": 7,
+  "ocr": true,
+  "sha1": "b53751e224416393400d49c588c89cbf251e33c3",
+  "sha256": "fa841caa26017e75e98e300bb657b83f4a80ddbe34ab82766e4ba8b2d8c35f1c",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026"
+ },
+ {
+  "id": 23,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6762)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "be704fe56e3ee229366c606409fe7d7f66e5e3c8",
+  "sha256": "cd4c095092d71738b982923f40ed3ad0bbe5d32d30d3fc1a9d0d30098fbbad4f",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-627"
+ },
+ {
+  "id": 24,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6767)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "67dddf0d2d0c22ab7d5fe3b02e83f27418f216f5",
+  "sha256": "050a00651201b5289f7c8ac1c1d255b4b50ffd9909fa8d14810fa323da669fee",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-627"
+ },
+ {
+  "id": 25,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6763)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "08797fe0ecf9df1a4a66af3ac4e2fa2cf2b09bc1",
+  "sha256": "c1932617b577a5238d0a907567a46282f052591f48ac46960b14e8f8184608f5",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-627"
+ },
+ {
+  "id": 26,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6765)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "2a825cc98179f82b5baab7fe5cba94643c696aed",
+  "sha256": "ab321701fe9356a2741a800b10592de40cfec369c2d5693f5c06011a57a79eb7",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-627"
+ },
+ {
+  "id": 27,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6764)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "09df8e56b7dfc7dba3638cf15b498752d478e03a",
+  "sha256": "cb1bae0d99fb5c8fc677c9498e55619368a8eb1234111a7165361402df44f2d1",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-627"
+ },
+ {
+  "id": 28,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6766)",
+  "pages": 9,
+  "ocr": true,
+  "sha1": "7882517f00f4c8c9b166ca55200d0103f1e88eb3",
+  "sha256": "47db940776207125dc7ad5cce8184fab68c8a0901ec19912eb19e260ca48762f",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-627"
+ },
+ {
+  "id": 29,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6768)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "cfa53952db473a42d7f5a15bdf96ea86692377e0",
+  "sha256": "bf4c568af077b4567f733e74a78e090359203f01db6b74cdccd1c6e1b1158dd9",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-627"
+ },
+ {
+  "id": 30,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6728)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "30778a923e157efacb3acecda947f41f2fa5dc2c",
+  "sha256": "12f771be396de98d98657701cf5c7505a1de9607bd9e8f2736c31dc1b763166a",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-628"
+ },
+ {
+  "id": 31,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6729)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "b47c966f483d59165badb5177f0550f05edeb27a",
+  "sha256": "fe6c097a9bbf648b2194c99ffeb70be99fe802600c6a27bacb03b8e385307156",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-628"
+ },
+ {
+  "id": 32,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6732)",
+  "pages": 18,
+  "ocr": true,
+  "sha1": "a6878eb79c6da9853d3ab97e4123a9d978aa7e5c",
+  "sha256": "6b8ddaec5ecd4f2363415b7d57415b8215410bedefaef10f917422ac9d90ee07",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-629"
+ },
+ {
+  "id": 33,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6733)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "996cf18adb9fcc7b5959da2559f82768f145964e",
+  "sha256": "7493202969d89a7f41a3c3e1bd3286d1b3e3c24593108e9dc980e6b83c5a59cc",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-629"
+ },
+ {
+  "id": 34,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6734)",
+  "pages": 3,
+  "ocr": false,
+  "sha1": "63cacaad4c0013efd8ac1c280a398622ac0076c0",
+  "sha256": "42fff3c3a676c4f30d4876dc4a4df7a167a23222797732b0969c151638fdd25c",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-629"
+ },
+ {
+  "id": 35,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6735)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "acecd162f7926b71663818689268d9c837afd886",
+  "sha256": "0d76afb7f3ea2376d59b988e3e0128ab8e51c34931ed372c85e42710d5799853",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-629"
+ },
+ {
+  "id": 36,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6730)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "45caf4c05632eb186658c2e7d60e41aef44220d3",
+  "sha256": "6e52f91f4272b46cc3383ad79d08363ff3c82b3bd10e158f99bc38c67f1ace1b",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-631"
+ },
+ {
+  "id": 37,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6731)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "eb0ec9ec6c3e04c6824a74e423e495d238fc588a",
+  "sha256": "7d73294fe82beb8fb4bdb101088a21e97727d1eb79aa745e10a02a4f807d34b7",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-631"
+ },
+ {
+  "id": 38,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6745)",
+  "pages": 125,
+  "ocr": true,
+  "sha1": "f6dff60f503091c95ca060c6a72f212d45f3d7d6",
+  "sha256": "2b20edf198d6b6b6b1b306bb6fa2676f353350b6bf97adb04f1f03e297faa0b2",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-634"
+ },
+ {
+  "id": 39,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6746)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "54e92cd94547f5f1e9a68c2afc58d29392d12a81",
+  "sha256": "e688e128ddf04a3b75e497bad82568e142577e6ba596b6a897f6a9affffe2ab3",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-634"
+ },
+ {
+  "id": 40,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6747)",
+  "pages": 9,
+  "ocr": true,
+  "sha1": "c3556dbecc84764f8364416fb669bcb71343a6ae",
+  "sha256": "6de787e6fe86e9409171e9f270e3c5550e971c80e0e80b766c656b38a1a60c83",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-634"
+ },
+ {
+  "id": 41,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6744)",
+  "pages": 14,
+  "ocr": true,
+  "sha1": "92c705ffdc57353015922926658ea1cbfde99b58",
+  "sha256": "be6c70a0f2b824f70ba1c47f1bd188c2d85870e8f3d85d8c6790846974a86ffa",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-635"
+ },
+ {
+  "id": 42,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6743)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "ae72f148d776861dea20acc96385f0c126217dcb",
+  "sha256": "725d739498c13121fa55b66ca40c7516f5e71863966e49b93a8333fc29bc0661",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-636"
+ },
+ {
+  "id": 43,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6759)",
+  "pages": 60,
+  "ocr": true,
+  "sha1": "7862ddbe5a5e799ed8090b6f89631dfe99e0474d",
+  "sha256": "2ee1e8623781b45abdcd86412158b4879f5631ce9284e147cc5d482a50139270",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-637"
+ },
+ {
+  "id": 44,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6760)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "23bc08aab16f0cc90f5c8b2e7f1de792e2877f56",
+  "sha256": "88769ec155db73bfdc2e35c44b0ab4c66bf558547b13a98c0fdcb68902efb985",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-637"
+ },
+ {
+  "id": 45,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6748)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "d10e83f38fe7e54089884f5d24bc0bf920be2ce3",
+  "sha256": "df29129553c128e99fdac49891512fdb9c38bd21c91bdeb5ee4b93c8c8f74cec",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-638"
+ },
+ {
+  "id": 46,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6749)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "9865a15e0fa0b4e92d7182c5b06d63ec37e49445",
+  "sha256": "a2fb8af6cfee8d71f6fe6a4611ceb01565813a1b9d0d8f402be7e97a2b2fd192",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-638"
+ },
+ {
+  "id": 47,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6750)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "d760f2069e6241f9a6ca87dbc9bf4f4fb4859da1",
+  "sha256": "3142da6f5ceb170ab9d6474c3cc4b2808992ad8bc4bcf1a03fcd0a1adc1c56cd",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-638"
+ },
+ {
+  "id": 48,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6738)",
+  "pages": 10,
+  "ocr": true,
+  "sha1": "bcb34fd163ad5f77dce77d7756744ca037623795",
+  "sha256": "e57ca10bd19b330471a5c100d804eb90396b4d20082db9c79078eaa918f33925",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-633"
+ },
+ {
+  "id": 49,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6739)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "2b5f5e6eb77a899e195d431ba9d58fd43074961c",
+  "sha256": "95f58f22938871150324a4bc709c8d600279094359f4ffd581cd3df54d83103c",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-633"
+ },
+ {
+  "id": 50,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6740)",
+  "pages": 7,
+  "ocr": true,
+  "sha1": "34ea08f3a000335ac4ed4def5b74ef6a66e0c5b2",
+  "sha256": "ad19f314312eb41eb8c9b4315705aa5678c2e96163d2b78c4e3c05077b6772c3",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-633"
+ },
+ {
+  "id": 51,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6741)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "15d40ec6dc2c79c3a348ae327a3238c413ac57e9",
+  "sha256": "7e529e7d94f532db51a93e7a9d7c2854a6f988a05b103b22b2eb8e2c3a6eb91d",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-633"
+ },
+ {
+  "id": 52,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6756)",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "dcdaec84ceaacc4926f9271e2ad428520ce92092",
+  "sha256": "00bc53be46a7d8c30ecef33f6c750771acbd5177ea82caba14065d409114e8c5",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-644"
+ },
+ {
+  "id": 53,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6757)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "7f06f066cf9fd359be2ca8a8f8189caac3f381b7",
+  "sha256": "b96bc033ac8262162aa4c0d7e570b904ab455ccbde06247b5922241044efcd15",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-644"
+ },
+ {
+  "id": 54,
+  "role": "agenda",
+  "title": "Berkley City Council agenda — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7500,plainText=false)",
+  "pages": 21,
+  "ocr": true,
+  "sha1": "e4a341e2099673ffe7d5b810fa23f17af0423236",
+  "sha256": "379725583ca1fb64d3ff19512514991e61e45d29dff09dadf3faf48fccf18d42",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026"
+ },
+ {
+  "id": 55,
+  "role": "minutes",
+  "title": "Berkley City Council minutes — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7523,plainText=false)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "f4b468f5d06fa0f61627e00b0183d296f2f0c11d",
+  "sha256": "e1aa136b60e6ce028cc4b0041ea02db3a38193ba833ee231b6fc48626a8c4527",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026"
+ },
+ {
+  "id": 56,
+  "role": "attachment",
+  "title": "Berkley City Council attachment — December 7, 2026",
+  "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6755)",
+  "pages": 20,
+  "ocr": true,
+  "sha1": "b218fba688ad0493f7105ccce6c76cde8770a60f",
+  "sha256": "2198ee9b9785a4267ac531a5997efeaced54b4da4ce9e92b8744b145b9cf8b31",
+  "meetingSlug": "2026-12-07-city-council",
+  "date": "2026-12-07",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 7, 2026",
+  "itemNo": "2026-646"
+ },
+ {
+  "id": 57,
   "role": "minutes",
   "title": "Berkley City Council Work Session Minutes — December 15, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/121525%20Special%20Minutes%20Approved.pdf",
@@ -14,7 +895,7 @@
   "pages": 5
  },
  {
-  "id": 2,
+  "id": 58,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — December 15, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/121525%20Minutes%20Approved.pdf",
@@ -28,7 +909,7 @@
   "pages": 9
  },
  {
-  "id": 3,
+  "id": 59,
   "role": "attachment",
   "title": "Berkley City Council Work Session Packet — December 15, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/0%20121525%20WS%20Packet.pdf",
@@ -42,7 +923,7 @@
   "pages": 3
  },
  {
-  "id": 4,
+  "id": 60,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — December 1, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/120125%20Special%20Minutes%20Approved%20%281%29.pdf",
@@ -56,7 +937,7 @@
   "pages": 1
  },
  {
-  "id": 5,
+  "id": 61,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — December 1, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/120125%20Minutes%20Approved%20%282%29.pdf",
@@ -70,7 +951,7 @@
   "pages": 4
  },
  {
-  "id": 6,
+  "id": 62,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — November 17, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/111725%20Minutes%20Approved.pdf",
@@ -84,7 +965,7 @@
   "pages": 12
  },
  {
-  "id": 7,
+  "id": 63,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — October 20, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/102025%20Minutes%20Approved.pdf",
@@ -98,7 +979,7 @@
   "pages": 9
  },
  {
-  "id": 8,
+  "id": 64,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — October 6, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/100625%20Special%20Minutes%20Approved.docx",
@@ -111,7 +992,7 @@
   "episodeTitle": "Berkley City Council Work Session Meeting — 2025-10-06"
  },
  {
-  "id": 9,
+  "id": 65,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — October 6, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/100625%20Minutes%20Approved%20%281%29.docx",
@@ -124,7 +1005,7 @@
   "episodeTitle": "Berkley City Council Regular Meeting — 2025-10-06"
  },
  {
-  "id": 10,
+  "id": 66,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — September 29, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/092925%20Special%20Minutes%20Approved.docx",
@@ -137,7 +1018,7 @@
   "episodeTitle": "Berkley City Council Special Meeting — 2025-09-29"
  },
  {
-  "id": 11,
+  "id": 67,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — September 22, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/092225%20Special%20Minutes%20Approved.docx",
@@ -150,7 +1031,7 @@
   "episodeTitle": "Berkley City Council Work Session Meeting — 2025-09-22"
  },
  {
-  "id": 12,
+  "id": 68,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — September 22, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/092225%20Minutes%20Approved.docx",
@@ -163,7 +1044,7 @@
   "episodeTitle": "Berkley City Council Regular Meeting — 2025-09-22"
  },
  {
-  "id": 13,
+  "id": 69,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — September 22, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/092225%20WS%20Agenda.pdf",
@@ -177,7 +1058,7 @@
   "pages": 1
  },
  {
-  "id": 14,
+  "id": 70,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — September 15, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/091525%20Special%20Minutes%20Approved.pdf",
@@ -191,7 +1072,7 @@
   "pages": 2
  },
  {
-  "id": 15,
+  "id": 71,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — September 15, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/091525%20Special%20Council%20AgendaFinal.pdf",
@@ -205,7 +1086,7 @@
   "pages": 1
  },
  {
-  "id": 16,
+  "id": 72,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — September 8, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/090825%20Special%20Minutes%20Approved.pdf",
@@ -219,7 +1100,7 @@
   "pages": 2
  },
  {
-  "id": 17,
+  "id": 73,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — September 8, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/09.08.25.pdf",
@@ -233,7 +1114,7 @@
   "pages": 2
  },
  {
-  "id": 18,
+  "id": 74,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — September 8, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/090825%20Special%20Council%20AgendaFinal.pdf",
@@ -247,7 +1128,7 @@
   "pages": 1
  },
  {
-  "id": 19,
+  "id": 75,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — August 18, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/81825%20Minutes%20Special%20Approved.pdf",
@@ -261,7 +1142,7 @@
   "pages": 3
  },
  {
-  "id": 20,
+  "id": 76,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — August 18, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/081825%20Minutes%20Regular%20Approved.pdf",
@@ -275,7 +1156,7 @@
   "pages": 5
  },
  {
-  "id": 21,
+  "id": 77,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — August 18, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/081825%20Special%20Council%20AgendaFinal%20%281%29.pdf",
@@ -289,7 +1170,7 @@
   "pages": 1
  },
  {
-  "id": 22,
+  "id": 78,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — August 4, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/080425%20Special%20Minutes%20Approved.pdf",
@@ -303,7 +1184,7 @@
   "pages": 2
  },
  {
-  "id": 23,
+  "id": 79,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — August 4, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/080425%20Minutes%20Approved.pdf",
@@ -317,7 +1198,7 @@
   "pages": 3
  },
  {
-  "id": 24,
+  "id": 80,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — August 4, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/080425%20Special%20Council%20AgendaFinal.pdf",
@@ -331,7 +1212,7 @@
   "pages": 1
  },
  {
-  "id": 25,
+  "id": 81,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — July 21, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/072125%20Minutes%20Approved.pdf",
@@ -345,7 +1226,7 @@
   "pages": 5
  },
  {
-  "id": 26,
+  "id": 82,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — July 7, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/070725%20Special%20Minutes%20Approved.docx",
@@ -358,7 +1239,7 @@
   "episodeTitle": "Berkley City Council Work Session Meeting — 2025-07-07"
  },
  {
-  "id": 27,
+  "id": 83,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — July 7, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/070725%20Minutes%20Approved.docx",
@@ -371,7 +1252,7 @@
   "episodeTitle": "Berkley City Council Regular Meeting — 2025-07-07"
  },
  {
-  "id": 28,
+  "id": 84,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — July 7, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/070725%20Special%20Council%20AgendaFinal.pdf",
@@ -385,7 +1266,7 @@
   "pages": 1
  },
  {
-  "id": 29,
+  "id": 85,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — June 16, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/061625%20Minutes%20Approved.pdf",
@@ -399,7 +1280,7 @@
   "pages": 5
  },
  {
-  "id": 30,
+  "id": 86,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting (POSTPONED) Agenda — June 16, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/061625%20Special%20Council%20AgendaCanceled.pdf",
@@ -413,7 +1294,7 @@
   "pages": 1
  },
  {
-  "id": 31,
+  "id": 87,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — June 2, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/060225%20Minutes%20Approved.pdf",
@@ -427,7 +1308,7 @@
   "pages": 6
  },
  {
-  "id": 32,
+  "id": 88,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting + Budget Hearing Minutes — May 19, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/051925%20Minutes%20Approved.pdf",
@@ -441,7 +1322,7 @@
   "pages": 7
  },
  {
-  "id": 33,
+  "id": 89,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — May 5, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/050525%20Special%20Minutes%20Approved.pdf",
@@ -455,7 +1336,7 @@
   "pages": 3
  },
  {
-  "id": 34,
+  "id": 90,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — May 5, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/050525%20Minutes%20Approved.pdf",
@@ -469,7 +1350,7 @@
   "pages": 5
  },
  {
-  "id": 35,
+  "id": 91,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — May 5, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/050525%20Special%20Council%20AgendaFINAL.pdf",
@@ -483,7 +1364,7 @@
   "pages": 1
  },
  {
-  "id": 36,
+  "id": 92,
   "role": "minutes",
   "title": "Berkley City Council 25/26 Budget Work Session Pt. 2 Minutes — April 29, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/042925%20Special%20Minutes%20Approved.pdf",
@@ -497,7 +1378,7 @@
   "pages": 4
  },
  {
-  "id": 37,
+  "id": 93,
   "role": "agenda",
   "title": "Berkley City Council 25/26 Budget Work Session Pt. 2 Agenda — April 29, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/Budget%20Work%20Session%20Agenda%204.29.25.pdf",
@@ -511,7 +1392,7 @@
   "pages": 1
  },
  {
-  "id": 38,
+  "id": 94,
   "role": "minutes",
   "title": "Berkley City Council 25/26 Budget Work Session Pt. 1 Minutes — April 28, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/042825%20Special%20Minutes%20Approved.pdf",
@@ -525,7 +1406,7 @@
   "pages": 5
  },
  {
-  "id": 39,
+  "id": 95,
   "role": "agenda",
   "title": "Berkley City Council 25/26 Budget Work Session Pt. 1 Agenda — April 28, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/PUBLIC%20Budget%20Work%20Session%20Agenda%204.28.25.pdf",
@@ -539,7 +1420,7 @@
   "pages": 1
  },
  {
-  "id": 40,
+  "id": 96,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — April 21, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/04.21.25.pdf",
@@ -553,7 +1434,7 @@
   "pages": 2
  },
  {
-  "id": 41,
+  "id": 97,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — April 21, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/042125%20Special%20Council%20AgendaFINAL.pdf",
@@ -567,7 +1448,7 @@
   "pages": 1
  },
  {
-  "id": 42,
+  "id": 98,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — April 7, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/040725%20Special%20Minutes%20Approved.pdf",
@@ -581,7 +1462,7 @@
   "pages": 5
  },
  {
-  "id": 43,
+  "id": 99,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — April 7, 2025",
   "url": "https://berkleymi.gov/_default_upload_bucket/040725%20Minutes%20Approved.pdf",
@@ -595,7 +1476,7 @@
   "pages": 4
  },
  {
-  "id": 44,
+  "id": 100,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — April 7, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Agendas/040725%20Special%20Council%20AgendaFinal.pdf",
@@ -609,7 +1490,7 @@
   "pages": 1
  },
  {
-  "id": 45,
+  "id": 101,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — March 17, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Minutes/031725%20Special%20Minutes%20Approved.pdf",
@@ -623,7 +1504,7 @@
   "pages": 3
  },
  {
-  "id": 46,
+  "id": 102,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — March 17, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Minutes/031725%20Minutes%20Approved.pdf",
@@ -637,7 +1518,7 @@
   "pages": 6
  },
  {
-  "id": 47,
+  "id": 103,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — March 17, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Agendas/031725%20Special%20Council%20AgendaFinal.pdf",
@@ -651,7 +1532,7 @@
   "pages": 1
  },
  {
-  "id": 48,
+  "id": 104,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — March 3, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Minutes/030325%20Minutes%20Approved.pdf",
@@ -665,7 +1546,7 @@
   "pages": 4
  },
  {
-  "id": 49,
+  "id": 105,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — February 24, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Minutes/022425%20Special%20Minutes%20Approved.pdf",
@@ -679,7 +1560,7 @@
   "pages": 3
  },
  {
-  "id": 50,
+  "id": 106,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — February 24, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Minutes/022425%20Minutes%20Approved.pdf",
@@ -693,7 +1574,7 @@
   "pages": 4
  },
  {
-  "id": 51,
+  "id": 107,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — February 24, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Agendas/022425%20Special%20Council%20AgendaFinal.pdf",
@@ -707,7 +1588,7 @@
   "pages": 1
  },
  {
-  "id": 52,
+  "id": 108,
   "role": "agenda",
   "title": "Berkley City Council CANCELED Agenda — February 3, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Agendas/030325CouncilAgendaFinal.pdf",
@@ -721,7 +1602,7 @@
   "pages": 1
  },
  {
-  "id": 53,
+  "id": 109,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — January 27, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Minutes/01.27.25%20Minutes%20Approved.pdf",
@@ -735,7 +1616,7 @@
   "pages": 6
  },
  {
-  "id": 54,
+  "id": 110,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — January 27, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Minutes/012725%20Special%20Minutes%20Approved.pdf",
@@ -749,7 +1630,7 @@
   "pages": 4
  },
  {
-  "id": 55,
+  "id": 111,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — January 27, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Agendas/012725%20Special%20Council%20AgendaFinal.pdf",
@@ -763,7 +1644,7 @@
   "pages": 1
  },
  {
-  "id": 56,
+  "id": 112,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — January 6, 2025",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202025%20Minutes/01.06.2025%20Minutes.pdf",
@@ -777,7 +1658,7 @@
   "pages": 4
  },
  {
-  "id": 57,
+  "id": 113,
   "role": "minutes",
   "title": "Berkley City Council Work Session Minutes — December 18, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/12.18.24%20Work%20Session.pdf",
@@ -791,7 +1672,7 @@
   "pages": 9
  },
  {
-  "id": 58,
+  "id": 114,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — December 18, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/12.18.24%20Special.pdf",
@@ -805,7 +1686,7 @@
   "pages": 2
  },
  {
-  "id": 59,
+  "id": 115,
   "role": "agenda",
   "title": "Berkley City Council Work Session Agenda — December 18, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/121824WSAgendaFinal%20%281%29.pdf",
@@ -819,7 +1700,7 @@
   "pages": 1
  },
  {
-  "id": 60,
+  "id": 116,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — December 18, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/121824SpecialAgendaFinal%20%281%29.pdf",
@@ -833,7 +1714,7 @@
   "pages": 1
  },
  {
-  "id": 61,
+  "id": 117,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — December 16, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/12.16.2024%20Minutes%20Approved%20%281%29.pdf",
@@ -847,7 +1728,7 @@
   "pages": 5
  },
  {
-  "id": 62,
+  "id": 118,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — December 16, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/121624%20CouncilAgendaFinal%20%281%29.pdf",
@@ -861,7 +1742,7 @@
   "pages": 1
  },
  {
-  "id": 63,
+  "id": 119,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — December 2, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/120224%20Minutes%20approved%20%281%29.pdf",
@@ -875,7 +1756,7 @@
   "pages": 5
  },
  {
-  "id": 64,
+  "id": 120,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — December 2, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/120224%20CouncilAgendaFinal%20%282%29.pdf",
@@ -889,7 +1770,7 @@
   "pages": 1
  },
  {
-  "id": 65,
+  "id": 121,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — November 18, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/11.18.2024%20Minutes%20Approved%20%281%29.pdf",
@@ -903,7 +1784,7 @@
   "pages": 7
  },
  {
-  "id": 66,
+  "id": 122,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — November 18, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/111824%20CouncilAgendaFinal%20%281%29%20%281%29.pdf",
@@ -917,7 +1798,7 @@
   "pages": 2
  },
  {
-  "id": 67,
+  "id": 123,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — October 21, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/102124%20SP%20Minutes%20APPROVED%20%281%29.pdf",
@@ -931,7 +1812,7 @@
   "pages": 5
  },
  {
-  "id": 68,
+  "id": 124,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — October 21, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/102124%20CC%20Minutes%20APRROVED%20%281%29.pdf",
@@ -945,7 +1826,7 @@
   "pages": 5
  },
  {
-  "id": 69,
+  "id": 125,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — October 21, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/102124%20CouncilAgendaFinal.pdf",
@@ -959,7 +1840,7 @@
   "pages": 2
  },
  {
-  "id": 70,
+  "id": 126,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — October 21, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/102124%20Special%20Council%20AgendaFinal.pdf",
@@ -973,7 +1854,7 @@
   "pages": 1
  },
  {
-  "id": 71,
+  "id": 127,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — October 7, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/Special%20Minutes%20100724%20%281%29.pdf",
@@ -987,7 +1868,7 @@
   "pages": 2
  },
  {
-  "id": 72,
+  "id": 128,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — October 7, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/10.07.24%20Regular%20Minutes%20%281%29.pdf",
@@ -1001,7 +1882,7 @@
   "pages": 6
  },
  {
-  "id": 73,
+  "id": 129,
   "role": "agenda",
   "title": "Administrative Hearing Related to Marihuana Licenses Agenda — 122126 Appeal Hearing Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7503,plainText=false)",
@@ -1015,7 +1896,7 @@
   "pages": 1
  },
  {
-  "id": 74,
+  "id": 130,
   "role": "agenda",
   "title": "Board of Review Meeting Agenda — 121526 BOR Notice",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7447,plainText=false)",
@@ -1029,7 +1910,7 @@
   "pages": 1
  },
  {
-  "id": 75,
+  "id": 131,
   "role": "agenda",
   "title": "DDA Meeting Agenda — 120926 DDA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7505,plainText=false)",
@@ -1043,7 +1924,7 @@
   "pages": 1
  },
  {
-  "id": 76,
+  "id": 132,
   "role": "agenda",
   "title": "Historical Committee Meeting - CANCELLED Agenda — 120826 aGENDA cANCELLED",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7493,plainText=false)",
@@ -1057,7 +1938,7 @@
   "pages": 1
  },
  {
-  "id": 77,
+  "id": 133,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 120726 CC Agenda FINAL",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7491,plainText=false)",
@@ -1071,7 +1952,7 @@
   "pages": 2
  },
  {
-  "id": 78,
+  "id": 134,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 120726 WS Agendax",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7499,plainText=false)",
@@ -1085,7 +1966,7 @@
   "pages": 1
  },
  {
-  "id": 79,
+  "id": 135,
   "role": "minutes",
   "title": "Tree Board Meeting Minutes — Tree Board DRAFT MINUTES",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7494,plainText=false)",
@@ -1099,7 +1980,7 @@
   "pages": 3
  },
  {
-  "id": 80,
+  "id": 136,
   "role": "agenda",
   "title": "Tree Board Meeting Agenda — 112326 TB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7485,plainText=false)",
@@ -1113,7 +1994,7 @@
   "pages": 1
  },
  {
-  "id": 81,
+  "id": 137,
   "role": "minutes",
   "title": "Library Board Meeting Minutes — 111826 Draft LB Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7487,plainText=false)",
@@ -1127,7 +2008,7 @@
   "pages": 2
  },
  {
-  "id": 82,
+  "id": 138,
   "role": "minutes",
   "title": "DDA Meeting Minutes — 111826 DDA Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7482,plainText=false)",
@@ -1141,7 +2022,7 @@
   "pages": 5
  },
  {
-  "id": 83,
+  "id": 139,
   "role": "agenda",
   "title": "Library Board Meeting Agenda — 111826 Library Board Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7470,plainText=false)",
@@ -1155,7 +2036,7 @@
   "pages": 1
  },
  {
-  "id": 84,
+  "id": 140,
   "role": "agenda",
   "title": "DDA Meeting Agenda — 111826 DDA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7471,plainText=false)",
@@ -1169,7 +2050,7 @@
   "pages": 2
  },
  {
-  "id": 85,
+  "id": 141,
   "role": "minutes",
   "title": "Planning Commission Meeting Minutes — 11.17.26 Planning Commission Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7480,plainText=false)",
@@ -1183,7 +2064,7 @@
   "pages": 4
  },
  {
-  "id": 86,
+  "id": 142,
   "role": "minutes",
   "title": "Environmental Advisory Committee Minutes — Environmental Advisory Committee",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7484,plainText=false)",
@@ -1197,7 +2078,7 @@
   "pages": 2
  },
  {
-  "id": 87,
+  "id": 143,
   "role": "agenda",
   "title": "Planning Commission Meeting Agenda — November.17.2026 Planning Commission Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7462,plainText=false)",
@@ -1211,7 +2092,7 @@
   "pages": 2
  },
  {
-  "id": 88,
+  "id": 144,
   "role": "agenda",
   "title": "Environmental Advisory Committee Agenda — 111726 EAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7473,plainText=false)",
@@ -1225,7 +2106,7 @@
   "pages": 1
  },
  {
-  "id": 89,
+  "id": 145,
   "role": "minutes",
   "title": "Public Safety Pension Board Meeting Minutes — 111626 PSPB Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7481,plainText=false)",
@@ -1239,7 +2120,7 @@
   "pages": 4
  },
  {
-  "id": 90,
+  "id": 146,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 11.16.26 City Council Meeting",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7459,plainText=false)",
@@ -1253,7 +2134,7 @@
   "pages": 2
  },
  {
-  "id": 91,
+  "id": 147,
   "role": "agenda",
   "title": "City Council Work Session Agenda — 11.16.26 Special Meeting",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7458,plainText=false)",
@@ -1267,7 +2148,7 @@
   "pages": 1
  },
  {
-  "id": 92,
+  "id": 148,
   "role": "agenda",
   "title": "Public Safety Pension Board Meeting Agenda — 111626 PSPB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7469,plainText=false)",
@@ -1281,7 +2162,7 @@
   "pages": 2
  },
  {
-  "id": 93,
+  "id": 149,
   "role": "minutes",
   "title": "Parks & Recreation Advisory Board Meeting Minutes — 111226 PR Draft Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7486,plainText=false)",
@@ -1295,7 +2176,7 @@
   "pages": 3
  },
  {
-  "id": 94,
+  "id": 150,
   "role": "agenda",
   "title": "Parks and Recreation Advisory Board Meeting Agenda — 111226 PRAB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7466,plainText=false)",
@@ -1309,7 +2190,7 @@
   "pages": 1
  },
  {
-  "id": 95,
+  "id": 151,
   "role": "agenda",
   "title": "Parks & Recreation Advisory Board Meeting Agenda — Parks and Recreation",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7456,plainText=false)",
@@ -1323,7 +2204,7 @@
   "pages": 1
  },
  {
-  "id": 96,
+  "id": 152,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — October 7, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/100724%20CouncilAgendaFinal%20%281%29.pdf",
@@ -1337,7 +2218,7 @@
   "pages": 2
  },
  {
-  "id": 97,
+  "id": 153,
   "role": "minutes",
   "title": "Berkley City Council City Manager Candidate Public Interviews Minutes — October 1, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/Special%20Minutes%20100124%20%281%29.pdf",
@@ -1351,7 +2232,7 @@
   "pages": 2
  },
  {
-  "id": 98,
+  "id": 154,
   "role": "agenda",
   "title": "Berkley City Council City Manager Candidate Public Interviews Agenda — October 1, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/100124%20Special%20AgendaFinal%20%281%29.pdf",
@@ -1365,7 +2246,7 @@
   "pages": 1
  },
  {
-  "id": 99,
+  "id": 155,
   "role": "agenda",
   "title": "Beautification Advisory Committee Meeting Agenda — 111126 BAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7468,plainText=false)",
@@ -1379,7 +2260,7 @@
   "pages": 1
  },
  {
-  "id": 100,
+  "id": 156,
   "role": "agenda",
   "title": "Historical Committee Meeting Agenda — 111026 HC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7455,plainText=false)",
@@ -1393,7 +2274,7 @@
   "pages": 2
  },
  {
-  "id": 101,
+  "id": 157,
   "role": "minutes",
   "title": "ZBA Meeting Minutes — 11.09.26 ZBA Meeting Minutes Synopsis",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7475,plainText=false)",
@@ -1407,7 +2288,7 @@
   "pages": 3
  },
  {
-  "id": 102,
+  "id": 158,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — September 16, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/09.16.2024%20CC%20Minutes%20APPROVED%20%281%29.pdf",
@@ -1421,7 +2302,7 @@
   "pages": 11
  },
  {
-  "id": 103,
+  "id": 159,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — September 16, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/091624%20CouncilAgendaFinal%20%281%29.pdf",
@@ -1435,7 +2316,7 @@
   "pages": 2
  },
  {
-  "id": 104,
+  "id": 160,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — September 9, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/09.09.2024%20CC%20Minutes%20Approved%20%281%29.pdf",
@@ -1449,7 +2330,7 @@
   "pages": 3
  },
  {
-  "id": 105,
+  "id": 161,
   "role": "agenda",
   "title": "ZBA Work Session Meeting Agenda — 11.09.26 ZBA Work Session Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7451,plainText=false)",
@@ -1463,7 +2344,7 @@
   "pages": 1
  },
  {
-  "id": 106,
+  "id": 162,
   "role": "agenda",
   "title": "ZBA Meeting Agenda — 11.09.26 ZBA Regular Meeting Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7443,plainText=false)",
@@ -1477,7 +2358,7 @@
   "pages": 2
  },
  {
-  "id": 107,
+  "id": 163,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — September 9, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/9-09-24%20Special%20Council%20AgendaFinal%20%281%29.pdf",
@@ -1491,7 +2372,7 @@
   "pages": 1
  },
  {
-  "id": 108,
+  "id": 164,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — August 12, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/08.12.2024%20CC%20Minutes%20APPROVED.pdf",
@@ -1505,7 +2386,7 @@
   "pages": 6
  },
  {
-  "id": 109,
+  "id": 165,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — August 12, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/081224AgendaFinal%20%281%29.pdf",
@@ -1519,7 +2400,7 @@
   "pages": 2
  },
  {
-  "id": 110,
+  "id": 166,
   "role": "minutes",
   "title": "Planning Commission Meeting Minutes — 10.27.2026 Planning Commission Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7479,plainText=false)",
@@ -1533,7 +2414,7 @@
   "pages": 3
  },
  {
-  "id": 111,
+  "id": 167,
   "role": "agenda",
   "title": "Planning Commission Meeting Agenda — October.27.2026 Planning Commission Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7435,plainText=false)",
@@ -1547,7 +2428,7 @@
   "pages": 2
  },
  {
-  "id": 112,
+  "id": 168,
   "role": "minutes",
   "title": "One Time Event Minutes — 102626 TB Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7452,plainText=false)",
@@ -1561,7 +2442,7 @@
   "pages": 9
  },
  {
-  "id": 113,
+  "id": 169,
   "role": "agenda",
   "title": "One Time Event Agenda — 102626 Tree Board Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7432,plainText=false)",
@@ -1575,7 +2456,7 @@
   "pages": 1
  },
  {
-  "id": 114,
+  "id": 170,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — July 22, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/07.22.2024%20WS%20Minutes%20APPROVED%20%281%29.pdf",
@@ -1589,7 +2470,7 @@
   "pages": 4
  },
  {
-  "id": 115,
+  "id": 171,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — July 22, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/07.22.2024%20CC%20Minutes%20APPROVED%20%281%29.pdf",
@@ -1603,7 +2484,7 @@
   "pages": 5
  },
  {
-  "id": 116,
+  "id": 172,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — July 22, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/072224%20Council%20AgendaFinal%20%281%29.pdf",
@@ -1617,7 +2498,7 @@
   "pages": 2
  },
  {
-  "id": 117,
+  "id": 173,
   "role": "minutes",
   "title": "Library Board Meeting Minutes — Library Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7483,plainText=false)",
@@ -1631,7 +2512,7 @@
   "pages": 2
  },
  {
-  "id": 118,
+  "id": 174,
   "role": "agenda",
   "title": "Library Board Meeting Agenda — 102126 LB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7427,plainText=false)",
@@ -1645,7 +2526,7 @@
   "pages": 1
  },
  {
-  "id": 119,
+  "id": 175,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — July 22, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/7-22-24Work%20Session%20AgendaFinal%20%281%29.pdf",
@@ -1659,7 +2540,7 @@
   "pages": 1
  },
  {
-  "id": 120,
+  "id": 176,
   "role": "agenda",
   "title": "Berkley City Council Special Joint Work Session with Planning Commission Agenda — July 9, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/070924JointMeetingAgenda%20%281%29.pdf",
@@ -1673,7 +2554,7 @@
   "pages": 1
  },
  {
-  "id": 121,
+  "id": 177,
   "role": "agenda",
   "title": "Environmental Advisory Committee Agenda — 102026 EAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7428,plainText=false)",
@@ -1687,7 +2568,7 @@
   "pages": 2
  },
  {
-  "id": 122,
+  "id": 178,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 101926 Synopsis",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7434,plainText=false)",
@@ -1701,7 +2582,7 @@
   "pages": 2
  },
  {
-  "id": 123,
+  "id": 179,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — June 17, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/06.17.24%20Minutes%20Approved%20%282%29.pdf",
@@ -1715,7 +2596,7 @@
   "pages": 8
  },
  {
-  "id": 124,
+  "id": 180,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — June 17, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/061724%20Council%20AgendaFinal%20%281%29%20%281%29.pdf",
@@ -1729,7 +2610,7 @@
   "pages": 2
  },
  {
-  "id": 125,
+  "id": 181,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 10.19.26 City Council Meeting Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7419,plainText=false)",
@@ -1743,7 +2624,7 @@
   "pages": 2
  },
  {
-  "id": 126,
+  "id": 182,
   "role": "agenda",
   "title": "Public Safety Pension Board Meeting CANCELLED Agenda — 101926 PSPB Agenda Cancelled",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7430,plainText=false)",
@@ -1757,7 +2638,7 @@
   "pages": 1
  },
  {
-  "id": 127,
+  "id": 183,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — June 3, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/06.03.2024%20Minutes%20Approved%20%281%29.pdf",
@@ -1771,7 +2652,7 @@
   "pages": 5
  },
  {
-  "id": 128,
+  "id": 184,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — June 3, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/060324%20Council%20AgendaFinal%20%281%29.pdf",
@@ -1785,7 +2666,7 @@
   "pages": 2
  },
  {
-  "id": 129,
+  "id": 185,
   "role": "agenda",
   "title": "City Council Work Session Agenda — 10.19.26 City Council Work Session Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7418,plainText=false)",
@@ -1799,7 +2680,7 @@
   "pages": 1
  },
  {
-  "id": 130,
+  "id": 186,
   "role": "minutes",
   "title": "DDA Meeting Minutes — DDA Meeting",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7478,plainText=false)",
@@ -1813,7 +2694,7 @@
   "pages": 5
  },
  {
-  "id": 131,
+  "id": 187,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — May 20, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/05.20.2024%20WS%20Minutes%20Approved%20%281%29.pdf",
@@ -1827,7 +2708,7 @@
   "pages": 4
  },
  {
-  "id": 132,
+  "id": 188,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — May 20, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/05.20.2024%20Minutes%20APPROVED%20%281%29.pdf",
@@ -1841,7 +2722,7 @@
   "pages": 11
  },
  {
-  "id": 133,
+  "id": 189,
   "role": "agenda",
   "title": "DDA Meeting Agenda — 101426 DDA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7414,plainText=false)",
@@ -1855,7 +2736,7 @@
   "pages": 2
  },
  {
-  "id": 134,
+  "id": 190,
   "role": "minutes",
   "title": "Historical Committee Meeting Minutes — 101326 HC Mins Draft",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7420,plainText=false)",
@@ -1869,7 +2750,7 @@
   "pages": 2
  },
  {
-  "id": 135,
+  "id": 191,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — May 20, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/5-20-24Work%20Session%20AgendaFinal%20%282%29%20%281%29.pdf",
@@ -1883,7 +2764,7 @@
   "pages": 1
  },
  {
-  "id": 136,
+  "id": 192,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — May 20, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/52024%20Council%20AgendaFinal%20%281%29.pdf",
@@ -1897,7 +2778,7 @@
   "pages": 2
  },
  {
-  "id": 137,
+  "id": 193,
   "role": "agenda",
   "title": "Historical Committee Meeting Agenda — 101326 HC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7415,plainText=false)",
@@ -1911,7 +2792,7 @@
   "pages": 1
  },
  {
-  "id": 138,
+  "id": 194,
   "role": "minutes",
   "title": "ZBA Meeting Minutes — 10.12.26 ZBA Meeting Minutes Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7476,plainText=false)",
@@ -1925,7 +2806,7 @@
   "pages": 7
  },
  {
-  "id": 139,
+  "id": 195,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — May 13, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/5-13-24Work%20Session%20AgendaFinal%20%281%29.pdf",
@@ -1939,7 +2820,7 @@
   "pages": 1
  },
  {
-  "id": 140,
+  "id": 196,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — May 6, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/05.06.2024%20CC%20Minutes%20APPROVED%20%281%29.pdf",
@@ -1953,7 +2834,7 @@
   "pages": 11
  },
  {
-  "id": 141,
+  "id": 197,
   "role": "agenda",
   "title": "ZBA Meeting Agenda — October.12.2026 Zoning Board of Appeals Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7412,plainText=false)",
@@ -1967,7 +2848,7 @@
   "pages": 2
  },
  {
-  "id": 142,
+  "id": 198,
   "role": "minutes",
   "title": "Parks & Recreation Advisory Board Meeting Minutes — PRAB 100826 Draft Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7429,plainText=false)",
@@ -1981,7 +2862,7 @@
   "pages": 4
  },
  {
-  "id": 143,
+  "id": 199,
   "role": "agenda",
   "title": "Parks & Recreation Advisory Board Meeting Agenda — 10.08.26 Parks and Recreation Advisory Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7406,plainText=false)",
@@ -1995,7 +2876,7 @@
   "pages": 1
  },
  {
-  "id": 144,
+  "id": 200,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 100526 CC Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7433,plainText=false)",
@@ -2009,7 +2890,7 @@
   "pages": 11
  },
  {
-  "id": 145,
+  "id": 201,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 100526 CC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7402,plainText=false)",
@@ -2023,7 +2904,7 @@
   "pages": 2
  },
  {
-  "id": 146,
+  "id": 202,
   "role": "minutes",
   "title": "Tree Board Meeting Minutes — Tree Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7409,plainText=false)",
@@ -2037,7 +2918,7 @@
   "pages": 2
  },
  {
-  "id": 147,
+  "id": 203,
   "role": "agenda",
   "title": "Tree Board Meeting Agenda — 092826 TB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7401,plainText=false)",
@@ -2051,7 +2932,7 @@
   "pages": 1
  },
  {
-  "id": 148,
+  "id": 204,
   "role": "minutes",
   "title": "Planning Commission Meeting Minutes — 09.22.26 Planning Commission Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7438,plainText=false)",
@@ -2065,7 +2946,7 @@
   "pages": 4
  },
  {
-  "id": 149,
+  "id": 205,
   "role": "agenda",
   "title": "Planning Commission Meeting Agenda — 09.22.26 Planning Commission Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7390,plainText=false)",
@@ -2079,7 +2960,7 @@
   "pages": 2
  },
  {
-  "id": 150,
+  "id": 206,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 09212026 CC Minutes Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7407,plainText=false)",
@@ -2093,7 +2974,7 @@
   "pages": 4
  },
  {
-  "id": 151,
+  "id": 207,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 09.21.26 CC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7382,plainText=false)",
@@ -2107,7 +2988,7 @@
   "pages": 2
  },
  {
-  "id": 152,
+  "id": 208,
   "role": "agenda",
   "title": "Library Board Meeting Agenda — 091626 LB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7374,plainText=false)",
@@ -2121,7 +3002,7 @@
   "pages": 1
  },
  {
-  "id": 153,
+  "id": 209,
   "role": "agenda",
   "title": "Environmental Advisory Committee Meeting Agenda — 091626 EAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7379,plainText=false)",
@@ -2135,7 +3016,7 @@
   "pages": 1
  },
  {
-  "id": 154,
+  "id": 210,
   "role": "minutes",
   "title": "ZBA Meeting Minutes — September.15.2026 Zoning Board of Appeals Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7416,plainText=false)",
@@ -2149,7 +3030,7 @@
   "pages": 4
  },
  {
-  "id": 155,
+  "id": 211,
   "role": "agenda",
   "title": "ZBA Meeting Agenda — Zoning Board of Appeals September 15, 2026",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7375,plainText=false)",
@@ -2163,7 +3044,7 @@
   "pages": 2
  },
  {
-  "id": 156,
+  "id": 212,
   "role": "minutes",
   "title": "Parks & Recreation Advisory Board Meeting Minutes — 091026 PR Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7389,plainText=false)",
@@ -2177,7 +3058,7 @@
   "pages": 3
  },
  {
-  "id": 157,
+  "id": 213,
   "role": "agenda",
   "title": "Parks & Recreation Advisory Board Meeting Agenda — 091026 P&R Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7388,plainText=false)",
@@ -2191,7 +3072,7 @@
   "pages": 1
  },
  {
-  "id": 158,
+  "id": 214,
   "role": "minutes",
   "title": "September 9, 2026 Administrative Hearing Related to Marihuana Licenses Minutes — September.9.2026 Administrative Hearing Related to Marihuana Licenses Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7378,plainText=false)",
@@ -2205,7 +3086,7 @@
   "pages": 2
  },
  {
-  "id": 159,
+  "id": 215,
   "role": "minutes",
   "title": "DDA Meeting Minutes — 090926 DDA Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7423,plainText=false)",
@@ -2219,7 +3100,7 @@
   "pages": 5
  },
  {
-  "id": 160,
+  "id": 216,
   "role": "agenda",
   "title": "September 9, 2026 Administrative Hearing Related to Marihuana Licenses Agenda — September.09.2026 Administrative Hearing Related to Marihuana License Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7371,plainText=false)",
@@ -2233,7 +3114,7 @@
   "pages": 1
  },
  {
-  "id": 161,
+  "id": 217,
   "role": "agenda",
   "title": "DDA Meeting Agenda — DDA Meeting",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7369,plainText=false)",
@@ -2246,7 +3127,7 @@
   "episodeTitle": "DDA Meeting — 2026-09-09"
  },
  {
-  "id": 162,
+  "id": 218,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 090826 Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7392,plainText=false)",
@@ -2259,7 +3140,7 @@
   "episodeTitle": "Regular City Council Meeting — 2026-09-08"
  },
  {
-  "id": 163,
+  "id": 219,
   "role": "minutes",
   "title": "Historical Committee Meeting Minutes — 090826 HC Mins Amended",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7422,plainText=false)",
@@ -2272,7 +3153,7 @@
   "episodeTitle": "Historical Committee Meeting — 2026-09-08"
  },
  {
-  "id": 164,
+  "id": 220,
   "role": "agenda",
   "title": "Historical Committee Meeting Agenda — BHC Agenda 090826",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7370,plainText=false)",
@@ -2286,7 +3167,7 @@
   "pages": 1
  },
  {
-  "id": 165,
+  "id": 221,
   "role": "minutes",
   "title": "Planning Commission Meeting Minutes — 08.25.2026 Planning Commission Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7400,plainText=false)",
@@ -2300,7 +3181,7 @@
   "pages": 3
  },
  {
-  "id": 166,
+  "id": 222,
   "role": "minutes",
   "title": "Administrative Hearing Related to Marihuana Licenses Minutes — August.25.2026 Administrative Hearing Related to Marihuana Licenses Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7377,plainText=false)",
@@ -2314,7 +3195,7 @@
   "pages": 1
  },
  {
-  "id": 167,
+  "id": 223,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — May 6, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/5-6-24Work%20Session%20AgendaFinal%20%282%29.pdf",
@@ -2328,7 +3209,7 @@
   "pages": 1
  },
  {
-  "id": 168,
+  "id": 224,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — May 6, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/5-06-24%20Council%20AgendaFinal%20%281%29.pdf",
@@ -2342,7 +3223,7 @@
   "pages": 2
  },
  {
-  "id": 169,
+  "id": 225,
   "role": "agenda",
   "title": "Berkley City Council TENTATIVE Budget Work Session Meeting - CANCELED Agenda — April 18, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/CANCELLED%20Budget%20Work%20Session%20Agenda%20Public%20Notice-%20Day%203.pdf",
@@ -2356,7 +3237,7 @@
   "pages": 2
  },
  {
-  "id": 170,
+  "id": 226,
   "role": "agenda",
   "title": "Berkley City Council TENTATIVE Budget Work Session Meeting - CANCELED Agenda — April 17, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/CANCELLED%20Budget%20Work%20Session%20Agenda%20Public%20Notice%20-%20Day%202.pdf",
@@ -2370,7 +3251,7 @@
   "pages": 2
  },
  {
-  "id": 171,
+  "id": 227,
   "role": "minutes",
   "title": "Berkley City Council Budget Work Session Meeting Minutes — April 16, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/4-16-24%20BudWSminutes%20Approved%20%281%29.pdf",
@@ -2384,7 +3265,7 @@
   "pages": 2
  },
  {
-  "id": 172,
+  "id": 228,
   "role": "agenda",
   "title": "Berkley City Council Budget Work Session Meeting Agenda — April 16, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/Budget%20Work%20Session%20Agenda%20Public%20Notice-%20Day%201%20%281%29.pdf",
@@ -2398,7 +3279,7 @@
   "pages": 1
  },
  {
-  "id": 173,
+  "id": 229,
   "role": "agenda",
   "title": "Planning Commission Meeting Agenda — August.25.2026 Planning Commission Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7354,plainText=false)",
@@ -2412,7 +3293,7 @@
   "pages": 2
  },
  {
-  "id": 174,
+  "id": 230,
   "role": "agenda",
   "title": "Administrative Hearing Related to Marihuana Licenses Agenda — 08.25.2026 Administrative Hearing Related to Marihuana Licenses Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7358,plainText=false)",
@@ -2426,7 +3307,7 @@
   "pages": 1
  },
  {
-  "id": 175,
+  "id": 231,
   "role": "minutes",
   "title": "Environmental Advisory Committee Minutes — 081826 EAC Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7353,plainText=false)",
@@ -2440,7 +3321,7 @@
   "pages": 2
  },
  {
-  "id": 176,
+  "id": 232,
   "role": "agenda",
   "title": "Environmental Advisory Committee Agenda — 081826 EAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7350,plainText=false)",
@@ -2454,7 +3335,7 @@
   "pages": 1
  },
  {
-  "id": 177,
+  "id": 233,
   "role": "minutes",
   "title": "Public Safety Pension Board Meeting Minutes — 081726 PSPB Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7357,plainText=false)",
@@ -2468,7 +3349,7 @@
   "pages": 3
  },
  {
-  "id": 178,
+  "id": 234,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 08.17.26",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6344,plainText=false)",
@@ -2482,7 +3363,7 @@
   "pages": 3
  },
  {
-  "id": 179,
+  "id": 235,
   "role": "agenda",
   "title": "Public Safety Pension Board Meeting Agenda — 081726 PSPB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6349,plainText=false)",
@@ -2496,7 +3377,7 @@
   "pages": 1
  },
  {
-  "id": 180,
+  "id": 236,
   "role": "agenda",
   "title": "DDA Meeting Agenda — 081226 DDA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6343,plainText=false)",
@@ -2510,7 +3391,7 @@
   "pages": 2
  },
  {
-  "id": 181,
+  "id": 237,
   "role": "minutes",
   "title": "ZBA Meeting Minutes — 8.10.26 ZBA minutes Synopsis",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7351,plainText=false)",
@@ -2524,7 +3405,7 @@
   "pages": 4
  },
  {
-  "id": 182,
+  "id": 238,
   "role": "agenda",
   "title": "ZBA Meeting Agenda — 081026 ZBA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6341,plainText=false)",
@@ -2538,7 +3419,7 @@
   "pages": 2
  },
  {
-  "id": 183,
+  "id": 239,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 08.10.26 City Council Work Session",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6338,plainText=false)",
@@ -2552,7 +3433,7 @@
   "pages": 1
  },
  {
-  "id": 184,
+  "id": 240,
   "role": "minutes",
   "title": "Library Board Meeting Minutes — 072926 LB Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7387,plainText=false)",
@@ -2566,7 +3447,7 @@
   "pages": 2
  },
  {
-  "id": 185,
+  "id": 241,
   "role": "agenda",
   "title": "Library Board Meeting Agenda — 072926 LB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6333,plainText=false)",
@@ -2580,7 +3461,7 @@
   "pages": 1
  },
  {
-  "id": 186,
+  "id": 242,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 07.20.26 Regular City Council Meeting Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5328,plainText=false)",
@@ -2594,7 +3475,7 @@
   "pages": 3
  },
  {
-  "id": 187,
+  "id": 243,
   "role": "agenda",
   "title": "Public Safety Pension Board Meeting Agenda — Public Safety Pension Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5331,plainText=false)",
@@ -2608,7 +3489,7 @@
   "pages": 1
  },
  {
-  "id": 188,
+  "id": 244,
   "role": "agenda",
   "title": "City Council Work Session Agenda — 072026 WS Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5318,plainText=false)",
@@ -2622,7 +3503,7 @@
   "pages": 1
  },
  {
-  "id": 189,
+  "id": 245,
   "role": "agenda",
   "title": "Parks & Recreation Advisory Board Meeting Agenda — 07.16.26",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5319,plainText=false)",
@@ -2636,7 +3517,7 @@
   "pages": 1
  },
  {
-  "id": 190,
+  "id": 246,
   "role": "minutes",
   "title": "Planning Commission Special Meeting Minutes — July.14.2026 Planning Commission Minutes APPROVED",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6336,plainText=false)",
@@ -2650,7 +3531,7 @@
   "pages": 3
  },
  {
-  "id": 191,
+  "id": 247,
   "role": "agenda",
   "title": "Special City Council Meeting Agenda — 070626 Special City Council Meeting Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5301,plainText=false)",
@@ -2664,7 +3545,7 @@
   "pages": 1
  },
  {
-  "id": 192,
+  "id": 248,
   "role": "minutes",
   "title": "Beautification Advisory Committee Meeting Minutes — Beautification Advisory Committee",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6334,plainText=false)",
@@ -2678,7 +3559,7 @@
   "pages": 3
  },
  {
-  "id": 193,
+  "id": 249,
   "role": "agenda",
   "title": "Beautification Advisory Committee Meeting Agenda — 06.24.26 Beautification Advisory Committee",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5294,plainText=false)",
@@ -2692,7 +3573,7 @@
   "pages": 1
  },
  {
-  "id": 194,
+  "id": 250,
   "role": "minutes",
   "title": "Planning Commission Meeting Minutes — 06.23.2026 Planning Commission Minutes APPROVED",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5326,plainText=false)",
@@ -2706,7 +3587,7 @@
   "pages": 3
  },
  {
-  "id": 195,
+  "id": 251,
   "role": "minutes",
   "title": "Tree Board Meeting Minutes — 06.22.26 Tree Board  DRAFT Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5296,plainText=false)",
@@ -2720,7 +3601,7 @@
   "pages": 3
  },
  {
-  "id": 196,
+  "id": 252,
   "role": "agenda",
   "title": "Tree Board Meeting Agenda — 062226 TB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5288,plainText=false)",
@@ -2734,7 +3615,7 @@
   "pages": 1
  },
  {
-  "id": 197,
+  "id": 253,
   "role": "minutes",
   "title": "Library Board Meeting Minutes — Library Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6335,plainText=false)",
@@ -2748,7 +3629,7 @@
   "pages": 3
  },
  {
-  "id": 198,
+  "id": 254,
   "role": "minutes",
   "title": "DDA Meeting Minutes — 06.17.26 DDA Meeting Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5314,plainText=false)",
@@ -2762,7 +3643,7 @@
   "pages": 4
  },
  {
-  "id": 199,
+  "id": 255,
   "role": "agenda",
   "title": "Parks & Recreation Advisory Board Meeting CANCELED Agenda — 06.11.26 Parks and Recreation Advisory Board - CANCELED",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4272,plainText=false)",
@@ -2776,7 +3657,7 @@
   "pages": 1
  },
  {
-  "id": 200,
+  "id": 256,
   "role": "agenda",
   "title": "Historical Committee Meeting Agenda — 06.09.26 Historical Committee",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4261,plainText=false)",
@@ -2790,7 +3671,7 @@
   "pages": 2
  },
  {
-  "id": 201,
+  "id": 257,
   "role": "minutes",
   "title": "ZBA Meeting Minutes — Zoning Board of Appeals",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5322,plainText=false)",
@@ -2804,7 +3685,7 @@
   "pages": 5
  },
  {
-  "id": 202,
+  "id": 258,
   "role": "agenda",
   "title": "ZBA Meeting Agenda — 060826 ZBA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4260,plainText=false)",
@@ -2817,7 +3698,7 @@
   "episodeTitle": "ZBA Meeting — 2026-06-08"
  },
  {
-  "id": 203,
+  "id": 259,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 060126 CC Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5282,plainText=false)",
@@ -2831,7 +3712,7 @@
   "pages": 4
  },
  {
-  "id": 204,
+  "id": 260,
   "role": "minutes",
   "title": "Public Safety Pension Board Minutes — 06.01.2026 Public Safety Pension Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4258,plainText=false)",
@@ -2845,7 +3726,7 @@
   "pages": 3
  },
  {
-  "id": 205,
+  "id": 261,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 06.01.26 City Council Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4245,plainText=false)",
@@ -2859,7 +3740,7 @@
   "pages": 2
  },
  {
-  "id": 206,
+  "id": 262,
   "role": "agenda",
   "title": "Public Safety Pension Board Agenda — 06.01.2026 Public Safety Pension Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4253,plainText=false)",
@@ -2873,7 +3754,7 @@
   "pages": 1
  },
  {
-  "id": 207,
+  "id": 263,
   "role": "minutes",
   "title": "Beautification Advisory Committee Meeting Minutes — BAC Mins Final 052726",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5299,plainText=false)",
@@ -2887,7 +3768,7 @@
   "pages": 2
  },
  {
-  "id": 208,
+  "id": 264,
   "role": "minutes",
   "title": "DDA Special Meeting Minutes — 05.27.26 DDA Special Agenda ",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5284,plainText=false)",
@@ -2901,7 +3782,7 @@
   "pages": 2
  },
  {
-  "id": 209,
+  "id": 265,
   "role": "agenda",
   "title": "Beautification Advisory Committee Meeting Agenda — 05.27.2026",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4243,plainText=false)",
@@ -2915,7 +3796,7 @@
   "pages": 1
  },
  {
-  "id": 210,
+  "id": 266,
   "role": "agenda",
   "title": "DDA Special Meeting Agenda — 052726 DDA Sp Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4241,plainText=false)",
@@ -2929,7 +3810,7 @@
   "pages": 1
  },
  {
-  "id": 211,
+  "id": 267,
   "role": "minutes",
   "title": "Tree Board Meeting Minutes — 05.26.2026 Tree Board  DRAFT MINUTES",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4255,plainText=false)",
@@ -2943,7 +3824,7 @@
   "pages": 2
  },
  {
-  "id": 212,
+  "id": 268,
   "role": "agenda",
   "title": "Tree Board Meeting Agenda — 05.26.2026 Tree Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4242,plainText=false)",
@@ -2957,7 +3838,7 @@
   "pages": 1
  },
  {
-  "id": 213,
+  "id": 269,
   "role": "minutes",
   "title": "Library Board Meeting Minutes — 052026 Draft Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4254,plainText=false)",
@@ -2971,7 +3852,7 @@
   "pages": 2
  },
  {
-  "id": 214,
+  "id": 270,
   "role": "minutes",
   "title": "Historical Committee Meeting Minutes — 051226 HC Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5292,plainText=false)",
@@ -2985,7 +3866,7 @@
   "pages": 3
  },
  {
-  "id": 215,
+  "id": 271,
   "role": "agenda",
   "title": "Historical Committee Meeting Agenda — 051226 HC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4223,plainText=false)",
@@ -2999,7 +3880,7 @@
   "pages": 2
  },
  {
-  "id": 216,
+  "id": 272,
   "role": "agenda",
   "title": "ZBA Meeting - CANCELLED Agenda — 051126 ZBA Agenda CANCELLED",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4170,plainText=false)",
@@ -3013,7 +3894,7 @@
   "pages": 1
  },
  {
-  "id": 217,
+  "id": 273,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 050426 CC Minutes Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4252,plainText=false)",
@@ -3027,7 +3908,7 @@
   "pages": 7
  },
  {
-  "id": 218,
+  "id": 274,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 050426 CC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4208,plainText=false)",
@@ -3041,7 +3922,7 @@
   "pages": 3
  },
  {
-  "id": 219,
+  "id": 275,
   "role": "minutes",
   "title": "Planning Commission Meeting Minutes — 04.28.2026 Planning Commission Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5298,plainText=false)",
@@ -3055,7 +3936,7 @@
   "pages": 4
  },
  {
-  "id": 220,
+  "id": 276,
   "role": "agenda",
   "title": "Planning Commission Meeting Agenda — 42826 PC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4203,plainText=false)",
@@ -3069,7 +3950,7 @@
   "pages": 2
  },
  {
-  "id": 221,
+  "id": 277,
   "role": "minutes",
   "title": "Tree Board Meeting Minutes — 042726 TBMins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4279,plainText=false)",
@@ -3083,7 +3964,7 @@
   "pages": 2
  },
  {
-  "id": 222,
+  "id": 278,
   "role": "minutes",
   "title": "Planning Commission Meeting Minutes — 07.28.2026 Planning Commission Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7359,plainText=false)",
@@ -3097,7 +3978,7 @@
   "pages": 4
  },
  {
-  "id": 223,
+  "id": 279,
   "role": "agenda",
   "title": "Planning Commission Meeting Agenda — July.28.2026 Planning Commission Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6329,plainText=false)",
@@ -3111,7 +3992,7 @@
   "pages": 2
  },
  {
-  "id": 224,
+  "id": 280,
   "role": "agenda",
   "title": "Board of Review Meeting Agenda — 072126 BOR Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5289,plainText=false)",
@@ -3125,7 +4006,7 @@
   "pages": 1
  },
  {
-  "id": 225,
+  "id": 281,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 072026 CC Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=7356,plainText=false)",
@@ -3139,7 +4020,7 @@
   "pages": 6
  },
  {
-  "id": 226,
+  "id": 282,
   "role": "minutes",
   "title": "Public Safety Pension Board Meeting Minutes — Public Safety Pension Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6327,plainText=false)",
@@ -3153,7 +4034,7 @@
   "pages": 3
  },
  {
-  "id": 227,
+  "id": 283,
   "role": "minutes",
   "title": "Parks & Recreation Advisory Board Meeting Minutes — Parks and Recreation",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6326,plainText=false)",
@@ -3167,7 +4048,7 @@
   "pages": 3
  },
  {
-  "id": 228,
+  "id": 284,
   "role": "agenda",
   "title": "Planning Commission Special Meeting Agenda — July.14.2026 Planning Commission Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5312,plainText=false)",
@@ -3181,7 +4062,7 @@
   "pages": 1
  },
  {
-  "id": 229,
+  "id": 285,
   "role": "agenda",
   "title": "Environmental Advisory Committee Agenda — 042126 EAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4176,plainText=false)",
@@ -3195,7 +4076,7 @@
   "pages": 2
  },
  {
-  "id": 230,
+  "id": 286,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 042026 CC Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4220,plainText=false)",
@@ -3209,7 +4090,7 @@
   "pages": 5
  },
  {
-  "id": 231,
+  "id": 287,
   "role": "minutes",
   "title": "Public Safety Pension Board Meeting Minutes — 42026 PSPB Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4188,plainText=false)",
@@ -3223,7 +4104,7 @@
   "pages": 2
  },
  {
-  "id": 232,
+  "id": 288,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 042026 City Council Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4172,plainText=false)",
@@ -3237,7 +4118,7 @@
   "pages": 2
  },
  {
-  "id": 233,
+  "id": 289,
   "role": "agenda",
   "title": "Public Safety Pension Board Meeting Agenda — 04.20.2026 PSO Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4174,plainText=false)",
@@ -3251,7 +4132,7 @@
   "pages": 1
  },
  {
-  "id": 234,
+  "id": 290,
   "role": "minutes",
   "title": "Library Board Meeting Minutes — 04.15.2026 Library Board Minutes ",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4239,plainText=false)",
@@ -3265,7 +4146,7 @@
   "pages": 2
  },
  {
-  "id": 235,
+  "id": 291,
   "role": "agenda",
   "title": "Library Board Meeting Agenda — 041526 Library Board Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4168,plainText=false)",
@@ -3279,7 +4160,7 @@
   "pages": 1
  },
  {
-  "id": 236,
+  "id": 292,
   "role": "minutes",
   "title": "Historical Committee Meeting Minutes — 41426 HC MIns",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4202,plainText=false)",
@@ -3293,7 +4174,7 @@
   "pages": 3
  },
  {
-  "id": 237,
+  "id": 293,
   "role": "agenda",
   "title": "Historical Committee Meeting Agenda — 04.14.26 Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4171,plainText=false)",
@@ -3307,7 +4188,7 @@
   "pages": 2
  },
  {
-  "id": 238,
+  "id": 294,
   "role": "minutes",
   "title": "DDA Meeting Minutes — 040826 DDA Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4230,plainText=false)",
@@ -3321,7 +4202,7 @@
   "pages": 4
  },
  {
-  "id": 239,
+  "id": 295,
   "role": "agenda",
   "title": "DDA Meeting Agenda — 04.08.26 DDA AGENDA",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4162,plainText=false)",
@@ -3335,7 +4216,7 @@
   "pages": 1
  },
  {
-  "id": 240,
+  "id": 296,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 040626 Mins Approved Redlined",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4183,plainText=false)",
@@ -3349,7 +4230,7 @@
   "pages": 5
  },
  {
-  "id": 241,
+  "id": 297,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 040626 Regular Council Meeting Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4158,plainText=false)",
@@ -3363,7 +4244,7 @@
   "pages": 2
  },
  {
-  "id": 242,
+  "id": 298,
   "role": "minutes",
   "title": "Budget Work Session Minutes — 032626 Budget Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4180,plainText=false)",
@@ -3377,7 +4258,7 @@
   "pages": 6
  },
  {
-  "id": 243,
+  "id": 299,
   "role": "agenda",
   "title": "Budget Work Session Agenda — 032626 Budget Session Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4142,plainText=false)",
@@ -3391,7 +4272,7 @@
   "pages": 2
  },
  {
-  "id": 244,
+  "id": 300,
   "role": "minutes",
   "title": "Budget Work Session Minutes — 032526 Budget Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4179,plainText=false)",
@@ -3405,7 +4286,7 @@
   "pages": 6
  },
  {
-  "id": 245,
+  "id": 301,
   "role": "minutes",
   "title": "Beautification Advisory Committee Meeting Minutes — 03.25.26 Draft Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4166,plainText=false)",
@@ -3419,7 +4300,7 @@
   "pages": 2
  },
  {
-  "id": 246,
+  "id": 302,
   "role": "agenda",
   "title": "Beautification Advisory Committee Meeting Agenda — 032526 BAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4154,plainText=false)",
@@ -3433,7 +4314,7 @@
   "pages": 2
  },
  {
-  "id": 247,
+  "id": 303,
   "role": "agenda",
   "title": "Budget Work Session Agenda — 32526 Budget Session Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4141,plainText=false)",
@@ -3447,7 +4328,7 @@
   "pages": 2
  },
  {
-  "id": 248,
+  "id": 304,
   "role": "agenda",
   "title": "Planning Commission Meeting - CANCELLED Agenda — 32426 PC Agenda Cancelled",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4140,plainText=false)",
@@ -3461,7 +4342,7 @@
   "pages": 1
  },
  {
-  "id": 249,
+  "id": 305,
   "role": "agenda",
   "title": "Tree Board Meeting Agenda — 032326 Tree Board Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4138,plainText=false)",
@@ -3475,7 +4356,7 @@
   "pages": 1
  },
  {
-  "id": 250,
+  "id": 306,
   "role": "minutes",
   "title": "Library Board Meeting Minutes — 31826 Library Board Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4144,plainText=false)",
@@ -3489,7 +4370,7 @@
   "pages": 3
  },
  {
-  "id": 251,
+  "id": 307,
   "role": "agenda",
   "title": "Library Board Meeting Agenda — 31826 LB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4122,plainText=false)",
@@ -3503,7 +4384,7 @@
   "pages": 1
  },
  {
-  "id": 252,
+  "id": 308,
   "role": "minutes",
   "title": "Environmental Advisory Committee Minutes — 03.17.26 Environmental Advisory Committee",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4146,plainText=false)",
@@ -3517,7 +4398,7 @@
   "pages": 2
  },
  {
-  "id": 253,
+  "id": 309,
   "role": "agenda",
   "title": "Environmental Advisory Committee Agenda — 31726 EAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4123,plainText=false)",
@@ -3531,7 +4412,7 @@
   "pages": 1
  },
  {
-  "id": 254,
+  "id": 310,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 031626 CC Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4177,plainText=false)",
@@ -3545,7 +4426,7 @@
   "pages": 7
  },
  {
-  "id": 255,
+  "id": 311,
   "role": "minutes",
   "title": "City Council Work Session Minutes — 031626 WS Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4178,plainText=false)",
@@ -3559,7 +4440,7 @@
   "pages": 7
  },
  {
-  "id": 256,
+  "id": 312,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 03.16.26 City Council Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4094,plainText=false)",
@@ -3573,7 +4454,7 @@
   "pages": 3
  },
  {
-  "id": 257,
+  "id": 313,
   "role": "agenda",
   "title": "Public Safety Pension Board Meeting - CANCELLED Agenda — 31626 PSPB Agenda Cancelled",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4105,plainText=false)",
@@ -3587,7 +4468,7 @@
   "pages": 1
  },
  {
-  "id": 258,
+  "id": 314,
   "role": "agenda",
   "title": "City Council Work Session Agenda — 03.16.26 Work Session Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4098,plainText=false)",
@@ -3601,7 +4482,7 @@
   "pages": 1
  },
  {
-  "id": 259,
+  "id": 315,
   "role": "minutes",
   "title": "Parks & Recreation Advisory Board Meeting Minutes — 031226 PRAB Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4277,plainText=false)",
@@ -3615,7 +4496,7 @@
   "pages": 4
  },
  {
-  "id": 260,
+  "id": 316,
   "role": "agenda",
   "title": "Parks & Recreation Advisory Board Meeting Agenda — 03.12.2026 PRAB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4088,plainText=false)",
@@ -3629,7 +4510,7 @@
   "pages": 1
  },
  {
-  "id": 261,
+  "id": 317,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — April 15, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/4.15.2024%20Minutes%20Approved%20%281%29.pdf",
@@ -3643,7 +4524,7 @@
   "pages": 4
  },
  {
-  "id": 262,
+  "id": 318,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — April 15, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/4-15-24%20Council%20AgendaFinal%20%281%29.pdf",
@@ -3657,7 +4538,7 @@
   "pages": 2
  },
  {
-  "id": 263,
+  "id": 319,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — April 1, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/4.1.2024%20Minutes%20Approved%20%281%29.pdf",
@@ -3671,7 +4552,7 @@
   "pages": 6
  },
  {
-  "id": 264,
+  "id": 320,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — April 1, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/4-01-24%20Council%20AgendaFinal.pdf",
@@ -3685,7 +4566,7 @@
   "pages": 2
  },
  {
-  "id": 265,
+  "id": 321,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — March 25, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/3.25.24%20Ad%20Hoc%20Minutes.pdf",
@@ -3699,7 +4580,7 @@
   "pages": 2
  },
  {
-  "id": 266,
+  "id": 322,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — March 25, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/3-25-24%20Special%20Meeting%20Agenda.pdf",
@@ -3713,7 +4594,7 @@
   "pages": 1
  },
  {
-  "id": 267,
+  "id": 323,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — March 18, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/3.18.2024%20Minutes%20APPROVED%20%282%29.pdf",
@@ -3727,7 +4608,7 @@
   "pages": 5
  },
  {
-  "id": 268,
+  "id": 324,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — March 18, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/3-18-24%20Special%20Council%20AgendaFinal%20%281%29.pdf",
@@ -3741,7 +4622,7 @@
   "pages": 1
  },
  {
-  "id": 269,
+  "id": 325,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — March 18, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/3-18-24%20Council%20AgendaFinal%20%281%29.pdf",
@@ -3755,7 +4636,7 @@
   "pages": 2
  },
  {
-  "id": 270,
+  "id": 326,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — February 26, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/2-26-24%20CouncilAgendaFinal%20%281%29.pdf",
@@ -3769,7 +4650,7 @@
   "pages": 1
  },
  {
-  "id": 271,
+  "id": 327,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — February 7, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/2.7.2024%20Work%20Session%20Minutes.pdf",
@@ -3783,7 +4664,7 @@
   "pages": 2
  },
  {
-  "id": 272,
+  "id": 328,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — February 5, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/2.5.2024%20Special%20Minutes.pdf",
@@ -3797,7 +4678,7 @@
   "pages": 2
  },
  {
-  "id": 273,
+  "id": 329,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — February 5, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/2.5.2024%20Minutes.pdf",
@@ -3811,7 +4692,7 @@
   "pages": 4
  },
  {
-  "id": 274,
+  "id": 330,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — February 5, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/2-5-24%20CouncilAgendaFinal%20%281%29.pdf",
@@ -3825,7 +4706,7 @@
   "pages": 2
  },
  {
-  "id": 275,
+  "id": 331,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — February 5, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/02-05-24%20Special%20Meeting%20Agenda.pdf",
@@ -3839,7 +4720,7 @@
   "pages": 1
  },
  {
-  "id": 276,
+  "id": 332,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — January 23, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/1.23.2024%20Minutes.pdf",
@@ -3853,7 +4734,7 @@
   "pages": 2
  },
  {
-  "id": 277,
+  "id": 333,
   "role": "minutes",
   "title": "DDA Meeting Minutes — dda 031126",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4275,plainText=false)",
@@ -3867,7 +4748,7 @@
   "pages": 5
  },
  {
-  "id": 278,
+  "id": 334,
   "role": "agenda",
   "title": "DDA Meeting Agenda — 02.11.2026 DDA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4083,plainText=false)",
@@ -3881,7 +4762,7 @@
   "pages": 2
  },
  {
-  "id": 279,
+  "id": 335,
   "role": "agenda",
   "title": "Historical Committee Meeting - CANCELLED Agenda — 03.10.2026 HC Agenda - CANCELLED",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4085,plainText=false)",
@@ -3895,7 +4776,7 @@
   "pages": 1
  },
  {
-  "id": 280,
+  "id": 336,
   "role": "minutes",
   "title": "ZBA Meeting Minutes — 03.09.26 ZBA ",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4265,plainText=false)",
@@ -3909,7 +4790,7 @@
   "pages": 7
  },
  {
-  "id": 281,
+  "id": 337,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 030226 Minutes Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4137,plainText=false)",
@@ -3923,7 +4804,7 @@
   "pages": 4
  },
  {
-  "id": 282,
+  "id": 338,
   "role": "minutes",
   "title": "City Council Work Session Minutes — 030226 WS Minutes Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4136,plainText=false)",
@@ -3937,7 +4818,7 @@
   "pages": 3
  },
  {
-  "id": 283,
+  "id": 339,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 03.02.26 City Council Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4056,plainText=false)",
@@ -3951,7 +4832,7 @@
   "pages": 2
  },
  {
-  "id": 284,
+  "id": 340,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — January 8, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/1-16-24%20CouncilAgendaFinalCANCELED%20%281%29.pdf",
@@ -3964,7 +4845,7 @@
   "episodeTitle": "Berkley City Council Regular Meeting — 2024-01-08"
  },
  {
-  "id": 285,
+  "id": 341,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — December 18, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/12.18.2023%20Minutes%20Approved%20%281%29.pdf",
@@ -3977,7 +4858,7 @@
   "episodeTitle": "Berkley City Council Regular Meeting — 2023-12-18"
  },
  {
-  "id": 286,
+  "id": 342,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — December 18, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/12-18-23%20CouncilAgendaFinal%20%281%29.pdf",
@@ -3990,7 +4871,7 @@
   "episodeTitle": "Berkley City Council Regular Meeting — 2023-12-18"
  },
  {
-  "id": 287,
+  "id": 343,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — December 4, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/12.04.2023%20Minutes%20APPROVED%20%281%29%20%281%29.pdf",
@@ -4004,7 +4885,7 @@
   "pages": 3
  },
  {
-  "id": 288,
+  "id": 344,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — December 4, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/12-04-23%20CouncilAgendaFinal%20%281%29.pdf",
@@ -4018,7 +4899,7 @@
   "pages": 2
  },
  {
-  "id": 289,
+  "id": 345,
   "role": "minutes",
   "title": "Berkley City Council Joint Special Meeting Minutes — November 30, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/11.30.2023%20Work%20Session%20Minutes%20APPROVED%20%281%29.pdf",
@@ -4032,7 +4913,7 @@
   "pages": 2
  },
  {
-  "id": 290,
+  "id": 346,
   "role": "agenda",
   "title": "Berkley City Council Joint Special Meeting Agenda — November 30, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/113023JointMeetingAgenda%20%281%29.pdf",
@@ -4046,7 +4927,7 @@
   "pages": 1
  },
  {
-  "id": 291,
+  "id": 347,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — November 20, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/11.20.2023%20Minutes%20Approved%20%281%29.pdf",
@@ -4060,7 +4941,7 @@
   "pages": 7
  },
  {
-  "id": 292,
+  "id": 348,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — November 20, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/11-20-23%20CouncilAgendaFinal%20%281%29.pdf",
@@ -4074,7 +4955,7 @@
   "pages": 3
  },
  {
-  "id": 293,
+  "id": 349,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — October 16, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/10.16.2023%20Minutes%20APPROVED%20%281%29.pdf",
@@ -4088,7 +4969,7 @@
   "pages": 5
  },
  {
-  "id": 294,
+  "id": 350,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — October 16, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/101623AgendaFinal%20%281%29%20%281%29.pdf",
@@ -4102,7 +4983,7 @@
   "pages": 2
  },
  {
-  "id": 295,
+  "id": 351,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — October 2, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/10.02.2023%20Minutes%20Approved.pdf",
@@ -4116,7 +4997,7 @@
   "pages": 5
  },
  {
-  "id": 296,
+  "id": 352,
   "role": "minutes",
   "title": "Tree Board Meeting Minutes — 022326 TB Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4101,plainText=false)",
@@ -4130,7 +5011,7 @@
   "pages": 2
  },
  {
-  "id": 297,
+  "id": 353,
   "role": "minutes",
   "title": "Tree Board Meeting Minutes — 02.23.2026 Tree Board Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4065,plainText=false)",
@@ -4144,7 +5025,7 @@
   "pages": 2
  },
  {
-  "id": 298,
+  "id": 354,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 02.23.2026 Council Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4070,plainText=false)",
@@ -4158,7 +5039,7 @@
   "pages": 8
  },
  {
-  "id": 299,
+  "id": 355,
   "role": "minutes",
   "title": "Public Safety Pension Board Meeting Minutes — 022326 PSPB MInutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4103,plainText=false)",
@@ -4172,7 +5053,7 @@
   "pages": 3
  },
  {
-  "id": 300,
+  "id": 356,
   "role": "minutes",
   "title": "City Council Work Session Minutes — 02.23.2026 WS Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4071,plainText=false)",
@@ -4186,7 +5067,7 @@
   "pages": 3
  },
  {
-  "id": 301,
+  "id": 357,
   "role": "agenda",
   "title": "Tree Board Meeting Agenda — 022326 TB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4100,plainText=false)",
@@ -4200,7 +5081,7 @@
   "pages": 1
  },
  {
-  "id": 302,
+  "id": 358,
   "role": "agenda",
   "title": "Tree Board Meeting Agenda — 02.23.2026 Tree Board Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3058,plainText=false)",
@@ -4214,7 +5095,7 @@
   "pages": 1
  },
  {
-  "id": 303,
+  "id": 359,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 02.23.2026 Regular Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2056,plainText=false)",
@@ -4228,7 +5109,7 @@
   "pages": 2
  },
  {
-  "id": 304,
+  "id": 360,
   "role": "agenda",
   "title": "Public Safety Pension Board Meeting Agenda — 022326 PSPB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4102,plainText=false)",
@@ -4242,7 +5123,7 @@
   "pages": 1
  },
  {
-  "id": 305,
+  "id": 361,
   "role": "agenda",
   "title": "City Council Work Session Agenda — 02.23.2026 Work Session Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2058,plainText=false)",
@@ -4256,7 +5137,7 @@
   "pages": 1
  },
  {
-  "id": 306,
+  "id": 362,
   "role": "minutes",
   "title": "Library Board Meeting Minutes — 02.18.26 Library Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4145,plainText=false)",
@@ -4270,7 +5151,7 @@
   "pages": 2
  },
  {
-  "id": 307,
+  "id": 363,
   "role": "agenda",
   "title": "Library Board Meeting Agenda — 21826 LB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4115,plainText=false)",
@@ -4284,7 +5165,7 @@
   "pages": 1
  },
  {
-  "id": 308,
+  "id": 364,
   "role": "minutes",
   "title": "Environmental Advisory Committee Meeting Minutes — 21726 EAC Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4130,plainText=false)",
@@ -4298,7 +5179,7 @@
   "pages": 6
  },
  {
-  "id": 309,
+  "id": 365,
   "role": "agenda",
   "title": "Environmental Advisory Committee Meeting Agenda — 21726 EAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4131,plainText=false)",
@@ -4312,7 +5193,7 @@
   "pages": 1
  },
  {
-  "id": 310,
+  "id": 366,
   "role": "minutes",
   "title": "Parks and Recreation Advisory Board Meeting Minutes — 21226 PRAB Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4121,plainText=false)",
@@ -4326,7 +5207,7 @@
   "pages": 3
  },
  {
-  "id": 311,
+  "id": 367,
   "role": "agenda",
   "title": "Parks and Recreation Advisory Board Meeting Agenda — 21226 PRAB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4106,plainText=false)",
@@ -4340,7 +5221,7 @@
   "pages": 1
  },
  {
-  "id": 312,
+  "id": 368,
   "role": "minutes",
   "title": "Downtown Development Authority Board Meeting Minutes — 21126 DDA Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4110,plainText=false)",
@@ -4354,7 +5235,7 @@
   "pages": 7
  },
  {
-  "id": 313,
+  "id": 369,
   "role": "agenda",
   "title": "Downtown Development Authority Board Meeting Agenda — 21126 DDA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4111,plainText=false)",
@@ -4368,7 +5249,7 @@
   "pages": 2
  },
  {
-  "id": 314,
+  "id": 370,
   "role": "minutes",
   "title": "Historical Committee Meeting Minutes — HC 21026 Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4201,plainText=false)",
@@ -4382,7 +5263,7 @@
   "pages": 3
  },
  {
-  "id": 315,
+  "id": 371,
   "role": "agenda",
   "title": "Historical Committee Meeting Agenda — 21026 HC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4119,plainText=false)",
@@ -4396,7 +5277,7 @@
   "pages": 2
  },
  {
-  "id": 316,
+  "id": 372,
   "role": "agenda",
   "title": "Zoning Board of Appeals Meeting - CANCELLED Agenda — 20926 ZBA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4097,plainText=false)",
@@ -4410,7 +5291,7 @@
   "pages": 1
  },
  {
-  "id": 317,
+  "id": 373,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 02.02.2026 Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4069,plainText=false)",
@@ -4424,7 +5305,7 @@
   "pages": 5
  },
  {
-  "id": 318,
+  "id": 374,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 02.02.2026 Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4067,plainText=false)",
@@ -4438,7 +5319,7 @@
   "pages": 1
  },
  {
-  "id": 319,
+  "id": 375,
   "role": "agenda",
   "title": "Planning Commission Meeting - CANCELLED Agenda — 012726 PC Agenda CANCELLED",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4095,plainText=false)",
@@ -4452,7 +5333,7 @@
   "pages": 1
  },
  {
-  "id": 320,
+  "id": 376,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — October 2, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/100223AgendaFinal%20%281%29.pdf",
@@ -4466,7 +5347,7 @@
   "pages": 1
  },
  {
-  "id": 321,
+  "id": 377,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — September 18, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/09.18.2023%20Minutes%20Approved%20%281%29.pdf",
@@ -4480,7 +5361,7 @@
   "pages": 8
  },
  {
-  "id": 322,
+  "id": 378,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — September 18, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/091823AgendaFinal.pdf",
@@ -4494,7 +5375,7 @@
   "pages": 2
  },
  {
-  "id": 323,
+  "id": 379,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — August 28, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/08.28.2023%20Closed%20Session%20Meeting%20Minutes%20Approved%20%281%29.pdf",
@@ -4508,7 +5389,7 @@
   "pages": 2
  },
  {
-  "id": 324,
+  "id": 380,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — August 28, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/08-28-23%20Special%20Meeting%20Agenda.pdf",
@@ -4522,7 +5403,7 @@
   "pages": 1
  },
  {
-  "id": 325,
+  "id": 381,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — August 14, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/08.14.2023%20Minutes%20Approved.pdf",
@@ -4536,7 +5417,7 @@
   "pages": 13
  },
  {
-  "id": 326,
+  "id": 382,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — August 14, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/081423%20AgendaFinal.pdf",
@@ -4550,7 +5431,7 @@
   "pages": 2
  },
  {
-  "id": 327,
+  "id": 383,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — July 17, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/07.17.23%20Minutes.pdf",
@@ -4564,7 +5445,7 @@
   "pages": 5
  },
  {
-  "id": 328,
+  "id": 384,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — July 17, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/071723%20AgendaFinal.pdf",
@@ -4578,7 +5459,7 @@
   "pages": 2
  },
  {
-  "id": 329,
+  "id": 385,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — June 19, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/06.19.2023%20Minutes%20APPROVED.pdf",
@@ -4592,7 +5473,7 @@
   "pages": 6
  },
  {
-  "id": 330,
+  "id": 386,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — June 19, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/061923%20AgendaFinal.pdf",
@@ -4606,7 +5487,7 @@
   "pages": 2
  },
  {
-  "id": 331,
+  "id": 387,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — June 5, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/June%205%2C%202023%20Minutes%20APPROVED.pdf",
@@ -4620,7 +5501,7 @@
   "pages": 7
  },
  {
-  "id": 332,
+  "id": 388,
   "role": "agenda",
   "title": "Historical Committee Meeting Agenda — Historical Committee Meeting",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5317,plainText=false)",
@@ -4634,7 +5515,7 @@
   "pages": 2
  },
  {
-  "id": 333,
+  "id": 389,
   "role": "agenda",
   "title": "ZBA Meeting Agenda — 071326 ZBA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5316,plainText=false)",
@@ -4648,7 +5529,7 @@
   "pages": 2
  },
  {
-  "id": 334,
+  "id": 390,
   "role": "agenda",
   "title": "DDA Meeting Agenda — 070826 DDA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5305,plainText=false)",
@@ -4662,7 +5543,7 @@
   "pages": 2
  },
  {
-  "id": 335,
+  "id": 391,
   "role": "minutes",
   "title": "Special City Council Meeting Minutes — 070626 Special CC Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6325,plainText=false)",
@@ -4676,7 +5557,7 @@
   "pages": 2
  },
  {
-  "id": 336,
+  "id": 392,
   "role": "agenda",
   "title": "Regular City Council Meeting - CANCELLED Agenda — 07.06.26 Regular City Council Meeting Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5293,plainText=false)",
@@ -4690,7 +5571,7 @@
   "pages": 2
  },
  {
-  "id": 337,
+  "id": 393,
   "role": "minutes",
   "title": "Tree Board Meeting Minutes — 012626 TB Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4280,plainText=false)",
@@ -4704,7 +5585,7 @@
   "pages": 2
  },
  {
-  "id": 338,
+  "id": 394,
   "role": "minutes",
   "title": "Public Safety Pension Board Meeting Minutes — 12626 PSPB Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4126,plainText=false)",
@@ -4718,7 +5599,7 @@
   "pages": 4
  },
  {
-  "id": 339,
+  "id": 395,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 01.26.2026 Special Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4080,plainText=false)",
@@ -4732,7 +5613,7 @@
   "pages": 2
  },
  {
-  "id": 340,
+  "id": 396,
   "role": "minutes",
   "title": "City Council Regular Meeting Minutes — 01.26.2026 City Council Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4077,plainText=false)",
@@ -4746,7 +5627,7 @@
   "pages": 11
  },
  {
-  "id": 341,
+  "id": 397,
   "role": "agenda",
   "title": "Tree Board Meeting Agenda — 012626 TB AGENDA",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4099,plainText=false)",
@@ -4760,7 +5641,7 @@
   "pages": 1
  },
  {
-  "id": 342,
+  "id": 398,
   "role": "agenda",
   "title": "Public Safety Pension Board Meeting Agenda — 12626 PSPB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4124,plainText=false)",
@@ -4774,7 +5655,7 @@
   "pages": 56
  },
  {
-  "id": 343,
+  "id": 399,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 01.26.2026 WS Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4078,plainText=false)",
@@ -4788,7 +5669,7 @@
   "pages": 1
  },
  {
-  "id": 344,
+  "id": 400,
   "role": "agenda",
   "title": "City Council Regular Meeting Agenda — 01.26.2026 Council Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4075,plainText=false)",
@@ -4802,7 +5683,7 @@
   "pages": 1
  },
  {
-  "id": 345,
+  "id": 401,
   "role": "minutes",
   "title": "01.23.2026 City Council Special Meeting Minutes — 01.23.2026 Special Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4082,plainText=false)",
@@ -4816,7 +5697,7 @@
   "pages": 2
  },
  {
-  "id": 346,
+  "id": 402,
   "role": "agenda",
   "title": "01.23.2026 City Council Special Meeting Agenda — 01.23.2026 Special Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4081,plainText=false)",
@@ -4830,7 +5711,7 @@
   "pages": 1
  },
  {
-  "id": 347,
+  "id": 403,
   "role": "minutes",
   "title": "Library Board Meeting Minutes — 12126 LB Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4116,plainText=false)",
@@ -4844,7 +5725,7 @@
   "pages": 2
  },
  {
-  "id": 348,
+  "id": 404,
   "role": "agenda",
   "title": "Library Board Meeting Agenda — 12126 LB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4114,plainText=false)",
@@ -4858,7 +5739,7 @@
   "pages": 1
  },
  {
-  "id": 349,
+  "id": 405,
   "role": "minutes",
   "title": "Environmental Advisory Committee Meeting Minutes — 12026 EAC Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4127,plainText=false)",
@@ -4872,7 +5753,7 @@
   "pages": 1
  },
  {
-  "id": 350,
+  "id": 406,
   "role": "agenda",
   "title": "Environmental Advisory Committee Meeting Agenda — 12026 EAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4128,plainText=false)",
@@ -4886,7 +5767,7 @@
   "pages": 1
  },
  {
-  "id": 351,
+  "id": 407,
   "role": "minutes",
   "title": "Parks and Recreation Advisory Board Meeting Minutes — 11526 PRAB Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4107,plainText=false)",
@@ -4900,7 +5781,7 @@
   "pages": 10
  },
  {
-  "id": 352,
+  "id": 408,
   "role": "agenda",
   "title": "Parks and Recreation Advisory Board Meeting Agenda — 11526 PRAB Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4108,plainText=false)",
@@ -4914,7 +5795,7 @@
   "pages": 1
  },
  {
-  "id": 353,
+  "id": 409,
   "role": "minutes",
   "title": "Downtown Development Authority Board Meeting Minutes — 11426 DDA Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4112,plainText=false)",
@@ -4928,7 +5809,7 @@
   "pages": 4
  },
  {
-  "id": 354,
+  "id": 410,
   "role": "agenda",
   "title": "Downtown Development Authority Board Meeting Agenda — 11426 DDA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4113,plainText=false)",
@@ -4942,7 +5823,7 @@
   "pages": 2
  },
  {
-  "id": 355,
+  "id": 411,
   "role": "agenda",
   "title": "Zoning Board of Appeals Meeting - CANCELLED Agenda — 011226 ZBA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4096,plainText=false)",
@@ -4956,7 +5837,7 @@
   "pages": 1
  },
  {
-  "id": 356,
+  "id": 412,
   "role": "minutes",
   "title": "City Council Regular Meeting Minutes — 01.05.2026 City Council Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4072,plainText=false)",
@@ -4970,7 +5851,7 @@
   "pages": 5
  },
  {
-  "id": 357,
+  "id": 413,
   "role": "agenda",
   "title": "City Council Regular Meeting Agenda — 01.05.2026 City Council Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4073,plainText=false)",
@@ -4984,7 +5865,7 @@
   "pages": 1
  },
  {
-  "id": 358,
+  "id": 414,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — June 5, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/060523%20AgendaFinal.pdf",
@@ -4998,7 +5879,7 @@
   "pages": 2
  },
  {
-  "id": 359,
+  "id": 415,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — May 15, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/5-15-23.pdf",
@@ -5012,7 +5893,7 @@
   "pages": 2
  },
  {
-  "id": 360,
+  "id": 416,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — May 15, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/051523%20AgendaFinal%20%281%29.pdf",
@@ -5026,7 +5907,7 @@
   "pages": 2
  },
  {
-  "id": 361,
+  "id": 417,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — May 10, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/5-10-23.pdf",
@@ -5040,7 +5921,7 @@
   "pages": 1
  },
  {
-  "id": 362,
+  "id": 418,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — May 10, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/051023%20AgendaFinal.pdf",
@@ -5054,7 +5935,7 @@
   "pages": 2
  },
  {
-  "id": 363,
+  "id": 419,
   "role": "minutes",
   "title": "Berkley City Council Budget Work Session Minutes — May 9, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/C1b%20050923%20BudWSminutes.pdf",
@@ -5068,7 +5949,7 @@
   "pages": 3
  },
  {
-  "id": 364,
+  "id": 420,
   "role": "agenda",
   "title": "Berkley City Council Budget Work Session Agenda — May 9, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/Budget%20Work%20Session%20Agenda%205-9-23%20pdf.pdf",
@@ -5082,7 +5963,7 @@
   "pages": 1
  },
  {
-  "id": 365,
+  "id": 421,
   "role": "minutes",
   "title": "Berkley City Council Budget Work Session 1 Minutes — May 8, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/C1c%2050823%20BudWSminutes.pdf",
@@ -5096,7 +5977,7 @@
   "pages": 5
  },
  {
-  "id": 366,
+  "id": 422,
   "role": "agenda",
   "title": "Berkley City Council Budget Work Session 1 Agenda — May 8, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/Budget%20Work%20Session%20Agenda5-8-23%20pdf.pdf",
@@ -5110,7 +5991,7 @@
   "pages": 1
  },
  {
-  "id": 367,
+  "id": 423,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — April 17, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/April%2017%2C%202023%20Minutes%20APPROVED.pdf",
@@ -5124,7 +6005,7 @@
   "pages": 8
  },
  {
-  "id": 368,
+  "id": 424,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — April 17, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/041723AgendaFinal.pdf",
@@ -5138,7 +6019,7 @@
   "pages": 2
  },
  {
-  "id": 369,
+  "id": 425,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — April 3, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/CC%20Minutes%20-%20April%203%202023%20APPROVED.pdf",
@@ -5152,7 +6033,7 @@
   "pages": 7
  },
  {
-  "id": 370,
+  "id": 426,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — April 3, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/040323AgendaFinal.pdf",
@@ -5166,7 +6047,7 @@
   "pages": 2
  },
  {
-  "id": 371,
+  "id": 427,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — March 20, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/March%2020%2C%202023%20City%20Council%20Meeting%20Minutes%20APPROVED.pdf",
@@ -5180,7 +6061,7 @@
   "pages": 5
  },
  {
-  "id": 372,
+  "id": 428,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — March 20, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/032023AgendaFinal.pdf",
@@ -5194,7 +6075,7 @@
   "pages": 2
  },
  {
-  "id": 373,
+  "id": 429,
   "role": "minutes",
   "title": "Berkley City Council Special Work Session Minutes — March 13, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/March%2013%2C%202023%20Special%20Session%20Minutes%20APPROVED.pdf",
@@ -5208,7 +6089,7 @@
   "pages": 4
  },
  {
-  "id": 374,
+  "id": 430,
   "role": "agenda",
   "title": "Berkley City Council Special Work Session Agenda — March 13, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/3-13-23%20Work%20Session%20AgendaFinal.pdf",
@@ -5222,7 +6103,7 @@
   "pages": 1
  },
  {
-  "id": 375,
+  "id": 431,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — March 6, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/3-06-23%20Special%20Meeting%20Minutes%20APPROVED.pdf",
@@ -5236,7 +6117,7 @@
   "pages": 2
  },
  {
-  "id": 376,
+  "id": 432,
   "role": "minutes",
   "title": "Berkley City Council Special Joint Work Session Minutes — February 28, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/2-28-23%20Work%20Session%20Minutes%20APPROVED.pdf",
@@ -5250,7 +6131,7 @@
   "pages": 4
  },
  {
-  "id": 377,
+  "id": 433,
   "role": "agenda",
   "title": "Berkley City Council Special Joint Work Session Agenda — February 28, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/022823JointMeetingAgenda.pdf",
@@ -5264,7 +6145,7 @@
   "pages": 1
  },
  {
-  "id": 378,
+  "id": 434,
   "role": "minutes",
   "title": "Berkley City Council Work Session Meeting Minutes — February 8, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/2-08-23%20Work%20Session%20Minutes%20APPROVED.pdf",
@@ -5278,7 +6159,7 @@
   "pages": 3
  },
  {
-  "id": 379,
+  "id": 435,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — February 8, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/2-08-23%20Work%20Session%20AgendaDraft.pdf",
@@ -5292,7 +6173,7 @@
   "pages": 1
  },
  {
-  "id": 380,
+  "id": 436,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — February 6, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/02-06-23%20Minutes%20APPROVED.pdf",
@@ -5306,7 +6187,7 @@
   "pages": 6
  },
  {
-  "id": 381,
+  "id": 437,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — January 23, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/1-23-23%20Special%20Meeting%20Minutes%20APPROVED.pdf",
@@ -5320,7 +6201,7 @@
   "pages": 3
  },
  {
-  "id": 382,
+  "id": 438,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — January 23, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/1-23-23%20Special%20Meeting%20AgendaFinal.pdf",
@@ -5334,7 +6215,7 @@
   "pages": 1
  },
  {
-  "id": 383,
+  "id": 439,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — January 9, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/010923minutes.pdf",
@@ -5348,7 +6229,7 @@
   "pages": 6
  },
  {
-  "id": 384,
+  "id": 440,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — January 6, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/1-6-23%20Special%20Meeting%20MinutesAPPPROVED.pdf",
@@ -5362,7 +6243,7 @@
   "pages": 2
  },
  {
-  "id": 385,
+  "id": 441,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — January 6, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/1-6-23%20Special%20Meeting%20Agenda.pdf",
@@ -5376,7 +6257,7 @@
   "pages": 1
  },
  {
-  "id": 386,
+  "id": 442,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — January 3, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Minutes/1-3-23%20Special%20Meeting%20MinutesAPPROVED.pdf",
@@ -5390,7 +6271,7 @@
   "pages": 2
  },
  {
-  "id": 387,
+  "id": 443,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — January 3, 2023",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202023%20Agendas/1-3-23%20Special%20Meeting%20Agenda.pdf",
@@ -5404,7 +6285,7 @@
   "pages": 1
  },
  {
-  "id": 388,
+  "id": 444,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — December 19, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/12.19.2022%20Minutes.pdf",
@@ -5418,7 +6299,7 @@
   "pages": 5
  },
  {
-  "id": 389,
+  "id": 445,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — December 5, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/12.05.22MinutesAPPROVED.pdf",
@@ -5432,7 +6313,7 @@
   "pages": 8
  },
  {
-  "id": 390,
+  "id": 446,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — December 1, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/12.01.22SpecialMinutesAPPROVED.pdf",
@@ -5446,7 +6327,7 @@
   "pages": 2
  },
  {
-  "id": 391,
+  "id": 447,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — December 1, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Agendas/12-1-22%20Special%20Meeting%20Agenda.pdf",
@@ -5460,7 +6341,7 @@
   "pages": 1
  },
  {
-  "id": 392,
+  "id": 448,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — November 21, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/11.21.2022%20Minutes.pdf",
@@ -5474,7 +6355,7 @@
   "pages": 6
  },
  {
-  "id": 393,
+  "id": 449,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — October 17, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/10.17.2022%20Minutes.pdf",
@@ -5488,7 +6369,7 @@
   "pages": 4
  },
  {
-  "id": 394,
+  "id": 450,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — October 17, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Agendas/10-17-22%20CouncilAgendaFinal.pdf",
@@ -5502,7 +6383,7 @@
   "pages": 2
  },
  {
-  "id": 395,
+  "id": 451,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — October 3, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/10.03.2022%20Minutes.pdf",
@@ -5516,7 +6397,7 @@
   "pages": 5
  },
  {
-  "id": 396,
+  "id": 452,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — September 19, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/09.19.2022%20Minutes.pdf",
@@ -5530,7 +6411,7 @@
   "pages": 7
  },
  {
-  "id": 397,
+  "id": 453,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — September 19, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Agendas/9-19-22%20CouncilAgendaFinal.pdf",
@@ -5544,7 +6425,7 @@
   "pages": 2
  },
  {
-  "id": 398,
+  "id": 454,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — August 15, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/08.15.2022%20Special.pdf",
@@ -5558,7 +6439,7 @@
   "pages": 3
  },
  {
-  "id": 399,
+  "id": 455,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — August 15, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Agendas/08-15-22%20Special%20Meeting%20Agenda%20-%20Final.pdf",
@@ -5572,7 +6453,7 @@
   "pages": 1
  },
  {
-  "id": 400,
+  "id": 456,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — August 8, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/08.08.2022%20Minutes.pdf",
@@ -5586,7 +6467,7 @@
   "pages": 5
  },
  {
-  "id": 401,
+  "id": 457,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — July 18, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/07.18.2022%20Minutes.pdf",
@@ -5600,7 +6481,7 @@
   "pages": 6
  },
  {
-  "id": 402,
+  "id": 458,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — June 20, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/June%2020%2C%202022%20MinutesApproved.pdf",
@@ -5614,7 +6495,7 @@
   "pages": 9
  },
  {
-  "id": 403,
+  "id": 459,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — June 20, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Agendas/6-20-22%20CouncilAgendaFinal.pdf",
@@ -5628,7 +6509,7 @@
   "pages": 2
  },
  {
-  "id": 404,
+  "id": 460,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — June 6, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/06.06.2022%20Minutes.pdf",
@@ -5642,7 +6523,7 @@
   "pages": 5
  },
  {
-  "id": 405,
+  "id": 461,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — May 16, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/05.16.2022%20Minutes.pdf",
@@ -5656,7 +6537,7 @@
   "pages": 5
  },
  {
-  "id": 406,
+  "id": 462,
   "role": "agenda",
   "title": "Library Board Meeting Agenda — 061226 LB Agenda'",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4281,plainText=false)",
@@ -5670,7 +6551,7 @@
   "pages": 1
  },
  {
-  "id": 407,
+  "id": 463,
   "role": "agenda",
   "title": "DDA Meeting Agenda — 06.17.26 DDA Meeting",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5286,plainText=false)",
@@ -5684,7 +6565,7 @@
   "pages": 1
  },
  {
-  "id": 408,
+  "id": 464,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 061526 CC Mins Approved",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=6324,plainText=false)",
@@ -5698,7 +6579,7 @@
   "pages": 5
  },
  {
-  "id": 409,
+  "id": 465,
   "role": "agenda",
   "title": "Regular City Council Meeting Agenda — 06.15.26 City Council Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4267,plainText=false)",
@@ -5712,7 +6593,7 @@
   "pages": 2
  },
  {
-  "id": 410,
+  "id": 466,
   "role": "minutes",
   "title": "Berkley City Council Budget Work Session 2 Minutes — May 10, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/05.10.2022%20Budget%20Minutes.pdf",
@@ -5726,7 +6607,7 @@
   "pages": 9
  },
  {
-  "id": 411,
+  "id": 467,
   "role": "agenda",
   "title": "Berkley City Council Budget Work Session 2 Agenda — May 10, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Agendas/5-10-2022%20CouncilAgendaFinal.pdf.pdf.pdf",
@@ -5740,7 +6621,7 @@
   "pages": 1
  },
  {
-  "id": 412,
+  "id": 468,
   "role": "minutes",
   "title": "Berkley City Council Budget Work Session 1 Minutes — May 9, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/05.09.2022%20Budget%20Minutes.pdf",
@@ -5754,7 +6635,7 @@
   "pages": 2
  },
  {
-  "id": 413,
+  "id": 469,
   "role": "agenda",
   "title": "Berkley City Council Budget Work Session 1 Agenda — May 9, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Agendas/5-09-2022%20CouncilAgendaFinal.pdf.pdf.pdf",
@@ -5768,7 +6649,7 @@
   "pages": 1
  },
  {
-  "id": 414,
+  "id": 470,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — April 18, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/04.18.2022%20Minutes.pdf",
@@ -5782,7 +6663,7 @@
   "pages": 6
  },
  {
-  "id": 415,
+  "id": 471,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — April 4, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/04.04.2022%20Minutes.pdf",
@@ -5796,7 +6677,7 @@
   "pages": 5
  },
  {
-  "id": 416,
+  "id": 472,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — March 21, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/03.21.2022%20Minutes.pdf",
@@ -5810,7 +6691,7 @@
   "pages": 8
  },
  {
-  "id": 417,
+  "id": 473,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — March 7, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/03.07.2022%20Minutes.pdf",
@@ -5824,7 +6705,7 @@
   "pages": 7
  },
  {
-  "id": 418,
+  "id": 474,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — February 7, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/02.07.2022%20Minutes.pdf",
@@ -5838,7 +6719,7 @@
   "pages": 7
  },
  {
-  "id": 419,
+  "id": 475,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — January 18, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Minutes/01.18.2022%20Minutes.pdf",
@@ -5852,7 +6733,7 @@
   "pages": 10
  },
  {
-  "id": 420,
+  "id": 476,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — January 10, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Agendas/01-10-22Special%20Meeting%20agenda.pdf",
@@ -5866,7 +6747,7 @@
   "pages": 1
  },
  {
-  "id": 421,
+  "id": 477,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting (CANCELLED) Agenda — January 10, 2022",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202022%20Agendas/1-10-22%20CouncillRegularCanceled.pdf",
@@ -5880,7 +6761,7 @@
   "pages": 1
  },
  {
-  "id": 422,
+  "id": 478,
   "role": "agenda",
   "title": "Library Board Meeting Agenda — 052026 Library Board Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4233,plainText=false)",
@@ -5894,7 +6775,7 @@
   "pages": 1
  },
  {
-  "id": 423,
+  "id": 479,
   "role": "minutes",
   "title": "Environmental Advisory Committee Minutes — 05.19.26 Environmental Advisory Committee",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4238,plainText=false)",
@@ -5908,7 +6789,7 @@
   "pages": 3
  },
  {
-  "id": 424,
+  "id": 480,
   "role": "agenda",
   "title": "Planning Commission Meeting - CANCELLED Agenda — 051926 PC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4231,plainText=false)",
@@ -5922,7 +6803,7 @@
   "pages": 1
  },
  {
-  "id": 425,
+  "id": 481,
   "role": "agenda",
   "title": "Environmental Advisory Committee Agenda — 05.19.26 Environmental Advisory Committee",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4236,plainText=false)",
@@ -5936,7 +6817,7 @@
   "pages": 1
  },
  {
-  "id": 426,
+  "id": 482,
   "role": "minutes",
   "title": "Regular City Council Meeting Minutes — 051826 CC Approved ",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4259,plainText=false)",
@@ -5950,7 +6831,7 @@
   "pages": 5
  },
  {
-  "id": 427,
+  "id": 483,
   "role": "agenda",
   "title": "Public Safety Pension Board Meeting - CANCELLED Agenda — 051826 PSPB Agenda Cancelled",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4234,plainText=false)",
@@ -5964,7 +6845,7 @@
   "pages": 1
  },
  {
-  "id": 428,
+  "id": 484,
   "role": "minutes",
   "title": "Parks & Recreation Advisory Board Meeting Minutes — 05.14.26 Parks & Recreation",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4264,plainText=false)",
@@ -5978,7 +6859,7 @@
   "pages": 4
  },
  {
-  "id": 429,
+  "id": 485,
   "role": "agenda",
   "title": "Parks & Recreation Advisory Board Meeting Agenda — 05.14.26 Parks & Recreation",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4224,plainText=false)",
@@ -5992,7 +6873,7 @@
   "pages": 1
  },
  {
-  "id": 430,
+  "id": 486,
   "role": "minutes",
   "title": "DDA Meeting Minutes — 05.13.26 DDA Meeting",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=5285,plainText=false)",
@@ -6006,7 +6887,7 @@
   "pages": 4
  },
  {
-  "id": 431,
+  "id": 487,
   "role": "agenda",
   "title": "Tree Board Meeting Agenda — 04.27.26 Tree Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4187,plainText=false)",
@@ -6020,7 +6901,7 @@
   "pages": 1
  },
  {
-  "id": 432,
+  "id": 488,
   "role": "agenda",
   "title": "Special City Council Meeting Agenda — 04272026 SP AGENDA",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4206,plainText=false)",
@@ -6034,7 +6915,7 @@
   "pages": 2
  },
  {
-  "id": 433,
+  "id": 489,
   "role": "minutes",
   "title": "Beautification Advisory Committee Meeting Minutes — 04.22.2026",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4244,plainText=false)",
@@ -6048,7 +6929,7 @@
   "pages": 2
  },
  {
-  "id": 434,
+  "id": 490,
   "role": "agenda",
   "title": "Beautification Advisory Committee Meeting Agenda — 042226 BAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4186,plainText=false)",
@@ -6062,7 +6943,7 @@
   "pages": 2
  },
  {
-  "id": 435,
+  "id": 491,
   "role": "agenda",
   "title": "ZBA Meeting - CANCELLED Agenda — 041326 ZBA Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4169,plainText=false)",
@@ -6076,7 +6957,7 @@
   "pages": 1
  },
  {
-  "id": 436,
+  "id": 492,
   "role": "minutes",
   "title": "Parks & Recreation Advisory Board Meeting Minutes — 040926 PR Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4200,plainText=false)",
@@ -6090,7 +6971,7 @@
   "pages": 3
  },
  {
-  "id": 437,
+  "id": 493,
   "role": "agenda",
   "title": "Parks & Recreation Advisory Board Meeting Agenda — 04.09.26 Parks and Recreation Advisory Board",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4163,plainText=false)",
@@ -6104,7 +6985,7 @@
   "pages": 1
  },
  {
-  "id": 438,
+  "id": 494,
   "role": "minutes",
   "title": "Tree Board Meeting Minutes — 032326 TB Minutes",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4157,plainText=false)",
@@ -6118,7 +6999,7 @@
   "pages": 1
  },
  {
-  "id": 439,
+  "id": 495,
   "role": "agenda",
   "title": "City Council Work Session Agenda — 03.02.26 Work Session Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4059,plainText=false)",
@@ -6132,7 +7013,7 @@
   "pages": 1
  },
  {
-  "id": 440,
+  "id": 496,
   "role": "minutes",
   "title": "Beautification Advisory Committee Meeting Minutes — 02.25.26 Beautification Advisory Committee ",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4167,plainText=false)",
@@ -6146,7 +7027,7 @@
   "pages": 3
  },
  {
-  "id": 441,
+  "id": 497,
   "role": "agenda",
   "title": "Beautification Advisory Committee Meeting Agenda — 22526 BAC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4132,plainText=false)",
@@ -6160,7 +7041,7 @@
   "pages": 1
  },
  {
-  "id": 442,
+  "id": 498,
   "role": "minutes",
   "title": "Planning Commission Meeting Minutes — 022426 PC Mins",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4278,plainText=false)",
@@ -6174,7 +7055,7 @@
   "pages": 8
  },
  {
-  "id": 443,
+  "id": 499,
   "role": "agenda",
   "title": "Planning Commission Meeting Agenda — 22426 PC Agenda",
   "url": "https://berkleymi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=4091,plainText=false)",
@@ -6188,7 +7069,7 @@
   "pages": 2
  },
  {
-  "id": 444,
+  "id": 500,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — March 4, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/3.4.2024%20Minutes%20APPROVED.pdf",
@@ -6202,7 +7083,7 @@
   "pages": 4
  },
  {
-  "id": 445,
+  "id": 501,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — March 4, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/3-4-24%20Council%20Agenda-%20Final%20%281%29.pdf",
@@ -6216,7 +7097,7 @@
   "pages": 2
  },
  {
-  "id": 446,
+  "id": 502,
   "role": "minutes",
   "title": "Berkley City Council Special Meeting Minutes — February 26, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/02.26.2024%20Special%20Minutes%20APPROVED.pdf",
@@ -6230,7 +7111,7 @@
   "pages": 2
  },
  {
-  "id": 447,
+  "id": 503,
   "role": "agenda",
   "title": "Berkley City Council Work Session Meeting Agenda — February 7, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/020724%20work%20session%20agenda.pdf",
@@ -6244,7 +7125,7 @@
   "pages": 1
  },
  {
-  "id": 448,
+  "id": 504,
   "role": "agenda",
   "title": "Berkley City Council Special Meeting Agenda — January 23, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/1-23-24%20CouncilAgendaFinal%20%281%29.pdf",
@@ -6258,7 +7139,7 @@
   "pages": 1
  },
  {
-  "id": 449,
+  "id": 505,
   "role": "minutes",
   "title": "Berkley City Council Regular Meeting Minutes — January 8, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Minutes/01.08.24%20Minutes%20Approved%20%281%29.pdf",
@@ -6272,7 +7153,7 @@
   "pages": 5
  },
  {
-  "id": 450,
+  "id": 506,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — January 8, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/1-8-24%20CouncilAgendaFinal.pdf",
@@ -6286,7 +7167,7 @@
   "pages": 2
  },
  {
-  "id": 451,
+  "id": 507,
   "role": "agenda",
   "title": "Berkley City Council Regular Meeting Agenda — January 8, 2024",
   "url": "https://berkleymi.gov/Agendas%20and%20Minutes/City%20Council%202024%20Agendas/1-16-24Work%20Session%20AgendaCancel.pdf",

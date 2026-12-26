@@ -2,6 +2,1791 @@
  {
   "id": 1,
   "role": "agenda",
+  "title": "Dearborn Heights City Council agenda — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3123,plainText=false)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "ea468c97b86e20aa3b757b8e0e5257868d050908",
+  "sha256": "019d3e1910dacde9c31ba02eb3396709fe09336597e56ffffb16d9826eed2a7c",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "Dearborn Heights City Council agenda — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3124,plainText=false)",
+  "pages": 1049,
+  "ocr": true,
+  "sha1": "3c2c2e66e4333ecf33f48924623c0a9347bf40de",
+  "sha256": "fa365615dac652ca1acbe6d1977eb577a3fe16681f0e6e6e4d926c6c90854e2c",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 3,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6821)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "56e8b33ef8beee323eb9e5d7e894cba06b9be474",
+  "sha256": "0407355b56dd27a8f03b309b0642834bf6c36d647db0b7de427396646b4939a0",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-772"
+ },
+ {
+  "id": 4,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6822)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "4c76a0ab5678b1e193a69621a1ddb736de17ac59",
+  "sha256": "74c45af1f8989be9dbfe7431540df59685e98bc320d135f637d78459ae8aa505",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-722"
+ },
+ {
+  "id": 5,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6773)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "54ad893591f05427e2e96bebca6e30d356f35595",
+  "sha256": "0d887a03f54670722a38a5f8e49c7617ee695b41a0cd2363c63eea4f803db554",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 6,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6774)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "2f68bf841053e9f5f8a06d93e3f07ab52b23d43d",
+  "sha256": "cc2786eed8e25eed9eeee69c5bc0669ba31a6f1101e798e3f08adacae5966a28",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 7,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6775)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "9055b24b37dbbbab4c88b1615bb28b83375e1ade",
+  "sha256": "49d52cce9c7592ecd132fcce91c016af954690578a8975b0f5598cc1ded2c1a4",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 8,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6776)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "4b8fd473878c639a51fc42c534bfa15bd55be5f4",
+  "sha256": "b0474f011a94ba9e29d600e0a6336a337cd8d3d193d687bba3e6a88cdec69a88",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 9,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6777)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "d6cc0a790dfbeda40fef8f8434b197005ab1937f",
+  "sha256": "e095cf223dcfda68f123c1074f4488bda6b6581002edc1dd5c905f33e31759d5",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 10,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6778)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "5f7205916d594d4dc36d8c5a2a5ed307a557e0b1",
+  "sha256": "abce21fa76e5c17ad821f74a59d722c9b3add70dd8911017449fea22ee66b3ff",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 11,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6779)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "ae546ee68a8a223c5f9bc1a42d958fbe012d496a",
+  "sha256": "e6dae5c9a9ef8593f7a4282e992924b97bf81a3bd81acb765df9b0e63821b0ad",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 12,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6780)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "de596d78c2d6dbcbd3318a6d54a3a8c9a1ad4f4a",
+  "sha256": "d6f9e987cd4a9dc3fa36d6d4a763f169c76a8448ce3342817724c170a6b2b51b",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 13,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6781)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "55edad58d08b176526fe32b6361a37a6729156c8",
+  "sha256": "f71ef0e37178daee9afc8d292535e12fbef3a9c6049bfba8dbe4f7f08f08bf0c",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 14,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6782)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "4d0197b576427fe9ce0939e21be732ac8628e634",
+  "sha256": "0f4e5f4523a101ebc81185a0a6694a06d44e8fb5c363d5d93ca223d87a7d4323",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 15,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6783)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "d07eed42069b35730ea08d2a3dec8c544da78922",
+  "sha256": "a084e7eeb59111203796f73be6a011c7b944e3b5d8c6f99d2cf8444221ef2989",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 16,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6784)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "b96f0e9b2cf43db9806ac8d3b2bdf1fa1edb7e18",
+  "sha256": "6abc66c2d26f9506b32b701fdcc45228b5d9aac3990be286d605f7b8bf89a379",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 17,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6785)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "fdee6d3be79bdd820844679d1e42162a6a00a033",
+  "sha256": "5d0a9f4a34770a458d53dbc3403a08d398a13f13a331edeb8c0125ec6558d618",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 18,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6786)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "4ee876dd97070b2dbe06cda5a051a06af0a05562",
+  "sha256": "1534632f6e78a31fbff6c4f85a3a74efa6ee0ebd2deb693e5c8228fcba075021",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 19,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6787)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "267a34861a00e011fef1069ff729442f1ee7825d",
+  "sha256": "0c5c398d24564eda2cc2b31c84fe3223bdee10709851fb7a69592dab5727e65d",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 20,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6788)",
+  "pages": 13,
+  "ocr": false,
+  "sha1": "1b34fb8f324c5de2f25dfc7981f71428f81cfadf",
+  "sha256": "6f3cd8624b09ed5f156d6216f5fd3550c5b17dd9c011dcb8c2f54c7dcf267881",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 21,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6789)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "c2627d5f73f47d632669ccbbecfc6845f016df72",
+  "sha256": "976c130d1a091ee8959559a80cab7373a654a4607753df069aac0402ce111326",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 22,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6790)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "880062316f7bdd8f4f54220ef4cf2fcbf9d7bf81",
+  "sha256": "1cc225dfe2966c99e858ca4e50170d2bbb43ef791e4ba63bece5b1e80c9d1df8",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 23,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6791)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "ee6e9ca84ee5591b373c7d148dca6c12f711447c",
+  "sha256": "38122093a3c8f0fcdb28bdd84ef7900532e6c50f1dcdb87a1282c66ca698c949",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 24,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6792)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "6d9937e526e12ab3b965bc1f10f9d35873835c07",
+  "sha256": "230ced41ef7bb70f2519dfcdd2c12cf6614b741e6512bc541735ef368cd1b078",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 25,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6793)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "a31ccf687ba37754a7ba47f057d0ac7068baeb22",
+  "sha256": "a6badfb20c35b7617915d1b7cd0e295439222b33b5d38939348bb555e38fcaf8",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 26,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6794)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "7bc338ec75c1cacfcecf16f72a7abc6085b72b95",
+  "sha256": "1fca447364fb05240e2957276b9bf038a7600f8313afd8a0b3881c6c48419c9f",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 27,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6795)",
+  "pages": 4,
+  "ocr": false,
+  "sha1": "3ff16bbce946a214fd7acea53c31209f385ba157",
+  "sha256": "f350beeb2c9fc04d8ab1b9ab80996abd0fcdb00ad4f71fe80359cabcf1bf34b0",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 28,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6796)",
+  "pages": 25,
+  "ocr": false,
+  "sha1": "5377fa40dc3e56584db0a1c9de4a5ff9cc63b64d",
+  "sha256": "3325b01f1fdcdb77a796fe0ee4fc26853993ba60af92636b406d71ef534e7edf",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 29,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6797)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "12d48565e70d4287cca780a3476e19629502befa",
+  "sha256": "8b84dc47b88edd97c3458f303d4d04b4acd73e2bb658b9fd369bdc7bd09506d2",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 30,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6798)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "305eebd4a6229a10fe632030833c6d1eadd605da",
+  "sha256": "8634973a80a573068c4106ada585495dcc27271dde5b2ee9daa80cca28cfa5aa",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 31,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6799)",
+  "pages": 657,
+  "ocr": true,
+  "sha1": "2918b3444fc6262d4edfda7c61ae23f1780223b7",
+  "sha256": "3aabce1baa39dd8de698ea3c7566055e942e4bfbe297fca5489b9ffb8e1e847f",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 32,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6800)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "5fd83e0bfa1f96b3d621b32a861beeac2953e7a8",
+  "sha256": "5a04f628d1b77019feeeb28ea998e780dc58122526f89be89e2bf84b801add5b",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 33,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6801)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "13450483076149274c1c866519831bc4e6996943",
+  "sha256": "1c73b8c085385c253ce1483aed94003a49e0976dc09e46e2625611c09a99ae6a",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 34,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6802)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "f952f1aa54580a2db4f2c4d87465deb71560c3aa",
+  "sha256": "0c06c14a512a22faa1ea07454494ce8eede96e22c0a13a19e9c029e4eca7aaf3",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 35,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6803)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "097cb9b7c4071e35c2b97860c9270c768903e805",
+  "sha256": "7c0a302875da491db1d886af094d170df6202c9fc0e818d1b6f91e37f80eb375",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 36,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6804)",
+  "pages": 54,
+  "ocr": true,
+  "sha1": "c59cc0da01b844bfe646e058e23a455bbc8c16f3",
+  "sha256": "0730aa5765919a73ee8a8d0e0c5d3fa6267c2af1bc12d49766c1a5173f8e95a9",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-760"
+ },
+ {
+  "id": 37,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6767)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "339c37328000404e55b9d45b5859ff10000c6d46",
+  "sha256": "26aa5daa08dd71eb5101ae810b869cc8ab5aeb3839d373a01a9a38864e6d41bf",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-753"
+ },
+ {
+  "id": 38,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6768)",
+  "pages": 10,
+  "ocr": true,
+  "sha1": "46f412945b870480989b836c0efc49b212e9e3dd",
+  "sha256": "46f708ed9bd711354bb741679f4ff3f931427b3ea443a10472c2ac2e6f0f005f",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-753"
+ },
+ {
+  "id": 39,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6769)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "9dc48d161b9cdb6185e67bfb4447c27fe81174e5",
+  "sha256": "956ddc53a05e2b9b27f5f1b78886a0ce74e1c2e965b8dc477f63f67a384b2cee",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-777"
+ },
+ {
+  "id": 40,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6827)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "226f9872ace180ce88935eff1e1be8f5c83314ed",
+  "sha256": "2ea19de852b4d98070f2dd690942515295ebb249fb12d7ad2c49117649d0da96",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-777"
+ },
+ {
+  "id": 41,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6828)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "614fe220511a9a0072fed8cfcbf7a8061912c3b5",
+  "sha256": "ccf667c387263a838730c084ab3dc18f13072f437472a1061c1c4754a3b4bf5c",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-777"
+ },
+ {
+  "id": 42,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6829)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "d3b8848287a968b7b77fe81b1724f7b88124d32b",
+  "sha256": "0c573a0d8674a584efebb793b45d4fbd7e85e72b0be0c05af52539437273d733",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-777"
+ },
+ {
+  "id": 43,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6830)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "8bbd0ceb96e7f2389c8cff42f7a7fb2705cf92da",
+  "sha256": "033f94861a87b21c70d6696f9bd1d00457a67ebac94d0d22bdf73c28011a2e4b",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-780"
+ },
+ {
+  "id": 44,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6766)",
+  "pages": 3,
+  "ocr": false,
+  "sha1": "ff12c9ac0344018d36340029602bf94fc8c2df66",
+  "sha256": "905c1f1086de2766cc51caa40730ee1859038d3a216532c36f2fe3f9e5995a96",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-747"
+ },
+ {
+  "id": 45,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6831)",
+  "pages": 101,
+  "ocr": true,
+  "sha1": "59f5248c24a7b7437917b60751db5213a04b8e80",
+  "sha256": "65b298fa3c25ee2405fb06a769c8e0b1a750b9022f1001a9191b6a6a17a3a2af",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-781"
+ },
+ {
+  "id": 46,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6832)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "8ce075a1cecb7fab59416f7a8c1c908a8fc54113",
+  "sha256": "475f9d9e1e27351fc436fa9113c6fd79bbf5b276140dbdacc28872de7ec61b70",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-781"
+ },
+ {
+  "id": 47,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6833)",
+  "pages": 56,
+  "ocr": true,
+  "sha1": "086b099beea671ba5a3115fddd48164566dcb714",
+  "sha256": "927a915bdff9510bd3176e13ae16b6f153c709ac47f8c841524932785b01015c",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-781"
+ },
+ {
+  "id": 48,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6807)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "ea9cd3581fba83d38b90708697b9e1d35fc75370",
+  "sha256": "646ecaf9a8f42fcd6106ba401a5317d39603bdfa22171d92e9eea9a94acf136a",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-761"
+ },
+ {
+  "id": 49,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6808)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "417432083233a297da482126fecc8befbce60731",
+  "sha256": "2efffd4a3fd98f750108974205e7aae066911f4b4313142ed5a09c511b211a83",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-761"
+ },
+ {
+  "id": 50,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6809)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "b8226270177a1bbda46257cc7115b5a0964aa2db",
+  "sha256": "a32f38ba72ee7d034299ce2181fbba4efa7971e737e7ecb27906035b4b7d4aca",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-761"
+ },
+ {
+  "id": 51,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6810)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "539ff1abf0b463ac0ba2f76a75eac7c287df020b",
+  "sha256": "7ef922b1f33dc8b67c11e9250926aaa1a9583fac7e40cf2f64ec4a6c3f232fac",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-761"
+ },
+ {
+  "id": 52,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6811)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "c6123e7d68eafa7db6c094816a8d064d13dc6777",
+  "sha256": "512aca33a68144da32a45709a7bc073344fcc1127b57e50bf10d3afebd5863d3",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-761"
+ },
+ {
+  "id": 53,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6812)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "e25d66ca4038e4cf9839e2d19f2e4d5ee63357d5",
+  "sha256": "e1ff0641510d96d8c58d1c200136bffcca56d310923b76cbc04a42abeffa6572",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-761"
+ },
+ {
+  "id": 54,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6814)",
+  "pages": 4,
+  "ocr": false,
+  "sha1": "d4d7342f26cdade35e2b71ff61345c475479da65",
+  "sha256": "599fd723607f06bfcb9ee3016cac29b077cf52cfcd22c85e4b87b25c8a1fa2c9",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-750"
+ },
+ {
+  "id": 55,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6815)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "3a7836aac9c9f61835d86af4ea229bc59c2ec14b",
+  "sha256": "f48160a1a90cdc960f26de9d78038203a4a7acbd26c7d8f9ceff2a64ac04e981",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-750"
+ },
+ {
+  "id": 56,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6816)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "770f8e3391616d75633f04d83f550cafab49874c",
+  "sha256": "7ca02f5b6647a03e0f3c20b3201bd4c03e9d042279f41bd692078a8df7c78731",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-751"
+ },
+ {
+  "id": 57,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6817)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "878f5dce6311678345f4082058cd11b8941f8097",
+  "sha256": "93785e459e82d0d4cbdead76eb9b7f4e211b2487cc6cd34f3c92d67d38ba7f1d",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-751"
+ },
+ {
+  "id": 58,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6834)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "59b765ff87f7a870d7fdae00c91dd8a5f34ef79f",
+  "sha256": "7305f605c1522e25aad99509ef67b5d0355e7b61d76cf9c5f8bf05574c6ba5e5",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-756"
+ },
+ {
+  "id": 59,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6835)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "e278c7da72c6d84265fde3d176ae5ddbb87319b1",
+  "sha256": "60da30a3809c410a2c771c080b8a1ced62deb4df3e7e70baba7b0ef6090c7388",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-757"
+ },
+ {
+  "id": 60,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6836)",
+  "pages": 7,
+  "ocr": true,
+  "sha1": "0a684702dd10af49eb5363ad05b06f6d19373860",
+  "sha256": "428795d43601671fb5bc5cb33c1246e1101d92f6f4e293098c5f4adbc4b05381",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-758"
+ },
+ {
+  "id": 61,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6837)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "87485483f40ab587c7cbd26c3a5635956fc8447a",
+  "sha256": "e84645e63753966eccede8c395d21ebe47be2c0fb79998718a6832e5927fb045",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-782"
+ },
+ {
+  "id": 62,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6838)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "a314ba43e738a30e2f4a88066511c73c84903b5c",
+  "sha256": "b1290ec6cb36015683ebb1ad52cc206f988fc704aaf166e4e56269e33c9286a9",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-783"
+ },
+ {
+  "id": 63,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6839)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "5a36678a3afdac1ea65c14698531c3aa2b8b505f",
+  "sha256": "2be81648628b76c646dc839896f6467d51c76c4f10b584e1f9580ccb130420c6",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "26-784"
+ },
+ {
+  "id": 64,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — December 8, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3120,plainText=false)",
+  "pages": 192,
+  "ocr": true,
+  "sha1": "c05b4d02faa968fcb9b49871cea2301e65912787",
+  "sha256": "c785cd78271e84eeb4975ca6b7ff764f30dc84d5a612f3fc5fb12ac4c06f416f",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 65,
+  "role": "agenda",
+  "title": "Dearborn Heights City Council agenda — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3097,plainText=false)",
+  "pages": 205,
+  "ocr": true,
+  "sha1": "8c0ea12876be8dfafba1d155e43c5ada166bded0",
+  "sha256": "3514d50118926c7c2c2993f4c99b93806b50fa8b697b39655927d4e730d1baf5",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026"
+ },
+ {
+  "id": 66,
+  "role": "minutes",
+  "title": "Dearborn Heights City Council minutes — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3122,plainText=false)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "dab2e870af6d332cd8253440549d9df0f40b6bda",
+  "sha256": "a3a0433f42aaed40c52ab3832870dffe0b95aa193499fab27ae12b02088e971e",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026"
+ },
+ {
+  "id": 67,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6734)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "ac1779011d169bb07ff5d44fa969a925c182a259",
+  "sha256": "8e81476b0f416efe9c5a66fd0b96a3f7af485b62a161299ca43fb4c69a843943",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-484"
+ },
+ {
+  "id": 68,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6735)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "c85ac5673972ffcc1b82d94352278652bf46afec",
+  "sha256": "34226043d0de9f4ce9f1dc20c1c31f10e5f2f115af71030fd88f013624767fb3",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 69,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6736)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "96de445e00cd72cc306baa622d679372a913d9df",
+  "sha256": "ea30a49c7a458009d40ca96f5ab98a93be5b5d485c98f6475372f6ec0408853f",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 70,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6737)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "8b8f8324e16d66fde7112c67a9aa313014c9818e",
+  "sha256": "56f9002282c9c6255573e52ab4c1ec34d8ca9f494fbffbd8a9897513d702d944",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 71,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6738)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "767976c5ebfe8afbbf6daac87dd023c165da5b44",
+  "sha256": "b6b262d29d22269e115b2493d2447d3cc20a178ce810c419733f8849ca3d4b68",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 72,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6739)",
+  "pages": 3,
+  "ocr": false,
+  "sha1": "c4919e20d56ea97058d4d4f389fac14990d84370",
+  "sha256": "c65bd3b3dfb9937d4bbd07c42e4966848b3a86797c545dc1729edbd4272e673e",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 73,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6740)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "d36c0403cf34f159d780f51f9a44eed4cc288874",
+  "sha256": "c6421f060fec19afc4a1d4ac6bb040c57219cfa98bf21feb9c3df5eba5d4be10",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 74,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6741)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "cd6a65f1cded3c08a9b71c92f22c46a592a2275b",
+  "sha256": "c5d10972da646d5a1746ed832e4c57df102470d91796c119ee92e6bd0be240c5",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 75,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6742)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "235b880161e437608d90e23c63ad3114666a8476",
+  "sha256": "9c2b9c18e02b06f8a4d384387351839285aa861370cd51145ebe0f5e30dc58d9",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 76,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6743)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "5ac0929aea5ce1a5e5f1449552f43e02a5faa398",
+  "sha256": "26186901974cdae511ff988a87b1fea8d60bf89292a93e4d7dd1ccdc2c20aabc",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 77,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6744)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "29d25ee28967b64827b59499a12b20f9b94ba8b4",
+  "sha256": "ac4c2a6012a806048dea3c6c5be02730d19758d4afffc756bbc00e77ba16b779",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 78,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6745)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "aae4358a166653e01c452f97d78d0ff34b5f3d53",
+  "sha256": "205210e83d17da4049c3415c91cc742559f857192f1bfacb3a1d94ab1f5f247a",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 79,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6746)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "54ada942555386df739dea3c8ec7b16a58513791",
+  "sha256": "0e1605fcede9cd2d5ef6f7fad9f4ce13d952ff3b019f25dcbd13917bf53b8ee4",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 80,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6747)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "cd661fc5ee6e955db1432d8da7760c6b963cd469",
+  "sha256": "1dd6aee592db350c43e8d009d387ecdffa45516658db809c3befbaaa0e213f67",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 81,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6748)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "409cae8da0e7368d09d5ddadeaeb13b2a3b8eae0",
+  "sha256": "c71066f7e237b07b564711ebb5eaf2f01faeb35d059c84b1bc2b3f039363ee5f",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 82,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6749)",
+  "pages": 3,
+  "ocr": false,
+  "sha1": "2474d87265efa568bdd0f094de3066206a498c03",
+  "sha256": "4e1be73496af4c59e750de4d2ee9a409b99eca400aa7ec467ade1fb6ce3f3d5b",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 83,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6750)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "c9f27d847cccff3df2003b1e552dea9604cc3269",
+  "sha256": "2fd735c69b34b04b4f2b8f1a0d25ddf93fc09fb97c2d2b016b0aa60cde022028",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 84,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6751)",
+  "pages": 4,
+  "ocr": false,
+  "sha1": "1607d83acbdb00f4dde6d9adcb1178bc19569e89",
+  "sha256": "126c0f808a5f86a7a179c53c66a857abec4aa7d3f0d2f892707bfcb3bc9a1834",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 85,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6752)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "afbf50e812fc1b1e2d1e5e5ef2e111b6a911153c",
+  "sha256": "466c495653a7a8e539aae62fd2521f87177b754a61d4a978a845336ca65c3db3",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 86,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6753)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "dd4d93965ef2627025c7d3e3230ced88d60078e3",
+  "sha256": "92b93a7e3aa2dd164a4af29a09adb0aa8e61fad1cc4a82ff4b7de58eeb8c9fe9",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 87,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6754)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "46ea7d46eb7dd60490f41bec6becc6c2caba7531",
+  "sha256": "b61e56c5fd0fb589c5d738dd213ca0343491f3e5beee35e7a7181ce601435b62",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 88,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6756)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "9995f60bdce2e59c60a09b6962c256f4d7a47d16",
+  "sha256": "b2876fa03d7320beb032e512bdf136cefa11421aaeaa4be470c65dd9e1667125",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 89,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6757)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "00a1baff6d6739fa594703e301babf0fd23d3706",
+  "sha256": "63c3c15bbca9c02fffa14122fe462a6fa0e5274cadd0cf3184db907948b8e6b4",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 90,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6758)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "1a1e64196c5ed011aa601c74dc2f444c5ac9599f",
+  "sha256": "949aef3095c5cf45ae7d29e14919a79d22817e77a8efe5805eb7ad8e1586c17e",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 91,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6759)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "07fad252079bad10eb1ee35f1aad190663d53a25",
+  "sha256": "f2cd36ebe3396b2249ee5c4bbb2f3fc73ee5aea177a977478882bbf02d71d9d5",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 92,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6760)",
+  "pages": 1,
+  "ocr": false,
+  "sha1": "871b153a18307246dfd1a8be9c6c86f62dcb2299",
+  "sha256": "4244a0510b856ea2dd4423a300f7f38b3fda0610cabc60b169df6429da55b190",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-738"
+ },
+ {
+  "id": 93,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6732)",
+  "pages": 8,
+  "ocr": false,
+  "sha1": "1ddafe5f0cba8cb443a2865169cf6b1865b8b8b1",
+  "sha256": "aba2383b61930978e03b5cedd6ec83dd55a0a95b54c6c31539e9c699372d867c",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-740"
+ },
+ {
+  "id": 94,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6724)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "c9c40afe73f660aacdce36520bc64f992a94025f",
+  "sha256": "fe2d5c2454c7da06b1b8eada73cbb1c66f9805d9b15afe6b265f0aadf7394742",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-717"
+ },
+ {
+  "id": 95,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6725)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "613a83a36fc37ddcda9e5cfd7738e76574245ac2",
+  "sha256": "ee5cfd3f8851582fb41d2ec2b8b4d5cfab04ad82715fdcb1543895b955ec5b08",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-717"
+ },
+ {
+  "id": 96,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6731)",
+  "pages": 63,
+  "ocr": true,
+  "sha1": "340381a108e8999c9d16e3f8f9ee3e6a20d487bb",
+  "sha256": "27d9a93037abcebcf0559091b42b318160f2621c8300937e9ac428ab0c37bb69",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-739"
+ },
+ {
+  "id": 97,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6654)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "e240ca5874d507c4683c080b756db4cd88e9f547",
+  "sha256": "91c6bc5e4fdd00a18710e741b170ebd985f72c87a8d2011bf954107b168f1c9a",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-703"
+ },
+ {
+  "id": 98,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6655)",
+  "pages": 3,
+  "ocr": false,
+  "sha1": "cf010f8b7359c0a30a3b4b1f6a164fdbb5ef709b",
+  "sha256": "d195eb3831a04775381455f182d49f60f9d9878024802fc72a54047887d7d547",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-703"
+ },
+ {
+  "id": 99,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6717)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "5d6e6202c9db17056bda704de7e13b6e84191992",
+  "sha256": "31e62d04a75f1c7822479bb8d0ee26144b300d6cd91a1407bfb3abe815137b3c",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-715"
+ },
+ {
+  "id": 100,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6718)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "94c3ceb4e3f576df8a962be99e9b17584025bf0c",
+  "sha256": "566346d0510ccf0ea9780fba0f841eda41295e2131c094eb1b381779229cb59c",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-715"
+ },
+ {
+  "id": 101,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6729)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "a6aff5662fe29616cdd898def1abb10e39011864",
+  "sha256": "0d832eafeb61bc8af6afcb9cfc33c499c81a91e10c81ea0e84f39870a06aa65b",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-719"
+ },
+ {
+  "id": 102,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6730)",
+  "pages": 20,
+  "ocr": true,
+  "sha1": "0044951300acd4955e0750d0c12b231e2841014c",
+  "sha256": "06117b026fb76ef0e8d2e8079a82b3cc54a999369388b4000e35cf811cfded71",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-719"
+ },
+ {
+  "id": 103,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6772)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "c975150f1d27b05d46e05059a88e9ca8c1737f66",
+  "sha256": "4a781a9f47060be23445fb961dc8df4b191d9b00ce8ac24f30915bc234003c87",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-778"
+ },
+ {
+  "id": 104,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6765)",
+  "pages": 6,
+  "ocr": false,
+  "sha1": "f14b336181d973a473ec4536b7bf9db727c85e87",
+  "sha256": "bbc8a4e2f024f117c86826e40b9d4cd5ced429cb9bcdef8d51a58967e9bd5715",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-737"
+ },
+ {
+  "id": 105,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6761)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "09fa772fd42772385e6f9398480f743032edc51e",
+  "sha256": "37d0005f9954c4382b881a52fe3c112d7e80b043d17d54058d7b69e10a974e7e",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-742"
+ },
+ {
+  "id": 106,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6762)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "a9f55526294afe2f2c2472bc430919108e27a970",
+  "sha256": "f70fa060eb9d1cb8f77005016a8867bd71a747785df920ca70ff373934fd7f80",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-742"
+ },
+ {
+  "id": 107,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6763)",
+  "pages": 7,
+  "ocr": true,
+  "sha1": "e406e466f39251c314123747f393eb0c5edb6ae6",
+  "sha256": "fd9d0bfe6139046912a5fa50329c0caec77a1bb5cf3990f56ec4dd740cbb3437",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-742"
+ },
+ {
+  "id": 108,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6723)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "ccbf409801fbc1aa47f8a7f9b57591c4ba277acd",
+  "sha256": "423eca2bbc37fbc3791d1aa53a498d275a1d69c6c727f7af3192df3a261e00d3",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-716"
+ },
+ {
+  "id": 109,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6733)",
+  "pages": 2,
+  "ocr": false,
+  "sha1": "59a6d1bf101a51ce952adf2c3a53b13a950559ce",
+  "sha256": "3b28beeabe7ce74693ed56cd18b197176062066638dad2aae2c5c18dd563554b",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-741"
+ },
+ {
+  "id": 110,
+  "role": "attachment",
+  "title": "Dearborn Heights City Council attachment — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=6764)",
+  "pages": 10,
+  "ocr": false,
+  "sha1": "40b1d32dc5b11a245e0c31cf716f5ec36ad1e1e0",
+  "sha256": "b5726df6d7acf30a5530522033fd4ee3f4691b1b9a7f62ceabcacd98d4dc963c",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026",
+  "itemNo": "26-743"
+ },
+ {
+  "id": 111,
+  "role": "minutes",
+  "title": "Dearborn Heights City Council minutes — November 24, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3121,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "9456fa196c233494a65a47cf489b31191c00433b",
+  "sha256": "1ce1eaa44a70e4d93925f373abf6782f2046cd95114a6cf1b5a43c1a472f7975",
+  "meetingSlug": "2026-11-24-city-council",
+  "date": "2026-11-24",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 24, 2026"
+ },
+ {
+  "id": 112,
+  "role": "attachment",
+  "title": "Dearborn Heights General attachment — November 17, 2026",
+  "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3081,plainText=false)",
+  "pages": 6,
+  "ocr": false,
+  "sha1": "8fa86cd731d277a392581cf3d680524ccf94f1c5",
+  "sha256": "62ed732b6dacc24c21e6c8b772bbc6abbf1fe8585d1ecaa67c086d265f68620c",
+  "meetingSlug": "2026-11-17-general",
+  "date": "2026-11-17",
+  "season": 2026,
+  "bodyName": "General",
+  "episodeTitle": "General Meeting — November 17, 2026"
+ },
+ {
+  "id": 113,
+  "role": "agenda",
   "title": "City Council Special Meeting Agenda — 12-08-26 Study Session & Special Meeting Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3114,plainText=false)",
   "sha1": "7319a0a788172202a2444e5bdfd1990fc7fefe58",
@@ -14,7 +1799,7 @@
   "pages": 2
  },
  {
-  "id": 2,
+  "id": 114,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 12-08-26 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3115,plainText=false)",
@@ -28,7 +1813,7 @@
   "pages": 3
  },
  {
-  "id": 3,
+  "id": 115,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 11-24-26 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3095,plainText=false)",
@@ -42,7 +1827,7 @@
   "pages": 3
  },
  {
-  "id": 4,
+  "id": 116,
   "role": "agenda",
   "title": "City Council Closed Session Agenda — 11-24-26 Special Meeting Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3094,plainText=false)",
@@ -56,7 +1841,7 @@
   "pages": 2
  },
  {
-  "id": 5,
+  "id": 117,
   "role": "agenda",
   "title": "City Charter Commission Agenda — 11-17-26 City Charter Commission Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3080,plainText=false)",
@@ -70,7 +1855,7 @@
   "pages": 1
  },
  {
-  "id": 6,
+  "id": 118,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 11-10-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3098,plainText=false)",
@@ -84,7 +1869,7 @@
   "pages": 5
  },
  {
-  "id": 7,
+  "id": 119,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 11-10-26 AMENDED Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3074,plainText=false)",
@@ -98,7 +1883,7 @@
   "pages": 3
  },
  {
-  "id": 8,
+  "id": 120,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 11-10-26 Study Session Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3065,plainText=false)",
@@ -112,7 +1897,7 @@
   "pages": 1
  },
  {
-  "id": 9,
+  "id": 121,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 11-09-26 Study Session Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3061,plainText=false)",
@@ -126,7 +1911,7 @@
   "pages": 1
  },
  {
-  "id": 10,
+  "id": 122,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 10-27-26 Special Meeting Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3072,plainText=false)",
@@ -140,7 +1925,7 @@
   "pages": 2
  },
  {
-  "id": 11,
+  "id": 123,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 10-27-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3073,plainText=false)",
@@ -154,7 +1939,7 @@
   "pages": 6
  },
  {
-  "id": 12,
+  "id": 124,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 10-27-26 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3050,plainText=false)",
@@ -168,7 +1953,7 @@
   "pages": 3
  },
  {
-  "id": 13,
+  "id": 125,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 10-27-26 Special Meeting Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3032,plainText=false)",
@@ -182,7 +1967,7 @@
   "pages": 2
  },
  {
-  "id": 14,
+  "id": 126,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 10-20-26 Special Meeting Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3048,plainText=false)",
@@ -196,7 +1981,7 @@
   "pages": 2
  },
  {
-  "id": 15,
+  "id": 127,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 10-20-2026 Cover & Agenda Special Meeting & Study Session",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3028,plainText=false)",
@@ -210,7 +1995,7 @@
   "pages": 2
  },
  {
-  "id": 16,
+  "id": 128,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 10-13-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3047,plainText=false)",
@@ -224,7 +2009,7 @@
   "pages": 9
  },
  {
-  "id": 17,
+  "id": 129,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 10-13-26 Special Meeting Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3046,plainText=false)",
@@ -238,7 +2023,7 @@
   "pages": 2
  },
  {
-  "id": 18,
+  "id": 130,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 10-13-26 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3024,plainText=false)",
@@ -252,7 +2037,7 @@
   "pages": 3
  },
  {
-  "id": 19,
+  "id": 131,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 10-13-26 Study Session Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3009,plainText=false)",
@@ -266,7 +2051,7 @@
   "pages": 1
  },
  {
-  "id": 20,
+  "id": 132,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 09-22-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3022,plainText=false)",
@@ -280,7 +2065,7 @@
   "pages": 11
  },
  {
-  "id": 21,
+  "id": 133,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 09-22-26 Special Meeting Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3021,plainText=false)",
@@ -294,7 +2079,7 @@
   "pages": 3
  },
  {
-  "id": 22,
+  "id": 134,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 09-22-26 AMENDED Special Meeting Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2960,plainText=false)",
@@ -308,7 +2093,7 @@
   "pages": 2
  },
  {
-  "id": 23,
+  "id": 135,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 09-22-26 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2976,plainText=false)",
@@ -322,7 +2107,7 @@
   "pages": 4
  },
  {
-  "id": 24,
+  "id": 136,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 09-08-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2975,plainText=false)",
@@ -336,7 +2121,7 @@
   "pages": 1
  },
  {
-  "id": 25,
+  "id": 137,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 09-08-26 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2948,plainText=false)",
@@ -350,7 +2135,7 @@
   "pages": 2
  },
  {
-  "id": 26,
+  "id": 138,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 08-11-26 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2910,plainText=false)",
@@ -364,7 +2149,7 @@
   "pages": 3
  },
  {
-  "id": 27,
+  "id": 139,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 08-11-26 Study Session Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2904,plainText=false)",
@@ -378,7 +2163,7 @@
   "pages": 1
  },
  {
-  "id": 28,
+  "id": 140,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 08-11-26 Special Meeting",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2906,plainText=false)",
@@ -392,7 +2177,7 @@
   "pages": 2
  },
  {
-  "id": 29,
+  "id": 141,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 08-05-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2971,plainText=false)",
@@ -406,7 +2191,7 @@
   "pages": 1
  },
  {
-  "id": 30,
+  "id": 142,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 08-05-26 Special Meeting Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2894,plainText=false)",
@@ -420,7 +2205,7 @@
   "pages": 2
  },
  {
-  "id": 31,
+  "id": 143,
   "role": "agenda",
   "title": "City Council STUDY SESSION Agenda — 08-05-26 Study Session Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2893,plainText=false)",
@@ -434,7 +2219,7 @@
   "pages": 1
  },
  {
-  "id": 32,
+  "id": 144,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 07-30-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2970,plainText=false)",
@@ -448,7 +2233,7 @@
   "pages": 2
  },
  {
-  "id": 33,
+  "id": 145,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 07-30-2026 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2888,plainText=false)",
@@ -462,7 +2247,7 @@
   "pages": 2
  },
  {
-  "id": 34,
+  "id": 146,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 07-27-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2969,plainText=false)",
@@ -476,7 +2261,7 @@
   "pages": 5
  },
  {
-  "id": 35,
+  "id": 147,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 07-14-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2966,plainText=false)",
@@ -490,7 +2275,7 @@
   "pages": 2
  },
  {
-  "id": 36,
+  "id": 148,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 07-14-26 AMENDED Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2843,plainText=false)",
@@ -504,7 +2289,7 @@
   "pages": 3
  },
  {
-  "id": 37,
+  "id": 149,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 07-14-26 Special Meeting Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2830,plainText=false)",
@@ -518,7 +2303,7 @@
   "pages": 2
  },
  {
-  "id": 38,
+  "id": 150,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 07-07-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2842,plainText=false)",
@@ -532,7 +2317,7 @@
   "pages": 2
  },
  {
-  "id": 39,
+  "id": 151,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 07-07-26 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2825,plainText=false)",
@@ -546,7 +2331,7 @@
   "pages": 2
  },
  {
-  "id": 40,
+  "id": 152,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 06-30-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2841,plainText=false)",
@@ -560,7 +2345,7 @@
   "pages": 2
  },
  {
-  "id": 41,
+  "id": 153,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 06-30-26 SPECIAL MEETING Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2824,plainText=false)",
@@ -574,7 +2359,7 @@
   "pages": 2
  },
  {
-  "id": 42,
+  "id": 154,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 06-23-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2981,plainText=false)",
@@ -588,7 +2373,7 @@
   "pages": 5
  },
  {
-  "id": 43,
+  "id": 155,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 06-23-26 AMENDED Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2818,plainText=false)",
@@ -602,7 +2387,7 @@
   "pages": 3
  },
  {
-  "id": 44,
+  "id": 156,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 06-23-26 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2805,plainText=false)",
@@ -616,7 +2401,7 @@
   "pages": 1
  },
  {
-  "id": 45,
+  "id": 157,
   "role": "minutes",
   "title": "SPECIAL MEETING Minutes — 06-09-26 SPECIAL MEETING - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2820,plainText=false)",
@@ -630,7 +2415,7 @@
   "pages": 2
  },
  {
-  "id": 46,
+  "id": 158,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 06-09-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2821,plainText=false)",
@@ -644,7 +2429,7 @@
   "pages": 7
  },
  {
-  "id": 47,
+  "id": 159,
   "role": "agenda",
   "title": "SPECIAL MEETING Agenda — 06-09-26 AMENDED SPECIAL MEETING Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2787,plainText=false)",
@@ -658,7 +2443,7 @@
   "pages": 3
  },
  {
-  "id": 48,
+  "id": 160,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 06-09-26 AMENDED Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2791,plainText=false)",
@@ -672,7 +2457,7 @@
   "pages": 3
  },
  {
-  "id": 49,
+  "id": 161,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 05-26-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2963,plainText=false)",
@@ -686,7 +2471,7 @@
   "pages": 5
  },
  {
-  "id": 50,
+  "id": 162,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 05-26-26 AMENDED Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2766,plainText=false)",
@@ -700,7 +2485,7 @@
   "pages": 3
  },
  {
-  "id": 51,
+  "id": 163,
   "role": "agenda",
   "title": "SPECIAL MEETING Agenda — 05-26-26 SPECIAL MEETING Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2761,plainText=false)",
@@ -714,7 +2499,7 @@
   "pages": 2
  },
  {
-  "id": 52,
+  "id": 164,
   "role": "minutes",
   "title": "City Council SPECIAL MEETING Minutes — 05-12-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2770,plainText=false)",
@@ -728,7 +2513,7 @@
   "pages": 2
  },
  {
-  "id": 53,
+  "id": 165,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 05-12-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2768,plainText=false)",
@@ -742,7 +2527,7 @@
   "pages": 6
  },
  {
-  "id": 54,
+  "id": 166,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 05-12-26 AMENDED Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2747,plainText=false)",
@@ -756,7 +2541,7 @@
   "pages": 3
  },
  {
-  "id": 55,
+  "id": 167,
   "role": "agenda",
   "title": "City Council SPECIAL MEETING Agenda — 05-12-26 AMENDED Special Meeting Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2741,plainText=false)",
@@ -770,7 +2555,7 @@
   "pages": 2
  },
  {
-  "id": 56,
+  "id": 168,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 04-28-26 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2718,plainText=false)",
@@ -784,7 +2569,7 @@
   "pages": 3
  },
  {
-  "id": 57,
+  "id": 169,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-28-26 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2712,plainText=false)",
@@ -798,7 +2583,7 @@
   "pages": 1
  },
  {
-  "id": 58,
+  "id": 170,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 04-28-26 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2715,plainText=false)",
@@ -812,7 +2597,7 @@
   "pages": 2
  },
  {
-  "id": 59,
+  "id": 171,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-23-26 Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2700,plainText=false)",
@@ -826,7 +2611,7 @@
   "pages": 2
  },
  {
-  "id": 60,
+  "id": 172,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-22-26 Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2701,plainText=false)",
@@ -840,7 +2625,7 @@
   "pages": 2
  },
  {
-  "id": 61,
+  "id": 173,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-15-26 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2685,plainText=false)",
@@ -854,7 +2639,7 @@
   "pages": 3
  },
  {
-  "id": 62,
+  "id": 174,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 04-14-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2717,plainText=false)",
@@ -868,7 +2653,7 @@
   "pages": 6
  },
  {
-  "id": 63,
+  "id": 175,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 04-14-26 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2691,plainText=false)",
@@ -882,7 +2667,7 @@
   "pages": 3
  },
  {
-  "id": 64,
+  "id": 176,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-08-26 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2674,plainText=false)",
@@ -896,7 +2681,7 @@
   "pages": 3
  },
  {
-  "id": 65,
+  "id": 177,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 03-24-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2686,plainText=false)",
@@ -910,7 +2695,7 @@
   "pages": 2
  },
  {
-  "id": 66,
+  "id": 178,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 03-24-26 Special Meeting Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2661,plainText=false)",
@@ -924,7 +2709,7 @@
   "pages": 2
  },
  {
-  "id": 67,
+  "id": 179,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 03-24-26 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2668,plainText=false)",
@@ -938,7 +2723,7 @@
   "pages": 3
  },
  {
-  "id": 68,
+  "id": 180,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 02-10-26 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2584,plainText=false)",
@@ -952,7 +2737,7 @@
   "pages": 3
  },
  {
-  "id": 69,
+  "id": 181,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 02-10-26 Special Meeting - Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2606,plainText=false)",
@@ -966,7 +2751,7 @@
   "pages": 2
  },
  {
-  "id": 70,
+  "id": 182,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 01-27-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2583,plainText=false)",
@@ -980,7 +2765,7 @@
   "pages": 4
  },
  {
-  "id": 71,
+  "id": 183,
   "role": "minutes",
   "title": "City Council Special Meeting  Minutes — 01-27-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2588,plainText=false)",
@@ -994,7 +2779,7 @@
   "pages": 2
  },
  {
-  "id": 72,
+  "id": 184,
   "role": "agenda",
   "title": "City Council Special Meeting  Agenda — 01-27-26 AMENDED Special Meeting Cover & Agenda ",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2570,plainText=false)",
@@ -1008,7 +2793,7 @@
   "pages": 2
  },
  {
-  "id": 73,
+  "id": 185,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 01/27/26 Cover & Agenda (Post Meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2575,plainText=false)",
@@ -1022,7 +2807,7 @@
   "pages": 3
  },
  {
-  "id": 74,
+  "id": 186,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 01-13-26 Minutes - DRAFT",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2560,plainText=false)",
@@ -1036,7 +2821,7 @@
   "pages": 6
  },
  {
-  "id": 75,
+  "id": 187,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 01-13-2026 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2556,plainText=false)",
@@ -1050,7 +2835,7 @@
   "pages": 3
  },
  {
-  "id": 76,
+  "id": 188,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 10-13-26 Special Meeting Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3007,plainText=false)",
@@ -1064,7 +2849,7 @@
   "pages": 2
  },
  {
-  "id": 77,
+  "id": 189,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 10-06-26 Special Meeting Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3023,plainText=false)",
@@ -1078,7 +2863,7 @@
   "pages": 2
  },
  {
-  "id": 78,
+  "id": 190,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 10-06-26 Study Session Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2985,plainText=false)",
@@ -1092,7 +2877,7 @@
   "pages": 2
  },
  {
-  "id": 79,
+  "id": 191,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 10-06-26 Special Meeting Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2990,plainText=false)",
@@ -1106,7 +2891,7 @@
   "pages": 2
  },
  {
-  "id": 80,
+  "id": 192,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 09-29-26 Study Session Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2979,plainText=false)",
@@ -1120,7 +2905,7 @@
   "pages": 1
  },
  {
-  "id": 81,
+  "id": 193,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 09-03-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2974,plainText=false)",
@@ -1134,7 +2919,7 @@
   "pages": 1
  },
  {
-  "id": 82,
+  "id": 194,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 09-03-26 Special Meeting Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2944,plainText=false)",
@@ -1148,7 +2933,7 @@
   "pages": 2
  },
  {
-  "id": 83,
+  "id": 195,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 08-25-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2973,plainText=false)",
@@ -1162,7 +2947,7 @@
   "pages": 5
  },
  {
-  "id": 84,
+  "id": 196,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 08-25-26 AMENDED Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2936,plainText=false)",
@@ -1176,7 +2961,7 @@
   "pages": 3
  },
  {
-  "id": 85,
+  "id": 197,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 08-11-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2972,plainText=false)",
@@ -1190,7 +2975,7 @@
   "pages": 2
  },
  {
-  "id": 86,
+  "id": 198,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 08-11-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2980,plainText=false)",
@@ -1204,7 +2989,7 @@
   "pages": 6
  },
  {
-  "id": 87,
+  "id": 199,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 12-12-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2555,plainText=false)",
@@ -1218,7 +3003,7 @@
   "pages": 2
  },
  {
-  "id": 88,
+  "id": 200,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 12-12-25 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2541,plainText=false)",
@@ -1232,7 +3017,7 @@
   "pages": 2
  },
  {
-  "id": 89,
+  "id": 201,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 12-09-25 Special Meeting - Minutes - DRAFT",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2542,plainText=false)",
@@ -1246,7 +3031,7 @@
   "pages": 2
  },
  {
-  "id": 90,
+  "id": 202,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 12-09-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2552,plainText=false)",
@@ -1260,7 +3045,7 @@
   "pages": 6
  },
  {
-  "id": 91,
+  "id": 203,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 12-09-25 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2532,plainText=false)",
@@ -1274,7 +3059,7 @@
   "pages": 2
  },
  {
-  "id": 92,
+  "id": 204,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 12-09-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2539,plainText=false)",
@@ -1288,7 +3073,7 @@
   "pages": 3
  },
  {
-  "id": 93,
+  "id": 205,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 11-25-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2537,plainText=false)",
@@ -1302,7 +3087,7 @@
   "pages": 5
  },
  {
-  "id": 94,
+  "id": 206,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 10-28-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2500,plainText=false)",
@@ -1315,7 +3100,7 @@
   "episodeTitle": "City Council Meeting — 2025-10-28"
  },
  {
-  "id": 95,
+  "id": 207,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 10-14-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2498,plainText=false)",
@@ -1328,7 +3113,7 @@
   "episodeTitle": "City Council Special Meeting — 2025-10-14"
  },
  {
-  "id": 96,
+  "id": 208,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 10-14-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2499,plainText=false)",
@@ -1341,7 +3126,7 @@
   "episodeTitle": "City Council Meeting — 2025-10-14"
  },
  {
-  "id": 97,
+  "id": 209,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 10-14-25 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2476,plainText=false)",
@@ -1355,7 +3140,7 @@
   "pages": 2
  },
  {
-  "id": 98,
+  "id": 210,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 10-14-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2487,plainText=false)",
@@ -1369,7 +3154,7 @@
   "pages": 3
  },
  {
-  "id": 99,
+  "id": 211,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 09-30-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2484,plainText=false)",
@@ -1383,7 +3168,7 @@
   "pages": 2
  },
  {
-  "id": 100,
+  "id": 212,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 09-30-25 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2464,plainText=false)",
@@ -1397,7 +3182,7 @@
   "pages": 2
  },
  {
-  "id": 101,
+  "id": 213,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 09-23-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2467,plainText=false)",
@@ -1411,7 +3196,7 @@
   "pages": 3
  },
  {
-  "id": 102,
+  "id": 214,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 09-16-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2455,plainText=false)",
@@ -1425,7 +3210,7 @@
   "pages": 1
  },
  {
-  "id": 103,
+  "id": 215,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 09-09-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2469,plainText=false)",
@@ -1439,7 +3224,7 @@
   "pages": 2
  },
  {
-  "id": 104,
+  "id": 216,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 09-09-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2470,plainText=false)",
@@ -1453,7 +3238,7 @@
   "pages": 7
  },
  {
-  "id": 105,
+  "id": 217,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 09-09-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2452,plainText=false)",
@@ -1467,7 +3252,7 @@
   "pages": 3
  },
  {
-  "id": 106,
+  "id": 218,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 09-09-25 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2445,plainText=false)",
@@ -1481,7 +3266,7 @@
   "pages": 2
  },
  {
-  "id": 107,
+  "id": 219,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 08-26-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2449,plainText=false)",
@@ -1495,7 +3280,7 @@
   "pages": 2
  },
  {
-  "id": 108,
+  "id": 220,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 08-26-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2450,plainText=false)",
@@ -1509,7 +3294,7 @@
   "pages": 6
  },
  {
-  "id": 109,
+  "id": 221,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 08-26-25 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2436,plainText=false)",
@@ -1523,7 +3308,7 @@
   "pages": 2
  },
  {
-  "id": 110,
+  "id": 222,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 08-26-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2438,plainText=false)",
@@ -1537,7 +3322,7 @@
   "pages": 3
  },
  {
-  "id": 111,
+  "id": 223,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 08-20-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2431,plainText=false)",
@@ -1551,7 +3336,7 @@
   "pages": 1
  },
  {
-  "id": 112,
+  "id": 224,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 08-12-25 Minutes ",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2439,plainText=false)",
@@ -1565,7 +3350,7 @@
   "pages": 8
  },
  {
-  "id": 113,
+  "id": 225,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 08-12-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2429,plainText=false)",
@@ -1579,7 +3364,7 @@
   "pages": 3
  },
  {
-  "id": 114,
+  "id": 226,
   "role": "minutes",
   "title": "City Council Special Meeting & Study Session Minutes — 07-29-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2428,plainText=false)",
@@ -1593,7 +3378,7 @@
   "pages": 2
  },
  {
-  "id": 115,
+  "id": 227,
   "role": "agenda",
   "title": "City Council Special Meeting & Study Session Agenda — 07-29-25 AMENDED Special Meeting & Study Session - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2419,plainText=false)",
@@ -1607,7 +3392,7 @@
   "pages": 2
  },
  {
-  "id": 116,
+  "id": 228,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 07-22-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2427,plainText=false)",
@@ -1621,7 +3406,7 @@
   "pages": 6
  },
  {
-  "id": 117,
+  "id": 229,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 07-22-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2414,plainText=false)",
@@ -1635,7 +3420,7 @@
   "pages": 3
  },
  {
-  "id": 118,
+  "id": 230,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 07-15-25 Special Meeting - Minutes ",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2413,plainText=false)",
@@ -1649,7 +3434,7 @@
   "pages": 2
  },
  {
-  "id": 119,
+  "id": 231,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 07-15-25 Special Meeting & Study Session - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2395,plainText=false)",
@@ -1663,7 +3448,7 @@
   "pages": 2
  },
  {
-  "id": 120,
+  "id": 232,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 07-08-25 Special Meeting - Minutes ",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2411,plainText=false)",
@@ -1677,7 +3462,7 @@
   "pages": 1
  },
  {
-  "id": 121,
+  "id": 233,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 07-08-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2412,plainText=false)",
@@ -1691,7 +3476,7 @@
   "pages": 7
  },
  {
-  "id": 122,
+  "id": 234,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 07-08-25 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2386,plainText=false)",
@@ -1705,7 +3490,7 @@
   "pages": 2
  },
  {
-  "id": 123,
+  "id": 235,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 07-08-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2392,plainText=false)",
@@ -1719,7 +3504,7 @@
   "pages": 3
  },
  {
-  "id": 124,
+  "id": 236,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 07-01-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2391,plainText=false)",
@@ -1733,7 +3518,7 @@
   "pages": 2
  },
  {
-  "id": 125,
+  "id": 237,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 07-01-25 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2378,plainText=false)",
@@ -1747,7 +3532,7 @@
   "pages": 2
  },
  {
-  "id": 126,
+  "id": 238,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 06-24-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2390,plainText=false)",
@@ -1761,7 +3546,7 @@
   "pages": 7
  },
  {
-  "id": 127,
+  "id": 239,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 06-24-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2369,plainText=false)",
@@ -1775,7 +3560,7 @@
   "pages": 3
  },
  {
-  "id": 128,
+  "id": 240,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 06-17-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2360,plainText=false)",
@@ -1789,7 +3574,7 @@
   "pages": 1
  },
  {
-  "id": 129,
+  "id": 241,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 06-11-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2367,plainText=false)",
@@ -1803,7 +3588,7 @@
   "pages": 1
  },
  {
-  "id": 130,
+  "id": 242,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 06-11-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2497,plainText=false)",
@@ -1817,7 +3602,7 @@
   "pages": 5
  },
  {
-  "id": 131,
+  "id": 243,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 06-11-25 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2355,plainText=false)",
@@ -1831,7 +3616,7 @@
   "pages": 2
  },
  {
-  "id": 132,
+  "id": 244,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 06-11-25 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2350,plainText=false)",
@@ -1845,7 +3630,7 @@
   "pages": 3
  },
  {
-  "id": 133,
+  "id": 245,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 06-03-25 Study Session -  Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2347,plainText=false)",
@@ -1859,7 +3644,7 @@
   "pages": 1
  },
  {
-  "id": 134,
+  "id": 246,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 05-27-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2357,plainText=false)",
@@ -1873,7 +3658,7 @@
   "pages": 6
  },
  {
-  "id": 135,
+  "id": 247,
   "role": "minutes",
   "title": "City Council Study Sessions & Special Meeting Minutes — 05-27-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2356,plainText=false)",
@@ -1887,7 +3672,7 @@
   "pages": 1
  },
  {
-  "id": 136,
+  "id": 248,
   "role": "agenda",
   "title": "City Council Study Sessions & Special Meeting Agenda — 05-27-25 Study Session & Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2334,plainText=false)",
@@ -1901,7 +3686,7 @@
   "pages": 2
  },
  {
-  "id": 137,
+  "id": 249,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 05-27-25 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2338,plainText=false)",
@@ -1915,7 +3700,7 @@
   "pages": 3
  },
  {
-  "id": 138,
+  "id": 250,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 07-27-26 AMENDED Special Meeting Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2886,plainText=false)",
@@ -1929,7 +3714,7 @@
   "pages": 3
  },
  {
-  "id": 139,
+  "id": 251,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 07-21-26 Study Session Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2860,plainText=false)",
@@ -1943,7 +3728,7 @@
   "pages": 1
  },
  {
-  "id": 140,
+  "id": 252,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 07-14-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2967,plainText=false)",
@@ -1957,7 +3742,7 @@
   "pages": 5
  },
  {
-  "id": 141,
+  "id": 253,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 05-13-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2382,plainText=false)",
@@ -1971,7 +3756,7 @@
   "pages": 9
  },
  {
-  "id": 142,
+  "id": 254,
   "role": "minutes",
   "title": "City Council Study Session Minutes — 04-29-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2329,plainText=false)",
@@ -1985,7 +3770,7 @@
   "pages": 1
  },
  {
-  "id": 143,
+  "id": 255,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-29-25 Special Meeting & Study Sessions - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2297,plainText=false)",
@@ -1999,7 +3784,7 @@
   "pages": 2
  },
  {
-  "id": 144,
+  "id": 256,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-24-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2277,plainText=false)",
@@ -2013,7 +3798,7 @@
   "pages": 1
  },
  {
-  "id": 145,
+  "id": 257,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-23-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2275,plainText=false)",
@@ -2027,7 +3812,7 @@
   "pages": 1
  },
  {
-  "id": 146,
+  "id": 258,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 04-22-25 Minutes ",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2328,plainText=false)",
@@ -2041,7 +3826,7 @@
   "pages": 7
  },
  {
-  "id": 147,
+  "id": 259,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 04-22-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2291,plainText=false)",
@@ -2055,7 +3840,7 @@
   "pages": 3
  },
  {
-  "id": 148,
+  "id": 260,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-15-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2269,plainText=false)",
@@ -2069,7 +3854,7 @@
   "pages": 1
  },
  {
-  "id": 149,
+  "id": 261,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-09-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2254,plainText=false)",
@@ -2083,7 +3868,7 @@
   "pages": 1
  },
  {
-  "id": 150,
+  "id": 262,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 04-08-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2293,plainText=false)",
@@ -2097,7 +3882,7 @@
   "pages": 2
  },
  {
-  "id": 151,
+  "id": 263,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 04-08-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2294,plainText=false)",
@@ -2111,7 +3896,7 @@
   "pages": 8
  },
  {
-  "id": 152,
+  "id": 264,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 04-08-25 Study Session & Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2264,plainText=false)",
@@ -2125,7 +3910,7 @@
   "pages": 2
  },
  {
-  "id": 153,
+  "id": 265,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 04-08-25 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2261,plainText=false)",
@@ -2139,7 +3924,7 @@
   "pages": 3
  },
  {
-  "id": 154,
+  "id": 266,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 03-25-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2265,plainText=false)",
@@ -2153,7 +3938,7 @@
   "pages": 8
  },
  {
-  "id": 155,
+  "id": 267,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 03-25-25 AMENDED Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2247,plainText=false)",
@@ -2167,7 +3952,7 @@
   "pages": 3
  },
  {
-  "id": 156,
+  "id": 268,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 03-18-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2242,plainText=false)",
@@ -2181,7 +3966,7 @@
   "pages": 1
  },
  {
-  "id": 157,
+  "id": 269,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 03-11-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2249,plainText=false)",
@@ -2195,7 +3980,7 @@
   "pages": 6
  },
  {
-  "id": 158,
+  "id": 270,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 03-11-25 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2236,plainText=false)",
@@ -2209,7 +3994,7 @@
   "pages": 3
  },
  {
-  "id": 159,
+  "id": 271,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 03-05-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2225,plainText=false)",
@@ -2223,7 +4008,7 @@
   "pages": 1
  },
  {
-  "id": 160,
+  "id": 272,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 02-25-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2240,plainText=false)",
@@ -2237,7 +4022,7 @@
   "pages": 1
  },
  {
-  "id": 161,
+  "id": 273,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 02-25-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2239,plainText=false)",
@@ -2251,7 +4036,7 @@
   "pages": 7
  },
  {
-  "id": 162,
+  "id": 274,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 02-25-25 Special Meeting - Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2222,plainText=false)",
@@ -2265,7 +4050,7 @@
   "pages": 2
  },
  {
-  "id": 163,
+  "id": 275,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 02-25-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2223,plainText=false)",
@@ -2279,7 +4064,7 @@
   "pages": 3
  },
  {
-  "id": 164,
+  "id": 276,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 02-18-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=573,plainText=false)",
@@ -2293,7 +4078,7 @@
   "pages": 1
  },
  {
-  "id": 165,
+  "id": 277,
   "role": "minutes",
   "title": "City Council Special Meeting  Minutes — 02-11-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2220,plainText=false)",
@@ -2307,7 +4092,7 @@
   "pages": 2
  },
  {
-  "id": 166,
+  "id": 278,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 02-11-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2221,plainText=false)",
@@ -2321,7 +4106,7 @@
   "pages": 5
  },
  {
-  "id": 167,
+  "id": 279,
   "role": "agenda",
   "title": "City Council Special Meeting  Agenda — 02-11-2025 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=565,plainText=false)",
@@ -2335,7 +4120,7 @@
   "pages": 2
  },
  {
-  "id": 168,
+  "id": 280,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 02-11-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=571,plainText=false)",
@@ -2349,7 +4134,7 @@
   "pages": 3
  },
  {
-  "id": 169,
+  "id": 281,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 02-04-25 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=556,plainText=false)",
@@ -2363,7 +4148,7 @@
   "pages": 1
  },
  {
-  "id": 170,
+  "id": 282,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 01-28-25 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=567,plainText=false)",
@@ -2377,7 +4162,7 @@
   "pages": 2
  },
  {
-  "id": 171,
+  "id": 283,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 01-28-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=3071,plainText=false)",
@@ -2391,7 +4176,7 @@
   "pages": 8
  },
  {
-  "id": 172,
+  "id": 284,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 01-28-25 Special Meeting - Updated Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=551,plainText=false)",
@@ -2405,7 +4190,7 @@
   "pages": 2
  },
  {
-  "id": 173,
+  "id": 285,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 01-28-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=554,plainText=false)",
@@ -2419,7 +4204,7 @@
   "pages": 3
  },
  {
-  "id": 174,
+  "id": 286,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 01-14-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2307,plainText=false)",
@@ -2433,7 +4218,7 @@
   "pages": 7
  },
  {
-  "id": 175,
+  "id": 287,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 01-14-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=543,plainText=false)",
@@ -2447,7 +4232,7 @@
   "pages": 3
  },
  {
-  "id": 176,
+  "id": 288,
   "role": "minutes",
   "title": "City Council Study Sessions & Special Meeting Minutes — 12-17-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=542,plainText=false)",
@@ -2461,7 +4246,7 @@
   "pages": 3
  },
  {
-  "id": 177,
+  "id": 289,
   "role": "agenda",
   "title": "City Council Study Sessions & Special Meeting Agenda — 12-17-24 Study Session & Special Meeting - Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=535,plainText=false)",
@@ -2475,7 +4260,7 @@
   "pages": 3
  },
  {
-  "id": 178,
+  "id": 290,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 12-10-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=541,plainText=false)",
@@ -2489,7 +4274,7 @@
   "pages": 6
  },
  {
-  "id": 179,
+  "id": 291,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 12-10-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=527,plainText=false)",
@@ -2503,7 +4288,7 @@
   "pages": 3
  },
  {
-  "id": 180,
+  "id": 292,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 12-04-24 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=520,plainText=false)",
@@ -2517,7 +4302,7 @@
   "pages": 1
  },
  {
-  "id": 181,
+  "id": 293,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 11-26-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=524,plainText=false)",
@@ -2531,7 +4316,7 @@
   "pages": 1
  },
  {
-  "id": 182,
+  "id": 294,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 11-26-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=525,plainText=false)",
@@ -2545,7 +4330,7 @@
   "pages": 5
  },
  {
-  "id": 183,
+  "id": 295,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 11-26-24 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=509,plainText=false)",
@@ -2559,7 +4344,7 @@
   "pages": 2
  },
  {
-  "id": 184,
+  "id": 296,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 11-26-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=516,plainText=false)",
@@ -2573,7 +4358,7 @@
   "pages": 3
  },
  {
-  "id": 185,
+  "id": 297,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 11-12-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=515,plainText=false)",
@@ -2587,7 +4372,7 @@
   "pages": 5
  },
  {
-  "id": 186,
+  "id": 298,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 11-12-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=507,plainText=false)",
@@ -2601,7 +4386,7 @@
   "pages": 3
  },
  {
-  "id": 187,
+  "id": 299,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 10-22-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=506,plainText=false)",
@@ -2615,7 +4400,7 @@
   "pages": 5
  },
  {
-  "id": 188,
+  "id": 300,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 10-22-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=498,plainText=false)",
@@ -2629,7 +4414,7 @@
   "pages": 3
  },
  {
-  "id": 189,
+  "id": 301,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 10-08-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2308,plainText=false)",
@@ -2643,7 +4428,7 @@
   "pages": 6
  },
  {
-  "id": 190,
+  "id": 302,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 10-08-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=483,plainText=false)",
@@ -2657,7 +4442,7 @@
   "pages": 3
  },
  {
-  "id": 191,
+  "id": 303,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 09-24-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=481,plainText=false)",
@@ -2671,7 +4456,7 @@
   "pages": 4
  },
  {
-  "id": 192,
+  "id": 304,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 09-24-24 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=462,plainText=false)",
@@ -2685,7 +4470,7 @@
   "pages": 3
  },
  {
-  "id": 193,
+  "id": 305,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 09-10-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=466,plainText=false)",
@@ -2699,7 +4484,7 @@
   "pages": 4
  },
  {
-  "id": 194,
+  "id": 306,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 09-10-24 Cover & Agenda (updated Cover)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=456,plainText=false)",
@@ -2713,7 +4498,7 @@
   "pages": 3
  },
  {
-  "id": 195,
+  "id": 307,
   "role": "minutes",
   "title": "City Council Special Meeting & Study Session Minutes — 09-05-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=464,plainText=false)",
@@ -2727,7 +4512,7 @@
   "pages": 2
  },
  {
-  "id": 196,
+  "id": 308,
   "role": "agenda",
   "title": "City Council Special Meeting & Study Session Agenda — 09-05-24 Special Meeting & Study Session - Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=458,plainText=false)",
@@ -2741,7 +4526,7 @@
   "pages": 2
  },
  {
-  "id": 197,
+  "id": 309,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 08-27-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=460,plainText=false)",
@@ -2755,7 +4540,7 @@
   "pages": 5
  },
  {
-  "id": 198,
+  "id": 310,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 08-27-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=445,plainText=false)",
@@ -2769,7 +4554,7 @@
   "pages": 3
  },
  {
-  "id": 199,
+  "id": 311,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 08-13-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=444,plainText=false)",
@@ -2783,7 +4568,7 @@
   "pages": 7
  },
  {
-  "id": 200,
+  "id": 312,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 08-13-24 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=426,plainText=false)",
@@ -2797,7 +4582,7 @@
   "pages": 3
  },
  {
-  "id": 201,
+  "id": 313,
   "role": "minutes",
   "title": "City Council Special Meeting & Study Session Minutes — 07-29-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=435,plainText=false)",
@@ -2811,7 +4596,7 @@
   "pages": 1
  },
  {
-  "id": 202,
+  "id": 314,
   "role": "agenda",
   "title": "City Council Special Meeting & Study Session Agenda — 07-29-24 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=420,plainText=false)",
@@ -2825,7 +4610,7 @@
   "pages": 2
  },
  {
-  "id": 203,
+  "id": 315,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 07-23-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=434,plainText=false)",
@@ -2839,7 +4624,7 @@
   "pages": 4
  },
  {
-  "id": 204,
+  "id": 316,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 07-23-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=418,plainText=false)",
@@ -2853,7 +4638,7 @@
   "pages": 3
  },
  {
-  "id": 205,
+  "id": 317,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 07-16-24 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=410,plainText=false)",
@@ -2867,7 +4652,7 @@
   "pages": 1
  },
  {
-  "id": 206,
+  "id": 318,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 07-09-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=417,plainText=false)",
@@ -2881,7 +4666,7 @@
   "pages": 9
  },
  {
-  "id": 207,
+  "id": 319,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 07-09-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=405,plainText=false)",
@@ -2895,7 +4680,7 @@
   "pages": 4
  },
  {
-  "id": 208,
+  "id": 320,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 07-02-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=404,plainText=false)",
@@ -2909,7 +4694,7 @@
   "pages": 1
  },
  {
-  "id": 209,
+  "id": 321,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 07-02-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=391,plainText=false)",
@@ -2923,7 +4708,7 @@
   "pages": 3
  },
  {
-  "id": 210,
+  "id": 322,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 06-28-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=403,plainText=false)",
@@ -2937,7 +4722,7 @@
   "pages": 2
  },
  {
-  "id": 211,
+  "id": 323,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 06-28-24 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=388,plainText=false)",
@@ -2951,7 +4736,7 @@
   "pages": 2
  },
  {
-  "id": 212,
+  "id": 324,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 06-25-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=401,plainText=false)",
@@ -2965,7 +4750,7 @@
   "pages": 1
  },
  {
-  "id": 213,
+  "id": 325,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 06-25-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=402,plainText=false)",
@@ -2979,7 +4764,7 @@
   "pages": 5
  },
  {
-  "id": 214,
+  "id": 326,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 06-25-24 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=373,plainText=false)",
@@ -2993,7 +4778,7 @@
   "pages": 3
  },
  {
-  "id": 215,
+  "id": 327,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 06-25-24 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=370,plainText=false)",
@@ -3007,7 +4792,7 @@
   "pages": 2
  },
  {
-  "id": 216,
+  "id": 328,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 06-18-24 Study Session - Cover Letter",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=358,plainText=false)",
@@ -3021,7 +4806,7 @@
   "pages": 1
  },
  {
-  "id": 217,
+  "id": 329,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 06-11-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2303,plainText=false)",
@@ -3035,7 +4820,7 @@
   "pages": 8
  },
  {
-  "id": 218,
+  "id": 330,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 06-11-2024 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=363,plainText=false)",
@@ -3049,7 +4834,7 @@
   "pages": 3
  },
  {
-  "id": 219,
+  "id": 331,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 05-28-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=365,plainText=false)",
@@ -3063,7 +4848,7 @@
   "pages": 7
  },
  {
-  "id": 220,
+  "id": 332,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 05-28-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=348,plainText=false)",
@@ -3077,7 +4862,7 @@
   "pages": 3
  },
  {
-  "id": 221,
+  "id": 333,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 05-23-24 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=334,plainText=false)",
@@ -3091,7 +4876,7 @@
   "pages": 1
  },
  {
-  "id": 222,
+  "id": 334,
   "role": "minutes",
   "title": "City Council Special Meeting & Study Session Minutes — 05-21-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=347,plainText=false)",
@@ -3105,7 +4890,7 @@
   "pages": 2
  },
  {
-  "id": 223,
+  "id": 335,
   "role": "agenda",
   "title": "City Council Special Meeting & Study Session Agenda — 05-21-24 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=326,plainText=false)",
@@ -3119,7 +4904,7 @@
   "pages": 2
  },
  {
-  "id": 224,
+  "id": 336,
   "role": "minutes",
   "title": "City Council Study Session & Meeting Minutes — 05-14-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=346,plainText=false)",
@@ -3133,7 +4918,7 @@
   "pages": 6
  },
  {
-  "id": 225,
+  "id": 337,
   "role": "agenda",
   "title": "City Council Study Session & Meeting Agenda — 05-14-24 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=320,plainText=false)",
@@ -3147,7 +4932,7 @@
   "pages": 3
  },
  {
-  "id": 226,
+  "id": 338,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 05-07-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=324,plainText=false)",
@@ -3161,7 +4946,7 @@
   "pages": 1
  },
  {
-  "id": 227,
+  "id": 339,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 05-07-24 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=317,plainText=false)",
@@ -3175,7 +4960,7 @@
   "pages": 2
  },
  {
-  "id": 228,
+  "id": 340,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-30-24 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=316,plainText=false)",
@@ -3189,7 +4974,7 @@
   "pages": 1
  },
  {
-  "id": 229,
+  "id": 341,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-29-24 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=315,plainText=false)",
@@ -3203,7 +4988,7 @@
   "pages": 1
  },
  {
-  "id": 230,
+  "id": 342,
   "role": "minutes",
   "title": "City Council Meeting & Study Session Minutes — 04-23-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=323,plainText=false)",
@@ -3217,7 +5002,7 @@
   "pages": 4
  },
  {
-  "id": 231,
+  "id": 343,
   "role": "agenda",
   "title": "City Council Meeting & Study Session Agenda — 04-23-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=310,plainText=false)",
@@ -3231,7 +5016,7 @@
   "pages": 3
  },
  {
-  "id": 232,
+  "id": 344,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-22-24 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=303,plainText=false)",
@@ -3245,7 +5030,7 @@
   "pages": 1
  },
  {
-  "id": 233,
+  "id": 345,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 04-09-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=309,plainText=false)",
@@ -3259,7 +5044,7 @@
   "pages": 5
  },
  {
-  "id": 234,
+  "id": 346,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 04-09-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=290,plainText=false)",
@@ -3273,7 +5058,7 @@
   "pages": 3
  },
  {
-  "id": 235,
+  "id": 347,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-08-24 Budget Study Session #1",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=289,plainText=false)",
@@ -3287,7 +5072,7 @@
   "pages": 1
  },
  {
-  "id": 236,
+  "id": 348,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 04-02-29 Study Session - Cover Letter",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=282,plainText=false)",
@@ -3301,7 +5086,7 @@
   "pages": 1
  },
  {
-  "id": 237,
+  "id": 349,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 03-26-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=296,plainText=false)",
@@ -3315,7 +5100,7 @@
   "pages": 5
  },
  {
-  "id": 238,
+  "id": 350,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 03-26-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=295,plainText=false)",
@@ -3329,7 +5114,7 @@
   "pages": 1
  },
  {
-  "id": 239,
+  "id": 351,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 03-26-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=280,plainText=false)",
@@ -3343,7 +5128,7 @@
   "pages": 3
  },
  {
-  "id": 240,
+  "id": 352,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 03-26-24 AMENDED Special Meeting - Cover & Agenda ",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=278,plainText=false)",
@@ -3357,7 +5142,7 @@
   "pages": 2
  },
  {
-  "id": 241,
+  "id": 353,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 03-19-24 Study Session - Cover Letter",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=272,plainText=false)",
@@ -3371,7 +5156,7 @@
   "pages": 1
  },
  {
-  "id": 242,
+  "id": 354,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 03-12-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2304,plainText=false)",
@@ -3385,7 +5170,7 @@
   "pages": 5
  },
  {
-  "id": 243,
+  "id": 355,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 03-12-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=264,plainText=false)",
@@ -3399,7 +5184,7 @@
   "pages": 3
  },
  {
-  "id": 244,
+  "id": 356,
   "role": "minutes",
   "title": "City Council Study Session & Special Meeting Minutes — 03-05-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=270,plainText=false)",
@@ -3413,7 +5198,7 @@
   "pages": 1
  },
  {
-  "id": 245,
+  "id": 357,
   "role": "agenda",
   "title": "City Council Study Session & Special Meeting Agenda — 03-05-24 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=251,plainText=false)",
@@ -3427,7 +5212,7 @@
   "pages": 3
  },
  {
-  "id": 246,
+  "id": 358,
   "role": "minutes",
   "title": "City Council Meeting - NEW DATE Minutes — 02-29-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=269,plainText=false)",
@@ -3441,7 +5226,7 @@
   "pages": 5
  },
  {
-  "id": 247,
+  "id": 359,
   "role": "agenda",
   "title": "City Council Meeting - NEW DATE Agenda — 02-29-24 AMENDED Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=248,plainText=false)",
@@ -3455,7 +5240,7 @@
   "pages": 3
  },
  {
-  "id": 248,
+  "id": 360,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 02-13-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=253,plainText=false)",
@@ -3469,7 +5254,7 @@
   "pages": 7
  },
  {
-  "id": 249,
+  "id": 361,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 02-13-24 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=239,plainText=false)",
@@ -3483,7 +5268,7 @@
   "pages": 3
  },
  {
-  "id": 250,
+  "id": 362,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 02-06-24 Study Session - Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=226,plainText=false)",
@@ -3497,7 +5282,7 @@
   "pages": 1
  },
  {
-  "id": 251,
+  "id": 363,
   "role": "agenda",
   "title": "CANCELED - City Council Special Meeting Agenda — CANCELED - 02-01-24 Special Meeting",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=228,plainText=false)",
@@ -3511,7 +5296,7 @@
   "pages": 2
  },
  {
-  "id": 252,
+  "id": 364,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 01-23-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=243,plainText=false)",
@@ -3525,7 +5310,7 @@
   "pages": 8
  },
  {
-  "id": 253,
+  "id": 365,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 01-23-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=214,plainText=false)",
@@ -3539,7 +5324,7 @@
   "pages": 3
  },
  {
-  "id": 254,
+  "id": 366,
   "role": "minutes",
   "title": "City Council Study Sessions & Special Meeting Minutes — 01-16-24 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=213,plainText=false)",
@@ -3553,7 +5338,7 @@
   "pages": 1
  },
  {
-  "id": 255,
+  "id": 367,
   "role": "agenda",
   "title": "City Council Study Sessions & Special Meeting Agenda — 01-16-24 Cover & Agenda - Study Sessions & Special Meeting",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=202,plainText=false)",
@@ -3567,7 +5352,7 @@
   "pages": 2
  },
  {
-  "id": 256,
+  "id": 368,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 01-09-24 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=212,plainText=false)",
@@ -3581,7 +5366,7 @@
   "pages": 7
  },
  {
-  "id": 257,
+  "id": 369,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 01-09-24 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=197,plainText=false)",
@@ -3595,7 +5380,7 @@
   "pages": 3
  },
  {
-  "id": 258,
+  "id": 370,
   "role": "agenda",
   "title": "City Council STUDY SESSION Agenda — 05-12-26 Study Session Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2728,plainText=false)",
@@ -3609,7 +5394,7 @@
   "pages": 1
  },
  {
-  "id": 259,
+  "id": 371,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 04-28-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2744,plainText=false)",
@@ -3623,7 +5408,7 @@
   "pages": 2
  },
  {
-  "id": 260,
+  "id": 372,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 04-28-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2745,plainText=false)",
@@ -3637,7 +5422,7 @@
   "pages": 6
  },
  {
-  "id": 261,
+  "id": 373,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 11-25-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2528,plainText=false)",
@@ -3651,7 +5436,7 @@
   "pages": 3
  },
  {
-  "id": 262,
+  "id": 374,
   "role": "agenda",
   "title": "City Council Study Session Agenda — 11-18-25 Study Session - Cover Letter",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2516,plainText=false)",
@@ -3665,7 +5450,7 @@
   "pages": 1
  },
  {
-  "id": 263,
+  "id": 375,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 11-13-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2913,plainText=false)",
@@ -3679,7 +5464,7 @@
   "pages": 3
  },
  {
-  "id": 264,
+  "id": 376,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 11-13-25 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2518,plainText=false)",
@@ -3693,7 +5478,7 @@
   "pages": 3
  },
  {
-  "id": 265,
+  "id": 377,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 10-28-25 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2517,plainText=false)",
@@ -3707,7 +5492,7 @@
   "pages": 7
  },
  {
-  "id": 266,
+  "id": 378,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 04-07-26 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2688,plainText=false)",
@@ -3721,7 +5506,7 @@
   "pages": 2
  },
  {
-  "id": 267,
+  "id": 379,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 04-07-26 Special Meeting - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2676,plainText=false)",
@@ -3735,7 +5520,7 @@
   "pages": 2
  },
  {
-  "id": 268,
+  "id": 380,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 03-24-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2687,plainText=false)",
@@ -3749,7 +5534,7 @@
   "pages": 6
  },
  {
-  "id": 269,
+  "id": 381,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 03-10-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2667,plainText=false)",
@@ -3763,7 +5548,7 @@
   "pages": 7
  },
  {
-  "id": 270,
+  "id": 382,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 03-10-26 AMENDED Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2645,plainText=false)",
@@ -3777,7 +5562,7 @@
   "pages": 3
  },
  {
-  "id": 271,
+  "id": 383,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 02-24-26 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2649,plainText=false)",
@@ -3791,7 +5576,7 @@
   "pages": 6
  },
  {
-  "id": 272,
+  "id": 384,
   "role": "agenda",
   "title": "City Council Study Meeting  Agenda — 02-24-26 Study Session Cover",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2619,plainText=false)",
@@ -3805,7 +5590,7 @@
   "pages": 2
  },
  {
-  "id": 273,
+  "id": 385,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 02-24-26 AMENDED Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2625,plainText=false)",
@@ -3819,7 +5604,7 @@
   "pages": 3
  },
  {
-  "id": 274,
+  "id": 386,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 02-17-26 Special Meeting Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2624,plainText=false)",
@@ -3833,7 +5618,7 @@
   "pages": 2
  },
  {
-  "id": 275,
+  "id": 387,
   "role": "minutes",
   "title": "City Council Study Session & Special Meeting Minutes — 12-19-23 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=196,plainText=false)",
@@ -3847,7 +5632,7 @@
   "pages": 3
  },
  {
-  "id": 276,
+  "id": 388,
   "role": "agenda",
   "title": "City Council Study Session & Special Meeting Agenda — 12-19-23 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=181,plainText=false)",
@@ -3861,7 +5646,7 @@
   "pages": 3
  },
  {
-  "id": 277,
+  "id": 389,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 12-12-23 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2305,plainText=false)",
@@ -3875,7 +5660,7 @@
   "pages": 7
  },
  {
-  "id": 278,
+  "id": 390,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 12-12-23 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=172,plainText=false)",
@@ -3889,7 +5674,7 @@
   "pages": 3
  },
  {
-  "id": 279,
+  "id": 391,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 11-28-23 Minutes - Final Approval",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2301,plainText=false)",
@@ -3903,7 +5688,7 @@
   "pages": 5
  },
  {
-  "id": 280,
+  "id": 392,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 11-28-23 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=156,plainText=false)",
@@ -3917,7 +5702,7 @@
   "pages": 3
  },
  {
-  "id": 281,
+  "id": 393,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 11-14-28 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=155,plainText=false)",
@@ -3931,7 +5716,7 @@
   "pages": 7
  },
  {
-  "id": 282,
+  "id": 394,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 11-14-23 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=146,plainText=false)",
@@ -3945,7 +5730,7 @@
   "pages": 3
  },
  {
-  "id": 283,
+  "id": 395,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 10-24-23 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=145,plainText=false)",
@@ -3959,7 +5744,7 @@
   "pages": 7
  },
  {
-  "id": 284,
+  "id": 396,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 10-24-23 Cover & Agenda (special meeting canceled)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=129,plainText=false)",
@@ -3973,7 +5758,7 @@
   "pages": 3
  },
  {
-  "id": 285,
+  "id": 397,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 10-17-23 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=133,plainText=false)",
@@ -3987,7 +5772,7 @@
   "pages": 1
  },
  {
-  "id": 286,
+  "id": 398,
   "role": "agenda",
   "title": "City Council Special Meeting Agenda — 10-17-23 Special Meeting & Study Session - Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=124,plainText=false)",
@@ -4001,7 +5786,7 @@
   "pages": 2
  },
  {
-  "id": 287,
+  "id": 399,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 10-10-23 Minutes (amended)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=144,plainText=false)",
@@ -4015,7 +5800,7 @@
   "pages": 7
  },
  {
-  "id": 288,
+  "id": 400,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 10-10-23 Cover & Agenda (post meeting)",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=121,plainText=false)",
@@ -4029,7 +5814,7 @@
   "pages": 3
  },
  {
-  "id": 289,
+  "id": 401,
   "role": "minutes",
   "title": "City Council Meeting Minutes — 09-26-23 Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=120,plainText=false)",
@@ -4043,7 +5828,7 @@
   "pages": 5
  },
  {
-  "id": 290,
+  "id": 402,
   "role": "agenda",
   "title": "City Council Meeting Agenda — 09-26-23 Cover & Agenda",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=102,plainText=false)",
@@ -4057,7 +5842,7 @@
   "pages": 3
  },
  {
-  "id": 291,
+  "id": 403,
   "role": "minutes",
   "title": "City Council Special Meeting Minutes — 09-21-23 Special Meeting - Minutes",
   "url": "https://dearbornheightsmi.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=119,plainText=false)",
