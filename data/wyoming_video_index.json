@@ -15,11 +15,11 @@
   },
   "rawlwy": {
    "jurisdiction": "City of Rawlins WY",
-   "items": 288
+   "items": 289
   },
   "lcccwy": {
    "jurisdiction": "Laramie County Community College - Ch 191",
-   "items": 278
+   "items": 279
   },
   "larawy": {
    "jurisdiction": "City of Laramie WY",
@@ -31,7 +31,7 @@
   },
   "corswy": {
    "jurisdiction": "City of Rock Springs WY",
-   "items": 487
+   "items": 488
   },
   "cogrwy": {
    "jurisdiction": "City of Green River",
@@ -39,15 +39,109 @@
   },
   "cocwy": {
    "jurisdiction": "City of Casper, WY",
-   "items": 723
+   "items": 724
   },
   "cochwy": {
    "jurisdiction": "City of Cheyenne - Ch192",
-   "items": 819
+   "items": 823
   }
  },
- "count": 4401,
+ "count": 4409,
  "items": [
+  {
+   "collection": "rawlwy",
+   "jurisdiction": "City of Rawlins WY",
+   "identifier": "rawlwy-Happy_Holidays_from_all_of_us_at_the_City_of_Rawlins_to_all_of_you-jFtaT2I4Unw",
+   "title": "Happy Holidays from all of us at the City of Rawlins to all of you!",
+   "date": "2026-12-24",
+   "year": "2026",
+   "source": "https://archive.org/details/rawlwy-Happy_Holidays_from_all_of_us_at_the_City_of_Rawlins_to_all_of_you-jFtaT2I4Unw",
+   "video": "https://archive.org/download/rawlwy-Happy_Holidays_from_all_of_us_at_the_City_of_Rawlins_to_all_of_you-jFtaT2I4Unw/Happy_Holidays_from_all_of_us_at_the_City_of_Rawlins_to_all_of_you-jFtaT2I4Unw.mp4",
+   "length_sec": 34.2,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "cocwy",
+   "jurisdiction": "City of Casper, WY",
+   "identifier": "cocwy-City_of_Casper_December_22nd_2026_City_Council_Work_Session-noLNP0kiaGE",
+   "title": "City of Casper - December 22nd, 2026 - City Council Work Session",
+   "date": "2026-12-23",
+   "year": "2026",
+   "source": "https://archive.org/details/cocwy-City_of_Casper_December_22nd_2026_City_Council_Work_Session-noLNP0kiaGE",
+   "video": "https://archive.org/download/cocwy-City_of_Casper_December_22nd_2026_City_Council_Work_Session-noLNP0kiaGE/City_of_Casper_December_22nd_2026_City_Council_Work_Session-noLNP0kiaGE.mp4",
+   "length_sec": 7306.07,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "cochwy",
+   "jurisdiction": "City of Cheyenne - Ch192",
+   "identifier": "cochwy-Finance_Committee_-_12-22-26--3QOZMKJU1I",
+   "title": "Finance Committee - 12-22-26",
+   "date": "2026-12-22",
+   "year": "2026",
+   "source": "https://archive.org/details/cochwy-Finance_Committee_-_12-22-26--3QOZMKJU1I",
+   "video": "https://archive.org/download/cochwy-Finance_Committee_-_12-22-26--3QOZMKJU1I/Finance_Committee_-_12-22-26--3QOZMKJU1I.mpeg4",
+   "length_sec": 5090.33,
+   "captions_release": "captions-cochwy-2026",
+   "captions_asset": "cochwy-Finance_Committee_-_12-22-26--3QOZMKJU1I.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-cochwy-2026/cochwy-Finance_Committee_-_12-22-26--3QOZMKJU1I.srt"
+  },
+  {
+   "collection": "corswy",
+   "jurisdiction": "City of Rock Springs WY",
+   "identifier": "corswy-Who_We_Are_Square_State_Brewing_Pie_Squared-dCKeicvzk40",
+   "title": "Who We Are Square State Brewing & Pie Squared",
+   "date": "2026-12-21",
+   "year": "2026",
+   "source": "https://archive.org/details/corswy-Who_We_Are_Square_State_Brewing_Pie_Squared-dCKeicvzk40",
+   "video": "https://archive.org/download/corswy-Who_We_Are_Square_State_Brewing_Pie_Squared-dCKeicvzk40/Who_We_Are_Square_State_Brewing_Pie_Squared-dCKeicvzk40.mp4",
+   "length_sec": 538.8,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "cochwy",
+   "jurisdiction": "City of Cheyenne - Ch192",
+   "identifier": "cochwy-Public_Services_Committee_-_12-21-26-5JEr1auNvfw",
+   "title": "Public Services Committee - 12-21-26",
+   "date": "2026-12-21",
+   "year": "2026",
+   "source": "https://archive.org/details/cochwy-Public_Services_Committee_-_12-21-26-5JEr1auNvfw",
+   "video": "https://archive.org/download/cochwy-Public_Services_Committee_-_12-21-26-5JEr1auNvfw/Public_Services_Committee_-_12-21-26-5JEr1auNvfw.mp4",
+   "length_sec": 7196.14,
+   "captions_release": "captions-cochwy-2026",
+   "captions_asset": "cochwy-Public_Services_Committee_-_12-21-26-5JEr1auNvfw.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-cochwy-2026/cochwy-Public_Services_Committee_-_12-21-26-5JEr1auNvfw.srt"
+  },
+  {
+   "collection": "lcccwy",
+   "jurisdiction": "Laramie County Community College - Ch 191",
+   "identifier": "lcccwy-Nursing_Pinning_Ceremony_-_Health_Sciences_Wellness-nkqOfqlWQwo",
+   "title": "Nursing Pinning Ceremony: Health Sciences & Wellness",
+   "date": "2026-12-19",
+   "year": "2026",
+   "source": "https://archive.org/details/lcccwy-Nursing_Pinning_Ceremony_-_Health_Sciences_Wellness-nkqOfqlWQwo",
+   "video": "https://archive.org/download/lcccwy-Nursing_Pinning_Ceremony_-_Health_Sciences_Wellness-nkqOfqlWQwo/Nursing_Pinning_Ceremony_-_Health_Sciences_Wellness-nkqOfqlWQwo.mp4",
+   "length_sec": 5880.06,
+   "captions_release": null,
+   "captions_asset": null
+  },
+  {
+   "collection": "cochwy",
+   "jurisdiction": "City of Cheyenne - Ch192",
+   "identifier": "cochwy-December_17_2026_Cheyenne_Board_of_Adjustment_Meeting-X3qsfqtPplU",
+   "title": "December 17, 2026, Cheyenne Board of Adjustment Meeting",
+   "date": "2026-12-17",
+   "year": "2026",
+   "source": "https://archive.org/details/cochwy-December_17_2026_Cheyenne_Board_of_Adjustment_Meeting-X3qsfqtPplU",
+   "video": "https://archive.org/download/cochwy-December_17_2026_Cheyenne_Board_of_Adjustment_Meeting-X3qsfqtPplU/December_17_2026_Cheyenne_Board_of_Adjustment_Meeting-X3qsfqtPplU.mp4",
+   "length_sec": 1911.07,
+   "captions_release": "captions-cochwy-2026",
+   "captions_asset": "cochwy-December_17_2026_Cheyenne_Board_of_Adjustment_Meeting-X3qsfqtPplU.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-cochwy-2026/cochwy-December_17_2026_Cheyenne_Board_of_Adjustment_Meeting-X3qsfqtPplU.srt"
+  },
   {
    "collection": "larawy",
    "jurisdiction": "City of Laramie WY",
@@ -313,6 +407,20 @@
    "captions_release": "captions-cochwy-2026",
    "captions_asset": "cochwy-Public_Services_Committee_-12-07-26-NqyD3o9yg5E.srt",
    "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-cochwy-2026/cochwy-Public_Services_Committee_-12-07-26-NqyD3o9yg5E.srt"
+  },
+  {
+   "collection": "cochwy",
+   "jurisdiction": "City of Cheyenne - Ch192",
+   "identifier": "cochwy-December_7_2026_Cheyenne_Planning_Commission_Meeting-5SwTjMXigys",
+   "title": "December 7, 2026, Cheyenne Planning Commission Meeting",
+   "date": "2026-12-07",
+   "year": "2026",
+   "source": "https://archive.org/details/cochwy-December_7_2026_Cheyenne_Planning_Commission_Meeting-5SwTjMXigys",
+   "video": "https://archive.org/download/cochwy-December_7_2026_Cheyenne_Planning_Commission_Meeting-5SwTjMXigys/December_7_2026_Cheyenne_Planning_Commission_Meeting-5SwTjMXigys.mp4",
+   "length_sec": 7474.88,
+   "captions_release": "captions-cochwy-2026",
+   "captions_asset": "cochwy-December_7_2026_Cheyenne_Planning_Commission_Meeting-5SwTjMXigys.srt",
+   "captions": "https://github.com/therealwindycity/real-windy-city-tv/releases/download/captions-cochwy-2026/cochwy-December_7_2026_Cheyenne_Planning_Commission_Meeting-5SwTjMXigys.srt"
   },
   {
    "collection": "cochwy",
