@@ -1,5 +1,5 @@
 {
- "documents": 76584,
+ "documents": 78813,
  "citiesWithDocuments": 495,
  "registryCities": 591,
  "dateRange": {
@@ -10,7 +10,7 @@
   "22cvma": {
    "name": "Cambridge",
    "region": "Massachusetts",
-   "documents": 12
+   "documents": 186
   },
   "5ctvne": {
    "name": "Omaha, NE (5 City TV)",
@@ -510,7 +510,7 @@
   "cobcov": {
    "name": "Boulder",
    "region": "Colorado",
-   "documents": 5
+   "documents": 12
   },
   "cobeaz": {
    "name": "cobeaz",
@@ -590,7 +590,7 @@
   "cocgaz": {
    "name": "cocgaz",
    "region": "",
-   "documents": 54
+   "documents": 301
   },
   "cocia": {
    "name": "Carroll",
@@ -645,7 +645,7 @@
   "codbqia": {
    "name": "codbqia",
    "region": "",
-   "documents": 119
+   "documents": 554
   },
   "codfl": {
    "name": "Destin",
@@ -1125,7 +1125,7 @@
   "cotfl": {
    "name": "cotfl",
    "region": "",
-   "documents": 7
+   "documents": 107
   },
   "cotga": {
    "name": "Tucker",
@@ -1245,17 +1245,17 @@
   "csgfmo": {
    "name": "csgfmo",
    "region": "",
-   "documents": 116
+   "documents": 429
   },
   "cstlmo": {
    "name": "St. Louis",
    "region": "Missouri",
-   "documents": 294
+   "documents": 440
   },
   "ctoca": {
    "name": "ctoca",
    "region": "",
-   "documents": 122
+   "documents": 140
   },
   "ctv3in": {
    "name": "Connersville",
@@ -1765,12 +1765,12 @@
   "lfpaz": {
    "name": "Litchfield Park",
    "region": "Arizona",
-   "documents": 156
+   "documents": 174
   },
   "lftvfl": {
    "name": "lftvfl",
    "region": "",
-   "documents": 49
+   "documents": 205
   },
   "lhcaz": {
    "name": "lhcaz",
@@ -2190,7 +2190,7 @@
   "sandisca": {
    "name": "sandisca",
    "region": "",
-   "documents": 46
+   "documents": 68
   },
   "sc21wa": {
    "name": "Seattle",
@@ -2240,7 +2240,7 @@
   "sfulga": {
    "name": "sfulga",
    "region": "",
-   "documents": 231
+   "documents": 307
   },
   "shentx": {
    "name": "Shenandoah",
@@ -2295,7 +2295,7 @@
   "stafcova": {
    "name": "stafcova",
    "region": "",
-   "documents": 248
+   "documents": 335
   },
   "stjomo": {
    "name": "St. Joseph",
@@ -2345,7 +2345,7 @@
   "toaksca": {
    "name": "Thousand Oaks",
    "region": "California",
-   "documents": 88
+   "documents": 99
   },
   "toalnh": {
    "name": "toalnh",
@@ -2805,7 +2805,7 @@
   "vcatca": {
    "name": "vcatca",
    "region": "",
-   "documents": 25
+   "documents": 276
   },
   "vistaca": {
    "name": "vistaca",
@@ -2855,7 +2855,7 @@
   "wccctvtx": {
    "name": "wccctvtx",
    "region": "",
-   "documents": 31
+   "documents": 86
   },
   "wcmwi": {
    "name": "Wisconsin Community Media (Madison)",
@@ -2900,7 +2900,7 @@
   "westmco": {
    "name": "Westminster",
    "region": "Colorado",
-   "documents": 21
+   "documents": 30
   },
   "wgc79ctv": {
    "name": "wgc79ctv",
@@ -2910,7 +2910,7 @@
   "whctvct": {
    "name": "West Hartford",
    "region": "Connecticut",
-   "documents": 344
+   "documents": 448
   },
   "wilmnc": {
    "name": "Wilmington",
@@ -2984,6 +2984,7 @@
   "documents-017.json",
   "documents-018.json",
   "documents-019.json",
-  "documents-020.json"
+  "documents-020.json",
+  "documents-021.json"
  ]
 }
