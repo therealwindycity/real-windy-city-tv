@@ -2,6 +2,1213 @@
  {
   "id": 1,
   "role": "agenda",
+  "title": "sfulga City Council agenda — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2498,plainText=false)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "2af819dbff339fb56b5bf80bfac9a823ec0109ea",
+  "sha256": "ec0da03f4bbe15abce656bc5ddc95d57a8f2e0af452cefa54d87bcfdb04221fe",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 2,
+  "role": "agenda",
+  "title": "sfulga City Council agenda — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2499,plainText=false)",
+  "pages": 126,
+  "ocr": true,
+  "sha1": "98b67821a33fa06c6adb7f1146a0bb3499e53e18",
+  "sha256": "cb2ba94e44abf284a3cb9d35c9782b50a9176f9a3e288c8fa7fa0ac258f7504e",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 3,
+  "role": "minutes",
+  "title": "sfulga City Council minutes — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2505,plainText=false)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "8c9d36ceafb09fe764636f14f724cf19e4ba851d",
+  "sha256": "c560f38879c14f774afefed241ae6dda93d1a323303d0f2d006d683c0336164b",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 4,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2385)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "7f220a9e1253fd9542998ccbf200fda67c31eb21",
+  "sha256": "4a7de7954a8d75a2b11b93b8903575e431bbd023f49d0e04cc3beb978e82e925",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1155"
+ },
+ {
+  "id": 5,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2386)",
+  "pages": 13,
+  "ocr": true,
+  "sha1": "bbd447b2d14bdb9d4e1b1a4a697f949cafc417c0",
+  "sha256": "b507d30ba61128b8bcbd40015b3a0842d2d1fb2d6479622320f0e8dcc9607cfa",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1155"
+ },
+ {
+  "id": 6,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2387)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "ac29b01bc4b85dd3ed8fd79b5aa640fe4bc80909",
+  "sha256": "f21c6adb2bb01cb9c2e109436e4e057bba473fa1c0aa9f405370bfec0e1c7921",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1156"
+ },
+ {
+  "id": 7,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2388)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "712adc6400b4177db1486dad170ec5ebdba3dac6",
+  "sha256": "407fd265f0f951a7d5d77e5e00eece6488333d0f0df5a96fafd4ac08aa375e91",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1058"
+ },
+ {
+  "id": 8,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2390)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "992228aecb566706b62da847b8748c79be2176e7",
+  "sha256": "fa645eadea3903709ebd805595a7d80421d093a24afda44e482850867d65c185",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1060"
+ },
+ {
+  "id": 9,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2391)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "83d749d1d1e1393ad152b03e018c047930392e35",
+  "sha256": "b365471009f506836febbc98ae15396ee2537cb5a591caa27c4062d3c11b1925",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1061"
+ },
+ {
+  "id": 10,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2392)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "c49a92e75e8165691d7f3936ecde11552cbbf4a2",
+  "sha256": "1b29fbb2dbc969ded1229f30f30c5b72be9b55f8f19a3bc9419c482acc20a4c7",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1062"
+ },
+ {
+  "id": 11,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2393)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "70abdac76d08cbd3b6312e585631b197f430c547",
+  "sha256": "961622ac3f5228b288c6a564f01c161c6d0450192e15f97263e12f24290f01a1",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1151"
+ },
+ {
+  "id": 12,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2394)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "bf93942056b221a473b50e131680d03ac8f5bda6",
+  "sha256": "677ab01d25511a121f46d2258855adac7121e4ee67e417579189a6c16bda737e",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1154"
+ },
+ {
+  "id": 13,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2395)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "784c86e8dd5a3ef10c5c6330b27f3ec61203d929",
+  "sha256": "4a4492b6848549e71b49fab48509020c39d337ce83898797359659efaf953e19",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1154"
+ },
+ {
+  "id": 14,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2396)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "72fb1747d1ed6ddac47c193eb764fd2e7f7effe4",
+  "sha256": "1b47496ad206cea403e7b103713296655e11361431cf27e1f6c2c1ed532e1bf5",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1157"
+ },
+ {
+  "id": 15,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2373)",
+  "pages": 19,
+  "ocr": true,
+  "sha1": "eac852cca16087590cdaa308738ab0d567da3b47",
+  "sha256": "a183ca1f723c6d0248502171ca6afb9aaea27edafd2693654aedd1f0dae3d90e",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1140"
+ },
+ {
+  "id": 16,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2402)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "224174418e37eca558193be44908503517d55f33",
+  "sha256": "cd4d618e7a4138abd74c4d392db08d6897c650a1a22500f2735ef614f93c6d1c",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1160"
+ },
+ {
+  "id": 17,
+  "role": "agenda",
+  "title": "sfulga City Council agenda — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2488,plainText=false)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "64a0b93b8bb51455488f1523cfcdf9f6049863a9",
+  "sha256": "fb8afa09c9f5f2084e860c3011bbd00595d7b6524eeba85959bd1ba1a6fa9f13",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 18,
+  "role": "agenda",
+  "title": "sfulga City Council agenda — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2489,plainText=false)",
+  "pages": 69,
+  "ocr": true,
+  "sha1": "cb0fac976cfe152ecf979e58ad8d30b971301172",
+  "sha256": "cb7afbe26ff9916fa52f15436c507ee53e158aa85161d6bd29514670212f59e2",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 19,
+  "role": "minutes",
+  "title": "sfulga City Council minutes — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2502,plainText=false)",
+  "pages": 4,
+  "ocr": true,
+  "sha1": "17df747d4a3f0cae6d42d990a54b4eaad11f4bbc",
+  "sha256": "c34ff960fdf7ddb863b0ed27478e1eb9a22a21ac0bb7a23056fbd5bc8920531c",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 20,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2376)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "ad0a598c535d6683d600f0cf86791efe6d169ae9",
+  "sha256": "6edebb3c21688e18432cf30f7eee08afa4f80d74b4f631f3b1ff6b243a258172",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1139"
+ },
+ {
+  "id": 21,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2377)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "3265c414e0ed706c045b4e916c94ddc74771cea4",
+  "sha256": "eed2b4543f85e8b38bcb02b37a4020d7f4a5bb868bcd5be293e73f224f16c655",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1136"
+ },
+ {
+  "id": 22,
+  "role": "staff_report",
+  "title": "sfulga City Council staff_report — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2378)",
+  "pages": 12,
+  "ocr": true,
+  "sha1": "ede49ca25410b10d19f145be951a9d6cd8e0c486",
+  "sha256": "1fd1052dee8f45251efdb2e4e23765dba17327097be31744209fa8c03afc2579",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1138"
+ },
+ {
+  "id": 23,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2379)",
+  "pages": 17,
+  "ocr": true,
+  "sha1": "71fb449dcd037d0c0aa9abc24a320fde172bc912",
+  "sha256": "c98cc4c0f5931972123948dedc7bd49b6581cfad8932c6db6adfe7e6926fafb3",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1063"
+ },
+ {
+  "id": 24,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2380)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "8340116caea01b96da79dfecd5d8eb110c21f831",
+  "sha256": "8e5ee822193733c6f863f99ddc8a6d9208624e1f5d2ca807be57bc10085c2901",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1064"
+ },
+ {
+  "id": 25,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2381)",
+  "pages": 13,
+  "ocr": true,
+  "sha1": "bd30eda36785ac85044796ebf23b9699a7a6ec5d",
+  "sha256": "ed08c9ae26d57ec442fc3488c54b9624be078e2e2e2fb44b24b21aac0520c8b6",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1137"
+ },
+ {
+  "id": 26,
+  "role": "agenda",
+  "title": "sfulga City Council agenda — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2487,plainText=false)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "c586a1f2423106736871e24219e29185358bad8d",
+  "sha256": "64a191edc1490edeee3f0551edd95f8cd9e1736eb00943a455e4ffe30f892740",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 27,
+  "role": "agenda",
+  "title": "sfulga City Council agenda — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2492,plainText=false)",
+  "pages": 180,
+  "ocr": true,
+  "sha1": "f3ef639cb3bd37dda553246dd1867be7e16e70eb",
+  "sha256": "a6e80532cdbb2f8a0fc4dffa9a62806a0c63a635156846ecccea09d6f30459d6",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 28,
+  "role": "minutes",
+  "title": "sfulga City Council minutes — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2501,plainText=false)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "ce2401bb2e7c6b2627fe806dc20c12ed3c6ff9dc",
+  "sha256": "67cae29246c74c5e9ab808a51940bb5f34020952b573cde67d4d5acbcad51db9",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026"
+ },
+ {
+  "id": 29,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2397)",
+  "pages": 47,
+  "ocr": true,
+  "sha1": "0fbe7c8eee3e7701000f5697852e55abc4af759f",
+  "sha256": "559ed0d3a49c9ba4f1e6cd36491409c25cc5e161dc4b57855417f47cbb8e8a0d",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1065"
+ },
+ {
+  "id": 30,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2374)",
+  "pages": 90,
+  "ocr": true,
+  "sha1": "0af46f9c1e1cef081dc772ffbdf50469a31b30d1",
+  "sha256": "f546181882a233cc61f4a400d3c7836303d139e90bede8b8025ca7bb026f6143",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1065"
+ },
+ {
+  "id": 31,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2401)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "5eff8c1fe502e22e91fd10a417bca35bed6a2353",
+  "sha256": "9916f9b896a12bdc541a60d11cb8f39b3e0711245f761aaa047833f25ff08faf",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1065"
+ },
+ {
+  "id": 32,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2399)",
+  "pages": 15,
+  "ocr": true,
+  "sha1": "8253ee98ff7d8283a724100283087ff7af243674",
+  "sha256": "a7b22fdfb6e06a891699dd4943a41159e2c2540544bb50572deefe472b54873e",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1141"
+ },
+ {
+  "id": 33,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — December 8, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2400)",
+  "pages": 24,
+  "ocr": true,
+  "sha1": "4cac0b34acb7cd5517769dba6af3565f5bf05979",
+  "sha256": "83a61abff8fbe6b8b53268913e7fb879eff71da81ab8c4e496c7f72e1cea7fed",
+  "meetingSlug": "2026-12-08-city-council",
+  "date": "2026-12-08",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — December 8, 2026",
+  "itemNo": "2026-1141"
+ },
+ {
+  "id": 34,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2339)",
+  "pages": 11,
+  "ocr": true,
+  "sha1": "5c648626a8dca589f3d3f4d2975be029b8def50e",
+  "sha256": "2663806fd3e09bf5f9d76413ff6c0d38ee900b85a1dd824da86f98c885175cf8",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1036"
+ },
+ {
+  "id": 35,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2357)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "30cc4941b376333efc875f21fdb9ebdccda447cc",
+  "sha256": "b2ca08c3473968c2ccdc08834acec961a59c54aff939e0c7bbe3cd60f1922445",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1051"
+ },
+ {
+  "id": 36,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2356)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "37907b6b5df548cc952d9ef49808ad48c2b4fabc",
+  "sha256": "4ed10ea3b161d96563caaecb2a587db08717740d3f9849ad069919d25d11c089",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1051"
+ },
+ {
+  "id": 37,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2349)",
+  "pages": 5,
+  "ocr": true,
+  "sha1": "798c004915c6d47f2ad661588ecf8cc9d13a0ffb",
+  "sha256": "c13bb7a1fc6efd53f7d8925a70cc25082cc7a60fd8ca83b0f46a8a33cda19745",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1023"
+ },
+ {
+  "id": 38,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2347)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "a4208f49f7eaa4050ade6534f227ff3ad91f67dc",
+  "sha256": "89196dba30a0d33547abc94e9f9dabe4d12866706aae379bcabfe4ac4d732bea",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-987"
+ },
+ {
+  "id": 39,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2369)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "0fcd2e40571fd65fef7b177e10d9a70a450202b9",
+  "sha256": "fc6bed84a642b6d1180605c843ed965ec44e0f1d849c5f2fd4ace9d72accd128",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-987"
+ },
+ {
+  "id": 40,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2370)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "ed6f649771067d73a1ea59d3b6fb98c7bbde8f08",
+  "sha256": "7e5bb2c94db1317e4fa0bd79ff686b0db3e35337b812f6208e9753bfe1aacc12",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1046"
+ },
+ {
+  "id": 41,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2355)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "47dbd9da598543334ceba3d7188b6f5d5ffbb21f",
+  "sha256": "f485b226426ac948386b1fd727554deb3dede5910f2bc6dd6b60b919ca371b97",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1038"
+ },
+ {
+  "id": 42,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2354)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "7d054528cdce8d0a0cc0a57bf091ff100853937e",
+  "sha256": "52071f01f514981b031799d1de5de1eeaf3e081e3970e7f4236a5787afb15f1b",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1038"
+ },
+ {
+  "id": 43,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2363)",
+  "pages": 6,
+  "ocr": true,
+  "sha1": "fdffeaa8d7eb50110fc6ea8e0b136a87e8c927f6",
+  "sha256": "24490163a2d3b17ec7f5177b5d9c839b5fedce242984f7d033866ff7b9fea748",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1050"
+ },
+ {
+  "id": 44,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2364)",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "c2858ea225bc7105299ad12eef9c4c37f189a739",
+  "sha256": "936084b28b37fe3da675e4877d5304b4fd1312c3f7066caf495b4dc6128d7611",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1050"
+ },
+ {
+  "id": 45,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2362)",
+  "pages": 10,
+  "ocr": true,
+  "sha1": "bf3f059f41bc28cf40468de432ecfdd91b21c84a",
+  "sha256": "d96766716aded41b44e430072d6bd8770a05a75a30c77bd1cac9c5014e18a009",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1050"
+ },
+ {
+  "id": 46,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2366)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "c2bdc878362ee1191b2f9490827b7c843ce1d73b",
+  "sha256": "0fbc413f8f3da572cfccae69bba3850a167deeb616ba10d6ef3e1453ff13626b",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1050"
+ },
+ {
+  "id": 47,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2365)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "465b8299d5e024bd0e50670f2ae6c7cc84717547",
+  "sha256": "5ec73b8962661df3685b412532448f37d62add1875a8263348f55443cb8c87d6",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1050"
+ },
+ {
+  "id": 48,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2350)",
+  "pages": 12,
+  "ocr": true,
+  "sha1": "dc7d7a3cc118a7c063534220a00f46212d0ab743",
+  "sha256": "3f0d6118cfe839aa7d26aab8ee9d5599a24beef67817eecded9aca6e9ed3ea83",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1037"
+ },
+ {
+  "id": 49,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2337)",
+  "pages": 8,
+  "ocr": false,
+  "sha1": "b30c702afc959d2ff2b0160f2de82d37c0b58235",
+  "sha256": "1a18dad6bcfa340e3d7b255c429ddacd347498bc346bbd172d592499c54c0587",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1026"
+ },
+ {
+  "id": 50,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2351)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "28dd62674d2cee5e34e64d006392d5728c061031",
+  "sha256": "7a53a949cad4be8a10b700d56d3b3d9b9bd09872af7059a06f4c666e1c9d5282",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1049"
+ },
+ {
+  "id": 51,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2353)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "dc5b9673064587eff53695cedc9da42798ae2617",
+  "sha256": "ca1f26f840d2df78353e90177144f3c3bb3e86e1b4ab4843a8e3e3bbb8524e2e",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1025"
+ },
+ {
+  "id": 52,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2358)",
+  "pages": 16,
+  "ocr": true,
+  "sha1": "4e19fa87f5921793412531eb293a11e66568c2c9",
+  "sha256": "106b2af602b3f06b118bc199bd63d298c01422c239e79c4c44c9d275dbbe86c4",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-828"
+ },
+ {
+  "id": 53,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2359)",
+  "pages": 12,
+  "ocr": true,
+  "sha1": "ad8cc0d4bb4654251cf0f6d0f6e3a113861fd9ce",
+  "sha256": "66e629b636c8655e057e7d49fbc9346093a33bc6e023c3f23573ce3e4326e53d",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1002"
+ },
+ {
+  "id": 54,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2360)",
+  "pages": 1,
+  "ocr": true,
+  "sha1": "450c9e2ed91a3adaec005b4e30e2758bffd80b45",
+  "sha256": "e426ae389dd31e50ff7be2aa8b3521148aa5b4ba9f285df4dc92de7b78a47368",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-927"
+ },
+ {
+  "id": 55,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2361)",
+  "pages": 56,
+  "ocr": true,
+  "sha1": "97baba267fee7698c59debe1e15bfad4b304c455",
+  "sha256": "c7efe56ae50adf368110ec831a192cb4f31565b648101ab8925b8cf1461711ce",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1034"
+ },
+ {
+  "id": 56,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2340)",
+  "pages": 89,
+  "ocr": true,
+  "sha1": "749c42ca93ed2ced554741327318837877fcd9cd",
+  "sha256": "3ed54248f817dbfdbaf2067d94bb2f1d969a1307c9f78c3e5437525eb818da4f",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1034"
+ },
+ {
+  "id": 57,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2368)",
+  "pages": 12,
+  "ocr": true,
+  "sha1": "fba69f8abf890cfb9419e6b17198c871a090e3f7",
+  "sha256": "c01323e52b3abce338f281d74e4423a13349bf5e6d15a7f8d75a1636a5e12eb3",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1044"
+ },
+ {
+  "id": 58,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — November 10, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2367)",
+  "pages": 16,
+  "ocr": true,
+  "sha1": "cb660eb622f4f915794c7a81958348bf6e0a45ac",
+  "sha256": "dba534fefd469b13ddf9d9bf97315c564ae3165b3c4e8f32be7cad3c81010964",
+  "meetingSlug": "2026-11-10-city-council",
+  "date": "2026-11-10",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — November 10, 2026",
+  "itemNo": "2026-1045"
+ },
+ {
+  "id": 59,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2319)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "5e62ba831644ee9991a593e179e30dba7e1b6038",
+  "sha256": "5ad72a03f25d16f493fce5b1016e8a3a85dd59df7ebf7277adcf96aa26c6caa9",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-997"
+ },
+ {
+  "id": 60,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2315)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "3e2c6992875dbaed8887f8c46f2911490266bd49",
+  "sha256": "fc299ce8dcbc0e0333bacca1761d842c51c6801fb485dd86d96bc5823ab54f2a",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-997"
+ },
+ {
+  "id": 61,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2316)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "060beeb42132509d8550529ada09dc5a30d63e8d",
+  "sha256": "78cc10699dad6b84c3d72fd20078d33239cf0a07493a983528304edd40130629",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-997"
+ },
+ {
+  "id": 62,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2320)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "b8aa2d269943b19d075caaa5b3307cf7fb1ed72a",
+  "sha256": "f4466050e1ef503e7eadce09c9bf21a4644e26193cde8de66cfe030aa73c3b62",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-999"
+ },
+ {
+  "id": 63,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2317)",
+  "pages": 18,
+  "ocr": true,
+  "sha1": "6c217e2b6014e95580a9c40772190333f504a78d",
+  "sha256": "c0fe87244b3bfa472aaf37beca6e66eb90602c2d943d022812ffbc691c924226",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-999"
+ },
+ {
+  "id": 64,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2321)",
+  "pages": 8,
+  "ocr": true,
+  "sha1": "8915827982016c3cb0a8c719e1fbcbd357f2f769",
+  "sha256": "953b27f48fe959f2c0e04720151ed0728ac964aa4ffa589f4f5476aba3766265",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-1019"
+ },
+ {
+  "id": 65,
+  "role": "staff_report",
+  "title": "sfulga City Council staff_report — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2322)",
+  "pages": 12,
+  "ocr": true,
+  "sha1": "71ad63cbd3eb15b16975d78a57b1bf6eeb6c49d1",
+  "sha256": "697451cc3278fd11b88f8ada0f5474061035c0d3751becaddbc9ca784ffa61e7",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-991"
+ },
+ {
+  "id": 66,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2324)",
+  "pages": 14,
+  "ocr": true,
+  "sha1": "79f5d42faf93414fa4c1b2e097ed10a7b3184f27",
+  "sha256": "e9ad3d8dab66a2cc6e206959addb47fc099c5e862bbd7e50f5c2dc28c08a535e",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-992"
+ },
+ {
+  "id": 67,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2325)",
+  "pages": 14,
+  "ocr": true,
+  "sha1": "afd64c8153603550aadda557d6f3b36e4f4fbb57",
+  "sha256": "ff3551dcb9382d2df911cf4c560e57c46e2c2d2a124145ab6bd50c968a288d88",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-992"
+ },
+ {
+  "id": 68,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2335)",
+  "pages": 14,
+  "ocr": true,
+  "sha1": "182cfafc3c458cc49e325b39b7fe1aef93076062",
+  "sha256": "cd87243b1085fe49e3acdd4b6de188a7cf20b66da97c0d3adb97b5155f5119dd",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-961"
+ },
+ {
+  "id": 69,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2326)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "6bde7d83f203601c2c6c73ac856c0a421bb70934",
+  "sha256": "4ef576ac2ebb3414a5daea39dafbff98c673c54a4f9eaa7076174a2fb8541986",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-1020"
+ },
+ {
+  "id": 70,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2336)",
+  "pages": 3,
+  "ocr": true,
+  "sha1": "b472ab1d647d3632dcf97dcb18a81322dfc2e773",
+  "sha256": "51911fa2688a5dfea36591f837613a61a7108870b03ec6e9f5f91e556c5328c5",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-990"
+ },
+ {
+  "id": 71,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2328)",
+  "pages": 2,
+  "ocr": true,
+  "sha1": "3df433482bc4c69e30971a4d16bef292cc7ed212",
+  "sha256": "c5f19070b71f59463f1482af435704d8006c737983576b7b324da11bdb33090d",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-1005"
+ },
+ {
+  "id": 72,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2318)",
+  "pages": 32,
+  "ocr": true,
+  "sha1": "71ee7e1c45b4620abeb12e54e3bdc4eff857fa21",
+  "sha256": "8395093f4c4a7ad35324c50ea997f39a7b66f7c77e376a5012bbd7213924eb48",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-1006"
+ },
+ {
+  "id": 73,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2312)",
+  "pages": 16,
+  "ocr": false,
+  "sha1": "dac149204f4f07ad9e40a26509f0e201c6677c90",
+  "sha256": "9104de62dbecdc185482d4585ec0c6d63d0d2e9db9c9dabd840374544bccfdac",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-996"
+ },
+ {
+  "id": 74,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2314)",
+  "pages": 31,
+  "ocr": true,
+  "sha1": "59e10fd620376e178db468fa76f81d87f394ded1",
+  "sha256": "b5e42556379ed297e4c77c1e1dd75699676ce8a59dd8df825916318253c248c8",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-998"
+ },
+ {
+  "id": 75,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2330)",
+  "pages": 13,
+  "ocr": true,
+  "sha1": "49880868a9e17d74a9b7046be2164c207ceffde3",
+  "sha256": "162534158229b1540ca4d773d529cf6f052a269d38675ffa69ce097f1dfd33b7",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-1017"
+ },
+ {
+  "id": 76,
+  "role": "attachment",
+  "title": "sfulga City Council attachment — October 27, 2026",
+  "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetAttachmentFile(fileId=2338)",
+  "pages": 17,
+  "ocr": true,
+  "sha1": "b73b773ca3dd2e809e7e9345224e551f608f2910",
+  "sha256": "f011114c9f0843e0434aff148dce0dcd1a3f769f07820b6a02a301284b981d6f",
+  "meetingSlug": "2026-10-27-city-council",
+  "date": "2026-10-27",
+  "season": 2026,
+  "bodyName": "City Council",
+  "episodeTitle": "City Council Meeting — October 27, 2026",
+  "itemNo": "2026-968"
+ },
+ {
+  "id": 77,
+  "role": "agenda",
   "title": "Regular Agenda 11.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2477,plainText=false)",
   "pages": 6,
@@ -12,10 +1219,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 10, 2026"
+  "episodeTitle": "City Council — November 10, 2026"
  },
  {
-  "id": 2,
+  "id": 78,
   "role": "attachment",
   "title": "Regular Meeting Packet 11.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2481,plainText=false)",
@@ -27,10 +1234,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 10, 2026"
+  "episodeTitle": "City Council — November 10, 2026"
  },
  {
-  "id": 3,
+  "id": 79,
   "role": "minutes",
   "title": "Regular Meeting Minutes 11.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2485,plainText=false)",
@@ -42,10 +1249,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 10, 2026"
+  "episodeTitle": "City Council — November 10, 2026"
  },
  {
-  "id": 4,
+  "id": 80,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 11.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2479,plainText=false)",
@@ -57,10 +1264,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 10, 2026"
+  "episodeTitle": "City Council — November 10, 2026"
  },
  {
-  "id": 5,
+  "id": 81,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 11.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2480,plainText=false)",
@@ -72,10 +1279,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 10, 2026"
+  "episodeTitle": "City Council — November 10, 2026"
  },
  {
-  "id": 6,
+  "id": 82,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 11.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2483,plainText=false)",
@@ -87,10 +1294,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 10, 2026"
+  "episodeTitle": "City Council — November 10, 2026"
  },
  {
-  "id": 7,
+  "id": 83,
   "role": "agenda",
   "title": "Work Session Agenda 11.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2472,plainText=false)",
@@ -102,10 +1309,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 10, 2026"
+  "episodeTitle": "City Council — November 10, 2026"
  },
  {
-  "id": 8,
+  "id": 84,
   "role": "attachment",
   "title": "Work Session Agenda Packet 11.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2476,plainText=false)",
@@ -117,10 +1324,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 10, 2026"
+  "episodeTitle": "City Council — November 10, 2026"
  },
  {
-  "id": 9,
+  "id": 85,
   "role": "minutes",
   "title": "Work Session Minutes 11.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2482,plainText=false)",
@@ -132,10 +1339,10 @@
   "date": "2026-11-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 10, 2026"
+  "episodeTitle": "City Council — November 10, 2026"
  },
  {
-  "id": 10,
+  "id": 86,
   "role": "agenda",
   "title": "Regular Agenda 10.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2459,plainText=false)",
@@ -147,10 +1354,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 27, 2026"
+  "episodeTitle": "City Council — October 27, 2026"
  },
  {
-  "id": 11,
+  "id": 87,
   "role": "attachment",
   "title": "Regular Meeting Packet 10.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2464,plainText=false)",
@@ -162,10 +1369,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 27, 2026"
+  "episodeTitle": "City Council — October 27, 2026"
  },
  {
-  "id": 12,
+  "id": 88,
   "role": "minutes",
   "title": "Regular Meeting Minutes 10.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2468,plainText=false)",
@@ -177,10 +1384,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 27, 2026"
+  "episodeTitle": "City Council — October 27, 2026"
  },
  {
-  "id": 13,
+  "id": 89,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 10.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2457,plainText=false)",
@@ -192,10 +1399,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 27, 2026"
+  "episodeTitle": "City Council — October 27, 2026"
  },
  {
-  "id": 14,
+  "id": 90,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 10.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2467,plainText=false)",
@@ -207,10 +1414,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 27, 2026"
+  "episodeTitle": "City Council — October 27, 2026"
  },
  {
-  "id": 15,
+  "id": 91,
   "role": "agenda",
   "title": "Work Session Agenda 10.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2456,plainText=false)",
@@ -222,10 +1429,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 27, 2026"
+  "episodeTitle": "City Council — October 27, 2026"
  },
  {
-  "id": 16,
+  "id": 92,
   "role": "attachment",
   "title": "Work Session Agenda Packet 10.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2466,plainText=false)",
@@ -237,10 +1444,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 27, 2026"
+  "episodeTitle": "City Council — October 27, 2026"
  },
  {
-  "id": 17,
+  "id": 93,
   "role": "minutes",
   "title": "Work Session Minutes 10.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2465,plainText=false)",
@@ -252,10 +1459,10 @@
   "date": "2026-10-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 27, 2026"
+  "episodeTitle": "City Council — October 27, 2026"
  },
  {
-  "id": 18,
+  "id": 94,
   "role": "agenda",
   "title": "Regular Agenda 10.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2448,plainText=false)",
@@ -267,10 +1474,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 19,
+  "id": 95,
   "role": "attachment",
   "title": "Regular Meeting Packet 10.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2455,plainText=false)",
@@ -282,10 +1489,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 20,
+  "id": 96,
   "role": "minutes",
   "title": "Regular Meeting Minutes 10.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2463,plainText=false)",
@@ -297,10 +1504,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 21,
+  "id": 97,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 10.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2451,plainText=false)",
@@ -312,10 +1519,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 22,
+  "id": 98,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 10.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2454,plainText=false)",
@@ -327,10 +1534,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 23,
+  "id": 99,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 10.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2462,plainText=false)",
@@ -342,10 +1549,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 24,
+  "id": 100,
   "role": "agenda",
   "title": "Work Session Agenda 10.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2443,plainText=false)",
@@ -357,10 +1564,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 25,
+  "id": 101,
   "role": "attachment",
   "title": "Work Session Agenda Packet 10.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2453,plainText=false)",
@@ -372,10 +1579,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 26,
+  "id": 102,
   "role": "minutes",
   "title": "Work Session Minutes 10.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2461,plainText=false)",
@@ -387,10 +1594,10 @@
   "date": "2026-10-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 13, 2026"
+  "episodeTitle": "City Council — October 13, 2026"
  },
  {
-  "id": 27,
+  "id": 103,
   "role": "agenda",
   "title": "Regular Agenda 9.22.2026 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2426,plainText=false)",
@@ -402,10 +1609,10 @@
   "date": "2026-09-22",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 22, 2026"
+  "episodeTitle": "City Council — September 22, 2026"
  },
  {
-  "id": 28,
+  "id": 104,
   "role": "attachment",
   "title": "Regular Meeting Packet 9.22.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2437,plainText=false)",
@@ -417,10 +1624,10 @@
   "date": "2026-09-22",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 22, 2026"
+  "episodeTitle": "City Council — September 22, 2026"
  },
  {
-  "id": 29,
+  "id": 105,
   "role": "minutes",
   "title": "Regular Meeting Minutes 9.22.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2442,plainText=false)",
@@ -432,10 +1639,10 @@
   "date": "2026-09-22",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 22, 2026"
+  "episodeTitle": "City Council — September 22, 2026"
  },
  {
-  "id": 30,
+  "id": 106,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 9.22.2026 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2427,plainText=false)",
@@ -447,10 +1654,10 @@
   "date": "2026-09-22",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 22, 2026"
+  "episodeTitle": "City Council — September 22, 2026"
  },
  {
-  "id": 31,
+  "id": 107,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 9.22.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2429,plainText=false)",
@@ -462,10 +1669,10 @@
   "date": "2026-09-22",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 22, 2026"
+  "episodeTitle": "City Council — September 22, 2026"
  },
  {
-  "id": 32,
+  "id": 108,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 9.22.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2440,plainText=false)",
@@ -477,10 +1684,10 @@
   "date": "2026-09-22",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 22, 2026"
+  "episodeTitle": "City Council — September 22, 2026"
  },
  {
-  "id": 33,
+  "id": 109,
   "role": "agenda",
   "title": "Work Session Agenda 9.22.2026 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2428,plainText=false)",
@@ -492,10 +1699,10 @@
   "date": "2026-09-22",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 22, 2026"
+  "episodeTitle": "City Council — September 22, 2026"
  },
  {
-  "id": 34,
+  "id": 110,
   "role": "minutes",
   "title": "Work Session Minutes 9.22.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2438,plainText=false)",
@@ -507,10 +1714,10 @@
   "date": "2026-09-22",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 22, 2026"
+  "episodeTitle": "City Council — September 22, 2026"
  },
  {
-  "id": 35,
+  "id": 111,
   "role": "agenda",
   "title": "Regular Agenda 9.8.2026 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2413,plainText=false)",
@@ -522,10 +1729,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 36,
+  "id": 112,
   "role": "attachment",
   "title": "Regular Meeting Packet 9.8.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2418,plainText=false)",
@@ -537,10 +1744,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 37,
+  "id": 113,
   "role": "minutes",
   "title": "Regular Meeting Minutes 9.8.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2423,plainText=false)",
@@ -552,10 +1759,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 38,
+  "id": 114,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 9.8.2026 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2405,plainText=false)",
@@ -567,10 +1774,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 39,
+  "id": 115,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 9.8.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2417,plainText=false)",
@@ -582,10 +1789,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 40,
+  "id": 116,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 9.8.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2422,plainText=false)",
@@ -597,10 +1804,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 41,
+  "id": 117,
   "role": "agenda",
   "title": "Work Session Agenda 9.8.2026 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2406,plainText=false)",
@@ -612,10 +1819,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 42,
+  "id": 118,
   "role": "attachment",
   "title": "Work Session Agenda Packet 9.8.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2416,plainText=false)",
@@ -627,10 +1834,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 43,
+  "id": 119,
   "role": "minutes",
   "title": "Work Session Minutes 9.8.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2420,plainText=false)",
@@ -642,10 +1849,10 @@
   "date": "2026-09-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 8, 2026"
+  "episodeTitle": "City Council — September 8, 2026"
  },
  {
-  "id": 44,
+  "id": 120,
   "role": "agenda",
   "title": "Special Called Meeting Agenda 9.1.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2397,plainText=false)",
@@ -657,10 +1864,10 @@
   "date": "2026-09-01",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 1, 2026"
+  "episodeTitle": "City Council — September 1, 2026"
  },
  {
-  "id": 45,
+  "id": 121,
   "role": "minutes",
   "title": "Special Called Meeting Minutes 9.1.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2402,plainText=false)",
@@ -672,10 +1879,10 @@
   "date": "2026-09-01",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 1, 2026"
+  "episodeTitle": "City Council — September 1, 2026"
  },
  {
-  "id": 46,
+  "id": 122,
   "role": "agenda",
   "title": "Regular Agenda 8.25.2026 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2394,plainText=false)",
@@ -687,10 +1894,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 25, 2026"
+  "episodeTitle": "City Council — August 25, 2026"
  },
  {
-  "id": 47,
+  "id": 123,
   "role": "attachment",
   "title": "Regular Meeting Packet 8.25.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2395,plainText=false)",
@@ -702,10 +1909,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 25, 2026"
+  "episodeTitle": "City Council — August 25, 2026"
  },
  {
-  "id": 48,
+  "id": 124,
   "role": "minutes",
   "title": "Regular Meeting Minutes 8.25.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2400,plainText=false)",
@@ -717,10 +1924,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 25, 2026"
+  "episodeTitle": "City Council — August 25, 2026"
  },
  {
-  "id": 49,
+  "id": 125,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 8.25.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2388,plainText=false)",
@@ -732,10 +1939,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 25, 2026"
+  "episodeTitle": "City Council — August 25, 2026"
  },
  {
-  "id": 50,
+  "id": 126,
   "role": "attachment",
   "title": "Zoning Public Hearing Agenda Packet 8.25.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2390,plainText=false)",
@@ -747,10 +1954,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 25, 2026"
+  "episodeTitle": "City Council — August 25, 2026"
  },
  {
-  "id": 51,
+  "id": 127,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 8.25.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2401,plainText=false)",
@@ -762,10 +1969,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 25, 2026"
+  "episodeTitle": "City Council — August 25, 2026"
  },
  {
-  "id": 52,
+  "id": 128,
   "role": "agenda",
   "title": "Work Session Agenda 8.25.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2386,plainText=false)",
@@ -777,10 +1984,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 25, 2026"
+  "episodeTitle": "City Council — August 25, 2026"
  },
  {
-  "id": 53,
+  "id": 129,
   "role": "minutes",
   "title": "Work Session Minutes 8.25.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2399,plainText=false)",
@@ -792,10 +1999,10 @@
   "date": "2026-08-25",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 25, 2026"
+  "episodeTitle": "City Council — August 25, 2026"
  },
  {
-  "id": 54,
+  "id": 130,
   "role": "agenda",
   "title": "Special Called Meeting Agenda 8.18.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2383,plainText=false)",
@@ -807,10 +2014,10 @@
   "date": "2026-08-18",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 18, 2026"
+  "episodeTitle": "City Council — August 18, 2026"
  },
  {
-  "id": 55,
+  "id": 131,
   "role": "minutes",
   "title": "Emergency Special Called Meeting Minutes 8.18.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2385,plainText=false)",
@@ -822,10 +2029,10 @@
   "date": "2026-08-18",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 18, 2026"
+  "episodeTitle": "City Council — August 18, 2026"
  },
  {
-  "id": 56,
+  "id": 132,
   "role": "agenda",
   "title": "Regular Agenda 8.11.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2368,plainText=false)",
@@ -837,10 +2044,10 @@
   "date": "2026-08-11",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 11, 2026"
+  "episodeTitle": "City Council — August 11, 2026"
  },
  {
-  "id": 57,
+  "id": 133,
   "role": "attachment",
   "title": "Regular Agenda Packet 8.11.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2369,plainText=false)",
@@ -852,10 +2059,10 @@
   "date": "2026-08-11",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 11, 2026"
+  "episodeTitle": "City Council — August 11, 2026"
  },
  {
-  "id": 58,
+  "id": 134,
   "role": "minutes",
   "title": "Regular Meeting Minutes 8.11.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2403,plainText=false)",
@@ -867,10 +2074,10 @@
   "date": "2026-08-11",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 11, 2026"
+  "episodeTitle": "City Council — August 11, 2026"
  },
  {
-  "id": 59,
+  "id": 135,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 8.11.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2355,plainText=false)",
@@ -882,10 +2089,10 @@
   "date": "2026-08-11",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 11, 2026"
+  "episodeTitle": "City Council — August 11, 2026"
  },
  {
-  "id": 60,
+  "id": 136,
   "role": "attachment",
   "title": "Zoning Public Hearing Agenda Packet 8.11.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2358,plainText=false)",
@@ -897,10 +2104,10 @@
   "date": "2026-08-11",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 11, 2026"
+  "episodeTitle": "City Council — August 11, 2026"
  },
  {
-  "id": 61,
+  "id": 137,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 8.11.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2371,plainText=false)",
@@ -912,10 +2119,10 @@
   "date": "2026-08-11",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 11, 2026"
+  "episodeTitle": "City Council — August 11, 2026"
  },
  {
-  "id": 62,
+  "id": 138,
   "role": "agenda",
   "title": "Work Session Agenda 8.11.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2362,plainText=false)",
@@ -927,10 +2134,10 @@
   "date": "2026-08-11",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 11, 2026"
+  "episodeTitle": "City Council — August 11, 2026"
  },
  {
-  "id": 63,
+  "id": 139,
   "role": "attachment",
   "title": "Work Session Agenda Packet 8.11.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2367,plainText=false)",
@@ -942,10 +2149,10 @@
   "date": "2026-08-11",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 11, 2026"
+  "episodeTitle": "City Council — August 11, 2026"
  },
  {
-  "id": 64,
+  "id": 140,
   "role": "minutes",
   "title": "Work Session Minutes 8.11.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2419,plainText=false)",
@@ -957,10 +2164,10 @@
   "date": "2026-08-11",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 August 11, 2026"
+  "episodeTitle": "City Council — August 11, 2026"
  },
  {
-  "id": 65,
+  "id": 141,
   "role": "agenda",
   "title": "Regular Agenda 7.28.2026 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2349,plainText=false)",
@@ -972,10 +2179,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 66,
+  "id": 142,
   "role": "attachment",
   "title": "Regular Agenda Packet 7.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2350,plainText=false)",
@@ -987,10 +2194,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 67,
+  "id": 143,
   "role": "minutes",
   "title": "Regular Meeting Minutes 7.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2375,plainText=false)",
@@ -1002,10 +2209,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 68,
+  "id": 144,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 7.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2347,plainText=false)",
@@ -1017,10 +2224,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 69,
+  "id": 145,
   "role": "attachment",
   "title": "Zoning Public Hearing Agenda Packet 7.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2348,plainText=false)",
@@ -1032,10 +2239,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 70,
+  "id": 146,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 7.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2374,plainText=false)",
@@ -1047,10 +2254,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 71,
+  "id": 147,
   "role": "agenda",
   "title": "Work Session Agenda 7.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2338,plainText=false)",
@@ -1062,10 +2269,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 72,
+  "id": 148,
   "role": "attachment",
   "title": "Work Session Agenda Packet 7.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2346,plainText=false)",
@@ -1077,10 +2284,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 73,
+  "id": 149,
   "role": "minutes",
   "title": "Work Session Minutes 7.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2376,plainText=false)",
@@ -1092,10 +2299,10 @@
   "date": "2026-07-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 28, 2026"
+  "episodeTitle": "City Council — July 28, 2026"
  },
  {
-  "id": 74,
+  "id": 150,
   "role": "agenda",
   "title": "Regular Agenda 7.14.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2327,plainText=false)",
@@ -1107,10 +2314,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 75,
+  "id": 151,
   "role": "attachment",
   "title": "Regular Agenda Packet  7.14.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2334,plainText=false)",
@@ -1122,10 +2329,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 76,
+  "id": 152,
   "role": "minutes",
   "title": "Regular Meeting Minutes 7.14.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2377,plainText=false)",
@@ -1137,10 +2344,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 77,
+  "id": 153,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 7.14.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2326,plainText=false)",
@@ -1152,10 +2359,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 78,
+  "id": 154,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet  7.14.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2332,plainText=false)",
@@ -1167,10 +2374,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 79,
+  "id": 155,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 7.14.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2378,plainText=false)",
@@ -1182,10 +2389,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 80,
+  "id": 156,
   "role": "agenda",
   "title": "Work Session Agenda 7.14.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2325,plainText=false)",
@@ -1197,10 +2404,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 81,
+  "id": 157,
   "role": "attachment",
   "title": "Work Session Agenda Packet 7.14.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2333,plainText=false)",
@@ -1212,10 +2419,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 82,
+  "id": 158,
   "role": "minutes",
   "title": "Work Session Minutes 7.14.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2379,plainText=false)",
@@ -1227,10 +2434,10 @@
   "date": "2026-07-14",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 14, 2026"
+  "episodeTitle": "City Council — July 14, 2026"
  },
  {
-  "id": 83,
+  "id": 159,
   "role": "agenda",
   "title": "COSF Budget Retreat Agenda 7.6.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2341,plainText=false)",
@@ -1242,10 +2449,10 @@
   "date": "2026-07-06",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 6, 2026"
+  "episodeTitle": "City Council — July 6, 2026"
  },
  {
-  "id": 84,
+  "id": 160,
   "role": "minutes",
   "title": "COSF Retreat Budget _ Minutes  7.6.2026  Draft",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2342,plainText=false)",
@@ -1257,10 +2464,10 @@
   "date": "2026-07-06",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 July 6, 2026"
+  "episodeTitle": "City Council — July 6, 2026"
  },
  {
-  "id": 85,
+  "id": 161,
   "role": "agenda",
   "title": "Special Called Meeting Agenda 6.8.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2323,plainText=false)",
@@ -1272,10 +2479,10 @@
   "date": "2026-06-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 8, 2026"
+  "episodeTitle": "City Council — June 8, 2026"
  },
  {
-  "id": 86,
+  "id": 162,
   "role": "minutes",
   "title": "Special Called Meeting Minutes 6.8.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2324,plainText=false)",
@@ -1287,10 +2494,10 @@
   "date": "2026-06-08",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 June 8, 2026"
+  "episodeTitle": "City Council — June 8, 2026"
  },
  {
-  "id": 87,
+  "id": 163,
   "role": "agenda",
   "title": "Regular Meeting Agenda 5.26.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2308,plainText=false)",
@@ -1302,10 +2509,10 @@
   "date": "2026-05-26",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 26, 2026"
+  "episodeTitle": "City Council — May 26, 2026"
  },
  {
-  "id": 88,
+  "id": 164,
   "role": "attachment",
   "title": "Regular Meeting Packet 5.26.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2315,plainText=false)",
@@ -1317,10 +2524,10 @@
   "date": "2026-05-26",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 26, 2026"
+  "episodeTitle": "City Council — May 26, 2026"
  },
  {
-  "id": 89,
+  "id": 165,
   "role": "minutes",
   "title": "Regular Meeting Minutes 5.26.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2380,plainText=false)",
@@ -1332,10 +2539,10 @@
   "date": "2026-05-26",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 26, 2026"
+  "episodeTitle": "City Council — May 26, 2026"
  },
  {
-  "id": 90,
+  "id": 166,
   "role": "agenda",
   "title": "Zoning Public Hearings Agenda 5.26.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2313,plainText=false)",
@@ -1347,10 +2554,10 @@
   "date": "2026-05-26",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 26, 2026"
+  "episodeTitle": "City Council — May 26, 2026"
  },
  {
-  "id": 91,
+  "id": 167,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 5.26.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2318,plainText=false)",
@@ -1362,10 +2569,10 @@
   "date": "2026-05-26",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 26, 2026"
+  "episodeTitle": "City Council — May 26, 2026"
  },
  {
-  "id": 92,
+  "id": 168,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 5.26.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2381,plainText=false)",
@@ -1377,10 +2584,10 @@
   "date": "2026-05-26",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 26, 2026"
+  "episodeTitle": "City Council — May 26, 2026"
  },
  {
-  "id": 93,
+  "id": 169,
   "role": "agenda",
   "title": "Work Session Agenda 5.26.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2307,plainText=false)",
@@ -1392,10 +2599,10 @@
   "date": "2026-05-26",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 26, 2026"
+  "episodeTitle": "City Council — May 26, 2026"
  },
  {
-  "id": 94,
+  "id": 170,
   "role": "minutes",
   "title": "Work Session Minutes 5.26.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2382,plainText=false)",
@@ -1407,10 +2614,10 @@
   "date": "2026-05-26",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 26, 2026"
+  "episodeTitle": "City Council — May 26, 2026"
  },
  {
-  "id": 95,
+  "id": 171,
   "role": "agenda",
   "title": "Regular Meeting Agenda 5.12.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2289,plainText=false)",
@@ -1422,10 +2629,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 96,
+  "id": 172,
   "role": "attachment",
   "title": "Regular Meeting Packet 5.12.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2299,plainText=false)",
@@ -1437,10 +2644,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 97,
+  "id": 173,
   "role": "minutes",
   "title": "Regular Meeting Minutes 5.12.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2304,plainText=false)",
@@ -1452,10 +2659,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 98,
+  "id": 174,
   "role": "agenda",
   "title": "Zoning Public Hearings Agenda 5.12.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2291,plainText=false)",
@@ -1467,10 +2674,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 99,
+  "id": 175,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 5.12.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2297,plainText=false)",
@@ -1482,10 +2689,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 100,
+  "id": 176,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 5.12.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2303,plainText=false)",
@@ -1497,10 +2704,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 101,
+  "id": 177,
   "role": "agenda",
   "title": "Work Session Agenda 5.12.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2300,plainText=false)",
@@ -1512,10 +2719,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 102,
+  "id": 178,
   "role": "attachment",
   "title": "Regular Meeting Packet 5.12.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2301,plainText=false)",
@@ -1527,10 +2734,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 103,
+  "id": 179,
   "role": "minutes",
   "title": "Work Session Minutes 5.12.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2302,plainText=false)",
@@ -1542,10 +2749,10 @@
   "date": "2026-05-12",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 May 12, 2026"
+  "episodeTitle": "City Council — May 12, 2026"
  },
  {
-  "id": 104,
+  "id": 180,
   "role": "agenda",
   "title": "Regular Meeting Agenda 4.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2276,plainText=false)",
@@ -1557,10 +2764,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 105,
+  "id": 181,
   "role": "attachment",
   "title": "Regular Meeting Packet 4.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2284,plainText=false)",
@@ -1572,10 +2779,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 106,
+  "id": 182,
   "role": "minutes",
   "title": "Regular Meeting Minutes 4.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2298,plainText=false)",
@@ -1587,10 +2794,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 107,
+  "id": 183,
   "role": "agenda",
   "title": "Zoning Public Hearings Agenda 4.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2275,plainText=false)",
@@ -1602,10 +2809,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 108,
+  "id": 184,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 4.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2280,plainText=false)",
@@ -1617,10 +2824,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 109,
+  "id": 185,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 4.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2295,plainText=false)",
@@ -1632,10 +2839,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 110,
+  "id": 186,
   "role": "agenda",
   "title": "Work Session Agenda 4.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2277,plainText=false)",
@@ -1647,10 +2854,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 111,
+  "id": 187,
   "role": "minutes",
   "title": "Work Session Minutes 4.28.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2294,plainText=false)",
@@ -1662,10 +2869,10 @@
   "date": "2026-04-28",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 28, 2026"
+  "episodeTitle": "City Council — April 28, 2026"
  },
  {
-  "id": 112,
+  "id": 188,
   "role": "agenda",
   "title": "Regular Meeting Agenda 4.15.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2269,plainText=false)",
@@ -1677,10 +2884,10 @@
   "date": "2026-04-15",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 15, 2026"
+  "episodeTitle": "City Council — April 15, 2026"
  },
  {
-  "id": 113,
+  "id": 189,
   "role": "attachment",
   "title": "Regular Meeting Packet 4.15.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2270,plainText=false)",
@@ -1692,10 +2899,10 @@
   "date": "2026-04-15",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 15, 2026"
+  "episodeTitle": "City Council — April 15, 2026"
  },
  {
-  "id": 114,
+  "id": 190,
   "role": "minutes",
   "title": "Regular Meeting Minutes 4.15.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2283,plainText=false)",
@@ -1707,10 +2914,10 @@
   "date": "2026-04-15",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 15, 2026"
+  "episodeTitle": "City Council — April 15, 2026"
  },
  {
-  "id": 115,
+  "id": 191,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 4.15.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2261,plainText=false)",
@@ -1722,10 +2929,10 @@
   "date": "2026-04-15",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 15, 2026"
+  "episodeTitle": "City Council — April 15, 2026"
  },
  {
-  "id": 116,
+  "id": 192,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 4.15.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2281,plainText=false)",
@@ -1737,10 +2944,10 @@
   "date": "2026-04-15",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 15, 2026"
+  "episodeTitle": "City Council — April 15, 2026"
  },
  {
-  "id": 117,
+  "id": 193,
   "role": "agenda",
   "title": "Work Session Agenda 4.15.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2259,plainText=false)",
@@ -1752,10 +2959,10 @@
   "date": "2026-04-15",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 15, 2026"
+  "episodeTitle": "City Council — April 15, 2026"
  },
  {
-  "id": 118,
+  "id": 194,
   "role": "attachment",
   "title": "Work Session Packet 4.15.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2271,plainText=false)",
@@ -1767,10 +2974,10 @@
   "date": "2026-04-15",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 15, 2026"
+  "episodeTitle": "City Council — April 15, 2026"
  },
  {
-  "id": 119,
+  "id": 195,
   "role": "minutes",
   "title": "Work Session Minutes 4.15.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2282,plainText=false)",
@@ -1782,10 +2989,10 @@
   "date": "2026-04-15",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 April 15, 2026"
+  "episodeTitle": "City Council — April 15, 2026"
  },
  {
-  "id": 120,
+  "id": 196,
   "role": "agenda",
   "title": "Regular Meeting 3.24.2026 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2243,plainText=false)",
@@ -1797,10 +3004,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 121,
+  "id": 197,
   "role": "attachment",
   "title": "Regular Meeting Packet 3.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2247,plainText=false)",
@@ -1812,10 +3019,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 122,
+  "id": 198,
   "role": "minutes",
   "title": "Regular Meeting Minutes 3.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2248,plainText=false)",
@@ -1827,10 +3034,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 123,
+  "id": 199,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 3.24.2026 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2241,plainText=false)",
@@ -1842,10 +3049,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 124,
+  "id": 200,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 3.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2242,plainText=false)",
@@ -1857,10 +3064,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 125,
+  "id": 201,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 3.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2250,plainText=false)",
@@ -1872,10 +3079,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 126,
+  "id": 202,
   "role": "agenda",
   "title": "Work Session Agenda Final 3.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2240,plainText=false)",
@@ -1887,10 +3094,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 127,
+  "id": 203,
   "role": "attachment",
   "title": "Work Session Packet 3.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2245,plainText=false)",
@@ -1902,10 +3109,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 128,
+  "id": 204,
   "role": "minutes",
   "title": "Work Session Minutes 3.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2249,plainText=false)",
@@ -1917,10 +3124,10 @@
   "date": "2026-03-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 24, 2026"
+  "episodeTitle": "City Council — March 24, 2026"
  },
  {
-  "id": 129,
+  "id": 205,
   "role": "agenda",
   "title": "Regular Agenda 3.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2230,plainText=false)",
@@ -1932,10 +3139,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 130,
+  "id": 206,
   "role": "attachment",
   "title": "Regular Meeting Packet 3.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2235,plainText=false)",
@@ -1947,10 +3154,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 131,
+  "id": 207,
   "role": "minutes",
   "title": "Regular Meeting Minutes 3.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2239,plainText=false)",
@@ -1962,10 +3169,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 132,
+  "id": 208,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 3.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2231,plainText=false)",
@@ -1977,10 +3184,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 133,
+  "id": 209,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 3.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2234,plainText=false)",
@@ -1992,10 +3199,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 134,
+  "id": 210,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 3.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2238,plainText=false)",
@@ -2007,10 +3214,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 135,
+  "id": 211,
   "role": "agenda",
   "title": "Work Session Agenda 3.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2232,plainText=false)",
@@ -2022,10 +3229,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 136,
+  "id": 212,
   "role": "attachment",
   "title": "Work Session Packet 3.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2236,plainText=false)",
@@ -2037,10 +3244,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 137,
+  "id": 213,
   "role": "minutes",
   "title": "Work Session Minutes 3.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2237,plainText=false)",
@@ -2052,10 +3259,10 @@
   "date": "2026-03-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 March 10, 2026"
+  "episodeTitle": "City Council — March 10, 2026"
  },
  {
-  "id": 138,
+  "id": 214,
   "role": "agenda",
   "title": "Regular Agenda 2.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2219,plainText=false)",
@@ -2067,10 +3274,10 @@
   "date": "2026-02-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 24, 2026"
+  "episodeTitle": "City Council — February 24, 2026"
  },
  {
-  "id": 139,
+  "id": 215,
   "role": "attachment",
   "title": "Regular Meeting Packet 2.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2225,plainText=false)",
@@ -2082,10 +3289,10 @@
   "date": "2026-02-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 24, 2026"
+  "episodeTitle": "City Council — February 24, 2026"
  },
  {
-  "id": 140,
+  "id": 216,
   "role": "minutes",
   "title": "Regular Meeting Minutes 2.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2227,plainText=false)",
@@ -2097,10 +3304,10 @@
   "date": "2026-02-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 24, 2026"
+  "episodeTitle": "City Council — February 24, 2026"
  },
  {
-  "id": 141,
+  "id": 217,
   "role": "agenda",
   "title": "Zoning Public Hearings Agenda 2.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2217,plainText=false)",
@@ -2112,10 +3319,10 @@
   "date": "2026-02-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 24, 2026"
+  "episodeTitle": "City Council — February 24, 2026"
  },
  {
-  "id": 142,
+  "id": 218,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 2.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2220,plainText=false)",
@@ -2127,10 +3334,10 @@
   "date": "2026-02-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 24, 2026"
+  "episodeTitle": "City Council — February 24, 2026"
  },
  {
-  "id": 143,
+  "id": 219,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 2.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2228,plainText=false)",
@@ -2142,10 +3349,10 @@
   "date": "2026-02-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 24, 2026"
+  "episodeTitle": "City Council — February 24, 2026"
  },
  {
-  "id": 144,
+  "id": 220,
   "role": "agenda",
   "title": "Work Session Agenda 2.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2216,plainText=false)",
@@ -2157,10 +3364,10 @@
   "date": "2026-02-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 24, 2026"
+  "episodeTitle": "City Council — February 24, 2026"
  },
  {
-  "id": 145,
+  "id": 221,
   "role": "attachment",
   "title": "Work Session Packet 2.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2226,plainText=false)",
@@ -2172,10 +3379,10 @@
   "date": "2026-02-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 24, 2026"
+  "episodeTitle": "City Council — February 24, 2026"
  },
  {
-  "id": 146,
+  "id": 222,
   "role": "minutes",
   "title": "Work Session Minutes 2.24.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2229,plainText=false)",
@@ -2187,10 +3394,10 @@
   "date": "2026-02-24",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 24, 2026"
+  "episodeTitle": "City Council — February 24, 2026"
  },
  {
-  "id": 147,
+  "id": 223,
   "role": "agenda",
   "title": "Regular Agenda 2.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2204,plainText=false)",
@@ -2202,10 +3409,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 148,
+  "id": 224,
   "role": "minutes",
   "title": "Regular Meeting Minutes",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2215,plainText=false)",
@@ -2217,10 +3424,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 149,
+  "id": 225,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 2.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2203,plainText=false)",
@@ -2232,10 +3439,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 150,
+  "id": 226,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 2.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2206,plainText=false)",
@@ -2247,10 +3454,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 151,
+  "id": 227,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 2.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2213,plainText=false)",
@@ -2262,10 +3469,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 152,
+  "id": 228,
   "role": "agenda",
   "title": "Work Sesion Agenda 2.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2198,plainText=false)",
@@ -2277,10 +3484,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 153,
+  "id": 229,
   "role": "attachment",
   "title": "Work Session Agenda Packet 2.10.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2212,plainText=false)",
@@ -2292,10 +3499,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 154,
+  "id": 230,
   "role": "minutes",
   "title": "Work Session Minutes 2.10.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2214,plainText=false)",
@@ -2307,10 +3514,10 @@
   "date": "2026-02-10",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 February 10, 2026"
+  "episodeTitle": "City Council — February 10, 2026"
  },
  {
-  "id": 155,
+  "id": 231,
   "role": "agenda",
   "title": "Regular Meeting Agenda 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2189,plainText=false)",
@@ -2322,10 +3529,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 156,
+  "id": 232,
   "role": "attachment",
   "title": "Regular Meeting Packet 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2196,plainText=false)",
@@ -2337,10 +3544,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 157,
+  "id": 233,
   "role": "minutes",
   "title": "Regular Meeting Minutes 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2210,plainText=false)",
@@ -2352,10 +3559,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 158,
+  "id": 234,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2188,plainText=false)",
@@ -2367,10 +3574,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 159,
+  "id": 235,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2191,plainText=false)",
@@ -2382,10 +3589,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 160,
+  "id": 236,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2209,plainText=false)",
@@ -2397,10 +3604,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 161,
+  "id": 237,
   "role": "agenda",
   "title": "Work Session Agenda 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2187,plainText=false)",
@@ -2412,10 +3619,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 162,
+  "id": 238,
   "role": "attachment",
   "title": "Work Session Packet 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2194,plainText=false)",
@@ -2427,10 +3634,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 163,
+  "id": 239,
   "role": "minutes",
   "title": "Work Session Minutes 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2208,plainText=false)",
@@ -2442,10 +3649,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 27, 2026"
+  "episodeTitle": "City Council — January 27, 2026"
  },
  {
-  "id": 164,
+  "id": 240,
   "role": "agenda",
   "title": "Public Facilities Authority Agenda 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2190,plainText=false)",
@@ -2457,10 +3664,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 January 27, 2026"
+  "episodeTitle": "General — January 27, 2026"
  },
  {
-  "id": 165,
+  "id": 241,
   "role": "attachment",
   "title": "Public Facilities Authority Packet 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2197,plainText=false)",
@@ -2472,10 +3679,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 January 27, 2026"
+  "episodeTitle": "General — January 27, 2026"
  },
  {
-  "id": 166,
+  "id": 242,
   "role": "minutes",
   "title": "Public Facilities Authority Minutes 1.27.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2207,plainText=false)",
@@ -2487,10 +3694,10 @@
   "date": "2026-01-27",
   "season": 2026,
   "bodyName": "General",
-  "episodeTitle": "General \u2014 January 27, 2026"
+  "episodeTitle": "General — January 27, 2026"
  },
  {
-  "id": 167,
+  "id": 243,
   "role": "agenda",
   "title": "Regular Agenda 1.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2180,plainText=false)",
@@ -2502,10 +3709,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 168,
+  "id": 244,
   "role": "attachment",
   "title": "Regular Agenda Packet 1.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2181,plainText=false)",
@@ -2517,10 +3724,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 169,
+  "id": 245,
   "role": "minutes",
   "title": "Regular Meeting Minutes 1.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2186,plainText=false)",
@@ -2532,10 +3739,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 170,
+  "id": 246,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda  1.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2176,plainText=false)",
@@ -2547,10 +3754,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 171,
+  "id": 247,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 1.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2177,plainText=false)",
@@ -2562,10 +3769,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 172,
+  "id": 248,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 1.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2184,plainText=false)",
@@ -2577,10 +3784,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 173,
+  "id": 249,
   "role": "agenda",
   "title": "Work Session Agenda  1.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2178,plainText=false)",
@@ -2592,10 +3799,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 174,
+  "id": 250,
   "role": "attachment",
   "title": "Work Session Agenda Packet 1.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2183,plainText=false)",
@@ -2607,10 +3814,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 175,
+  "id": 251,
   "role": "minutes",
   "title": "Work Session Minutes 1.13.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2185,plainText=false)",
@@ -2622,10 +3829,10 @@
   "date": "2026-01-13",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 13, 2026"
+  "episodeTitle": "City Council — January 13, 2026"
  },
  {
-  "id": 176,
+  "id": 252,
   "role": "agenda",
   "title": "Special Called Meeting Agenda 1.5.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2173,plainText=false)",
@@ -2637,10 +3844,10 @@
   "date": "2026-01-05",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 5, 2026"
+  "episodeTitle": "City Council — January 5, 2026"
  },
  {
-  "id": 177,
+  "id": 253,
   "role": "minutes",
   "title": "Special Called Meeting Minutes 1.5.2026",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2195,plainText=false)",
@@ -2652,10 +3859,10 @@
   "date": "2026-01-05",
   "season": 2026,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 January 5, 2026"
+  "episodeTitle": "City Council — January 5, 2026"
  },
  {
-  "id": 178,
+  "id": 254,
   "role": "agenda",
   "title": "Regular Agenda 12.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2160,plainText=false)",
@@ -2667,10 +3874,10 @@
   "date": "2025-12-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 9, 2025"
+  "episodeTitle": "City Council — December 9, 2025"
  },
  {
-  "id": 179,
+  "id": 255,
   "role": "attachment",
   "title": "Regular Agenda Packet 12.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2168,plainText=false)",
@@ -2682,10 +3889,10 @@
   "date": "2025-12-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 9, 2025"
+  "episodeTitle": "City Council — December 9, 2025"
  },
  {
-  "id": 180,
+  "id": 256,
   "role": "minutes",
   "title": "Regular Meeting Minutes 9.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2171,plainText=false)",
@@ -2697,10 +3904,10 @@
   "date": "2025-12-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 9, 2025"
+  "episodeTitle": "City Council — December 9, 2025"
  },
  {
-  "id": 181,
+  "id": 257,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 12.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2161,plainText=false)",
@@ -2712,10 +3919,10 @@
   "date": "2025-12-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 9, 2025"
+  "episodeTitle": "City Council — December 9, 2025"
  },
  {
-  "id": 182,
+  "id": 258,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 12.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2164,plainText=false)",
@@ -2727,10 +3934,10 @@
   "date": "2025-12-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 9, 2025"
+  "episodeTitle": "City Council — December 9, 2025"
  },
  {
-  "id": 183,
+  "id": 259,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 12.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2170,plainText=false)",
@@ -2742,10 +3949,10 @@
   "date": "2025-12-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 9, 2025"
+  "episodeTitle": "City Council — December 9, 2025"
  },
  {
-  "id": 184,
+  "id": 260,
   "role": "agenda",
   "title": "Work Session Agenda 12.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2162,plainText=false)",
@@ -2757,10 +3964,10 @@
   "date": "2025-12-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 9, 2025"
+  "episodeTitle": "City Council — December 9, 2025"
  },
  {
-  "id": 185,
+  "id": 261,
   "role": "attachment",
   "title": "Work Session Agenda Packet 12.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2163,plainText=false)",
@@ -2772,10 +3979,10 @@
   "date": "2025-12-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 9, 2025"
+  "episodeTitle": "City Council — December 9, 2025"
  },
  {
-  "id": 186,
+  "id": 262,
   "role": "minutes",
   "title": "Work Session Minutes 12.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2172,plainText=false)",
@@ -2787,10 +3994,10 @@
   "date": "2025-12-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 December 9, 2025"
+  "episodeTitle": "City Council — December 9, 2025"
  },
  {
-  "id": 187,
+  "id": 263,
   "role": "agenda",
   "title": "Regular Agenda 11.12.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2152,plainText=false)",
@@ -2802,10 +4009,10 @@
   "date": "2025-11-12",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 12, 2025"
+  "episodeTitle": "City Council — November 12, 2025"
  },
  {
-  "id": 188,
+  "id": 264,
   "role": "attachment",
   "title": "Regular Agenda Packet  11.12.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2158,plainText=false)",
@@ -2817,10 +4024,10 @@
   "date": "2025-11-12",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 12, 2025"
+  "episodeTitle": "City Council — November 12, 2025"
  },
  {
-  "id": 189,
+  "id": 265,
   "role": "minutes",
   "title": "Regular Agenda Minutes 11.12.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2167,plainText=false)",
@@ -2832,10 +4039,10 @@
   "date": "2025-11-12",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 12, 2025"
+  "episodeTitle": "City Council — November 12, 2025"
  },
  {
-  "id": 190,
+  "id": 266,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 11.12.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2153,plainText=false)",
@@ -2847,10 +4054,10 @@
   "date": "2025-11-12",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 12, 2025"
+  "episodeTitle": "City Council — November 12, 2025"
  },
  {
-  "id": 191,
+  "id": 267,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 11.12.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2156,plainText=false)",
@@ -2862,10 +4069,10 @@
   "date": "2025-11-12",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 12, 2025"
+  "episodeTitle": "City Council — November 12, 2025"
  },
  {
-  "id": 192,
+  "id": 268,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 11.12.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2165,plainText=false)",
@@ -2877,10 +4084,10 @@
   "date": "2025-11-12",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 12, 2025"
+  "episodeTitle": "City Council — November 12, 2025"
  },
  {
-  "id": 193,
+  "id": 269,
   "role": "agenda",
   "title": "Work Session Agenda 11.12.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2154,plainText=false)",
@@ -2892,10 +4099,10 @@
   "date": "2025-11-12",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 12, 2025"
+  "episodeTitle": "City Council — November 12, 2025"
  },
  {
-  "id": 194,
+  "id": 270,
   "role": "attachment",
   "title": "Work Session Agenda Packet 11.12.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2155,plainText=false)",
@@ -2907,10 +4114,10 @@
   "date": "2025-11-12",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 12, 2025"
+  "episodeTitle": "City Council — November 12, 2025"
  },
  {
-  "id": 195,
+  "id": 271,
   "role": "minutes",
   "title": "Work Session Minutes 11.12.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2166,plainText=false)",
@@ -2922,10 +4129,10 @@
   "date": "2025-11-12",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 November 12, 2025"
+  "episodeTitle": "City Council — November 12, 2025"
  },
  {
-  "id": 196,
+  "id": 272,
   "role": "agenda",
   "title": "Regular Agenda 10.28.2024  FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2145,plainText=false)",
@@ -2937,10 +4144,10 @@
   "date": "2025-10-28",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 28, 2025"
+  "episodeTitle": "City Council — October 28, 2025"
  },
  {
-  "id": 197,
+  "id": 273,
   "role": "attachment",
   "title": "Regular Agenda Packet 10.28.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2147,plainText=false)",
@@ -2952,10 +4159,10 @@
   "date": "2025-10-28",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 28, 2025"
+  "episodeTitle": "City Council — October 28, 2025"
  },
  {
-  "id": 198,
+  "id": 274,
   "role": "minutes",
   "title": "Regular Agenda Minutes 10.28.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2151,plainText=false)",
@@ -2967,10 +4174,10 @@
   "date": "2025-10-28",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 28, 2025"
+  "episodeTitle": "City Council — October 28, 2025"
  },
  {
-  "id": 199,
+  "id": 275,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 10.28.2025 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2143,plainText=false)",
@@ -2982,10 +4189,10 @@
   "date": "2025-10-28",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 28, 2025"
+  "episodeTitle": "City Council — October 28, 2025"
  },
  {
-  "id": 200,
+  "id": 276,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 10.28.2024",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2146,plainText=false)",
@@ -2997,10 +4204,10 @@
   "date": "2025-10-28",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 28, 2025"
+  "episodeTitle": "City Council — October 28, 2025"
  },
  {
-  "id": 201,
+  "id": 277,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 10.28.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2150,plainText=false)",
@@ -3012,10 +4219,10 @@
   "date": "2025-10-28",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 28, 2025"
+  "episodeTitle": "City Council — October 28, 2025"
  },
  {
-  "id": 202,
+  "id": 278,
   "role": "agenda",
   "title": "Work Session Agenda 10.28.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2144,plainText=false)",
@@ -3027,10 +4234,10 @@
   "date": "2025-10-28",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 28, 2025"
+  "episodeTitle": "City Council — October 28, 2025"
  },
  {
-  "id": 203,
+  "id": 279,
   "role": "attachment",
   "title": "Work Session Agenda Packet 10.28.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2148,plainText=false)",
@@ -3042,10 +4249,10 @@
   "date": "2025-10-28",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 28, 2025"
+  "episodeTitle": "City Council — October 28, 2025"
  },
  {
-  "id": 204,
+  "id": 280,
   "role": "minutes",
   "title": "Work Session Minutes 10.28.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2149,plainText=false)",
@@ -3057,10 +4264,10 @@
   "date": "2025-10-28",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 28, 2025"
+  "episodeTitle": "City Council — October 28, 2025"
  },
  {
-  "id": 205,
+  "id": 281,
   "role": "agenda",
   "title": "Special Called Meeting Agenda 10.20.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2133,plainText=false)",
@@ -3072,10 +4279,10 @@
   "date": "2025-10-20",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 20, 2025"
+  "episodeTitle": "City Council — October 20, 2025"
  },
  {
-  "id": 206,
+  "id": 282,
   "role": "attachment",
   "title": "Special Called Meeting Packet 10.20.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2137,plainText=false)",
@@ -3087,10 +4294,10 @@
   "date": "2025-10-20",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 20, 2025"
+  "episodeTitle": "City Council — October 20, 2025"
  },
  {
-  "id": 207,
+  "id": 283,
   "role": "minutes",
   "title": "Special Called Meeting Minutes 10.20.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2141,plainText=false)",
@@ -3102,10 +4309,10 @@
   "date": "2025-10-20",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 20, 2025"
+  "episodeTitle": "City Council — October 20, 2025"
  },
  {
-  "id": 208,
+  "id": 284,
   "role": "agenda",
   "title": "Public Facilities Authority 10.20.2025 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2132,plainText=false)",
@@ -3117,10 +4324,10 @@
   "date": "2025-10-20",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 20, 2025"
+  "episodeTitle": "City Council — October 20, 2025"
  },
  {
-  "id": 209,
+  "id": 285,
   "role": "attachment",
   "title": "Public Facilities Authority Packet 10.20.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2136,plainText=false)",
@@ -3132,10 +4339,10 @@
   "date": "2025-10-20",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 20, 2025"
+  "episodeTitle": "City Council — October 20, 2025"
  },
  {
-  "id": 210,
+  "id": 286,
   "role": "minutes",
   "title": "Public Facilities Authority Minutes 10.20.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2140,plainText=false)",
@@ -3147,10 +4354,10 @@
   "date": "2025-10-20",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 20, 2025"
+  "episodeTitle": "City Council — October 20, 2025"
  },
  {
-  "id": 211,
+  "id": 287,
   "role": "agenda",
   "title": "Regular Agenda 10.14.2025 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2126,plainText=false)",
@@ -3162,10 +4369,10 @@
   "date": "2025-10-14",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 14, 2025"
+  "episodeTitle": "City Council — October 14, 2025"
  },
  {
-  "id": 212,
+  "id": 288,
   "role": "attachment",
   "title": "Regular Agenda Packet 10.14.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2131,plainText=false)",
@@ -3177,10 +4384,10 @@
   "date": "2025-10-14",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 14, 2025"
+  "episodeTitle": "City Council — October 14, 2025"
  },
  {
-  "id": 213,
+  "id": 289,
   "role": "minutes",
   "title": "Regular Meeting Minutes 10.14.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2142,plainText=false)",
@@ -3192,10 +4399,10 @@
   "date": "2025-10-14",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 14, 2025"
+  "episodeTitle": "City Council — October 14, 2025"
  },
  {
-  "id": 214,
+  "id": 290,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 10.14.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2123,plainText=false)",
@@ -3207,10 +4414,10 @@
   "date": "2025-10-14",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 14, 2025"
+  "episodeTitle": "City Council — October 14, 2025"
  },
  {
-  "id": 215,
+  "id": 291,
   "role": "attachment",
   "title": "Zoning Public Hearing Packet 10.14.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2128,plainText=false)",
@@ -3222,10 +4429,10 @@
   "date": "2025-10-14",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 14, 2025"
+  "episodeTitle": "City Council — October 14, 2025"
  },
  {
-  "id": 216,
+  "id": 292,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 10.14.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2139,plainText=false)",
@@ -3237,10 +4444,10 @@
   "date": "2025-10-14",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 14, 2025"
+  "episodeTitle": "City Council — October 14, 2025"
  },
  {
-  "id": 217,
+  "id": 293,
   "role": "agenda",
   "title": "Work Session Agenda 10.14.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2121,plainText=false)",
@@ -3252,10 +4459,10 @@
   "date": "2025-10-14",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 14, 2025"
+  "episodeTitle": "City Council — October 14, 2025"
  },
  {
-  "id": 218,
+  "id": 294,
   "role": "attachment",
   "title": "Work Session Agenda Packet 10.14.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2129,plainText=false)",
@@ -3267,10 +4474,10 @@
   "date": "2025-10-14",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 14, 2025"
+  "episodeTitle": "City Council — October 14, 2025"
  },
  {
-  "id": 219,
+  "id": 295,
   "role": "minutes",
   "title": "Work Session Minutes 10.14.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2138,plainText=false)",
@@ -3282,10 +4489,10 @@
   "date": "2025-10-14",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 October 14, 2025"
+  "episodeTitle": "City Council — October 14, 2025"
  },
  {
-  "id": 220,
+  "id": 296,
   "role": "agenda",
   "title": "Regular Agenda 9.17.2025 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2111,plainText=false)",
@@ -3300,7 +4507,7 @@
   "episodeTitle": "Planning Commission Meeting 9/16/25"
  },
  {
-  "id": 221,
+  "id": 297,
   "role": "minutes",
   "title": "Regular Meeting Minutes 9.17.2025 Draft",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2120,plainText=false)",
@@ -3315,7 +4522,7 @@
   "episodeTitle": "Planning Commission Meeting 9/16/25"
  },
  {
-  "id": 222,
+  "id": 298,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 9.17.2025 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2109,plainText=false)",
@@ -3330,7 +4537,7 @@
   "episodeTitle": "Planning Commission Meeting 9/16/25"
  },
  {
-  "id": 223,
+  "id": 299,
   "role": "minutes",
   "title": "Zoning Public Hearing Minutes 9.17.2025 Draft",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2118,plainText=false)",
@@ -3345,7 +4552,7 @@
   "episodeTitle": "Planning Commission Meeting 9/16/25"
  },
  {
-  "id": 224,
+  "id": 300,
   "role": "agenda",
   "title": "Work Session Agenda 9.17.2025 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2110,plainText=false)",
@@ -3360,7 +4567,7 @@
   "episodeTitle": "Planning Commission Meeting 9/16/25"
  },
  {
-  "id": 225,
+  "id": 301,
   "role": "attachment",
   "title": "Work Session Agenda Packet 9.17.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2114,plainText=false)",
@@ -3375,7 +4582,7 @@
   "episodeTitle": "Planning Commission Meeting 9/16/25"
  },
  {
-  "id": 226,
+  "id": 302,
   "role": "minutes",
   "title": "Work Session Minutes 9.17.2025 Draft",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2117,plainText=false)",
@@ -3390,7 +4597,7 @@
   "episodeTitle": "Planning Commission Meeting 9/16/25"
  },
  {
-  "id": 227,
+  "id": 303,
   "role": "agenda",
   "title": "Regular Agenda 9.9.2025 FINAL",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2097,plainText=false)",
@@ -3402,10 +4609,10 @@
   "date": "2025-09-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 9, 2025"
+  "episodeTitle": "City Council — September 9, 2025"
  },
  {
-  "id": 228,
+  "id": 304,
   "role": "minutes",
   "title": "Regular Meeting Minutes 9.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2116,plainText=false)",
@@ -3417,10 +4624,10 @@
   "date": "2025-09-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 9, 2025"
+  "episodeTitle": "City Council — September 9, 2025"
  },
  {
-  "id": 229,
+  "id": 305,
   "role": "agenda",
   "title": "Zoning Public Hearing Agenda 9.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2098,plainText=false)",
@@ -3432,10 +4639,10 @@
   "date": "2025-09-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 9, 2025"
+  "episodeTitle": "City Council — September 9, 2025"
  },
  {
-  "id": 230,
+  "id": 306,
   "role": "minutes",
   "title": "Zoning Public Hearings Minutes  9.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2104,plainText=false)",
@@ -3447,10 +4654,10 @@
   "date": "2025-09-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 9, 2025"
+  "episodeTitle": "City Council — September 9, 2025"
  },
  {
-  "id": 231,
+  "id": 307,
   "role": "agenda",
   "title": "Work Session Agenda 9.9.2025",
   "url": "https://southfultonga.api.civicclerk.com/v1/Meetings/GetMeetingFileStream(fileId=2099,plainText=false)",
@@ -3462,6 +4669,6 @@
   "date": "2025-09-09",
   "season": 2025,
   "bodyName": "City Council",
-  "episodeTitle": "City Council \u2014 September 9, 2025"
+  "episodeTitle": "City Council — September 9, 2025"
  }
 ]
